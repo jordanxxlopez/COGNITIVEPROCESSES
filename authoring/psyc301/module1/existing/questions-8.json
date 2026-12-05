@@ -1,0 +1,302 @@
+[
+ {
+  "id": 78,
+  "page": 3,
+  "stem": "The smallest speech unit whose replacement can change a word is a",
+  "options": [
+   "phoneme",
+   "morpheme in every case",
+   "scene schema",
+   "corpus"
+  ],
+  "why": "A phoneme is defined by a sound contrast. A morpheme is defined by meaning or grammatical function."
+ },
+ {
+  "id": 79,
+  "page": 4,
+  "stem": "How many morphemes are in bedrooms in the supplied example?",
+  "options": [
+   "Three",
+   "One",
+   "Two",
+   "Seven"
+  ],
+  "why": "Bed and room contribute two meaningful parts, and the plural ending adds a grammatical morpheme. Morpheme counts are not phoneme counts."
+ },
+ {
+  "id": 80,
+  "page": 5,
+  "stem": "The mental lexicon is knowledge of",
+  "options": [
+   "word forms used to access meaning",
+   "every visible scene's geometry",
+   "only response muscles",
+   "the physical sound waveform alone"
+  ],
+  "why": "The lexicon supports reuse and recognition of known forms. It is a cognitive representation rather than a literal physical dictionary."
+ },
+ {
+  "id": 81,
+  "page": 6,
+  "stem": "The word superiority effect concerns better identification of",
+  "options": [
+   "a letter within a word",
+   "a nonword in every context",
+   "every low-frequency word over common words",
+   "a phone number after interference"
+  ],
+  "why": "The task asks which letter appeared after brief exposure and masking. Its advantage is letter identification in a real-word context."
+ },
+ {
+  "id": 82,
+  "page": 8,
+  "stem": "Perceiving a phoneme covered by a cough is",
+  "options": [
+   "phonemic restoration",
+   "lexical decision",
+   "Garner interference",
+   "an operant response"
+  ],
+  "why": "Sentence and word context support filling in obscured sound information. The effect provides evidence of top-down influences on speech perception."
+ },
+ {
+  "id": 83,
+  "page": 11,
+  "stem": "A representative collection of utterances or texts is a",
+  "options": [
+   "corpus",
+   "phoneme",
+   "saccade",
+   "geon"
+  ],
+  "why": "A corpus supplies observations for estimating frequencies and constructions. Its representativeness affects what those estimates mean."
+ },
+ {
+  "id": 84,
+  "page": 13,
+  "stem": "A lexical decision task asks",
+  "options": [
+   "whether a letter string is a word",
+   "whether two colors have equal brightness",
+   "where an object is in a maze",
+   "whether a sound occurred in the unattended ear"
+  ],
+  "why": "The response contrasts words with nonwords, often measuring reaction time and accuracy. It is not simply naming a color or recalling a list."
+ },
+ {
+  "id": 85,
+  "page": 13,
+  "stem": "Compared with rare words, frequent words generally produce",
+  "options": [
+   "faster lexical decisions and shorter fixations",
+   "slower lexical decisions in every case",
+   "no difference in any recognition task",
+   "more illusory conjunctions"
+  ],
+  "why": "The word frequency effect links prior exposure to recognition speed. The supplied home–hike comparison provides a concrete example."
+ },
+ {
+  "id": 86,
+  "page": 14,
+  "stem": "Why match frequency when testing age of acquisition?",
+  "options": [
+   "To separate learning age from frequency as an explanation",
+   "To make every word's meaning identical",
+   "To eliminate all need for experimental controls",
+   "To measure visual salience only"
+  ],
+  "why": "An early-learning advantage could otherwise reflect more frequent exposure. Matched-frequency comparisons help isolate an additional age-of-acquisition effect."
+ },
+ {
+  "id": 87,
+  "page": 17,
+  "stem": "Tin having one common meaning and one less common meaning is",
+  "options": [
+   "biased dominance",
+   "balanced dominance",
+   "late closure",
+   "a same-object advantage"
+  ],
+  "why": "Biased dominance has unequal meaning frequencies. Balanced dominance refers to meanings with more similar usage."
+ },
+ {
+  "id": 88,
+  "page": 18,
+  "stem": "Why can cast take longer to read than an unambiguous control?",
+  "options": [
+   "Its competing meanings are both activated",
+   "It always has fewer letters",
+   "Every balanced word is physically brighter",
+   "It cannot have any meaning"
+  ],
+  "why": "Balanced meanings can compete during interpretation, increasing fixation time. The comparison concerns processing rather than physical brightness."
+ },
+ {
+  "id": 89,
+  "page": 20,
+  "stem": "The cats won't eating primarily violates",
+  "options": [
+   "syntax",
+   "semantic plausibility only",
+   "a color category",
+   "a spatial reference frame"
+  ],
+  "why": "The word combination is grammatically malformed. The cats won't bake is the supplied semantically anomalous but grammatical contrast."
+ },
+ {
+  "id": 90,
+  "page": 21,
+  "stem": "Difficulty interpreting a reversible passive sentence in Broca's aphasia points toward",
+  "options": [
+   "a problem using syntactic role information",
+   "perfect grammar with only color confusion",
+   "an inability to see any object",
+   "the absence of all semantic knowledge by definition"
+  ],
+  "why": "Who acted on whom must be inferred from structure when either person could plausibly be the actor. The apple example provides more semantic support for role assignment."
+ },
+ {
+  "id": 91,
+  "page": 23,
+  "stem": "Which ERP component is associated with semantic anomalies in the supplied account?",
+  "options": [
+   "N400",
+   "P600",
+   "a saccade",
+   "d-prime"
+  ],
+  "why": "N400 concerns semantic processing; P600 is associated with syntactic processing. They differ in timing and functional association."
+ },
+ {
+  "id": 92,
+  "page": 23,
+  "stem": "Which ERP component is associated with syntactic processing?",
+  "options": [
+   "P600",
+   "N400 as the syntax-only component",
+   "the F1 score",
+   "the response-bias criterion"
+  ],
+  "why": "The supplied distinction associates P600 with syntax. N400 is used to compare semantic expectations and relatedness."
+ },
+ {
+  "id": 93,
+  "page": 24,
+  "stem": "A garden-path sentence requires",
+  "options": [
+   "revising an initially plausible parse",
+   "only pronouncing each phoneme louder",
+   "remembering every prior list",
+   "ignoring the sentence's ending"
+  ],
+  "why": "Later words invalidate the initial phrase grouping. Reparsing changes how earlier words are assigned to clauses or phrases."
+ },
+ {
+  "id": 94,
+  "page": 25,
+  "stem": "In The horse raced past the barn fell, the final main action is",
+  "options": [
+   "fell",
+   "raced as the only main verb",
+   "past",
+   "barn"
+  ],
+  "why": "Raced past the barn describes which horse. The initial tendency to treat raced as the main action creates the garden path."
+ },
+ {
+  "id": 158,
+  "page": 13,
+  "stem": "Which is NOT the usual word-frequency pattern in the supplied material?",
+  "options": [
+   "Rare words consistently produce faster lexical decisions than common words",
+   "Common words produce faster lexical decisions",
+   "Low-frequency words receive longer fixations",
+   "Corpus counts can estimate frequency"
+  ],
+  "why": "The usual effect favors faster recognition of common words, not rare words. The other alternatives describe the supplied behavioral pattern or its measurement."
+ },
+ {
+  "id": 202,
+  "page": 2,
+  "stem": "Which question concerns language production rather than comprehension?",
+  "options": [
+   "How does a speaker construct an utterance?",
+   "How does a listener interpret an utterance?",
+   "How does a reader identify a printed word?",
+   "How is a masked phoneme perceived?"
+  ],
+  "why": "Production concerns creating language, whereas comprehension concerns interpreting incoming language. Representation and acquisition are additional psycholinguistic questions."
+ },
+ {
+  "id": 203,
+  "page": 4,
+  "stem": "The plural ending in bedrooms is a morpheme because it",
+  "options": [
+   "has a grammatical function",
+   "is necessarily a complete spoken word",
+   "must contain only one printed letter in every language",
+   "is a whole sentence"
+  ],
+  "why": "A morpheme can contribute grammatical meaning without functioning as an independent word. A phoneme is defined instead by sound contrast."
+ },
+ {
+  "id": 204,
+  "page": 6,
+  "stem": "Brief presentation followed by a mask in word superiority helps prevent",
+  "options": [
+   "extended inspection of the letter string",
+   "any top-down influence by definition",
+   "the possibility of comparing conditions",
+   "all differences in identification accuracy"
+  ],
+  "why": "The procedure limits how long the original string remains available. The subsequent letter choice tests identification under the word, alone, and nonword conditions."
+ },
+ {
+  "id": 205,
+  "page": 10,
+  "stem": "Word-level activation supporting constituent letters is",
+  "options": [
+   "top-down feedback",
+   "only feedforward feature detection",
+   "proactive interference from another list",
+   "an absolute spatial reference"
+  ],
+  "why": "Feedback moves from a higher-level word representation to its components. Feedforward processing instead supplies evidence from features and letters toward words."
+ },
+ {
+  "id": 206,
+  "page": 11,
+  "stem": "Two corpora give different frequency estimates. A first relevant question is",
+  "options": [
+   "whether they sample different kinds of language use",
+   "whether a word can have any meaning",
+   "whether one corpus must be a neuron",
+   "whether all words are pseudohomophones"
+  ],
+  "why": "Corpus frequency depends on the sampled texts or utterances. Differences in sources can produce different estimates without making frequency meaningless."
+ },
+ {
+  "id": 207,
+  "page": 19,
+  "stem": "Context strongly favors a subordinate meaning of a biased ambiguous word. Extra reading time can arise because",
+  "options": [
+   "the context-supported meaning competes with the dominant meaning",
+   "the word loses all grammatical category",
+   "context must always erase the dominant interpretation instantly",
+   "only word length determines processing"
+  ],
+  "why": "Both dominance and contextual support influence access. Supporting the less frequent meaning can create competition with the frequently used one."
+ },
+ {
+  "id": 208,
+  "page": 24,
+  "stem": "The ending was wheeled off the stage forces reanalysis of the piano because",
+  "options": [
+   "the piano must become the subject of a new clause",
+   "played must become a color adjective",
+   "the sentence contains no possible grammatical interpretation",
+   "the musician must be an inanimate object"
+  ],
+  "why": "The initial grouping treats the piano as the object of played. Reanalysis closes that clause earlier and makes the piano the subject of was wheeled."
+ }
+]

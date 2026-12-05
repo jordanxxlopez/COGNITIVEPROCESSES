@@ -1,0 +1,314 @@
+[
+ {
+  "id": 15,
+  "page": 9,
+  "stem": "The inverse projection problem concerns",
+  "options": [
+   "inferring a three-dimensional source from an ambiguous retinal image",
+   "generating colors from three cone types",
+   "reporting the unattended ear's meaning",
+   "determining how a word was spelled"
+  ],
+  "why": "Several objects and distances can generate the same retinal projection. Working backward from that projection does not uniquely identify the world."
+ },
+ {
+  "id": 16,
+  "page": 10,
+  "stem": "Recognizing a wheelbarrow behind a wall relies on treating visible fragments as",
+  "options": [
+   "parts of an occluded object",
+   "proof that the object consists only of those fragments",
+   "a syntactic tree",
+   "a response-selection conflict"
+  ],
+  "why": "Perceptual completion treats missing portions as hidden rather than nonexistent. The image need not supply a complete contour for recognition."
+ },
+ {
+  "id": 17,
+  "page": 11,
+  "stem": "Recognizing the same chair from different angles is",
+  "options": [
+   "viewpoint invariance",
+   "phonemic restoration",
+   "inhibition of return",
+   "the given–new contract"
+  ],
+  "why": "Viewpoint invariance maintains object identity despite changes in retinal projection. It is about object recognition, not a change in word or attention timing."
+ },
+ {
+  "id": 18,
+  "page": 13,
+  "stem": "Processing that begins with receptor stimulation is",
+  "options": [
+   "bottom-up processing",
+   "top-down processing only",
+   "syntactic coordination",
+   "a mental lexicon"
+  ],
+  "why": "Bottom-up processing originates in sensory evidence. Top-down influences originate in knowledge, expectations, or goals."
+ },
+ {
+  "id": 19,
+  "page": 14,
+  "stem": "An expectation that a blurry figure is your friend is an influence from",
+  "options": [
+   "top-down processing",
+   "bottom-up brightness alone",
+   "retroactive interference",
+   "operant punishment"
+  ],
+  "why": "Knowledge of who is likely to be there changes interpretation. The physical input can be unchanged while expectation alters the percept."
+ },
+ {
+  "id": 20,
+  "page": 15,
+  "stem": "Which view most strongly emphasizes rich information available to a moving observer?",
+  "options": [
+   "direct perception",
+   "an exclusively introspective theory",
+   "a purely syntax-first account",
+   "a reinforcement-only account of language"
+  ],
+  "why": "Direct accounts emphasize information in the environment and optic array. Constructive accounts place more explanatory weight on knowledge-driven interpretation."
+ },
+ {
+  "id": 21,
+  "page": 16,
+  "stem": "Recognition by components explains objects through",
+  "options": [
+   "geons and their arrangements",
+   "phonemes and word dominance",
+   "a filter that analyzes ear of presentation",
+   "a fixed 79-digit sensory store"
+  ],
+  "why": "Biederman's geons are elementary volumetric components. Their configuration matters for recognizing which object the components form."
+ },
+ {
+  "id": 22,
+  "page": 18,
+  "stem": "An identical patch appears to be a shoe in one scene and a pedestrian in another. The crucial factor is",
+  "options": [
+   "scene context",
+   "a different local patch in every case",
+   "a change in the viewer's digit span",
+   "a change in the word's phonemes"
+  ],
+  "why": "The local sensory patch is retained while surrounding context changes. Context constrains plausible object identities."
+ },
+ {
+  "id": 23,
+  "page": 19,
+  "stem": "Why is speech segmentation not simply detecting silence?",
+  "options": [
+   "Spoken word boundaries often lack clean physical gaps",
+   "Every spoken word is separated by a long pause",
+   "Only written words can have boundaries",
+   "Segmentation never uses language knowledge"
+  ],
+  "why": "Continuous speech requires knowledge to locate word boundaries. Temporal gaps alone cannot explain ordinary fluent comprehension."
+ },
+ {
+  "id": 24,
+  "page": 21,
+  "stem": "Pain changes with expectation under identical stimulation. This challenges",
+  "options": [
+   "a purely direct bottom-up pathway account",
+   "the claim that attention can modulate perception",
+   "the existence of cognitive influences",
+   "the distinction between stimuli and experience"
+  ],
+  "why": "A pure stimulation-to-pain account predicts matching pain for identical input. Expectation effects require additional influences on experienced pain."
+ },
+ {
+  "id": 25,
+  "page": 23,
+  "stem": "Helmholtz's likelihood principle says we tend to perceive",
+  "options": [
+   "the interpretation most likely given experience",
+   "every geometrically possible interpretation equally",
+   "only the simplest interpretation regardless of experience",
+   "nothing unless we consciously reason through it"
+  ],
+  "why": "Unconscious inference uses learned assumptions to choose a likely source. It does not require deliberate conscious calculation."
+ },
+ {
+  "id": 26,
+  "page": 24,
+  "stem": "Two overlapping rectangles are preferred to an exactly aligned notched shape because",
+  "options": [
+   "the overlap is more probable in ordinary experience",
+   "the notched alternative is geometrically impossible",
+   "the retinal image contains an explicit label",
+   "the viewer has no prior experience"
+  ],
+  "why": "Both candidates fit the geometry, but one requires an unlikely coincidence. The preference concerns likelihood rather than logical impossibility."
+ },
+ {
+  "id": 27,
+  "page": 25,
+  "stem": "In Bayesian perception, a prior is",
+  "options": [
+   "a belief before considering the current evidence",
+   "the final updated interpretation",
+   "the current retinal image itself",
+   "the response time after a target"
+  ],
+  "why": "Prior and likelihood are distinct inputs to updating. The posterior is the updated probability after considering the evidence."
+ },
+ {
+  "id": 28,
+  "page": 25,
+  "stem": "A likelihood describes",
+  "options": [
+   "how well a hypothesis predicts the observed evidence",
+   "how common the hypothesis is before evidence",
+   "the probability of a hypothesis after updating only",
+   "a person's willingness to say yes"
+  ],
+  "why": "Likelihood concerns the probability of evidence under a candidate explanation. Prior probability concerns the candidate's initial plausibility."
+ },
+ {
+  "id": 29,
+  "page": 26,
+  "stem": "A bump appears to become a dent when its picture is rotated. This is consistent with",
+  "options": [
+   "a light-from-above prior",
+   "a physical change in the photographed surface",
+   "no effect of prior knowledge",
+   "a loss of all bottom-up information"
+  ],
+  "why": "Rotation changes which depth interpretation fits the lighting assumption. The photographed surface itself has not changed."
+ },
+ {
+  "id": 30,
+  "page": 29,
+  "stem": "Apparent motion challenges adding static sensations alone because",
+  "options": [
+   "motion is experienced although no object traverses the gap",
+   "a physical object always moves between the positions",
+   "the observer hears a changing word",
+   "the display has no temporal sequence"
+  ],
+  "why": "Successive stationary stimuli can produce a moving percept. Perceptual organization contributes something beyond literal motion in the input."
+ },
+ {
+  "id": 31,
+  "page": 30,
+  "stem": "Following a cable smoothly through a tangle depends on",
+  "options": [
+   "good continuation",
+   "meaning dominance",
+   "late selection",
+   "phonological similarity"
+  ],
+  "why": "Good continuation groups contours along smooth paths. It does not require a word's meaning or an auditory selection filter."
+ },
+ {
+  "id": 32,
+  "page": 31,
+  "stem": "Perceiving five overlapping circles rather than nine fitted irregular shapes is",
+  "options": [
+   "Prägnanz",
+   "phonemic restoration",
+   "the Simon effect",
+   "proactive interference"
+  ],
+  "why": "Prägnanz favors simple organization. Both descriptions can fit the same pattern, but the simpler circles are preferred."
+ },
+ {
+  "id": 33,
+  "page": 32,
+  "stem": "Grouping dots by matching color despite unchanged positions is",
+  "options": [
+   "similarity",
+   "viewpoint invariance",
+   "rehearsal",
+   "a double dissociation"
+  ],
+  "why": "Similarity groups elements with shared features. The effect is not a change in viewing angle or a memory rehearsal strategy."
+ },
+ {
+  "id": 34,
+  "page": 36,
+  "stem": "Knowing that kitchens usually contain stoves is knowledge of",
+  "options": [
+   "semantic regularities",
+   "only physical lighting regularities",
+   "an early auditory filter",
+   "a response criterion"
+  ],
+  "why": "Semantic regularities concern scene functions and expected contents. Physical regularities concern recurring properties such as orientation and illumination."
+ },
+ {
+  "id": 35,
+  "page": 37,
+  "stem": "Better detection of vertical and horizontal lines than diagonal lines is",
+  "options": [
+   "the oblique effect",
+   "the word superiority effect",
+   "the attentional blink",
+   "late closure"
+  ],
+  "why": "The oblique effect concerns orientation sensitivity. It links perceptual performance with common environmental orientations."
+ },
+ {
+  "id": 36,
+  "page": 45,
+  "stem": "Damage to the ventral stream is most likely to impair",
+  "options": [
+   "object identification",
+   "all reaching while preserving every recognition task",
+   "word frequency in a corpus",
+   "the physical ability of light to reach the retina"
+  ],
+  "why": "The ventral what pathway emphasizes recognizing objects. The dorsal where/how pathway emphasizes location and action guidance."
+ },
+ {
+  "id": 37,
+  "page": 46,
+  "stem": "D.F. cannot judge slot orientation but can post a card into it. This supports",
+  "options": [
+   "a dissociation between perceptual judgment and action guidance",
+   "the claim that vision is completely absent",
+   "one identical process for every orientation task",
+   "an inability to use any orientation information"
+  ],
+  "why": "Accurate action survives impaired explicit judgment. This is a dissociation between tasks, not proof that both pathways operate independently in all situations."
+ },
+ {
+  "id": 38,
+  "page": 46,
+  "stem": "A mirror neuron is defined by responding during",
+  "options": [
+   "both an action and observation of that action",
+   "every imagined emotion but no actions",
+   "only object naming",
+   "only a light flash in the periphery"
+  ],
+  "why": "The defining response pattern links action performance and observation. It does not by itself prove all broader claims about empathy or social understanding."
+ },
+ {
+  "id": 151,
+  "page": 45,
+  "stem": "A ventral lesion impairs naming but spares reaching; a dorsal lesion impairs reaching but spares naming. Together this is",
+  "options": [
+   "a double dissociation",
+   "one undifferentiated general impairment",
+   "a simple response bias",
+   "only a word-frequency effect"
+  ],
+  "why": "The crossed pattern links each task to a different functional emphasis. Two opposite selective deficits provide stronger evidence of separable functions than one impaired task alone."
+ },
+ {
+  "id": 153,
+  "page": 36,
+  "stem": "Which can contribute top-down knowledge to recognition: I. Scene schemas; II. Expectations about likely objects; III. Prior experience?",
+  "options": [
+   "I, II, and III",
+   "I only",
+   "II and III only",
+   "None of the above"
+  ],
+  "why": "All three supply knowledge-based constraints on sensory interpretation. A scene schema is learned knowledge, expectation predicts likely input, and experience shapes priors."
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "id": 0,
+  "page": 12,
+  "stem": "Donders used reaction time primarily to infer",
+  "options": [
+   "the duration of a mental operation",
+   "the physical size of a representation",
+   "the number of neurons in the cortex",
+   "the content of unconscious dreams"
+  ],
+  "why": "A mental operation cannot be timed directly from a verbal label. Donders compared observable response times to estimate how much time an added decision required."
+ },
+ {
+  "id": 1,
+  "page": 13,
+  "stem": "Compared with pressing a button for any light, pressing different buttons for left and right lights adds",
+  "options": [
+   "response selection",
+   "long-term forgetting",
+   "phonemic restoration",
+   "syntactic priming"
+  ],
+  "why": "The choice task requires deciding which response fits the light's location. The simple task has the same instructed response for every light."
+ },
+ {
+  "id": 2,
+  "page": 16,
+  "stem": "Choice RT exceeds simple RT by 0.10 seconds. Under Donders' assumptions, the estimated decision time is",
+  "options": [
+   "0.10 seconds",
+   "the entire choice RT",
+   "zero because both tasks use a button",
+   "10 seconds"
+  ],
+  "why": "Subtraction estimates the time added by the choice operation. It does not equate the whole response interval with decision time."
+ },
+ {
+  "id": 3,
+  "page": 18,
+  "stem": "Why was analytic introspection difficult to use as decisive scientific evidence?",
+  "options": [
+   "Reports were difficult to quantify and replicate",
+   "It measured only observable motor movements",
+   "Every observer produced exactly the same result",
+   "It eliminated all conscious experience"
+  ],
+  "why": "Trained self-observation still produced reports that were difficult to reproduce and verify. Watson later used this problem to argue for observable behavior as psychology's focus."
+ },
+ {
+  "id": 4,
+  "page": 19,
+  "stem": "Ebbinghaus used nonsense syllables mainly in a task investigating",
+  "options": [
+   "learning and forgetting over retention intervals",
+   "perceptual grouping by similarity",
+   "absolute spatial reference frames",
+   "the location of a language filter"
+  ],
+  "why": "Ebbinghaus learned and relearned lists at different delays. The quantitative measure concerned how learning remained after time had passed."
+ },
+ {
+  "id": 5,
+  "page": 20,
+  "stem": "Faster relearning after a delay is measured by Ebbinghaus' concept of",
+  "options": [
+   "savings",
+   "salience",
+   "attenuation",
+   "late closure"
+  ],
+  "why": "Savings is original learning time minus relearning time. It can indicate retained learning even when immediate unaided reproduction is difficult."
+ },
+ {
+  "id": 6,
+  "page": 22,
+  "stem": "According to behaviorism, psychology should emphasize",
+  "options": [
+   "observable behavior",
+   "introspection as the sole method",
+   "unobservable representations as the only evidence",
+   "the mind without behavioral measurement"
+  ],
+  "why": "Watson wanted objective study of stimulus–behavior relationships. The proposal excluded unobservable mental processes as explanatory objects."
+ },
+ {
+  "id": 7,
+  "page": 25,
+  "stem": "Pairing a rat with a loud noise until the rat elicits fear is an example of",
+  "options": [
+   "classical conditioning",
+   "operant conditioning",
+   "Bayesian hypothesis testing",
+   "reaction-time subtraction"
+  ],
+  "why": "The association is between stimuli, with fear later elicited by the formerly neutral rat. Operant conditioning instead changes an action through consequences."
+ },
+ {
+  "id": 8,
+  "page": 27,
+  "stem": "A consequence that increases the future likelihood of an action is",
+  "options": [
+   "reinforcement",
+   "punishment",
+   "perceptual completion",
+   "an illusory conjunction"
+  ],
+  "why": "Reinforcement increases behavior in operant conditioning. Punishment decreases its future likelihood."
+ },
+ {
+  "id": 9,
+  "page": 29,
+  "stem": "Tolman's rats turn left from a new starting arm to reach the old food location. This favors",
+  "options": [
+   "a cognitive map",
+   "an invariant learned right turn",
+   "a failure to learn any location",
+   "a claim that rats cannot use spatial information"
+  ],
+  "why": "A map predicts reaching a destination from different starts. A simple rewarded-right-turn account predicts the same turn even when that would miss the food."
+ },
+ {
+  "id": 10,
+  "page": 33,
+  "stem": "Which observation most directly challenged imitation and reinforcement alone as an account of language?",
+  "options": [
+   "Children produce novel sentences and unrewarded novel errors",
+   "Children sometimes hear adults speak",
+   "Children have vocal muscles",
+   "Words differ in written frequency"
+  ],
+  "why": "Novel forms require an account of productive internal structure. The existence of exposure alone does not explain this creativity."
+ },
+ {
+  "id": 11,
+  "page": 34,
+  "stem": "The cognitive revolution shifted emphasis toward",
+  "options": [
+   "internal operations inferred from evidence",
+   "abandoning all measurement",
+   "only stimulus–response associations",
+   "astrology as an experimental method"
+  ],
+  "why": "The shift restored the mind as a legitimate explanatory target. Behavior remained measurable evidence rather than becoming irrelevant."
+ },
+ {
+  "id": 12,
+  "page": 39,
+  "stem": "Newell and Simon's Logic Theorist made an account of reasoning testable by",
+  "options": [
+   "implementing operations for theorem proving",
+   "asking participants to report dreams",
+   "mapping every neuron in a human brain",
+   "measuring only pain ratings"
+  ],
+  "why": "A working program specifies operations explicitly enough to test what it can do. This exemplified information-processing accounts of problem solving."
+ },
+ {
+  "id": 13,
+  "page": 41,
+  "stem": "A model showing brain components and their arrangement is primarily",
+  "options": [
+   "structural",
+   "a process model of response stages",
+   "a late-selection filter",
+   "a measure of savings"
+  ],
+  "why": "A structural model represents organization. A process model represents operations and changes in information over time."
+ },
+ {
+  "id": 14,
+  "page": 44,
+  "stem": "Boxes specifying sensory storage, filtering, and interpretation form",
+  "options": [
+   "a process model",
+   "a literal anatomical replica",
+   "a psychometric function",
+   "an absolute directional system"
+  ],
+  "why": "The boxes specify operations rather than physical brain shapes. Their connections state how information proceeds through the proposed system."
+ },
+ {
+  "id": 155,
+  "page": 41,
+  "stem": "Which is true of scientific models: I. They simplify; II. They can generate predictions; III. They must exactly replicate every detail?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "III only",
+   "None of the above"
+  ],
+  "why": "Models preserve relevant details and can support testable predictions. Exact replication of every property is not a requirement, so III is false."
+ },
+ {
+  "id": 159,
+  "page": 10,
+  "stem": "A stored representation of a maze is different from the process that uses it because the representation",
+  "options": [
+   "contains spatial information that navigation can operate on",
+   "is always observable without inference",
+   "is identical to the physical maze",
+   "cannot affect behavior"
+  ],
+  "why": "Representations contain information, while processes use or transform information. A cognitive map can guide a change in route without being the maze itself."
+ },
+ {
+  "id": 160,
+  "page": 11,
+  "stem": "Which comparison best reflects cognitive psychology's scientific method?",
+  "options": [
+   "Testing a proposed operation with repeatable behavioral measurements",
+   "Accepting a claim because it sounds intuitive",
+   "Treating one introspective description as unquestionable",
+   "Avoiding measurements because mental activity is hidden"
+  ],
+  "why": "Quantifiable, repeatable observations permit others to evaluate a claim. Hidden mental processes can still be inferred from controlled behavioral comparisons."
+ },
+ {
+  "id": 161,
+  "page": 16,
+  "stem": "Donders' subtraction would be difficult to interpret if",
+  "options": [
+   "the choice manipulation also changed the time needed for other operations",
+   "both conditions required a motor response",
+   "reaction times were recorded numerically",
+   "the participant could distinguish left from right"
+  ],
+  "why": "Subtraction attributes the difference to an added operation only if shared operations remain sufficiently comparable. Changing several processes at once creates an alternative explanation."
+ },
+ {
+  "id": 162,
+  "page": 20,
+  "stem": "A person cannot reproduce an old list but relearns it faster than a new list. This suggests",
+  "options": [
+   "some learning remains despite poor immediate recall",
+   "all effects of earlier learning have disappeared",
+   "recognition and relearning are impossible without perfect free recall",
+   "the retention interval must have been zero"
+  ],
+  "why": "Savings reveals an effect of prior learning through relearning speed. Failure to reproduce a list immediately does not establish complete loss of that learning."
+ },
+ {
+  "id": 163,
+  "page": 26,
+  "stem": "Which situation is classical conditioning rather than operant conditioning?",
+  "options": [
+   "A tone comes to elicit salivation after repeated pairings with food",
+   "A rewarded button press becomes more frequent",
+   "An action becomes less frequent after punishment",
+   "A child earns a reward for completing a task"
+  ],
+  "why": "The tone acquires a response through its pairing with another stimulus. The other examples concern consequences changing an action's likelihood."
+ },
+ {
+  "id": 164,
+  "page": 27,
+  "stem": "A consequence reduces future occurrence of the action it follows. In Skinner's terminology, it functions as",
+  "options": [
+   "punishment",
+   "reinforcement",
+   "a cognitive map",
+   "a prior probability"
+  ],
+  "why": "Punishment is defined here by decreased likelihood of the behavior. Reinforcement has the opposite functional effect."
+ },
+ {
+  "id": 165,
+  "page": 36,
+  "stem": "Which manipulation would directly compare attended and unattended content in dichotic listening?",
+  "options": [
+   "Present different messages to the ears and ask the participant to shadow one",
+   "Present only one message and ask whether any sound occurred",
+   "Show two pictures while both ears receive silence",
+   "Change the spelling of a single written word"
+  ],
+  "why": "Two concurrent auditory streams create the selection demand. Shadowing establishes which stream receives deliberate attention while the other can be tested separately."
+ },
+ {
+  "id": 166,
+  "page": 38,
+  "stem": "The Dartmouth summer project in 1956 is associated with",
+  "options": [
+   "the establishment of artificial intelligence as a field",
+   "the first Leipzig psychology laboratory",
+   "the discovery of the Müller-Lyer illusion in kittens",
+   "the introduction of an exclusively behaviorist language theory"
+  ],
+  "why": "The Dartmouth project helped make machine intelligence a concrete research program. Wundt's laboratory and Skinner's language account are different historical developments."
+ },
+ {
+  "id": 167,
+  "page": 43,
+  "stem": "A simplified model can be useful even if it omits details when",
+  "options": [
+   "it preserves the relationships relevant to the question",
+   "it refuses to make any predictions",
+   "its appearance is more impressive than its evidence",
+   "it contradicts every observation without revision"
+  ],
+  "why": "Models selectively represent aspects of a system. Their usefulness depends on explaining or predicting relevant behavior, not copying every detail."
+ }
+]

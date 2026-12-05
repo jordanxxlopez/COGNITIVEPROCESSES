@@ -1,0 +1,302 @@
+[
+ {
+  "id": 39,
+  "page": 9,
+  "stem": "Palmer found object identification best after",
+  "options": [
+   "a scene appropriate to the object",
+   "an inappropriate scene in every case",
+   "no possible contextual expectation",
+   "a response-selection conflict"
+  ],
+  "why": "An appropriate scene supplies useful expectations about objects. The experiment compares contextual effects on the same kind of recognition task."
+ },
+ {
+  "id": 40,
+  "page": 16,
+  "stem": "Cross-cultural differences in the Müller-Lyer illusion caution against",
+  "options": [
+   "assuming one population represents universal perception",
+   "studying vision with controlled experiments",
+   "considering experience as a source of priors",
+   "measuring physical line length"
+  ],
+  "why": "Different environments can produce different perceptual biases. Universal claims require evidence beyond a single sampled population."
+ },
+ {
+  "id": 41,
+  "page": 18,
+  "stem": "WEIRD refers to",
+  "options": [
+   "Western, Educated, Industrialized, Rich, Democratic",
+   "Working, Emotional, Introspective, Random, Delayed",
+   "a subtype of visual cortex",
+   "the name of an auditory filter"
+  ],
+  "why": "WEIRD identifies a sampling pattern in psychological research. It is not a clinical diagnosis or a brain area."
+ },
+ {
+  "id": 42,
+  "page": 21,
+  "stem": "Vertical-stripe-reared kittens primarily responding to vertical orientations supports",
+  "options": [
+   "experience-dependent plasticity",
+   "the claim that experience can never alter tuning",
+   "a language-specific given–new contract",
+   "retroactive word priming"
+  ],
+  "why": "Restricted visual experience changed behavior and cortical responses. This is evidence that tuning can be shaped during development."
+ },
+ {
+  "id": 43,
+  "page": 25,
+  "stem": "Greater FFA response to Greebles after training is evidence for",
+  "options": [
+   "an effect of expertise on neural responding",
+   "proof that the FFA can only respond to faces",
+   "the impossibility of learning object categories",
+   "a change in the physical Greeble images only"
+  ],
+  "why": "Training changed responses to the unfamiliar category. The result supports plasticity without establishing that every face response is wholly learned."
+ },
+ {
+  "id": 44,
+  "page": 31,
+  "stem": "Irrelevant saturation changes slow brightness classification. The dimensions are",
+  "options": [
+   "integral in this task",
+   "necessarily separable",
+   "grammatical",
+   "unrelated to perception"
+  ],
+  "why": "Garner interference is the cost from irrelevant variation. Integral dimensions are not selected independently as easily as separable dimensions."
+ },
+ {
+  "id": 168,
+  "page": 2,
+  "stem": "Which claim matches the traditional Gestalt account of organization?",
+  "options": [
+   "Organizing principles are largely built into the visual system",
+   "All grouping must be consciously calculated",
+   "Only verbal instruction creates contour grouping",
+   "Perception never groups similar elements"
+  ],
+  "why": "The traditional Gestalt position treats grouping principles as intrinsic. Experience-based accounts place more weight on learned environmental regularities."
+ },
+ {
+  "id": 169,
+  "page": 3,
+  "stem": "Which pair correctly distinguishes physical and semantic regularities?",
+  "options": [
+   "Light usually comes from above; kitchens usually contain stoves",
+   "Kitchens contain stoves; light comes from above",
+   "Words have plural endings; eyes make saccades",
+   "A name has a low threshold; a filter precedes meaning"
+  ],
+  "why": "Lighting is a recurring physical condition, while expected kitchen objects reflect a scene's function. The order in the correct pair matches physical first and semantic second."
+ },
+ {
+  "id": 170,
+  "page": 3,
+  "stem": "Ontogeny concerns",
+  "options": [
+   "development over an individual's life",
+   "evolution across generations only",
+   "the time required to select a response",
+   "the semantic meaning of a scene"
+  ],
+  "why": "Ontogeny concerns individual development, while phylogeny concerns evolutionary history. A useful perceptual bias is not automatically evidence for only one of these sources."
+ },
+ {
+  "id": 171,
+  "page": 4,
+  "stem": "A participant detects a vertical line more accurately than an equally visible oblique line. The relevant concept is",
+  "options": [
+   "the oblique effect",
+   "phonemic restoration",
+   "the given–new contract",
+   "the Simon effect"
+  ],
+  "why": "The oblique effect compares perception across orientations. It favors vertical and horizontal over oblique orientations in the reported pattern."
+ },
+ {
+  "id": 172,
+  "page": 5,
+  "stem": "Which change can reverse a bump–dent interpretation without changing the photographed object?",
+  "options": [
+   "Rotating the image relative to the assumed light direction",
+   "Adding a new object behind the camera",
+   "Changing every observer's language to Russian",
+   "Removing the possibility of using any prior"
+  ],
+  "why": "Rotation changes how shading is interpreted under the light-from-above assumption. The photographed physical surface can remain unchanged."
+ },
+ {
+  "id": 173,
+  "page": 8,
+  "stem": "Expecting a projector in a classroom uses",
+  "options": [
+   "a scene schema",
+   "a seven-item memory guarantee",
+   "a phoneme boundary",
+   "a response-execution stage"
+  ],
+  "why": "Scene schemas contain knowledge of typical contents and arrangements. The expectation depends on the kind of scene rather than only a physical feature."
+ },
+ {
+  "id": 174,
+  "page": 9,
+  "stem": "In Palmer's experiment, scene appropriateness is the factor varied to explain differences in",
+  "options": [
+   "object-identification accuracy",
+   "the participant's birth year",
+   "the physical length of the object",
+   "the number of phonemes in its name"
+  ],
+  "why": "Participants identify objects after different scene contexts. The accuracy comparison tests whether a context helps or hinders recognition."
+ },
+ {
+  "id": 175,
+  "page": 10,
+  "stem": "Two possible objects produce similar retinal images. An inferential account resolves the ambiguity using",
+  "options": [
+   "knowledge of environmental regularities as well as the image",
+   "the image as a unique label that needs no interpretation",
+   "only the observer's motor speed",
+   "the assumption that all sources are equally common"
+  ],
+  "why": "The same evidence can fit several explanations. Environmental knowledge constrains which source is most probable."
+ },
+ {
+  "id": 176,
+  "page": 11,
+  "stem": "A rare cause explains a symptom well, but a common cause also explains it well. Bayesian reasoning requires comparing",
+  "options": [
+   "both priors and likelihoods",
+   "only whether either cause is imaginable",
+   "only the common cause's name length",
+   "only the participant's response criterion"
+  ],
+  "why": "Plausibility depends on initial prevalence and fit to the evidence. Good fit alone does not eliminate the relevance of different prior probabilities."
+ },
+ {
+  "id": 177,
+  "page": 12,
+  "stem": "The likelihood of an image under a hypothesis should not be confused with",
+  "options": [
+   "the probability that the hypothesis is true given the image",
+   "the evidence that the hypothesis predicts",
+   "the relationship between a candidate object and its projection",
+   "the fit of a candidate interpretation to input"
+  ],
+  "why": "Likelihood concerns evidence conditional on a hypothesis; posterior probability reverses the conditioning. A hypothesis can predict an image well without being the most probable source after priors are considered."
+ },
+ {
+  "id": 178,
+  "page": 14,
+  "stem": "Which approach differs most from the others in traditionally minimizing learned knowledge?",
+  "options": [
+   "Gestalt organizing principles",
+   "Helmholtz's unconscious inference",
+   "Environmental regularities",
+   "Bayesian inference with experience-based priors"
+  ],
+  "why": "The traditional Gestalt account emphasizes intrinsic organization. The other approaches explicitly use knowledge or probabilities derived from experience."
+ },
+ {
+  "id": 179,
+  "page": 16,
+  "stem": "If equal physical lines produce different equality judgments across cultures, the most cautious conclusion is",
+  "options": [
+   "perceptual biases can vary across sampled populations",
+   "one population lacks functioning eyes",
+   "all visual mechanisms must differ completely",
+   "the lines must have physically changed between cultures"
+  ],
+  "why": "The result concerns variation in a particular illusion. It does not establish a global lack of vision or complete differences in every perceptual mechanism."
+ },
+ {
+  "id": 180,
+  "page": 17,
+  "stem": "The carpentered-world account links a perceptual illusion to",
+  "options": [
+   "experience with built corners and environments",
+   "the number of morphemes in a word",
+   "the speed of a button press independent of perception",
+   "the rule for shadowing one ear"
+  ],
+  "why": "The account connects learned environmental patterns with perceptual priors. It offers an experience-based explanation for cultural variation in the Müller-Lyer effect."
+ },
+ {
+  "id": 181,
+  "page": 18,
+  "stem": "Why is a result from a WEIRD sample insufficient by itself to establish universality?",
+  "options": [
+   "The sample may not represent the range of human environments and experiences",
+   "The result can never be replicated",
+   "Western participants cannot perceive illusions",
+   "Any laboratory task is necessarily invalid"
+  ],
+  "why": "Universality is a claim about people beyond the tested population. Broader sampling is needed to evaluate that generalization."
+ },
+ {
+  "id": 182,
+  "page": 20,
+  "stem": "Which result would support a learning contribution to neural tuning?",
+  "options": [
+   "Response preferences change after systematically altered experience",
+   "Every preference remains unchanged under every exposure condition",
+   "A neuron responds only because a researcher names it",
+   "Accuracy is measured without any relevant comparison"
+  ],
+  "why": "Experience-dependent changes provide evidence that tuning is modifiable. Natural selection and learning can both contribute, so the result need not exclude evolution."
+ },
+ {
+  "id": 183,
+  "page": 22,
+  "stem": "The FFA and PPA are distinguished in the supplied material by",
+  "options": [
+   "their relatively strong responses to faces versus places",
+   "their storing exactly the same phone number",
+   "their representing only speech pitch",
+   "their having no category preferences"
+  ],
+  "why": "The category comparisons show different response emphases within the ventral visual system. Relative selectivity does not mean exclusive response to only one possible stimulus."
+ },
+ {
+  "id": 184,
+  "page": 25,
+  "stem": "Why compare Greeble responses before and after training?",
+  "options": [
+   "To test whether expertise changes neural responses to the same category",
+   "To prove that all object recognition is innate",
+   "To measure only the participants' hearing",
+   "To replace all face stimuli with different colors"
+  ],
+  "why": "Training is followed by increased FFA responding to Greebles. The comparison supports experience-dependent change rather than an interpretation based only on stimulus presence."
+ },
+ {
+  "id": 185,
+  "page": 28,
+  "stem": "Walking around an unfamiliar object can improve recognition because",
+  "options": [
+   "additional viewpoints reveal information missing from a static view",
+   "the object must become a different object",
+   "memory is no longer involved in any way",
+   "every ambiguity requires a verbal description"
+  ],
+  "why": "Action changes available visual information, revealing hidden contours and shape. The object can remain the same while perceptual evidence improves."
+ },
+ {
+  "id": 186,
+  "page": 30,
+  "stem": "A sticky-mittens intervention tests a possible link between",
+  "options": [
+   "manual exploration and visual development",
+   "word frequency and grammatical repair",
+   "driver inattention and punishment",
+   "voice pitch and an auditory filter"
+  ],
+  "why": "Increasing infants' ability to explore objects changes their perceptual opportunities. The proposed developmental link concerns action and visual experience."
+ }
+]

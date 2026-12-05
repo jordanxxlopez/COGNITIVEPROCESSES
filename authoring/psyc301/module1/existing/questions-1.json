@@ -1,0 +1,314 @@
+[
+ {
+  "id": 95,
+  "page": 2,
+  "stem": "Late closure initially favors",
+  "options": [
+   "adding a new word to the current phrase",
+   "always creating a new phrase",
+   "using no syntax rules",
+   "classifying a word by color"
+  ],
+  "why": "Late closure is a syntax-first grouping rule. It can generate a parse that later requires repair."
+ },
+ {
+  "id": 96,
+  "page": 4,
+  "stem": "The interactionist approach predicts that parsing uses",
+  "options": [
+   "syntax and semantics as the sentence unfolds",
+   "syntax first with meaning forbidden until all repair ends",
+   "only visual brightness",
+   "reinforcement with no representations"
+  ],
+  "why": "Interactionist processing allows multiple information sources to influence initial interpretation. This differs from an exclusively syntax-first commitment."
+ },
+ {
+  "id": 97,
+  "page": 6,
+  "stem": "Two apples reduce the garden path in Place the apple on the towel in the box because",
+  "options": [
+   "on the towel can identify which apple is intended",
+   "the listener cannot see either apple",
+   "the words become acoustically separated by silence",
+   "late closure becomes physically impossible"
+  ],
+  "why": "The need to distinguish apples supports treating on the towel as a modifier. The one-apple condition more readily permits a destination interpretation."
+ },
+ {
+  "id": 98,
+  "page": 9,
+  "stem": "The reduced processing cost that Fine and colleagues found after repeated constructions supports",
+  "options": [
+   "adaptation of parsing expectations through experience",
+   "a parser that can never change",
+   "a change only in the physical letters",
+   "perfect recall of all sentence wording"
+  ],
+  "why": "Exposure changes expectations for the construction. Moving-window times provide a behavioral measure of that adaptation."
+ },
+ {
+  "id": 99,
+  "page": 10,
+  "stem": "Remembering a passage as explicitly mentioning a hammer when it only mentioned pounding a nail is consistent with",
+  "options": [
+   "inference influencing memory",
+   "a literal unchanged record of every word",
+   "the absence of all comprehension",
+   "a phoneme having grammatical meaning"
+  ],
+  "why": "The event supports an inferred instrument that can later be confused with stated content. Comprehension and exact wording memory are not identical."
+ },
+ {
+  "id": 100,
+  "page": 11,
+  "stem": "A situation model represents",
+  "options": [
+   "events and objects described by a text",
+   "only a list of isolated word spellings",
+   "only sentence punctuation",
+   "a fixed auditory response criterion"
+  ],
+  "why": "The model represents the described situation and can include perceptual or motor properties. It is not limited to the surface linguistic form."
+ },
+ {
+  "id": 101,
+  "page": 14,
+  "stem": "Guitar produces a smaller N400 than barn after a concert passage because",
+  "options": [
+   "guitar is related to the activated event knowledge",
+   "guitar is the grammatically correct destination in that sentence",
+   "barn is always a nonword",
+   "all unexpected words produce identical activity"
+  ],
+  "why": "Both endings are inappropriate there, but guitar fits the concert situation. The difference indicates activation of event-related concepts beyond the expected word stage."
+ },
+ {
+  "id": 102,
+  "page": 15,
+  "stem": "The given–new contract requires a speaker to consider",
+  "options": [
+   "what the listener already knows and what is being added",
+   "only the speaker's preferred pronunciation",
+   "a fixed list of unrelated facts",
+   "whether every noun has one morpheme"
+  ],
+  "why": "Given information supports integrating new information. Later turns can treat the newly introduced material as shared knowledge."
+ },
+ {
+  "id": 103,
+  "page": 18,
+  "stem": "The 78% matching result in the conversation experiment measures",
+  "options": [
+   "matching grammatical constructions after a prime",
+   "correct color judgments",
+   "the proportion of all words understood",
+   "driver inattention before crashes"
+  ],
+  "why": "Syntactic priming concerns the form used in a description. It is not a general comprehension percentage."
+ },
+ {
+  "id": 104,
+  "page": 19,
+  "stem": "Russian speakers' faster cross-category blue judgments support",
+  "options": [
+   "an influence of linguistic color categories",
+   "the claim that English speakers cannot see blue",
+   "no interaction of language with cognition",
+   "a universal identical category boundary"
+  ],
+  "why": "The effect concerns speed across language-specific categories. Influence does not imply total determination or inability to discriminate other colors."
+ },
+ {
+  "id": 105,
+  "page": 22,
+  "stem": "Tzeltal uphill and downhill are used as",
+  "options": [
+   "absolute directional references",
+   "the speaker's left and right at every moment",
+   "phonemes without spatial meaning",
+   "syntactic repair rules"
+  ],
+  "why": "Absolute directions remain tied to environmental orientation. Egocentric references change with the speaker's position or heading."
+ },
+ {
+  "id": 106,
+  "page": 26,
+  "stem": "Marr's computational level asks",
+  "options": [
+   "what problem the system solves and why",
+   "which neurons implement every operation",
+   "only which algorithm is executed",
+   "how long a saccade lasts"
+  ],
+  "why": "Computational analysis specifies function. Algorithmic analysis concerns representations and operations, and implementation concerns physical realization."
+ },
+ {
+  "id": 107,
+  "page": 27,
+  "stem": "Using addition and subtraction to compute price and change is Marr's",
+  "options": [
+   "algorithmic level",
+   "computational goal alone",
+   "implementational hardware alone",
+   "a sensory-memory stage"
+  ],
+  "why": "The operations specify how the function is carried out. Different physical devices can implement those same operations."
+ },
+ {
+  "id": 108,
+  "page": 28,
+  "stem": "Substrate dependence suggests that a theory may need to consider",
+  "options": [
+   "the physical system's constraints on language",
+   "only abstract grammar with implementation never relevant",
+   "the shape of a printed font alone",
+   "the exclusion of every memory limitation"
+  ],
+  "why": "If memory, errors, and learning affect language, implementation may constrain an adequate theory. Type I treatment assumes cleaner separability across explanatory levels."
+ },
+ {
+  "id": 157,
+  "page": 26,
+  "stem": "Which of these is Marr's implementational level?",
+  "options": [
+   "None of the above",
+   "The goal of determining the amount due",
+   "Addition and subtraction as operations",
+   "The abstract problem of computing change"
+  ],
+  "why": "The listed goal and abstract problem belong to computational analysis, while the operations belong to algorithmic analysis. Implementation concerns the physical realization, such as the mechanical device or hardware."
+ },
+ {
+  "id": 209,
+  "page": 3,
+  "stem": "In syntax-first theory, repair differs from initial parsing because repair",
+  "options": [
+   "requires attention and can use additional information",
+   "always precedes any word grouping",
+   "is simply another name for seeing letters",
+   "never changes the initial interpretation"
+  ],
+  "why": "The initial parser follows automatic syntactic rules. A failed parse triggers a more demanding reinterpretation process."
+ },
+ {
+  "id": 210,
+  "page": 4,
+  "stem": "The bird saw the man with the binoculars favors the man having binoculars because of",
+  "options": [
+   "semantic knowledge affecting attachment",
+   "the number of letters in bird alone",
+   "a different definition of a fixation",
+   "the absence of any syntactic alternatives"
+  ],
+  "why": "Knowledge about plausible actors constrains the phrase's attachment. The interactionist account allows that knowledge to influence ongoing parsing."
+ },
+ {
+  "id": 211,
+  "page": 5,
+  "stem": "In a visual-world experiment, a useful dependent measure is",
+  "options": [
+   "eye movements as spoken instructions unfold",
+   "only the number of pages in a textbook",
+   "the speaker's shoe size",
+   "the length of a remembered phone number"
+  ],
+  "why": "Gaze reveals which objects or destinations listeners consider over time. Manipulating the scene tests its influence on interpretation."
+ },
+ {
+  "id": 212,
+  "page": 7,
+  "stem": "A listener with one visible apple initially looks to an empty towel. This is consistent with interpreting on the towel as",
+  "options": [
+   "a destination",
+   "a modifier needed to distinguish two apples",
+   "a plural morpheme",
+   "a description of earlier time"
+  ],
+  "why": "With one apple, identifying which apple is less necessary. The phrase can initially be taken as where the apple should be moved."
+ },
+ {
+  "id": 213,
+  "page": 11,
+  "stem": "Faster picture judgments for a nail orientation implied by a sentence support",
+  "options": [
+   "perceptual content in a situation model",
+   "memory for exact wording alone as the only representation",
+   "the impossibility of simulation",
+   "only syntax determining every response"
+  ],
+  "why": "The orientation is implied by the described event rather than simply being a listed word. Matching perceptual features facilitate the later judgment."
+ },
+ {
+  "id": 214,
+  "page": 13,
+  "stem": "Overlapping activity for reading action words and performing actions does NOT establish that",
+  "options": [
+   "the two conditions produce identical complete brain states",
+   "language can recruit action-related regions",
+   "actual movement can produce more extensive activity",
+   "there is some shared neural involvement"
+  ],
+  "why": "The supplied account explicitly notes more extensive activation for actual movement. Partial overlap supports a connection without implying full identity."
+ },
+ {
+  "id": 215,
+  "page": 15,
+  "stem": "Information introduced in one conversational turn can later be treated as",
+  "options": [
+   "given information",
+   "permanently new information regardless of context",
+   "an unattended phoneme only",
+   "a visual distractor only"
+  ],
+  "why": "The shared conversational context changes as information is introduced. The given–new contract tracks what is already available to the listener."
+ },
+ {
+  "id": 216,
+  "page": 17,
+  "stem": "Using a confederate in syntactic priming allows the experimenter to control",
+  "options": [
+   "the construction that primes the participant",
+   "every thought in the participant's mind",
+   "the physical layout of the participant's cortex",
+   "all prior language experience"
+  ],
+  "why": "The confederate follows a prescribed utterance form. The participant's subsequent construction can then be measured relative to a known prime."
+ },
+ {
+  "id": 217,
+  "page": 20,
+  "stem": "A category effect stronger in the right visual field is consistent with the supplied prediction because",
+  "options": [
+   "right-field input initially favors the hemisphere associated with language",
+   "the right visual field is the same as the right hemisphere",
+   "the right eye alone contains all language knowledge",
+   "left-field input never reaches the brain"
+  ],
+  "why": "The supplied account links right-field input with left-hemisphere processing and language. Visual field should not be equated directly with the same-side hemisphere."
+ },
+ {
+  "id": 218,
+  "page": 25,
+  "stem": "Which finding would make substrate constraints relevant to a language theory?",
+  "options": [
+   "Systematic memory limitations influence language performance",
+   "A theory can label a sentence without testing it",
+   "A grammar is printed in a different font",
+   "A speaker's response is never measured"
+  ],
+  "why": "If memory constraints shape processing, ignoring implementation can leave behavior unexplained. This motivates substrate-dependent approaches."
+ },
+ {
+  "id": 219,
+  "page": 26,
+  "stem": "Which pairing correctly orders Marr's levels?",
+  "options": [
+   "Goal; representations and operations; physical realization",
+   "Physical realization; goal; representations and operations",
+   "Word frequency; color; movement",
+   "Sensory store; filter; detector"
+  ],
+  "why": "The ordering names computational, algorithmic, and implementational explanations. These are not a temporal sequence of processing stages."
+ }
+]

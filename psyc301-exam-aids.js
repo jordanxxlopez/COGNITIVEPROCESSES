@@ -83,7 +83,7 @@
   if(!list.length)return intro+'<p>No contrasts match these filters.</p>';
   if(aid().csort==='likely')return intro+`<div class="grid aid-grid aid-grid2">${list.slice().sort((a,b)=>b.score-a.score).map(x=>draw(x,true)).join('')}</div>`;
   const g=groupBy(list);
-  return intro+Object.keys(g).sort((a,b)=>a-b).map(m=>`<h2 class="aid-h">${e(modTitle(m))} <span class="qa-count">${g[m].length} contrasts</span></h2><div class="grid aid-grid aid-grid2">${g[m].slice().sort((a,b)=>b.score-a.score).map(x=>draw(x,false)).join('')}</div>`).join('');
+  return intro+Object.keys(g).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))}).map(m=>`<h2 class="aid-h">${e(modTitle(m))} <span class="qa-count">${g[m].length} contrasts</span></h2><div class="grid aid-grid aid-grid2">${g[m].slice().sort((a,b)=>b.score-a.score).map(x=>draw(x,false)).join('')}</div>`).join('');
  }
  function explainerHTML(x){
   if(x.explain&&x.explain.length){
@@ -97,11 +97,11 @@
  function groupBy(list){const g={};for(const x of list)(g[x.module]=g[x.module]||[]).push(x);return g}
  function sectioned(list,fn,intro){
   const g=groupBy(list.filter(keep));
-  return Object.keys(g).sort((a,b)=>a-b).map(m=>`<h2 class="aid-h">${e(modTitle(m))}</h2><div class="grid aid-grid">${g[m].map(fn).join('')}</div>`).join('')||`<p>${intro}</p>`;
+  return Object.keys(g).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))}).map(m=>`<h2 class="aid-h">${e(modTitle(m))}</h2><div class="grid aid-grid">${g[m].map(fn).join('')}</div>`).join('')||`<p>${intro}</p>`;
  }
  function askHTML(){
   const g=groupBy(ask.filter(keep));
-  return Object.keys(g).sort((a,b)=>a-b).map(m=>`<h2 class="aid-h">${e(modTitle(m))}</h2>`+g[m].map(a=>`<details class="guide aid-ask" open><summary>${e(a.topic)}</summary>${aidSplit(`<div class="aid-qas">${qa(a)}</div>${a.remember?`<p class="aid-row"><b>Remember</b> ${e(a.remember)}</p>`:''}`,aidSlides(a.module,a.pages))}</details>`).join('')).join('');
+  return Object.keys(g).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))}).map(m=>`<h2 class="aid-h">${e(modTitle(m))}</h2>`+g[m].map(a=>`<details class="guide aid-ask" open><summary>${e(a.topic)}</summary>${aidSplit(`<div class="aid-qas">${qa(a)}</div>${a.remember?`<p class="aid-row"><b>Remember</b> ${e(a.remember)}</p>`:''}`,aidSlides(a.module,a.pages))}</details>`).join('')).join('');
  }
  const prior=secondScreen;
  secondScreen=function(){
@@ -110,8 +110,8 @@
   if(view==='m2ask')body=`<h1>What you can be asked</h1><p>For each topic, the kinds of questions the exam asks about it, with a one-line cue to the key point.</p>${filterBar(false)}${askHTML()}`;
   else if(view==='m2cards')body=aid().cardv==='old'?`<h1>Experiment cards</h1><p>Every study in the same format: who, what was manipulated, what was measured, what they found, and what it means.</p>${verBar('data-aid-cardv','cardv','Written like the Version 20 transcripts',true)}${sectioned(cards,cardHTML,'No cards for this lecture.')}`:`<h1>Experiment cards</h1><p>Every study told in order: the question the researchers asked, how they tested it, what they found and what it means, with the researcher and year in each sentence.</p>${verBar('data-aid-cardv','cardv','Written like the Version 20 transcripts',false)}${sectioned(cardsV4,cardV4HTML,'No cards for this lecture.')}`;
   else if(view==='m2contrasts')body=contrastsView();
-  else if(aid().topv==='old')body=`<h1>Hard topics, explained · original</h1><p>The ideas that are hardest to follow, explained slowly in plain language, each with a fresh everyday example.</p>${verBar('data-aid-topv','topv','Short and connected',false)}${(()=>{const g=groupBy(explainers.filter(keep));return Object.keys(g).sort((a,b)=>a-b).map(m=>`<h2 class="aid-h">${e(modTitle(m))}</h2>${g[m].map(explainerHTML).join('')}`).join('')||'<p>No walk-throughs for this lecture.</p>'})()}`;
-  else body=`<h1>Hard topics, explained</h1><p>The ideas that are hardest to hold onto, one short explanation each, from every lecture. Open a topic to read it, and use the aligned slides when you want the source.</p>${verBar('data-aid-topv','topv','Short and connected',false)}${(()=>{const g=groupBy(topicsV4.filter(keep));return Object.keys(g).sort((a,b)=>a-b).map(m=>`<h2 class="aid-h">${e(modTitle(m))} <span class="qa-count">${g[m].length} topics</span></h2>${g[m].map(topicV4HTML).join('')}`).join('')||'<p>No topics for this lecture.</p>'})()}`;
+  else if(aid().topv==='old')body=`<h1>Hard topics, explained · original</h1><p>The ideas that are hardest to follow, explained slowly in plain language, each with a fresh everyday example.</p>${verBar('data-aid-topv','topv','Short and connected',false)}${(()=>{const g=groupBy(explainers.filter(keep));return Object.keys(g).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))}).map(m=>`<h2 class="aid-h">${e(modTitle(m))}</h2>${g[m].map(explainerHTML).join('')}`).join('')||'<p>No walk-throughs for this lecture.</p>'})()}`;
+  else body=`<h1>Hard topics, explained</h1><p>The ideas that are hardest to hold onto, one short explanation each, from every lecture. Open a topic to read it, and use the aligned slides when you want the source.</p>${verBar('data-aid-topv','topv','Short and connected',false)}${(()=>{const g=groupBy(topicsV4.filter(keep));return Object.keys(g).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))}).map(m=>`<h2 class="aid-h">${e(modTitle(m))} <span class="qa-count">${g[m].length} topics</span></h2>${g[m].map(topicV4HTML).join('')}`).join('')||'<p>No topics for this lecture.</p>'})()}`;
   return '<span class="tag">MODULE 2 · SECOND HALF</span>'+secondScope()+body;
  };
  // Under each topic of "What to know by the end", show what can be asked about it.

@@ -1,0 +1,374 @@
+[
+ {
+  "id": 109,
+  "page": 1,
+  "stem": "A detector says yes often on target-present and target-absent trials. Hits alone are insufficient because",
+  "options": [
+   "response bias can inflate reported detections",
+   "every yes is a correct answer",
+   "target-absent trials are irrelevant",
+   "sensitivity equals confidence"
+  ],
+  "why": "False alarms distinguish sensitivity from willingness to say present. A liberal response criterion can raise both hits and false alarms."
+ },
+ {
+  "id": 110,
+  "page": 1,
+  "stem": "Reporting present when the target is absent is",
+  "options": [
+   "a false alarm",
+   "a hit",
+   "a miss",
+   "a correct rejection"
+  ],
+  "why": "The target is absent but the response claims presence. A hit requires both target presence and a present response."
+ },
+ {
+  "id": 111,
+  "page": 1,
+  "stem": "Reporting absent when the target is present is",
+  "options": [
+   "a miss",
+   "a hit",
+   "a correct rejection",
+   "a false alarm"
+  ],
+  "why": "The target was available but not reported. A correct rejection instead requires an absent target."
+ },
+ {
+  "id": 112,
+  "page": 1,
+  "stem": "A conservative criterion primarily reflects",
+  "options": [
+   "a tendency to respond absent",
+   "perfect sensory discrimination",
+   "a guarantee of no misses",
+   "greater cortex devoted to vision"
+  ],
+  "why": "Criterion concerns the response rule, not sensitivity itself. In the supplied convention, positive C is conservative and negative C is liberal."
+ },
+ {
+  "id": 113,
+  "page": 2,
+  "stem": "The point of subjective equality in the Müller-Lyer lab is where",
+  "options": [
+   "bigger responses occur on half the comparisons",
+   "every observer is always physically correct",
+   "the comparison is never presented",
+   "response time is zero"
+  ],
+  "why": "The observer calls the comparison bigger and smaller equally often. Its physical length estimates the standard's apparent length."
+ },
+ {
+  "id": 114,
+  "page": 3,
+  "stem": "Korte's finding predicts a longer optimal interval when",
+  "options": [
+   "the flashed dots are farther apart",
+   "the dots are always at the same place",
+   "the observer performs lexical decision",
+   "the interval must always be zero"
+  ],
+  "why": "Greater separation requires a longer interval for strong apparent motion. The task varies distance and the interval between stationary flashes."
+ },
+ {
+  "id": 115,
+  "page": 4,
+  "stem": "A green circle among blue squares versus green squares and blue circles contrasts",
+  "options": [
+   "feature and conjunction search",
+   "whole and partial report",
+   "syntax and semantics only",
+   "hits and false alarms only"
+  ],
+  "why": "In the first display the target differs by simple features and pops out. In the second, finding the unique color–shape conjunction is more demanding."
+ },
+ {
+  "id": 116,
+  "page": 4,
+  "stem": "Why does conjunction-search time rise more steeply for absent targets?",
+  "options": [
+   "Every item must be checked before absence is established",
+   "An absent target can be found immediately",
+   "Only the first item is ever inspected",
+   "The target gains a new unique color"
+  ],
+  "why": "A present search can stop when the target is found. An absent judgment needs sufficient inspection to rule it out."
+ },
+ {
+  "id": 117,
+  "page": 5,
+  "stem": "In Stroop, blue printed in red ink delays a red response because",
+  "options": [
+   "automatic reading conflicts with color naming",
+   "the ink has physically become blue",
+   "the task asks for the word only",
+   "reading requires no processing at all"
+  ],
+  "why": "The instructed response is ink color, while the word activates a competing response. Automatic processing can interfere with a controlled goal."
+ },
+ {
+  "id": 118,
+  "page": 6,
+  "stem": "An attentional blink is primarily",
+  "options": [
+   "reduced detection of a second target shortly after the first",
+   "a physical blink that must occur on every trial",
+   "better detection at all short lags",
+   "a change in sentence meaning"
+  ],
+  "why": "Processing the first target temporarily limits processing of a following target. The task varies their temporal separation rather than measuring an eyelid closure."
+ },
+ {
+  "id": 119,
+  "page": 7,
+  "stem": "At longer cue–target intervals, slower responses to the previously cued location are",
+  "options": [
+   "inhibition of return",
+   "the initial valid-cue benefit",
+   "the word superiority effect",
+   "a lexical-frequency effect"
+  ],
+  "why": "The early cue benefit can reverse after roughly 300 milliseconds in this paradigm. Inhibition of return discourages returning to a recently attended location."
+ },
+ {
+  "id": 120,
+  "page": 8,
+  "stem": "The Simon effect arises when",
+  "options": [
+   "irrelevant stimulus location conflicts with the response side",
+   "a word's meaning conflicts with ink color only",
+   "two phonemes have the same meaning",
+   "a cue identifies a sensory row"
+  ],
+  "why": "Stimulus location activates a spatially corresponding response. The supplied distinction places Simon interference at response selection rather than Stroop's stimulus-identification conflict."
+ },
+ {
+  "id": 121,
+  "page": 9,
+  "stem": "Choosing two alternatives that both complete real words in a word-superiority task controls for",
+  "options": [
+   "guessing solely from knowing a word was shown",
+   "all effects of letter visibility",
+   "the need for a mask",
+   "word frequency in every language"
+  ],
+  "why": "Word status alone then cannot select the target letter. A remaining advantage supports a role for word context in letter perception."
+ },
+ {
+  "id": 124,
+  "page": 11,
+  "stem": "A pseudohomophone is",
+  "options": [
+   "a nonword that sounds like a real word",
+   "a word that has no phonemes",
+   "a real word with two meanings",
+   "a visual pattern with no possible pronunciation"
+  ],
+  "why": "A familiar pronunciation can activate a real-word entry despite mismatching spelling. This creates difficulty rejecting the nonword."
+ },
+ {
+  "id": 125,
+  "page": 12,
+  "stem": "The musical-training article found more training associated especially with stronger tracking of",
+  "options": [
+   "the ignored speech stream",
+   "only the attended stream with a significant training relation",
+   "neither speech stream because no brain data were collected",
+   "a visual letter mask"
+  ],
+  "why": "The unexpected finding was stronger representation of ignored speech with training. Attended-stream tracking had no significant training relationship in the supplied notes."
+ },
+ {
+  "id": 126,
+  "page": 12,
+  "stem": "The musical-training study measured training as",
+  "options": [
+   "a continuous history of years of intense practice",
+   "random assignment to four years of music lessons",
+   "a binary group with no history measure",
+   "a self-reported driving score"
+  ],
+  "why": "Training history varied across 20 volunteers. The association does not by itself establish that randomly imposed training would cause the difference."
+ },
+ {
+  "id": 127,
+  "page": 13,
+  "stem": "The emergency-wayfinding article combined",
+  "options": [
+   "VR, eye tracking, selective-attention testing, and SNS stress measures",
+   "only interviews about favorite routes",
+   "only written word-frequency counts",
+   "a fixed reaction-time subtraction with no route task"
+  ],
+  "why": "The design studied route finding in a virtual emergency and measured attention and stress. The reported mediation concerns their statistical relationship with wayfinding."
+ },
+ {
+  "id": 128,
+  "page": 14,
+  "stem": "Children showed a baseword-frequency latency effect despite poor rejection accuracy. This supports",
+  "options": [
+   "separating activation from verification",
+   "equating fast access with guaranteed correct spelling judgments",
+   "the absence of any lexical activation",
+   "perfect orthographic knowledge in every child"
+  ],
+  "why": "Faster access to a familiar baseword can coexist with weak verification of the exact spelling. Good spelling was important for accurate rejection."
+ },
+ {
+  "id": 129,
+  "page": 14,
+  "stem": "Why can high-frequency-baseword pseudohomophones be rejected faster?",
+  "options": [
+   "The baseword is accessed quickly, allowing spelling verification",
+   "They are always actual correctly spelled words",
+   "Their sounds do not activate anything",
+   "High frequency guarantees no need to verify spelling"
+  ],
+  "why": "The verification account explains faster rejection after quick access. A global-activation-only account would predict that stronger activation makes rejection harder."
+ },
+ {
+  "id": 130,
+  "page": 15,
+  "stem": "The media-multitasking article supports which conclusion?",
+  "options": [
+   "More multitasking was associated with poorer sustained attention, without proving causation",
+   "Multitasking was randomly assigned for years",
+   "Multitasking certainly causes ADHD",
+   "Attention was measured only by one interview question"
+  ],
+  "why": "The study used questionnaires and GradCPT across three samples. Correlation cannot settle whether multitasking affects control or weaker control increases multitasking."
+ },
+ {
+  "id": 131,
+  "page": 15,
+  "stem": "Using three samples and both self-report and task measures primarily helps evaluate",
+  "options": [
+   "whether relationships depend on sample and measurement",
+   "whether every correlation is causal",
+   "whether all participants have identical medication",
+   "whether a nonword is grammatical"
+  ],
+  "why": "Sample and measure differences can explain inconsistent prior results. Converging measures improve assessment without removing observational limitations."
+ },
+ {
+  "id": 132,
+  "page": 16,
+  "stem": "Both English and Mandarin groups were faster with earlier on the left, but only Mandarin showed",
+  "options": [
+   "an earlier-on-top advantage",
+   "an earlier-on-bottom advantage as the reported result",
+   "no spatial representation of time",
+   "a failure to recognize any photographs"
+  ],
+  "why": "Mandarin speakers showed both horizontal and vertical canonicality. English speakers showed the horizontal effect without a reliable vertical direction difference."
+ },
+ {
+  "id": 133,
+  "page": 16,
+  "stem": "Using photographs and button presses in the time study reduced reliance on",
+  "options": [
+   "explicit linguistic responses during testing",
+   "all prior cultural experience",
+   "the need to measure reaction time",
+   "the difference between earlier and later"
+  ],
+  "why": "The task was nonlinguistic, testing whether spatial-time associations affect behavior without verbal descriptions. It does not remove participants' prior language experience."
+ },
+ {
+  "id": 152,
+  "page": 15,
+  "stem": "Which design would best support a causal effect of a training intervention on attention?",
+  "options": [
+   "Random assignment to training and a suitable comparison, with common outcome measures",
+   "Comparing volunteers with different histories only",
+   "Measuring multitasking and attention once without an intervention",
+   "Selecting only high-performing participants after training"
+  ],
+  "why": "Random assignment and a suitable control reduce alternative explanations for a group difference. The supplied observational associations do not provide that design on their own."
+ },
+ {
+  "id": 231,
+  "page": 12,
+  "stem": "The musical-training study compared selective-listening performance with single-speaker performance to",
+  "options": [
+   "account for differences in baseline ability",
+   "guarantee a causal effect of years of training",
+   "remove the need to detect target words",
+   "measure only the number of speakers' phonemes"
+  ],
+  "why": "The within-person performance drop distinguishes difficulty due to competition from general target-detection ability. It does not turn an observational training-history comparison into random assignment."
+ },
+ {
+  "id": 232,
+  "page": 12,
+  "stem": "More musical training related to FFR power, but FFR power did not significantly relate to listening performance. This limits",
+  "options": [
+   "attributing the behavioral advantage to FFR strength alone",
+   "the existence of the observed training–performance association",
+   "the possibility of measuring auditory activity",
+   "the fact that two streams were presented"
+  ],
+  "why": "A proposed explanation needs a connection to the relevant outcome. A neural correlate of training is not automatically the mediator of improved listening."
+ },
+ {
+  "id": 233,
+  "page": 13,
+  "stem": "Response-time mediation in emergency wayfinding should be interpreted as",
+  "options": [
+   "a statistical pattern consistent with attention linking stress and performance",
+   "proof that every causal alternative has been eliminated",
+   "the absence of any stress measurement",
+   "a direct measurement of all thoughts"
+  ],
+  "why": "Mediation describes relationships among measured variables. Without additional causal control, the pattern does not establish a unique causal pathway."
+ },
+ {
+  "id": 234,
+  "page": 14,
+  "stem": "Good spellers rejecting pseudohomophones more accurately supports the role of",
+  "options": [
+   "stable orthographic representations in verification",
+   "sound activation being sufficient for perfect rejection",
+   "the absence of spelling knowledge from reading",
+   "physical stimulus brightness as the only factor"
+  ],
+  "why": "Verification compares the presented spelling with stored forms. Accurate orthographic knowledge helps reject a nonword even when its sound activates a real word."
+ },
+ {
+  "id": 235,
+  "page": 15,
+  "stem": "Which outcome was measured by pressing for cities and withholding for mountains?",
+  "options": [
+   "Sustained attention in GradCPT",
+   "Only knowledge of city names",
+   "A word-superiority advantage",
+   "The orientation of a remembered slot"
+  ],
+  "why": "GradCPT requires maintaining a response rule over repeated pictures. The measure is task performance, distinct from self-reported attention problems."
+ },
+ {
+  "id": 236,
+  "page": 16,
+  "stem": "Why reverse the earlier/later key mapping across blocks in the time study?",
+  "options": [
+   "To compare spatially compatible and incompatible mappings",
+   "To ensure earlier is always on the same side",
+   "To remove all response-time measurement",
+   "To force all participants to speak Mandarin"
+  ],
+  "why": "Comparing mappings tests a canonicality advantage in spatial-time representation. A single mapping would leave compatibility effects harder to separate."
+ },
+ {
+  "id": 237,
+  "page": 16,
+  "stem": "High accuracy and the absence of an explanatory speed–accuracy trade-off strengthen the interpretation that",
+  "options": [
+   "mapping differences concern response speed rather than simply sacrificing correctness",
+   "every cultural influence has been experimentally randomized",
+   "all groups must have identical response times",
+   "no spatial association was measured"
+  ],
+  "why": "Faster responses can be misleading if achieved by making more errors. The reported accuracy pattern reduces that alternative explanation without establishing all causal claims."
+ }
+]

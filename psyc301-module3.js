@@ -16,7 +16,9 @@
  // Module I opens the same workspace tools (What you can be asked, Q&A, cards, contrasts, hard topics, videos,
  // Test Bank) for its own collections. Its notes, quizzes and guide stay on the Module I screens.
  const firstIds=M.filter(m=>!ids.has(m.id)&&!bundle[2].modules.includes(m.id)&&!m.optional).map(m=>m.id);
- bundle[1]={...bundle[2],modules:firstIds,questions:Q.filter(q=>firstIds.includes(q.module)),topics:[],coreReview:[],experiments:[]};
+ // Module I data (psyc301-module1-data.js) loads after this file, so its lists are read when the scope is set.
+ const firstPart=()=>window.FIRST_PART||{};
+ bundle[1]={modules:firstIds,get questions(){return Q.filter(q=>firstIds.includes(q.module))},get topics(){return firstPart().topics||[]},get coreReview(){return firstPart().coreReview||[]},get experiments(){return firstPart().experiments||[]},get practiceTestSize(){return firstPart().practiceTestSize||100},get lectureQuizSize(){return firstPart().lectureQuizSize||50},get revision(){return firstPart().revision||'module1'}};
  const secondIds=new Set(bundle[2].modules);
  Object.assign(second.lectureNumbers,third.lectureNumbers);
  let scope=2;
@@ -77,14 +79,22 @@
  },true);
 
  // The shared screens name Module 2 in a few labels. In Module III those labels name Module III.
- const relabel=html=>typeof html!=='string'||scope===2?html:scope===1?html.replaceAll('MODULE 2 · SECOND HALF','MODULE I · MIDTERM 1').replaceAll('MODULE 2 · TEST BANK','MODULE I · TEST BANK').replaceAll('MODULE III','MODULE I'):html
+ const relabel=html=>typeof html!=='string'||scope===2?html:scope===1?html.replaceAll('MODULE 2 · SECOND HALF','MODULE I · MIDTERM 1').replaceAll('MODULE 2 · TEST BANK','MODULE I · TEST BANK').replaceAll('MODULE III','MODULE I')
+  .replaceAll('Module 2 · Must know','Module I · Must know').replaceAll('Module 2 · Experiments','Module I · Experiments')
+  .replaceAll('all current Module 2 lectures','all Module I lectures').replaceAll('Module 2 questions queued. Exam 1 retries remain in the archive.','Module I questions queued.')
+  .replaceAll('Current second-half material · Practice covers the supplied lectures.','Module I material · Practice covers the supplied lectures.')
+  .replaceAll('Procedures, results, and explanations from the current lectures.','Procedures, results, and explanations from the Module I lectures, labs and articles.'):html
   .replaceAll('MODULE 2 · SECOND HALF','MODULE III').replaceAll('MODULE 2 · TEST BANK','MODULE III · TEST BANK')
   .replaceAll('Module 2 · Must know','Module III · Must know').replaceAll('Module 2 · Experiments','Module III · Experiments')
-  .replaceAll('all current Module 2 lectures','all current Module III lectures').replace('. 1 lectures · ','. 1 lecture · ').replaceAll('Module 2 questions queued. Exam 1 retries remain in the archive.','Module III questions queued.');
+  .replaceAll('all current Module 2 lectures','all current Module III lectures').replace('. 1 lectures · ','. 1 lecture · ').replaceAll('Module 2 questions queued. Exam 1 retries remain in the archive.','Module III questions queued.')
+  .replaceAll('Current second-half material · Practice covers the supplied lectures.','Module III material · Practice covers the supplied lectures.');
+ // Module I sources: the page's own source notes, with the question count for each collection.
+ const firstSources=()=>{const list=M.filter(m=>firstIds.includes(m.id));return `<h1>Sources & coverage</h1><p>Module I teaching material comes from the supplied lecture files and the labs and articles notes. Each instructional page has its own section, in source order. The practice questions are written from the notes and link to their source pages. The Test Bank questions come from the supplied Goldstein question bank, chapters 1, 3, 4 and 11. Practice questions are study material and are not a prediction of the exam.</p>${list.map(m=>`<div class="card"><h2>${esc(m.title)}</h2><p>${esc(m.file)} · ${m.original.length} source pages · ${m.sections.length} sections · ${Q.filter(q=>q.module===m.id).length} practice questions</p><button data-module="${m.id}">Open collection</button> <button class="tiny" data-original="${m.id}">View original pages</button></div>`).join('')}<h2>Source inconsistencies handled</h2><ul><li><p>The labs notes contain a Simon-task example inconsistent with their stated response keys. The example here uses green/right consistently with the stated m/right mapping.</p></li><li><p>The labs whole-report description calls four of twelve a quarter. The sensory-memory PDF reports 4.5 of twelve, or 37.5%. The notes here use that explicit result.</p></li></ul><p class="quiet">Current edition: ${esc(firstPart().revision||'')}.</p>`};
  const sources=()=>`<h1>Sources & coverage</h1><p>Module III teaching material comes from the supplied lecture slides. Every original slide is shown in source order, including title and divider pages. The practice questions are written from the notes and link to their source slides. The Test Bank questions come from the supplied Goldstein question bank. Practice questions are study material and are not a prediction of the exam.</p>${thirdModules().map(m=>`<div class="card"><h2>${esc(m.title)}</h2><p>${esc(m.file)} · ${m.sections.length} sections · ${third.questions.filter(q=>q.module===m.id).length} practice questions</p><button data-module="${m.id}">Open lecture</button>${m.sourcePdf?` <a href="${esc(m.sourcePdf)}" target="_blank" rel="noopener">Original lecture PDF</a>`:''}</div>`).join('')}<p class="quiet">Current edition: ${esc(third.revision)}.</p>`;
  const beforeScreen=secondScreen;
  secondScreen=function(){
   if(scope===3&&view==='m2sources')return '<span class="tag">MODULE III</span>'+secondScope()+sources();
+  if(scope===1&&view==='m2sources')return '<span class="tag">MODULE I · MIDTERM 1</span>'+secondScope()+firstSources();
   return relabel(beforeScreen.apply(this,arguments));
  };
  const beforeModuleScreen=moduleScreen;
@@ -96,7 +106,7 @@
  }
 
  // Missed questions from the module that is not open never count toward the open module or the archive.
- const otherIds=()=>new Set(bundle[scope===3?2:3].questions.map(q=>q.id));
+ const otherIds=()=>new Set([1,2,3].filter(n=>n!==scope).flatMap(n=>bundle[n].questions.map(q=>q.id)));
  const withoutOther=run=>{const all=state.missed,other=otherIds();try{state.missed=all.filter(id=>!other.has(id));return run()}finally{state.missed=all}};
  const beforeNav=nav;nav=function(){return withoutOther(beforeNav)};
  const beforeMissed=missed;missed=function(){return withoutOther(beforeMissed)};

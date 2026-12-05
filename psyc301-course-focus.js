@@ -13,27 +13,26 @@
  const moduleOf=id=>third()?third().moduleOf(id):secondHalf.modules.includes(id)?2:1;
  const scope=()=>third()?.setScope(active);
  const firstModules=()=>M.filter(m=>moduleOf(m.id)===1);
- // Module I opens these shared workspace tools for its own collections (PsycModule3.setScope(1)).
- const FIRST_TOOLS=[['m2ask','What you can be asked'],['m2qabank','Q&A'],['m2cards','Experiment cards'],['m2contrasts','Side-by-side contrasts'],['m2explain','Hard topics, explained'],['m2videos','Experiment videos'],['m2testbank','Test Bank']];
- const firstTool=v=>FIRST_TOOLS.some(([id])=>id===v);
+ // Module I uses the same workspace list and screens as Modules II and III, drawn for its own collections
+ // (PsycModule3.setScope(1)). Its first study guide stays available at the end of the list.
  const previousHome=home,previousNav=nav,previousRender=render;
  function moduleHome(){
   scope();
   if(active===2)return previousHome();
   if(active===3)return third()?third().home():'<div class="hero"><span class="tag">MODULE III</span><h1>Module III</h1><p>Module III materials have not been added yet.</p></div>';
   const lectures=firstModules(),total=lectures.reduce((n,m)=>n+m.sections.length,0),read=lectures.reduce((n,m)=>n+m.sections.filter(s=>state.read.includes(m.id+':'+s.page)).length,0);
-  return `<div class="hero"><span class="tag">MODULE I · MIDTERM 1</span><h1>Perception, attention,<br>and language.</h1><p>Study the first-midterm collections, review their key experiments, and practice with the existing Midterm 1 questions.</p><div class="row"><button class="primary" data-module="${lectures[0].id}">Begin studying</button><button data-view="essentials">Open the study guide</button><button data-view="test">Take the current practice test</button></div></div><div class="grid">${lectures.map((m,i)=>{const n=String(i+1).padStart(2,'0'),done=m.sections.filter(s=>state.read.includes(m.id+':'+s.page)).length;return `<div class="card"><span class="tag">COLLECTION ${n}</span><h2>${esc(m.title)}</h2><p>${m.sections.length} sections with teaching notes, original visuals, and personal notes.</p><p>${done} of ${m.sections.length} sections marked read</p><button class="primary" data-module="${m.id}">Open collection ${n}</button></div>`}).join('')}<div class="card"><span class="tag">EXPERIMENTS & MODELS</span><h2>Explain what the evidence means</h2><div class="row"><button data-view="experiments">Experiments to know</button><button data-view="coreReview">Core review</button><button data-view="combined">Open combined notes</button></div></div></div><div class="notice" style="margin-top:18px">${lectures.length} collections · ${total} source sections · ${read} of ${total} sections marked read.</div>`;
+  const count=Q.filter(q=>lectures.some(m=>m.id===q.module)).length,name=m=>esc(m.title.replace(/^\d+ · /,''));
+  return `<div class="hero"><span class="tag">MODULE I · MIDTERM 1</span><h1>Perception, attention,<br>and language.</h1><p>Module I covers the history and methods of cognitive psychology, perception, attention and language, with the labs and articles for the first midterm. Original slides sit beside teaching explanations, personal notes, and practice.</p><div class="row"><button class="primary" data-module="${lectures[0].id}">Study ${name(lectures[0])}</button><button data-view="m2test">Take the current practice test</button><button data-view="m2guide">Open the study guide</button></div></div><div class="grid">${lectures.map((m,i)=>{const n=m.lectureNumber||String(i+1).padStart(2,'0'),done=m.sections.filter(s=>state.read.includes(m.id+':'+s.page)).length;return `<div class="card"><span class="tag">COLLECTION ${n}</span><h2>${name(m)}</h2><p>${m.sections.length} sections with teaching notes, original visuals, and personal notes.</p><p>${done} of ${m.sections.length} sections marked read</p><button class="primary" data-module="${m.id}">Open collection ${n}</button></div>`}).join('')}<div class="card"><span class="tag">EXPERIMENTS & MODELS</span><h2>Explain what the evidence means</h2><div class="row"><button data-view="m2cards">Experiment cards</button><button data-view="m2contrasts">Side-by-side contrasts</button><button data-view="m2qabank">Q&amp;A</button></div></div></div><div class="notice" style="margin-top:18px">${count} practice questions in the current pool, each linked to its source page. ${lectures.length} collections · ${read} of ${total} sections marked read.</div>`;
  }
  home=moduleHome;
  nav=function(){
   scope();previousNav();
-  if(active===1){
-   $('#workspaceNav').innerHTML='<div class="label">Your workspace</div>'+workspace.filter(([id])=>id!=='home').map(([id,title])=>`<button data-view="${id}" class="${view===id?'active':''}">${esc(title)}</button>`).join('')+'<div class="label">Study tools</div>'+FIRST_TOOLS.map(([id,title])=>`<button data-view="${id}" class="${view===id?'active':''}">${esc(title)}</button>`).join('');
-   $('#moduleNav').innerHTML='<div class="label">Individual collections</div>'+firstModules().map((m,i)=>`<button data-module="${m.id}" class="${view==='module'&&selected===m.id?'active':''}"><span class="navnum">${String(i+1).padStart(2,'0')}</span>${esc(m.title)}</button>`).join('');
-  }else if(active===2||third()){
-   // Module III uses the Module II workspace list, drawn for the Module III lectures.
+  if(third()||active===2){
+   // Modules I and III use the Module II workspace list, drawn for their own lectures.
    $('#moduleNav').innerHTML='';
-   if(active===3){const label=$('#workspaceNav .label');if(label)label.textContent='Module III'}
+   const label=$('#workspaceNav .label');
+   if(label&&active!==2)label.textContent=active===3?'Module III':'Module I · Midterm 1';
+   if(active===1)$('#moduleNav').innerHTML=`<div class="label">First study guide</div><button data-view="essentials" class="${view==='essentials'?'active':''}">Exam 1 study guide</button>`;
   }else{
    $('#workspaceNav').innerHTML='';$('#moduleNav').innerHTML='';
   }
@@ -54,7 +53,7 @@
   if(view!=='home'){
    if(view==='module')active=moduleOf(selected);
    else if(view==='quiz'&&quiz?.items?.length)active=moduleOf(quiz.items[0].module);
-   else if(view!=='quiz')active=view.startsWith('m2')?(active===3?3:active===1&&firstTool(view)?1:2):1; // a quiz view with no set loaded keeps the open module
+   else if(view!=='quiz')active=view.startsWith('m2')?active:1; // a quiz view with no set loaded keeps the open module
   }
   scope();
   const result=previousRender.apply(this,arguments);sync();return result;

@@ -38,7 +38,7 @@
  }
  const P=window.M2_QUESTION_PRIORITY;
  // The ranked set for whichever module's questions are open.
- const likelyIds=()=>{const open=new Set(window.SECOND_HALF.questions.map(q=>q.id));return new Set([...(P?.likely50||[]),...(third?.likely||[])].filter(id=>open.has(id)))};
+ const likelyIds=()=>{const open=new Set(window.SECOND_HALF.questions.map(q=>q.id));return new Set([...(P?.likely50||[]),...(third?.likely||[]),...(window.FIRST_PART?.likely||[])].filter(id=>open.has(id)))};
  function likelyCard(){
   const n=likelyIds().size;
   return '<div class="card m2-likely"><h2>Most likely '+n+'</h2><p>The '+n+' questions ranked highest by the study-priority model: must-know pages, named experiments with researcher and year, slides that state a result or conclusion, reported numbers, and how many slides a topic gets. Equal share per lecture. It ranks study priority within this bank; it is not a validated forecast of exam questions.</p><button class="primary" data-start="m2likely">Start most likely '+n+'</button></div>';

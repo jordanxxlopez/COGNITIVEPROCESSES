@@ -1,0 +1,302 @@
+[
+ {
+  "id": 45,
+  "page": 2,
+  "stem": "Focusing on one conversation while ignoring another is",
+  "options": [
+   "selective attention",
+   "divided attention by definition",
+   "retroactive interference",
+   "phonemic restoration"
+  ],
+  "why": "Selective attention prioritizes one stream. Divided attention would require attending to more than one activity or stream."
+ },
+ {
+  "id": 46,
+  "page": 4,
+  "stem": "Shadowing is useful because it",
+  "options": [
+   "checks that the participant follows the attended message",
+   "directly measures every unattended meaning",
+   "prevents either ear receiving sound",
+   "removes the need for any response"
+  ],
+  "why": "Repeating a message provides observable evidence of attending to it. Unattended processing must still be measured separately."
+ },
+ {
+  "id": 47,
+  "page": 5,
+  "stem": "Noticing voice gender but failing to report unattended content implies",
+  "options": [
+   "some physical processing without reliable report of meaning",
+   "no processing of any unattended feature",
+   "full conscious recall of the entire message",
+   "a complete absence of sensory input"
+  ],
+  "why": "Physical characteristics can be available despite poor content report. This pattern does not prove that every unattended meaning is consciously understood."
+ },
+ {
+  "id": 48,
+  "page": 8,
+  "stem": "Broadbent's filter selects primarily using",
+  "options": [
+   "physical characteristics before meaning",
+   "the meaning of every message first",
+   "only a word's written frequency",
+   "the posterior probability of a disease"
+  ],
+  "why": "Broadbent's strict model filters by channel and physical properties. The detector analyzes meaning only for information that passes."
+ },
+ {
+  "id": 49,
+  "page": 12,
+  "stem": "Own-name detection in the unattended ear most directly challenges",
+  "options": [
+   "a complete early block on unattended meaning",
+   "the possibility of personally important words",
+   "the existence of two auditory messages",
+   "every late-selection theory"
+  ],
+  "why": "A name can become available despite being unattended. Treisman's reduced-strength input and low-threshold words offer an explanation."
+ },
+ {
+  "id": 50,
+  "page": 15,
+  "stem": "Treisman's unattended message is",
+  "options": [
+   "weakened rather than eliminated",
+   "passed only after no sensory input at all",
+   "always equal in strength to the attended stream",
+   "completely blocked in every case"
+  ],
+  "why": "Attenuation reduces signal strength. Low-threshold words can still activate, unlike a strict all-or-none filter."
+ },
+ {
+  "id": 51,
+  "page": 16,
+  "stem": "A person's own name breaks through more easily in attenuation theory because it has",
+  "options": [
+   "a low activation threshold",
+   "no dictionary representation",
+   "a guaranteed high threshold",
+   "no physical sound"
+  ],
+  "why": "Important words require less input to become active. Weak unattended input can therefore activate them."
+ },
+ {
+  "id": 52,
+  "page": 19,
+  "stem": "An unheard biasing word changes the meaning assigned to bank. This supports",
+  "options": [
+   "semantic processing of unattended input",
+   "only analysis of speaker pitch",
+   "no influence of ignored information",
+   "a change in the physical sentence"
+  ],
+  "why": "The response depends on whether the ignored word means river or money. That semantic influence exceeds mere physical detection."
+ },
+ {
+  "id": 53,
+  "page": 22,
+  "stem": "The early–late selection debate was resolved by recognizing that",
+  "options": [
+   "selection depends on conditions",
+   "every task must have one identical selection point",
+   "late selection never occurs",
+   "early selection never occurs"
+  ],
+  "why": "Different task conditions can yield early or late selection. Researchers study the factors that determine which pattern occurs."
+ },
+ {
+  "id": 54,
+  "page": 25,
+  "stem": "Load theory predicts greater irrelevant-distractor interference when",
+  "options": [
+   "the main task has low perceptual load",
+   "the main task exhausts all perceptual capacity",
+   "no distractor is present",
+   "capacity is necessarily infinite"
+  ],
+  "why": "An easy task leaves spare capacity for distractors. A demanding task leaves less, reducing irrelevant processing in the tested conditions."
+ },
+ {
+  "id": 55,
+  "page": 27,
+  "stem": "Eye tracking in covert-attention experiments is used to",
+  "options": [
+   "verify that shifts are not overt saccades",
+   "directly measure covert attention itself",
+   "measure retinal sensitivity",
+   "prove every peripheral object is consciously seen"
+  ],
+  "why": "Covert attention is inferred from task effects while gaze is held fixed. Eye tracking verifies the gaze control, not the covert shift directly."
+ },
+ {
+  "id": 56,
+  "page": 27,
+  "stem": "A rapid eye movement between locations is a",
+  "options": [
+   "saccade",
+   "fixation",
+   "morpheme",
+   "posterior"
+  ],
+  "why": "Saccades move gaze rapidly; fixations are the pauses between movements. Both can be recorded with an eye tracker."
+ },
+ {
+  "id": 57,
+  "page": 28,
+  "stem": "A sudden bright flash captures attention mainly through",
+  "options": [
+   "bottom-up salience",
+   "a scene schema alone",
+   "late closure",
+   "a memory palace"
+  ],
+  "why": "The physical stimulus stands out. Top-down guidance instead depends on goals, knowledge, or expectation."
+ },
+ {
+  "id": 58,
+  "page": 29,
+  "stem": "Looking near a doorway for a handle is guided mainly by",
+  "options": [
+   "a scene schema",
+   "random response bias",
+   "phonemic restoration",
+   "a physically brighter handle in every case"
+  ],
+  "why": "Knowledge about where handles usually occur guides the search. The target need not be the most visually salient object."
+ },
+ {
+  "id": 59,
+  "page": 31,
+  "stem": "Which driving observation is most consistent with top-down interest?",
+  "options": [
+   "Noticing a license plate from a distant state because its meaning interests you",
+   "A reflection hits your eyes",
+   "A sudden ball rolls into the roadway",
+   "A vivid pink object captures gaze because of its color"
+  ],
+  "why": "The first option depends on meaning and knowledge. The other examples describe physical contrast or sudden events that commonly produce bottom-up capture."
+ },
+ {
+  "id": 60,
+  "page": 33,
+  "stem": "Faster responses to valid cues while fixation is maintained support",
+  "options": [
+   "covert spatial attention",
+   "only overt eye movements",
+   "an absence of attention effects",
+   "word-frequency priming"
+  ],
+  "why": "The eyes remain fixed, so the response benefit reflects prioritizing a location without shifting gaze. The invalid-cue comparison provides the behavioral contrast."
+ },
+ {
+  "id": 61,
+  "page": 34,
+  "stem": "Faster detection within a cued object than at an equally distant other object supports",
+  "options": [
+   "object-based attention",
+   "distance alone as the complete explanation",
+   "a change in every target's color",
+   "only an auditory filter"
+  ],
+  "why": "Equal distance controls the spatial explanation. The remaining advantage depends on which positions belong to the same perceived object."
+ },
+ {
+  "id": 62,
+  "page": 38,
+  "stem": "In Schneider and Shiffrin's trained task, performance became automatic after roughly",
+  "options": [
+   "600 trials",
+   "six trials in every task",
+   "60 years",
+   "one exposure regardless of difficulty"
+  ],
+  "why": "The supplied finding concerns roughly 600 practice trials in a particular task. It does not establish automaticity for every practiced activity."
+ },
+ {
+  "id": 154,
+  "page": 27,
+  "stem": "Which statements are accurate: I. Covert attention requires a saccade; II. Fixations are pauses; III. The fovea supports high-resolution central vision?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I, II, and III",
+   "I only"
+  ],
+  "why": "Covert attention shifts without eye movement, so I is false. Fixations are pauses and the fovea supports relatively high spatial resolution, making II and III accurate."
+ },
+ {
+  "id": 187,
+  "page": 11,
+  "stem": "Calling Broadbent's model a bottleneck primarily means",
+  "options": [
+   "the filter restricts which information proceeds",
+   "every incoming message is slowed equally but fully analyzed",
+   "unattended meaning must always be conscious",
+   "processing capacity is unlimited"
+  ],
+  "why": "The bottleneck selects among inputs. It is a restriction in flow, not simply a uniform delay applied to every stream."
+ },
+ {
+  "id": 188,
+  "page": 12,
+  "stem": "The Dear Aunt Jane result challenges selection based exclusively on",
+  "options": [
+   "ear of presentation and other physical channel properties",
+   "the availability of meaningful word sequences",
+   "the possibility of listeners following a message",
+   "the existence of two ears"
+  ],
+  "why": "The meaningful phrase spans the ears, so listeners' reports do not follow only one physical channel. This challenges a complete early block of other-channel information."
+ },
+ {
+  "id": 189,
+  "page": 16,
+  "stem": "Which word is most likely to become active from weak unattended input in Treisman's account?",
+  "options": [
+   "A familiar personally important name",
+   "An unfamiliar word with a high threshold",
+   "Every rare word more readily than common words",
+   "No word, because attenuation is total deletion"
+  ],
+  "why": "Low thresholds allow important or common words to activate with little input. Attenuation reduces strength rather than erasing the stream."
+ },
+ {
+  "id": 190,
+  "page": 19,
+  "stem": "MacKay's listeners did not report the biasing word, yet it influenced interpretation. This separates",
+  "options": [
+   "semantic influence from conscious report",
+   "physical pitch from the presence of any sound only",
+   "reading from speaking because all stimuli were written",
+   "a saccade from a fixation only"
+  ],
+  "why": "The influence depends on the biasing word's meaning. Conscious awareness is not required for that measured semantic effect."
+ },
+ {
+  "id": 191,
+  "page": 26,
+  "stem": "A distractor slows an easy search more than a hard search. Which theory predicts this pattern?",
+  "options": [
+   "Load theory of attention",
+   "An unlimited-capacity account with no selection",
+   "A fixed seven-item store as the complete explanation",
+   "A syntax-first account of reading"
+  ],
+  "why": "The easy task leaves spare perceptual capacity to process distraction. The demanding task consumes more capacity and reduces distractor processing."
+ },
+ {
+  "id": 192,
+  "page": 27,
+  "stem": "A participant keeps looking at the central cross but responds faster to a cued peripheral target. The shift is",
+  "options": [
+   "covert",
+   "overt because any attention must move the eye",
+   "a fixation to the target by definition",
+   "a motor action toward the target only"
+  ],
+  "why": "Attention can prioritize a location while gaze stays fixed. Fixation checks distinguish this from an overt eye movement."
+ }
+]

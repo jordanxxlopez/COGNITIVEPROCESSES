@@ -1,18 +1,41 @@
 'use strict';
 // Module I layer. Module I keeps its own notes (Original and Versions B to E). This script adds the numbered
-// note Versions that Modules II and III offer to the same menu, on the collection pages.
+// note Versions that Modules II and III offer to the same menu, on the collection pages and on the workspace
+// pages (What to know by the end, Must know, Experiments to know, Combined notes). It also adds the extra
+// Module I practice questions to the question bank and gives the collections their numbers, 01 to 08.
 // Data: psyc301-module1-data.js (authoring/psyc301/module1/build.py).
 (() => {
  const first=window.FIRST_PART;
  if(!first||typeof versionControl!=='function'||typeof sectionBullets!=='function')return;
  const ids=new Set(first.modules);
+ // Extra practice questions join the bank once. Existing questions get their kind (definition, application,
+ // researcher or design); their text is not changed.
+ if(typeof Q!=='undefined'){
+  const have=new Set(Q.map(q=>q.id));
+  for(const q of first.questions||[])if(!have.has(q.id))Q.push(q);
+  for(const q of Q){const k=first.kinds?.[q.id];if(k&&!q.kind)q.kind=k}
+ }
+ // Collection numbers, shown the way Modules II and III show theirs.
+ for(const m of M){
+  const number=first.lectureNumbers?.[m.id];
+  if(!number)continue;
+  m.lectureNumber=number;m.title=number+' · '+m.title.replace(/^\d+ · /,'');
+ }
+ if(window.SECOND_HALF?.lectureNumbers)Object.assign(window.SECOND_HALF.lectureNumbers,first.lectureNumbers||{});
+ const firstScope=()=>window.PsycModule3?.scope()===1;
  const offered=id=>first.available[id]||[];
  const chosen=id=>offered(id).includes(String(state.explanationVersions[id]))?String(state.explanationVersions[id]):null;
  const plain=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
  const prose=t=>`<span class="psyc-v6-prose" data-v6-spoken="${esc(t.replace(/\*\*/g,''))}">${plain(t)}</span>`;
  const FOLLOW={'21':'<span class="psyc-v21-follow" hidden></span>','22':'<span class="psyc-v22-follow" hidden></span>'};
  const beforeControl=versionControl,beforeBullets=sectionBullets;
+ // Workspace pages show several collections under one control. Its choice applies to every Module I collection.
+ function workspaceControl(){
+  const lead=first.modules[0],now=chosen(lead);
+  return `<label class="explanation-version">Explanation version <select data-explanation-version="${lead}" data-first-workspace="1" aria-label="Explanation version for Module I"><option value="A"${now?'':' selected'}>Original</option>${Object.keys(first.versions).map(k=>`<option value="${k}"${k===now?' selected':''}>${esc(first.versions[k])}</option>`).join('')}</select></label>`;
+ }
  versionControl=function(m){
+  if(firstScope()&&typeof view!=='undefined'&&view!=='module'&&!ids.has(m.id))return workspaceControl();
   const base=beforeControl(m);
   if(!ids.has(m.id))return base;
   const now=chosen(m.id);
@@ -22,7 +45,7 @@
  };
  sectionBullets=function(m,s){
   const id=s.sourceModule??m.id;
-  const now=view==='module'&&ids.has(id)?chosen(id):null;
+  const now=ids.has(id)&&(view==='module'||(firstScope()&&String(view).startsWith('m2')))?chosen(id):null;
   const script=now&&first.scripts[now]?.[id+':'+s.page];
   if(!script||!script.length)return beforeBullets(m,s);
   return script.map((b,i)=>(i?'':(FOLLOW[now]||''))+prose(b.text)+(b.children.length?`<ul class="psyc-v10-sub">${b.children.map(c=>`<li>${prose(c)}</li>`).join('')}</ul>`:''));
@@ -34,6 +57,15 @@
   if(!el.matches('[data-explanation-version]'))return;
   const id=Number(el.dataset.explanationVersion);
   if(!ids.has(id))return;
+  if(el.dataset.firstWorkspace){
+   event.stopImmediatePropagation();
+   const at=window.scrollY;
+   if('speechSynthesis'in window)window.speechSynthesis.cancel();
+   for(const target of first.modules)state.explanationVersions[target]=offered(target).includes(el.value)?el.value:'A';
+   save();render();window.scrollTo(0,at);
+   document.querySelector('[data-first-workspace]')?.focus({preventScroll:true});
+   return;
+  }
   const lettered=typeof versionBModules!=='undefined'&&versionBModules.has(id);
   if(!offered(id).includes(el.value)&&lettered)return;
   event.stopImmediatePropagation();
@@ -59,7 +91,7 @@
   wording=version;
   for(const q of mine){const t=textFor(q.id,version);q.stem=t.stem;q.options=[...t.options];q.why=t.why}
   // A set in progress keeps its order and answers; only the wording changes.
-  if(typeof quiz!=='undefined'&&quiz&&quiz.items&&!String(quiz.kind||'').startsWith('m2'))for(const item of quiz.items){if(!originals.has(item.id))continue;const t=textFor(item.id,version);item.stem=t.stem;item.options=[...t.options];item.why=t.why}
+  if(typeof quiz!=='undefined'&&quiz&&quiz.items)for(const item of quiz.items){if(!originals.has(item.id))continue;const t=textFor(item.id,version);item.stem=t.stem;item.options=[...t.options];item.why=t.why}
  }
  const firstOpen=()=>!window.PsycCourseFocus||window.PsycCourseFocus.active()===1;
  function wantsWording(){

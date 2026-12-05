@@ -15,7 +15,10 @@
  // A new Module III set is stamped with the current slot. A set made earlier keeps its own slot.
  const stamp=()=>{if(valid(quiz)&&isThird(quiz)&&String(quiz.kind).startsWith('m2')&&!quiz.thirdSlot)quiz.thirdSlot=thirdSlot};
  const isThird=q=>q?thirdIds.has(q.items?.[0]?.module):window.PsycModule3?.scope()===3;
- function key(kind,v=version(),q=null){return (kind.startsWith('m2')?v:'archive')+'|'+kind+(kind.startsWith('m2')&&isThird(q)?(q?(q.thirdSlot||'|module3'):thirdSlot):'')}
+ // Module I uses the same set names too, so its saved sets are kept apart from the Module II sets.
+ const firstIds=()=>new Set(window.FIRST_PART?.modules||[]);
+ const isFirst=q=>q?firstIds().has(q.items?.[0]?.module):window.PsycModule3?.scope()===1;
+ function key(kind,v=version(),q=null){return (kind.startsWith('m2')?v:'archive')+'|'+kind+(kind.startsWith('m2')&&isThird(q)?(q?(q.thirdSlot||'|module3'):thirdSlot):kind.startsWith('m2')&&isFirst(q)?'|module1':'')}
  function load(){for(const k of [KEY,BACKUP])try{const x=JSON.parse(localStorage.getItem(k)||'null');if(x?.schema===1&&x.sessions&&x.updated>=data.updated)data=x}catch{}}
  load();
  function store(){

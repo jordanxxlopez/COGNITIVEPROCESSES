@@ -6,6 +6,10 @@
  // Module III questions (psyc301-module3-aids-data.js) join the same bank; each view shows only the open module's lectures.
  const T=window.THIRD_AIDS||{};
  const bank=(window.QA_BANK||[]).concat(T.qaBank||[]);
+ // Collection 15 (articles and labs) has its questions in the Version 3 file, which loads after this one. Its
+ // one-question-per-study items join the priority and slide-by-slide layouts once that file is in.
+ const addArticles=()=>{if(bank.some(x=>x.module===14))return;for(const x of window.QA_V3||[])if(x.module===14&&x.kind==='slide')bank.push({module:14,slides:x.slides,q:x.q,a:x.a,score:x.score,tier:x.tier})};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addArticles);else addArticles();
  const inScope=id=>window.SECOND_HALF.modules.includes(Number(id));
  if(!window.QA_BANK||typeof secondTools==='undefined'||typeof secondScreen!=='function')return;
  const NEW=[['m2qabank','Q&A']];
@@ -14,8 +18,8 @@
  if(!state.qabank||typeof state.qabank!=='object')state.qabank={};
  const qb=()=>{const a=state.qabank;if(!a.filter)a.filter='all';if(a.layout!=='slides'&&a.layout!=='v3'&&a.layout!=='v4'&&a.layout!=='v5')a.layout='priority';if(!a.tier)a.tier='all';if(!a.sort)a.sort='slides';if(!a.tier)a.tier='all';if(!a.sort)a.sort='slides';if(typeof a.test!=='boolean')a.test=false;return a};
  const modTitle=id=>{try{return secondModules().find(m=>m.id===Number(id))?.title||('Lecture '+id)}catch{return 'Lecture '+id}};
- const allIds=[...new Set(bank.map(x=>x.module))].sort((a,b)=>a-b);
- const scoped=()=>allIds.filter(inScope).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))});
+ const allIdsNow=()=>[...new Set(bank.map(x=>x.module))].sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))});
+ const scoped=()=>allIdsNow().filter(inScope).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))});
  const topicFilter=()=>window.SECOND_HALF.modules.map(String).includes(String(qb().filter))?qb().filter:'all';
  const e=s=>esc(String(s==null?'':s));
  const TIER={high:'Know first',mid:'Know next',low:'Know last'};
@@ -74,7 +78,7 @@ const V3=()=>{if(!window.__qaV3All)window.__qaV3All=(window.QA_V3||[]).concat(T.
   if(open)html+='</ul>';
   return html;
  }
- const v3Ids=()=>[...new Set(V3().map(x=>x.module))].filter(inScope).sort((a,b)=>a-b);
+ const v3Ids=()=>[...new Set(V3().map(x=>x.module))].filter(inScope).sort((a,b)=>{const o=window.SECOND_HALF.modules;return o.indexOf(Number(a))-o.indexOf(Number(b))});
  function v3Item(x){
   const btns=x.slides.slice(0,8).map(n=>`<button class="tiny" data-source="${x.module}:${n}">Slide ${n} + notes</button>`).join(' ');
   const tag=x.kind==='relate'?(x.slides.length>1?'Slides '+x.slides[0]+'–'+x.slides[x.slides.length-1]:'Slide '+x.slides[0]):label(x.slides);

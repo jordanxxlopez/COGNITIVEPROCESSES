@@ -9,7 +9,7 @@ import importlib, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 ROOT = Path(__file__).resolve().parents[3]
-REVISION = 'module1-aids-1'
+REVISION = 'module1-aids-2'
 # (aids file, notes file, first Q&A id, Test Bank file or None)
 FILES = [('a01_intro', 'c01_intro', 7000), ('a02_perception1', 'c02_perception1', 7100), ('a03_perception2', 'c03_perception2', 7200),
          ('a04_attention1', 'c04_attention1', 7300), ('a05_attention2', 'c05_attention2', 7400), ('a06_language1', 'c06_language1', 7500),
@@ -79,7 +79,11 @@ for name, notes_name, first_qa in FILES:
         aids['ask'].append(dict(module=cid, topic=title, pages=pgs, questions=[items[p]['q'] for p in pgs],
                                 answers=[items[p]['a'] for p in pgs], remember=remember))
     ordered = [items[p] for p in sorted(items)]
-    for pgs, question, answer, deep, score in A.RELATE:
+    try:
+        more = importlib.import_module('x' + name[1:]).X.RELATE
+    except ModuleNotFoundError:
+        more = []
+    for pgs, question, answer, deep, score in A.RELATE + more:
         assert set(pgs) <= valid, question
         check(question + ' ' + answer + ' ' + ' '.join(deep), (name, question))
         ordered.append(dict(slides=pgs, q=question, a=answer, deep=deep, score=score, note=None, who=None, kind='relate'))
@@ -100,7 +104,7 @@ for name, notes_name, first_qa in FILES:
         blocks = c['blocks'] or [v22[p][0] for p in c['pages'][:3]] + [dict(text=re.sub(r'^Not reported\. ', '', c['found']), children=[c['means']])]
         check(' '.join(str(v) for v in c.values() if isinstance(v, str)), (name, c['title']))
         aids['cards'].append({k: v for k, v in dict(module=cid, title=c['title'], pages=c['pages'], researcher=c['researcher'], aim=c['aim'],
-                              manipulated=c['manipulated'], measured=c['measured'], found=c['found'], means=c['means'], trap=c['trap']).items() if v})
+                              manipulated=c['manipulated'], measured=c['measured'], found=c['found'], means=c['means'], trap=c['trap']).items() if v or k == 'module'})
         aids['cardsV4'].append(dict(module=cid, title=c['title'], researcher=c['researcher'], pages=c['pages'], blocks=blocks))
     for x in A.CONTRASTS:
         assert set(x['pages']) <= valid, x['title']

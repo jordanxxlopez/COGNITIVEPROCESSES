@@ -1,0 +1,302 @@
+[
+ {
+  "id": 63,
+  "page": 2,
+  "stem": "A key limitation of naturalistic driving data is that",
+  "options": [
+   "drivers were not randomly assigned to crash conditions",
+   "it contains no real driving behavior",
+   "every crash was experimentally instructed",
+   "cameras cannot measure gaze-related behavior"
+  ],
+  "why": "Observational event comparisons capture real-world behavior but can contain confounds. A causal claim requires more than an association before a crash."
+ },
+ {
+  "id": 64,
+  "page": 4,
+  "stem": "A conflict requiring a rapid severe evasive maneuver but no contact is classified as",
+  "options": [
+   "a near crash",
+   "a crash",
+   "a baseline period",
+   "a phonological error"
+  ],
+  "why": "The study distinguishes actual contact from avoidance events. A less severe evasive conflict is an incident rather than a near crash."
+ },
+ {
+  "id": 65,
+  "page": 5,
+  "stem": "The 100-car material reports inattention just before what proportion of crashes?",
+  "options": [
+   "80%",
+   "10%",
+   "18%",
+   "39%"
+  ],
+  "why": "The driving figure is 80% of crashes and 65% of near crashes. The other percentages belong to different attention experiments and should not be interchanged."
+ },
+ {
+  "id": 66,
+  "page": 7,
+  "stem": "Hands-free phone use still impairs simulated driving because",
+  "options": [
+   "conversation consumes attention",
+   "manual holding is the only possible distraction",
+   "the phone stops all vision",
+   "practice guarantees unlimited divided attention"
+  ],
+  "why": "Strayer and Johnston found impairment even without holding the phone. Cognitive demands remain after the manual demand is reduced."
+ },
+ {
+  "id": 67,
+  "page": 8,
+  "stem": "Failing to notice an unexpected square during a cross-length task is",
+  "options": [
+   "inattentional blindness",
+   "change blindness between two scene versions",
+   "a word-frequency effect",
+   "syntactic priming"
+  ],
+  "why": "The unexpected object is missed while attention serves another task. Change blindness concerns failure to detect a difference across versions or moments."
+ },
+ {
+  "id": 68,
+  "page": 9,
+  "stem": "Missing a difference between two versions of a scene is",
+  "options": [
+   "change blindness",
+   "phonemic restoration",
+   "articulatory suppression",
+   "classical conditioning"
+  ],
+  "why": "Detecting a change requires attention and comparison across time. The task differs from simply missing a newly introduced unexpected object."
+ },
+ {
+  "id": 69,
+  "page": 13,
+  "stem": "FIT's preattentive stage primarily involves",
+  "options": [
+   "separate feature analysis",
+   "correct binding through focused attention",
+   "only long-term sentence meaning",
+   "conscious repair of a failed parse"
+  ],
+  "why": "Separate colors and shapes are registered before they are bound. Focused attention performs the combination in FIT."
+ },
+ {
+  "id": 70,
+  "page": 20,
+  "stem": "Reporting a red circle when red belonged to a triangle and the circle was yellow is",
+  "options": [
+   "an illusory conjunction",
+   "necessarily inventing a color absent from the display",
+   "a correct feature binding",
+   "the word superiority effect"
+  ],
+  "why": "The reported color and shape were both present but assigned together incorrectly. The error is recombination, not necessarily invention."
+ },
+ {
+  "id": 71,
+  "page": 21,
+  "stem": "Which is NOT a distinctive FIT prediction?",
+  "options": [
+   "Observers must report features that were never present",
+   "Unattended objects may have incorrect binding",
+   "Illusory conjunctions may occur",
+   "Focused attention should improve feature pairing"
+  ],
+  "why": "FIT explains misbinding of existing features. General feature-invention errors can occur, but they are not the theory's distinctive predicted conjunction error."
+ },
+ {
+  "id": 72,
+  "page": 20,
+  "stem": "The colored-shape task reported illusory conjunctions on",
+  "options": [
+   "18% of trials",
+   "80% of driving crashes",
+   "100% of every perceptual task",
+   "65% of near crashes"
+  ],
+  "why": "The shape task's figure is 18%. The 39% letter-color result describes a separate display, so those findings must be kept distinct."
+ },
+ {
+  "id": 73,
+  "page": 23,
+  "stem": "Many illusory conjunctions in Balint's syndrome are consistent with",
+  "options": [
+   "difficulty focusing attention to bind features",
+   "a complete loss of every individual feature",
+   "unlimited attentional capacity",
+   "only a change in speech grammar"
+  ],
+  "why": "FIT links focused attention to correct binding. The patient result connects impaired attentional selection with miscombined features."
+ },
+ {
+  "id": 74,
+  "page": 24,
+  "stem": "Ignoring digits and focusing on colored objects should",
+  "options": [
+   "improve color–shape binding",
+   "guarantee more illusory conjunctions",
+   "remove every object feature from perception",
+   "change the definition of a morpheme"
+  ],
+  "why": "The attentional demand shifts toward the objects. Treisman and Schmidt reported more accurate pairing when participants focused on them."
+ },
+ {
+  "id": 75,
+  "page": 25,
+  "stem": "A topographic visual map preserves",
+  "options": [
+   "spatial relationships between visual positions",
+   "the alphabetical order of word meanings",
+   "the exact literal photograph in the cortex",
+   "only stimulus loudness"
+  ],
+  "why": "Neighboring visual positions correspond to neighboring cortical positions. This mapping allows location-specific attention effects to be measured."
+ },
+ {
+  "id": 76,
+  "page": 30,
+  "stem": "The reported 100% decoding result should be interpreted as",
+  "options": [
+   "accuracy within the trained experimental setting",
+   "universal access to all thoughts",
+   "proof that fMRI never makes errors",
+   "a guarantee for every untrained person and task"
+  ],
+  "why": "The classifier learned associations between activity patterns and defined attention conditions. Generalizing beyond those conditions requires additional evidence."
+ },
+ {
+  "id": 77,
+  "page": 31,
+  "stem": "Attending to a house in an overlapping face–house display increases activity most associated with",
+  "options": [
+   "the parahippocampal place region",
+   "the FFA exclusively because a face is also present",
+   "a digit-span store",
+   "only Broca's aphasia"
+  ],
+  "why": "Attention changes the response to the selected category despite a combined stimulus. Attending to the face instead increases FFA activity."
+ },
+ {
+  "id": 156,
+  "page": 25,
+  "stem": "Which is accurate about attention's physiology?",
+  "options": [
+   "All of the above",
+   "Attention can enhance neural responding",
+   "Attention-related processing is distributed across regions",
+   "Topographic organization links visual positions to cortical positions"
+  ],
+  "why": "All three substantive alternatives are supported by the supplied material. Selecting only one would omit other accurate statements when all of the above is offered."
+ },
+ {
+  "id": 193,
+  "page": 3,
+  "stem": "Why use drivers' own vehicles and ordinary roads in the 100-car study?",
+  "options": [
+   "To record behavior under naturalistic conditions",
+   "To randomly cause crashes under identical conditions",
+   "To ensure every driver receives the same distraction instruction",
+   "To eliminate the possibility of any confound"
+  ],
+  "why": "Naturalistic observation captures ordinary behavior with minimal experimenter presence. It does not provide the same causal control as random assignment."
+ },
+ {
+  "id": 194,
+  "page": 5,
+  "stem": "Which comparison correctly pairs the driving figures?",
+  "options": [
+   "80% of crashes and 65% of near crashes involved inattention",
+   "65% of crashes and 80% of near crashes involved inattention",
+   "18% of crashes and 39% of near crashes involved inattention",
+   "10% of crashes and 100% of near crashes involved inattention"
+  ],
+  "why": "The reported percentages refer to different event categories and must retain those labels. Binding-task percentages should not be substituted for driving findings."
+ },
+ {
+  "id": 195,
+  "page": 7,
+  "stem": "Which result would challenge the claim that distraction is only caused by holding a phone?",
+  "options": [
+   "Hands-free conversations also increase missed lights and braking time",
+   "A hand-held device occupies a hand",
+   "A driver can see the road without a phone",
+   "Drivers sometimes make turns"
+  ],
+  "why": "Hands-free impairment preserves the conversation while reducing manual holding. It supports a cognitive contribution beyond the hand's involvement."
+ },
+ {
+  "id": 196,
+  "page": 8,
+  "stem": "Looking toward an unexpected stimulus is not sufficient to guarantee seeing it because",
+  "options": [
+   "attention can be engaged by another task",
+   "the retina cannot receive peripheral light",
+   "every fixation eliminates all information",
+   "the stimulus must be a nonword"
+  ],
+  "why": "Inattentional blindness distinguishes available visual input from conscious perception. Attention to the cross task can prevent awareness of the added square."
+ },
+ {
+  "id": 197,
+  "page": 11,
+  "stem": "Which is the binding problem?",
+  "options": [
+   "How separately processed features belong to the correct object",
+   "How to count the number of words in a corpus",
+   "How a new phone number interferes with an old one",
+   "How a child learns plural morphemes only"
+  ],
+  "why": "Color, form, motion, and location must be combined appropriately. Registering features independently does not itself explain their correct assignment."
+ },
+ {
+  "id": 198,
+  "page": 19,
+  "stem": "Why report the black digits before colored shapes in the binding experiment?",
+  "options": [
+   "To draw attention away from accurate processing of the shapes",
+   "To guarantee every shape receives full focused attention",
+   "To make the display remain visible indefinitely",
+   "To measure only arithmetic accuracy"
+  ],
+  "why": "The competing digit task limits focused attention to the shapes. Misbinding is then tested under those attentional conditions."
+ },
+ {
+  "id": 199,
+  "page": 21,
+  "stem": "Which pair separates conjunction errors from feature errors?",
+  "options": [
+   "Combining present features incorrectly versus reporting an absent feature",
+   "Any incorrect response versus any correct response",
+   "Seeing a color versus seeing a shape in all cases",
+   "Using a word versus using a sentence"
+  ],
+  "why": "FIT's distinctive error combines features that occurred but belonged to different objects. Inventing an absent feature is a different error type."
+ },
+ {
+  "id": 200,
+  "page": 27,
+  "stem": "Activity increasing in several areas while attending to motion supports",
+  "options": [
+   "distributed neural involvement in attention",
+   "one single region being the entire attention system",
+   "no relationship between attention and physiology",
+   "a fixed filter defined only by voice pitch"
+  ],
+  "why": "The fMRI pattern involves multiple regions. A distributed process can still include specialized effects rather than every region performing the same operation."
+ },
+ {
+  "id": 201,
+  "page": 31,
+  "stem": "Why use an overlapping face and house display when comparing attentional selection?",
+  "options": [
+   "Stimulus presence can remain similar while the attended category changes",
+   "The face disappears whenever the house is attended",
+   "The house becomes a phoneme",
+   "It measures only motor-response speed"
+  ],
+  "why": "Attention changes the category-selective response despite both categories being visible. The comparison helps distinguish selection from simply adding or removing a stimulus."
+ }
+]
