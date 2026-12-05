@@ -128,7 +128,7 @@
     const pages={};for(const r of x.refs){const [m,p]=r.split(':').map(Number);(pages[m]=pages[m]||[]).push(p)}
     const slides=opt().figures?Object.entries(pages).map(([m,p])=>aidSlides(Number(m),p)).join(''):'';
     return `<details class="guide aid-ask m4-topic" open><summary>${esc(x.title)}</summary>${aidSplit(`<ul class="m4-lines">${x.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>${chips(x.refs)}<div class="aid-qas">${items.map(q=>qcard(q,'<span class="qa-tier qa-high">On the study guide</span>',++number)).join('')}</div>`,slides)}</details>`}).join('');
-   return sections?`<h2 class="aid-h">${esc(u.title)}${u.lectures?` <span class="qa-count">${esc(u.lectures)}</span>`:''}</h2>${sections}`:''}).join('');
+   return sections?`<h2 class="aid-h">${esc(u.title)}</h2>${sections}`:''}).join('');
   const rest=byCollection((m,topics)=>{const items=[...bank.values()].filter(q=>q.module===m.id&&!used.has(qkey(q.module,q.q))&&!onGuide(q.module,q.pages));return items.length?`<details class="guide aid-ask m4-topic" open><summary>${esc(m.title)}</summary><div class="aid-qas">${items.map(q=>qcard(q,'<span class="qa-tier qa-low">Also fair game</span>',++number)).join('')}</div></details>`:''});
   return head('REVIEW GUIDE','Cumulative final review guide','The questions follow the outline of the final study guide, section by section. Each section lists what the study guide names, the pages that teach it, and questions with answers. Everything in Module II and Module III can be asked. So the last part holds the questions on pages the study guide does not name.')
    +bar([pickFigures('Show the slides with each section','Hide figures'),pickCollection(),pickAnswers()])

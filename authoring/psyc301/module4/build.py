@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-REVISION = 'module4-2'
+REVISION = 'module4-3'
 HERO = {
     'title': ['The cumulative final.', 'Modules II and III in one place.'],
     'text': ('Module IV covers everything in Module II and Module III. That is short-term memory, working memory, '

@@ -32,13 +32,17 @@ window.THIRD_AIDS = {
     "What did participants do in Murdoch (1962), and what is the serial position curve?",
     "What is the primacy effect, and why does it occur?",
     "What is the recency effect, and why does it occur?",
-    "What happens to the serial position curve when recall is delayed by 30 seconds, and what does that show?"
+    "What happens to the serial position curve when recall is delayed by 30 seconds, and what does that show?",
+    "What did Rundus (1971) show about the primacy effect?",
+    "What did Glanzer and Cunitz (1966) do, and what does the result show?"
    ],
    "answers": [
     "In Murdoch (1962), participants heard a list of words and then wrote down all the words they remembered. The serial position curve plots the percent recalled for each word against the position the word had in the list.",
     "The primacy effect is better memory for the words at the beginning of a list. It occurs because the first words get more time to be rehearsed, and more rehearsal makes them more likely to enter long-term memory.",
     "The recency effect is better memory for the words at the end of a list. It occurs because those words are still in short-term memory when recall begins.",
-    "A 30-second delay eliminates the recency effect, and the primacy effect remains. This is the evidence that the recency effect comes from short-term memory, while the primacy effect comes from long-term memory."
+    "A 30-second delay eliminates the recency effect, and the primacy effect remains. This is the evidence that the recency effect comes from short-term memory, while the primacy effect comes from long-term memory.",
+    "Rundus (1971) counted how many times each word in a list was rehearsed. The first words were rehearsed the most, and they were recalled well. This supports the explanation that the primacy effect comes from extra rehearsal.",
+    "Glanzer and Cunitz (1966) had people count for 30 seconds before recalling a list. The delay wiped out the recency effect and left the primacy effect. This shows that the recency effect depends on short-term memory and the primacy effect depends on long-term memory."
    ],
    "remember": "Primacy comes from rehearsal and long-term memory. Recency comes from short-term memory, and a 30-second delay removes it."
   },
@@ -57,7 +61,8 @@ window.THIRD_AIDS = {
     "What did Wickens and colleagues (1976) find, and what is release from proactive interference?",
     "Why does release from proactive interference show semantic coding in short-term memory?",
     "Which studies are the examples of visual, auditory and semantic coding in short-term memory?",
-    "What are examples of visual, auditory and semantic coding in long-term memory?"
+    "What are examples of visual, auditory and semantic coding in long-term memory?",
+    "What is the difference between the physiological approach and the mental approach to coding?"
    ],
    "answers": [
     "Coding is the form in which information is represented in memory. Visual, auditory and semantic coding all occur in both short-term memory and long-term memory.",
@@ -65,7 +70,8 @@ window.THIRD_AIDS = {
     "In the fruits group, recall dropped on each trial, which is proactive interference. In the group that switched from professions to fruits, recall went back up on Trial 4. That recovery is release from proactive interference.",
     "Recall recovered only when the meaning category of the words changed. Interference that depends on meaning can only occur if short-term memory is coding what the words mean.",
     "Della Sala and colleagues (1999) is the example of visual coding, Conrad (1964) is the example of auditory coding, and Wickens and colleagues (1976) is the example of semantic coding.",
-    "Visual coding is visualizing what a place looked like when it was seen last summer. Auditory coding is replaying a familiar song in the mind. Semantic coding is recalling the general plot of a novel read last week."
+    "Visual coding is visualizing what a place looked like when it was seen last summer. Auditory coding is replaying a familiar song in the mind. Semantic coding is recalling the general plot of a novel read last week.",
+    "The physiological approach asks how a stimulus is represented by the firing of neurons. The mental approach asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning."
    ],
    "remember": "Visual, auditory and semantic coding all occur in both systems. Release from proactive interference shows semantic coding in short-term memory."
   },
@@ -103,14 +109,20 @@ window.THIRD_AIDS = {
     "What pattern of memory did K.F. show?",
     "What is a double dissociation, and which patients form one for short-term and long-term memory?",
     "What is neuropsychology, and why are patients like H.M. and K.F. useful?",
-    "Which pattern of memory does Clive Wearing show?"
+    "Which pattern of memory does Clive Wearing show?",
+    "What did H.M. show on the serial position curve, and why?",
+    "What did Ranganath and D’Esposito (2001) find?",
+    "Who was Clive Wearing, and why does the double dissociation rule out task difficulty?"
    ],
    "answers": [
     "H.M. kept his short-term memory, but he was unable to transfer information to long-term memory. So he was unable to form new long-term memories.",
     "K.F. had impaired short-term memory, shown by a reduced digit span, after an accident damaged the parietal lobe. K.F.’s long-term memory worked, so K.F. could form and hold new memories.",
     "A double dissociation is when one patient has function A working and function B impaired, and another patient has the reverse. H.M. and Clive Wearing have working short-term memory and impaired long-term memory, and K.F. has the reverse.",
     "Neuropsychology studies people with brain damage to learn what different brain areas do. H.M. and K.F. are useful because each lost one kind of memory while keeping the other.",
-    "Clive Wearing shows the same pattern as H.M. His short-term memory works, and his long-term memory is impaired."
+    "Clive Wearing shows the same pattern as H.M. His short-term memory works, and his long-term memory is impaired.",
+    "H.M. showed a normal recency effect and no primacy effect. The recency effect needs only short-term memory, which he had. The primacy effect needs new long-term memories, which he could not form.",
+    "Ranganath and D’Esposito (2001) scanned people during a working memory task and a long-term memory task with faces. The hippocampus was most active during the delay of the working memory task. The parahippocampal gyrus stayed active during encoding for the long-term memory task and became active again at retrieval.",
+    "Clive Wearing had damage to the medial temporal lobe. Like H.M., he had normal short-term memory and impaired long-term memory. The double dissociation rules out task difficulty because each patient fails a different task. If one task were simply harder, that task would fail in every patient."
    ],
    "remember": "H.M. has working short-term memory and impaired long-term memory. K.F. has the reverse. Together they form a double dissociation."
   },
@@ -127,13 +139,15 @@ window.THIRD_AIDS = {
     "How did Endel Tulving (1985) distinguish episodic memory from semantic memory?",
     "What do the patients K.C. and L.P. show about episodic and semantic memory?",
     "Which patients form the double dissociation for semantic and episodic memory?",
-    "What did the fMRI results of Levine and colleagues (2004) show?"
+    "What did the fMRI results of Levine and colleagues (2004) show?",
+    "What did Barclay and Wellman (1986) find in their diary study?"
    ],
    "answers": [
     "Tulving (1985) said episodic memory involves mental time travel, so remembering is reliving a personal experience. Semantic memory does not involve mental time travel, and it holds general knowledge and facts.",
     "K.C. lost his episodic memory and kept his semantic memory. The Italian woman L.P. had impaired semantic memory and intact episodic memory. The two patients show that the two kinds of memory can be damaged separately.",
     "K.C. and the Italian woman L.P. form it. K.C. has working semantic memory and poor episodic memory, and L.P. has poor semantic memory and working episodic memory.",
-    "Levine and colleagues (2004) found that retrieving episodic memories and retrieving semantic memories activate different areas of the brain."
+    "Levine and colleagues (2004) found that retrieving episodic memories and retrieving semantic memories activate different areas of the brain.",
+    "People recognized 94 percent of their real diary entries. They also accepted 50 percent of entries that had been altered and 23 percent of entries that were new, and the errors grew with time. So an episodic memory can feel relived and still be wrong."
    ],
    "remember": "Episodic memory is reliving a personal event. Semantic memory is knowing a fact. K.C. and L.P. form the double dissociation."
   },
@@ -148,13 +162,15 @@ window.THIRD_AIDS = {
     "How can knowledge change from episodic to semantic?",
     "How does episodic memory help semantic memory?",
     "What is autobiographical memory, and what are personal semantic memories?",
-    "In the Le Buzz example, which part is episodic and which part is personal semantic?"
+    "In the Le Buzz example, which part is episodic and which part is personal semantic?",
+    "What does the curling example show, and what is source amnesia?"
    ],
    "answers": [
     "Acquiring knowledge may start as episodic and then fade to semantic. A person first remembers the event of learning a fact, and later keeps the fact without the memory of when or where it was learned.",
     "Semantic memory can be enhanced if it is associated with episodic memory. Knowledge tied to a personal experience is easier to remember.",
     "Autobiographical memory is memory for specific experiences from a person’s own life, and it includes both episodic and semantic components. The semantic components are personal semantic memories, which are facts that have personal significance.",
-    "Remembering meeting Gil and Mary at Le Buzz yesterday morning is the episodic part. Knowing that the favorite table near the window is often difficult to get is the personal semantic part."
+    "Remembering meeting Gil and Mary at Le Buzz yesterday morning is the episodic part. Knowing that the favorite table near the window is often difficult to get is the personal semantic part.",
+    "A person who knows the rules of curling notices and remembers more of a match than a person who does not. This shows that knowledge shapes what a person notices and remembers. Source amnesia is keeping a fact but losing the memory of when and where it was learned."
    ],
    "remember": "Knowledge may start as episodic and fade to semantic, and autobiographical memory has both episodic and personal semantic parts."
   },
@@ -187,11 +203,13 @@ window.THIRD_AIDS = {
    ],
    "questions": [
     "What is the constructive episodic simulation hypothesis of Addis and colleagues (2007)?",
-    "Why is simulating the future useful?"
+    "Why is simulating the future useful?",
+    "What do K.C. and D.B. show about memory and the future?"
    ],
    "answers": [
     "The constructive episodic simulation hypothesis of Addis and colleagues (2007) states that episodic memories are extracted and recombined to create simulations of future events.",
-    "Simulating future events helps people anticipate future needs and guide future behavior. This is an adaptive function, and mind wandering has a similar function."
+    "Simulating future events helps people anticipate future needs and guide future behavior. This is an adaptive function, and mind wandering has a similar function.",
+    "K.C. and D.B. had lost episodic memory, and they could not imagine their own future. D.B. could still imagine public events. This shows that imagining a personal future depends on episodic memory."
    ],
    "remember": "Episodic memories are recombined to simulate future events, which helps a person plan."
   },
@@ -222,12 +240,14 @@ window.THIRD_AIDS = {
    "questions": [
     "What is procedural memory?",
     "What happened when H.M. practiced the mirror-tracing task (Brenda Milner, 1962)?",
-    "What does H.M.’s mirror tracing show about procedural memory?"
+    "What does H.M.’s mirror tracing show about procedural memory?",
+    "What did Knowlton and colleagues (1996) find with the weather-prediction task?"
    ],
    "answers": [
     "Procedural memory is skill memory, which is memory for actions. A person has no memory of where or when the skill was learned and performs it without being consciously aware of how to do it.",
     "H.M. traced a five-pointed star while seeing his hand only in a mirror. Over three days his speed and accuracy improved dramatically. Each day he said he had never seen the task before.",
-    "It shows that procedural memory is implicit and separate from explicit memory. H.M. could not remember practicing, but the skill was still learned and kept."
+    "It shows that procedural memory is implicit and separate from explicit memory. H.M. could not remember practicing, but the skill was still learned and kept.",
+    "Amnesic patients learned the weather-prediction task but could not answer questions about it. Patients with Parkinson’s disease showed the reverse. This separates learning a task by practice from explicit memory for the task."
    ],
    "remember": "H.M. improved at mirror tracing over three days while saying each day that he had never seen the task."
   },
@@ -282,11 +302,13 @@ window.THIRD_AIDS = {
    ],
    "questions": [
     "What is classical conditioning, and when does it involve implicit memory?",
-    "What everyday examples show conditioning as implicit memory?"
+    "What everyday examples show conditioning as implicit memory?",
+    "What was the “Little Albert” experiment, and how can conditioning explain a feeling about a person?"
    ],
    "answers": [
     "Classical conditioning is pairing a neutral stimulus with a reflexive response. It involves implicit memory when the person has forgotten about the original pairing of the stimulus and the response.",
-    "An adult bitten by a dog as a toddler feels a spike in heart rate around large dogs with no memory of the bite. An old song from a stressful period causes a tight feeling in the chest before the person remembers why."
+    "An adult bitten by a dog as a toddler feels a spike in heart rate around large dogs with no memory of the bite. An old song from a stressful period causes a tight feeling in the chest before the person remembers why.",
+    "In the “Little Albert” experiment of Watson and Rayner (1920), a loud noise was paired with every presentation of a rat, and the 9-month-old became frightened by the rat. Conditioning can also leave a feeling about a person, so someone can feel good or bad about a person without being able to recall the person’s name."
    ],
    "remember": "Conditioning is implicit memory when the response remains but the original pairing is forgotten."
   },
@@ -317,12 +339,14 @@ window.THIRD_AIDS = {
    "questions": [
     "What does levels of processing theory state?",
     "What were the three kinds of questions in Craik and Tulving (1975)?",
-    "What did Craik and Tulving (1975) find?"
+    "What did Craik and Tulving (1975) find?",
+    "Who proposed levels of processing theory, and what is the circularity critique?"
    ],
    "answers": [
     "Levels of processing theory states that memory depends on how information is encoded. Shallow processing focuses on physical features and gives poor memory. Deep processing pays close attention to meaning and gives better memory.",
     "The shallow question asked about physical appearance, such as whether the word was in capital letters. The intermediate question asked about sound, such as whether the word rhymed with weight. The deep question asked whether the word fit in a sentence.",
-    "Memory was lowest after the capital letters question, higher after the rhyme question and highest after the fill-in-the-blank question. Deeper processing produced better memory."
+    "Memory was lowest after the capital letters question, higher after the rhyme question and highest after the fill-in-the-blank question. Deeper processing produced better memory.",
+    "Craik and Lockhart (1972) proposed levels of processing theory. The circularity critique is that depth of processing is not defined independently of memory performance. Processing is called deep because memory was good, and then the good memory is explained by deep processing."
    ],
    "remember": "Deeper processing gives better memory. Capital letters is shallow, rhyme is intermediate and fill in the blank is deep."
   },
@@ -335,12 +359,14 @@ window.THIRD_AIDS = {
    "questions": [
     "Which factors aid encoding?",
     "How did the imagery group compare with the repetition group?",
-    "What are the self-reference effect and the generation effect?"
+    "What are the self-reference effect and the generation effect?",
+    "What is the Von Restorff effect?"
    ],
    "answers": [
     "Visual imagery, the self-reference effect, the generation effect, organizing to-be-remembered information, relating words to survival value and retrieval practice all aid encoding.",
     "The imagery group formed an image of the two items together, such as a boat in a tree, and the repetition group repeated the pair. The imagery group recalled more than twice as many pairs.",
-    "The self-reference effect is better memory for information that is related to oneself. The generation effect is better memory for material a person generates than for material the person only reads."
+    "The self-reference effect is better memory for information that is related to oneself. The generation effect is better memory for material a person generates than for material the person only reads.",
+    "The Von Restorff effect, also called the isolation effect, is better memory for an item that is distinctive. An item that stands out from the others is remembered better."
    ],
    "remember": "Imagery, self-reference, generation, organization, survival value and retrieval practice all aid encoding."
   },
@@ -370,11 +396,13 @@ window.THIRD_AIDS = {
    ],
    "questions": [
     "What were the three groups in Karpicke and Roediger (2008)?",
-    "What did Karpicke and Roediger (2008) find, and what is the retrieval practice effect?"
+    "What did Karpicke and Roediger (2008) find, and what is the retrieval practice effect?",
+    "What did Roediger and Karpicke (2006) find?"
    ],
    "answers": [
     "Group 1 studied and was tested on all word pairs in all sessions. Group 2 studied only the pairs it had missed but was tested on all pairs. Group 3 studied all pairs but was tested only on the pairs it had missed.",
-    "After one week, Group 1 scored 81 percent, Group 2 scored 81 percent and Group 3 scored 36 percent. The group with less testing did much worse. The retrieval practice effect is that testing memory retrieval can improve memory."
+    "After one week, Group 1 scored 81 percent, Group 2 scored 81 percent and Group 3 scored 36 percent. The group with less testing did much worse. The retrieval practice effect is that testing memory retrieval can improve memory.",
+    "Roediger and Karpicke (2006) showed the testing effect. After a delay, people who had practiced retrieving the material remembered more than people who had reread it."
    ],
    "remember": "Less studying did not hurt (81 percent). Less testing did (36 percent)."
   },
@@ -403,11 +431,13 @@ window.THIRD_AIDS = {
    ],
    "questions": [
     "What is retrieval, and what are most failures of memory?",
-    "What is cued recall, and which retrieval cues are most effective?"
+    "What is cued recall, and which retrieval cues are most effective?",
+    "What did Mantyla (1986) find about retrieval cues?"
    ],
    "answers": [
     "Retrieval is the process of transferring information from long-term memory back into working memory, which is consciousness. Most failures of memory are failures to retrieve.",
-    "In cued recall, a cue is presented to aid recall, and performance is better than in free recall. Retrieval cues are most effective when created by the person who uses them. People remembered 91 percent of nouns with their own cues and 55 percent with another person’s cues."
+    "In cued recall, a cue is presented to aid recall, and performance is better than in free recall. Retrieval cues are most effective when created by the person who uses them. People remembered 91 percent of nouns with their own cues and 55 percent with another person’s cues.",
+    "Mantyla (1986) showed that retrieval cues are most effective when a person generates them. People recalled 91 percent of the nouns with their own cues and 55 percent with cues another person had made. People who had never seen the nouns produced 17 percent of them from another person’s cues."
    ],
    "remember": "Most memory failures are failures to retrieve, and cues a person creates work best (91 percent against 55 percent)."
   },
@@ -556,14 +586,16 @@ window.THIRD_AIDS = {
     "What did Nader and colleagues (2000) do, and what did they find?",
     "What is the conclusion of Nader and colleagues (2000)?",
     "What did Hupbach and colleagues (2007) do, and what did they find?",
-    "Why is the result of Hupbach and colleagues (2007) important?"
+    "Why is the result of Hupbach and colleagues (2007) important?",
+    "What were the numbers in Hupbach and colleagues (2007)?"
    ],
    "answers": [
     "Reconsolidation is the process in which retrieved memories become fragile and are consolidated again. It makes memory a work in progress that is constantly constructed and remodeled.",
     "Rats learned to associate a tone with a mild shock, so the tone alone caused freezing. After the memory had consolidated, the tone was played again, and some rats then received anisomycin in the amygdala. Those rats showed much less freezing later, and control rats kept the fear response.",
     "Even established memories may require protein synthesis to become stable again after retrieval. A retrieved memory can be weakened while it is fragile.",
     "Participants learned List 1. Two days later, some were reminded of the first session before learning List 2, and others learned List 2 without the reminder. When tested on List 1, the reminded group was more likely to mistakenly recall List 2 objects as belonging to List 1.",
-    "It shows that reactivating an existing memory can allow new information to become integrated into that memory. Reconsolidation can involve updating memories, not simply strengthening them."
+    "It shows that reactivating an existing memory can allow new information to become integrated into that memory. Reconsolidation can involve updating memories, not simply strengthening them.",
+    "The reminder group recalled 36 percent of List 1, and the group with no reminder recalled 45 percent. The reminder group mixed in 24 percent of the List 2 objects, and the group with no reminder mixed in 5 percent."
    ],
    "remember": "A retrieved memory is fragile again. Anisomycin weakened it in rats, and a reminder let new items join it in humans."
   },
@@ -7926,6 +7958,122 @@ window.THIRD_AIDS = {
    "tier": "mid"
   },
   {
+   "module": 15,
+   "slides": [
+    6
+   ],
+   "q": "What did Rundus (1971) show about the primacy effect?",
+   "a": "Rundus (1971) counted how many times each word in a list was rehearsed. The first words were rehearsed the most, and they were recalled well. This supports the explanation that the primacy effect comes from extra rehearsal.",
+   "score": 8.5,
+   "tier": "high",
+   "who": "Rundus (1971)"
+  },
+  {
+   "module": 15,
+   "slides": [
+    7
+   ],
+   "q": "What did Glanzer and Cunitz (1966) do, and what does the result show?",
+   "a": "Glanzer and Cunitz (1966) had people count for 30 seconds before recalling a list. The delay wiped out the recency effect and left the primacy effect. This shows that the recency effect depends on short-term memory and the primacy effect depends on long-term memory.",
+   "score": 9,
+   "tier": "high",
+   "who": "Glanzer and Cunitz (1966)"
+  },
+  {
+   "module": 15,
+   "slides": [
+    8
+   ],
+   "q": "What is the difference between the physiological approach and the mental approach to coding?",
+   "a": "The physiological approach asks how a stimulus is represented by the firing of neurons. The mental approach asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning.",
+   "score": 6.5,
+   "tier": "mid"
+  },
+  {
+   "module": 15,
+   "slides": [
+    15
+   ],
+   "q": "What did H.M. show on the serial position curve, and why?",
+   "a": "H.M. showed a normal recency effect and no primacy effect. The recency effect needs only short-term memory, which he had. The primacy effect needs new long-term memories, which he could not form.",
+   "score": 8.5,
+   "tier": "high"
+  },
+  {
+   "module": 15,
+   "slides": [
+    16
+   ],
+   "q": "What did Ranganath and D’Esposito (2001) find?",
+   "a": "Ranganath and D’Esposito (2001) scanned people during a working memory task and a long-term memory task with faces. The hippocampus was most active during the delay of the working memory task. The parahippocampal gyrus stayed active during encoding for the long-term memory task and became active again at retrieval.",
+   "score": 8,
+   "tier": "mid",
+   "who": "Ranganath and D’Esposito (2001)"
+  },
+  {
+   "module": 15,
+   "slides": [
+    16
+   ],
+   "q": "Who was Clive Wearing, and why does the double dissociation rule out task difficulty?",
+   "a": "Clive Wearing had damage to the medial temporal lobe. Like H.M., he had normal short-term memory and impaired long-term memory. The double dissociation rules out task difficulty because each patient fails a different task. If one task were simply harder, that task would fail in every patient.",
+   "score": 8,
+   "tier": "mid"
+  },
+  {
+   "module": 15,
+   "slides": [
+    18
+   ],
+   "q": "What did Barclay and Wellman (1986) find in their diary study?",
+   "a": "People recognized 94 percent of their real diary entries. They also accepted 50 percent of entries that had been altered and 23 percent of entries that were new, and the errors grew with time. So an episodic memory can feel relived and still be wrong.",
+   "score": 8.5,
+   "tier": "high",
+   "who": "Barclay and Wellman (1986)"
+  },
+  {
+   "module": 15,
+   "slides": [
+    22
+   ],
+   "q": "What does the curling example show, and what is source amnesia?",
+   "a": "A person who knows the rules of curling notices and remembers more of a match than a person who does not. This shows that knowledge shapes what a person notices and remembers. Source amnesia is keeping a fact but losing the memory of when and where it was learned.",
+   "score": 7.5,
+   "tier": "mid"
+  },
+  {
+   "module": 15,
+   "slides": [
+    26
+   ],
+   "q": "What do K.C. and D.B. show about memory and the future?",
+   "a": "K.C. and D.B. had lost episodic memory, and they could not imagine their own future. D.B. could still imagine public events. This shows that imagining a personal future depends on episodic memory.",
+   "score": 8,
+   "tier": "mid"
+  },
+  {
+   "module": 15,
+   "slides": [
+    30
+   ],
+   "q": "What did Knowlton and colleagues (1996) find with the weather-prediction task?",
+   "a": "Amnesic patients learned the weather-prediction task but could not answer questions about it. Patients with Parkinson’s disease showed the reverse. This separates learning a task by practice from explicit memory for the task.",
+   "score": 8.5,
+   "tier": "high",
+   "who": "Knowlton and colleagues (1996)"
+  },
+  {
+   "module": 15,
+   "slides": [
+    39
+   ],
+   "q": "What was the “Little Albert” experiment, and how can conditioning explain a feeling about a person?",
+   "a": "In the “Little Albert” experiment of Watson and Rayner (1920), a loud noise was paired with every presentation of a rat, and the 9-month-old became frightened by the rat. Conditioning can also leave a feeling about a person, so someone can feel good or bad about a person without being able to recall the person’s name.",
+   "score": 8,
+   "tier": "mid",
+   "who": "Watson and Rayner (1920)"
+  },
+  {
    "module": 16,
    "slides": [
     3
@@ -8283,6 +8431,60 @@ window.THIRD_AIDS = {
    "score": 10,
    "tier": "high",
    "who": "Brunet and colleagues (2008)"
+  },
+  {
+   "module": 16,
+   "slides": [
+    4
+   ],
+   "q": "Who proposed levels of processing theory, and what is the circularity critique?",
+   "a": "Craik and Lockhart (1972) proposed levels of processing theory. The circularity critique is that depth of processing is not defined independently of memory performance. Processing is called deep because memory was good, and then the good memory is explained by deep processing.",
+   "score": 8,
+   "tier": "mid",
+   "who": "Craik and Lockhart (1972)"
+  },
+  {
+   "module": 16,
+   "slides": [
+    7
+   ],
+   "q": "What is the Von Restorff effect?",
+   "a": "The Von Restorff effect, also called the isolation effect, is better memory for an item that is distinctive. An item that stands out from the others is remembered better.",
+   "score": 7.5,
+   "tier": "mid"
+  },
+  {
+   "module": 16,
+   "slides": [
+    12
+   ],
+   "q": "What did Roediger and Karpicke (2006) find?",
+   "a": "Roediger and Karpicke (2006) showed the testing effect. After a delay, people who had practiced retrieving the material remembered more than people who had reread it.",
+   "score": 8,
+   "tier": "mid",
+   "who": "Roediger and Karpicke (2006)"
+  },
+  {
+   "module": 16,
+   "slides": [
+    18
+   ],
+   "q": "What did Mantyla (1986) find about retrieval cues?",
+   "a": "Mantyla (1986) showed that retrieval cues are most effective when a person generates them. People recalled 91 percent of the nouns with their own cues and 55 percent with cues another person had made. People who had never seen the nouns produced 17 percent of them from another person’s cues.",
+   "score": 8.5,
+   "tier": "high",
+   "who": "Mantyla (1986)"
+  },
+  {
+   "module": 16,
+   "slides": [
+    42
+   ],
+   "q": "What were the numbers in Hupbach and colleagues (2007)?",
+   "a": "The reminder group recalled 36 percent of List 1, and the group with no reminder recalled 45 percent. The reminder group mixed in 24 percent of the List 2 objects, and the group with no reminder mixed in 5 percent.",
+   "score": 8.5,
+   "tier": "high",
+   "who": "Hupbach and colleagues (2007)"
   },
   {
    "module": 17,
@@ -9386,6 +9588,138 @@ window.THIRD_AIDS = {
    "id": 9057
   },
   {
+   "module": 15,
+   "slides": [
+    6
+   ],
+   "q": "What did Rundus (1971) show about the primacy effect?",
+   "a": "Rundus (1971) counted how many times each word in a list was rehearsed. The first words were rehearsed the most, and they were recalled well. This supports the explanation that the primacy effect comes from extra rehearsal.",
+   "score": 8.5,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9058
+  },
+  {
+   "module": 15,
+   "slides": [
+    7
+   ],
+   "q": "What did Glanzer and Cunitz (1966) do, and what does the result show?",
+   "a": "Glanzer and Cunitz (1966) had people count for 30 seconds before recalling a list. The delay wiped out the recency effect and left the primacy effect. This shows that the recency effect depends on short-term memory and the primacy effect depends on long-term memory.",
+   "score": 9,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9059
+  },
+  {
+   "module": 15,
+   "slides": [
+    8
+   ],
+   "q": "What is the difference between the physiological approach and the mental approach to coding?",
+   "a": "The physiological approach asks how a stimulus is represented by the firing of neurons. The mental approach asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning.",
+   "score": 6.5,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9060
+  },
+  {
+   "module": 15,
+   "slides": [
+    15
+   ],
+   "q": "What did H.M. show on the serial position curve, and why?",
+   "a": "H.M. showed a normal recency effect and no primacy effect. The recency effect needs only short-term memory, which he had. The primacy effect needs new long-term memories, which he could not form.",
+   "score": 8.5,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9061
+  },
+  {
+   "module": 15,
+   "slides": [
+    16
+   ],
+   "q": "What did Ranganath and D’Esposito (2001) find?",
+   "a": "Ranganath and D’Esposito (2001) scanned people during a working memory task and a long-term memory task with faces. The hippocampus was most active during the delay of the working memory task. The parahippocampal gyrus stayed active during encoding for the long-term memory task and became active again at retrieval.",
+   "score": 8,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9062
+  },
+  {
+   "module": 15,
+   "slides": [
+    16
+   ],
+   "q": "Who was Clive Wearing, and why does the double dissociation rule out task difficulty?",
+   "a": "Clive Wearing had damage to the medial temporal lobe. Like H.M., he had normal short-term memory and impaired long-term memory. The double dissociation rules out task difficulty because each patient fails a different task. If one task were simply harder, that task would fail in every patient.",
+   "score": 8,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9063
+  },
+  {
+   "module": 15,
+   "slides": [
+    18
+   ],
+   "q": "What did Barclay and Wellman (1986) find in their diary study?",
+   "a": "People recognized 94 percent of their real diary entries. They also accepted 50 percent of entries that had been altered and 23 percent of entries that were new, and the errors grew with time. So an episodic memory can feel relived and still be wrong.",
+   "score": 8.5,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9064
+  },
+  {
+   "module": 15,
+   "slides": [
+    22
+   ],
+   "q": "What does the curling example show, and what is source amnesia?",
+   "a": "A person who knows the rules of curling notices and remembers more of a match than a person who does not. This shows that knowledge shapes what a person notices and remembers. Source amnesia is keeping a fact but losing the memory of when and where it was learned.",
+   "score": 7.5,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9065
+  },
+  {
+   "module": 15,
+   "slides": [
+    26
+   ],
+   "q": "What do K.C. and D.B. show about memory and the future?",
+   "a": "K.C. and D.B. had lost episodic memory, and they could not imagine their own future. D.B. could still imagine public events. This shows that imagining a personal future depends on episodic memory.",
+   "score": 8,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9066
+  },
+  {
+   "module": 15,
+   "slides": [
+    30
+   ],
+   "q": "What did Knowlton and colleagues (1996) find with the weather-prediction task?",
+   "a": "Amnesic patients learned the weather-prediction task but could not answer questions about it. Patients with Parkinson’s disease showed the reverse. This separates learning a task by practice from explicit memory for the task.",
+   "score": 8.5,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9067
+  },
+  {
+   "module": 15,
+   "slides": [
+    39
+   ],
+   "q": "What was the “Little Albert” experiment, and how can conditioning explain a feeling about a person?",
+   "a": "In the “Little Albert” experiment of Watson and Rayner (1920), a loud noise was paired with every presentation of a rat, and the 9-month-old became frightened by the rat. Conditioning can also leave a feeling about a person, so someone can feel good or bad about a person without being able to recall the person’s name.",
+   "score": 8,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9068
+  },
+  {
    "module": 16,
    "slides": [
     3
@@ -9981,6 +10315,66 @@ window.THIRD_AIDS = {
    "tier": "high",
    "kind": "relate",
    "id": 9146
+  },
+  {
+   "module": 16,
+   "slides": [
+    4
+   ],
+   "q": "Who proposed levels of processing theory, and what is the circularity critique?",
+   "a": "Craik and Lockhart (1972) proposed levels of processing theory. The circularity critique is that depth of processing is not defined independently of memory performance. Processing is called deep because memory was good, and then the good memory is explained by deep processing.",
+   "score": 8,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9147
+  },
+  {
+   "module": 16,
+   "slides": [
+    7
+   ],
+   "q": "What is the Von Restorff effect?",
+   "a": "The Von Restorff effect, also called the isolation effect, is better memory for an item that is distinctive. An item that stands out from the others is remembered better.",
+   "score": 7.5,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9148
+  },
+  {
+   "module": 16,
+   "slides": [
+    12
+   ],
+   "q": "What did Roediger and Karpicke (2006) find?",
+   "a": "Roediger and Karpicke (2006) showed the testing effect. After a delay, people who had practiced retrieving the material remembered more than people who had reread it.",
+   "score": 8,
+   "tier": "mid",
+   "kind": "slide",
+   "id": 9149
+  },
+  {
+   "module": 16,
+   "slides": [
+    18
+   ],
+   "q": "What did Mantyla (1986) find about retrieval cues?",
+   "a": "Mantyla (1986) showed that retrieval cues are most effective when a person generates them. People recalled 91 percent of the nouns with their own cues and 55 percent with cues another person had made. People who had never seen the nouns produced 17 percent of them from another person’s cues.",
+   "score": 8.5,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9150
+  },
+  {
+   "module": 16,
+   "slides": [
+    42
+   ],
+   "q": "What were the numbers in Hupbach and colleagues (2007)?",
+   "a": "The reminder group recalled 36 percent of List 1, and the group with no reminder recalled 45 percent. The reminder group mixed in 24 percent of the List 2 objects, and the group with no reminder mixed in 5 percent.",
+   "score": 8.5,
+   "tier": "high",
+   "kind": "slide",
+   "id": 9151
   },
   {
    "module": 17,
@@ -11069,6 +11463,111 @@ window.THIRD_AIDS = {
    ]
   },
   {
+   "id": 9058,
+   "a": [
+    "**Rundus (1971)** counted the **rehearsals** for each word in a list.",
+    "- The **first words were rehearsed the most**, and the count dropped for later words.",
+    "- Recall dropped in the same way from the first words to the middle words.",
+    "- So more rehearsal goes with better recall, which fits the idea that rehearsal moves the early words into **long-term memory**."
+   ]
+  },
+  {
+   "id": 9059,
+   "a": [
+    "**Glanzer and Cunitz (1966)** added a **30-second counting delay** before recall.",
+    "- The delay **wiped out the recency effect**. The last words were no longer in short-term memory.",
+    "- The **primacy effect remained**. The early words were already in long-term memory.",
+    "- So the two ends of the serial position curve come from two memory systems."
+   ]
+  },
+  {
+   "id": 9060,
+   "a": [
+    "The **physiological approach to coding** asks how a stimulus is represented by the **firing of neurons**.",
+    "- The **mental approach to coding** asks how a stimulus is represented **in the mind**.",
+    "- Visual, auditory and semantic coding are answers from the mental approach."
+   ]
+  },
+  {
+   "id": 9061,
+   "a": [
+    "H.M. had an **intact digit span** and a normal **recency effect**.",
+    "- He showed **no primacy effect**.",
+    "- The recency effect needs only **short-term memory**, which still worked.",
+    "- The primacy effect needs new **long-term memories**, which he could not form.",
+    "- He kept his old memories and could still learn new motor skills."
+   ]
+  },
+  {
+   "id": 9062,
+   "a": [
+    "**Ranganath and D’Esposito (2001)** used a **working memory task** and a **long-term memory task**, both with faces.",
+    "- The **hippocampus** was most active during the **delay of the working memory task**.",
+    "- The **parahippocampal gyrus** stayed active while faces were encoded for the long-term memory task.",
+    "- The parahippocampal gyrus became active again at retrieval.",
+    "- So the hippocampus also takes part in holding new information over a short delay."
+   ]
+  },
+  {
+   "id": 9063,
+   "a": [
+    "**Clive Wearing** had damage to the **medial temporal lobe**, which contains the hippocampus.",
+    "- Like H.M., he had **normal short-term memory** and **impaired long-term memory**.",
+    "- **K.F.** had the reverse pattern.",
+    "- If one task were simply harder, damage would always harm that task first.",
+    "- Each patient fails a different task, so **task difficulty cannot explain the results**. The two kinds of memory are at least partly independent."
+   ]
+  },
+  {
+   "id": 9064,
+   "a": [
+    "**Barclay and Wellman (1986)** tested people on entries from their own diaries.",
+    "- People recognized **94 percent** of their real entries.",
+    "- They accepted **50 percent** of altered entries and **23 percent** of new entries.",
+    "- The errors grew as more time passed.",
+    "- So episodic memory comes with **no guarantee of accuracy**."
+   ]
+  },
+  {
+   "id": 9065,
+   "a": [
+    "**Knowledge shapes what a person notices and remembers.**",
+    "- A person who knows the rules of curling notices and remembers more of a match.",
+    "- So **semantic memory** guides what goes into **episodic memory**.",
+    "- **Source amnesia** is keeping a fact but losing the memory of when and where it was learned."
+   ]
+  },
+  {
+   "id": 9066,
+   "a": [
+    "**K.C.** and **D.B.** had lost **episodic memory**.",
+    "- Both **could not imagine their own future**.",
+    "- D.B. could still imagine **public events**.",
+    "- So imagining a personal future depends on episodic memory.",
+    "- This agrees with **Addis and colleagues (2007)**, who found that remembering the past and imagining the future use a shared network."
+   ]
+  },
+  {
+   "id": 9067,
+   "a": [
+    "**Knowlton and colleagues (1996)** used a **weather-prediction task**, which is learned by practice.",
+    "- **Amnesic patients learned the task** but could not answer questions about it.",
+    "- **Parkinson’s patients showed the reverse.**",
+    "- The two groups form a **double dissociation**.",
+    "- So learning a task by practice is separate from explicit memory for the task."
+   ]
+  },
+  {
+   "id": 9068,
+   "a": [
+    "**Watson and Rayner (1920)** ran the **“Little Albert” experiment**.",
+    "- A **loud noise** was paired with every presentation of a **rat**.",
+    "- The 9-month-old **became frightened by the rat**.",
+    "- This is **classical conditioning**, because a neutral stimulus came to produce the response.",
+    "- Conditioning can also leave a **feeling about a person** whose name cannot be recalled."
+   ]
+  },
+  {
    "id": 9100,
    "a": [
     "**Encoding** is **acquiring information and transforming it into memory**.",
@@ -11467,6 +11966,51 @@ window.THIRD_AIDS = {
     "- **Gilboa and colleagues (2004)** and **Viskontas and colleagues (2009)** are the multiple trace model.",
     "- **Gais and colleagues (2006)** and **Wilhelm and colleagues (2011)** are sleep.",
     "- **Karpicke and Roediger (2008)** is retrieval practice, and **Brunet and colleagues (2008)** is PTSD."
+   ]
+  },
+  {
+   "id": 9147,
+   "a": [
+    "**Craik and Lockhart (1972)** proposed **levels of processing theory**.",
+    "- The **circularity critique** is that depth is **not defined independently of memory performance**.",
+    "- Processing is called deep because memory was good.",
+    "- Then the good memory is explained by deep processing, so the explanation goes in a circle."
+   ]
+  },
+  {
+   "id": 9148,
+   "a": [
+    "The **Von Restorff effect** is also called the **isolation effect**.",
+    "- It is better memory for an item that is **distinctive**.",
+    "- An item that stands out from the others is remembered better."
+   ]
+  },
+  {
+   "id": 9149,
+   "a": [
+    "**Roediger and Karpicke (2006)** showed the **testing effect**.",
+    "- One way of studying was to **reread** the material.",
+    "- The other way was to **practice retrieving** it.",
+    "- **After a delay**, retrieval practice led to better memory than rereading."
+   ]
+  },
+  {
+   "id": 9150,
+   "a": [
+    "**Mantyla (1986)** tested recall with retrieval cues.",
+    "- With cues the person had **generated**, recall was **91 percent**.",
+    "- With cues **another person** had made, recall was **55 percent**.",
+    "- People who had never seen the nouns produced **17 percent** from another person’s cues.",
+    "- So **cues are most effective when a person generates them**."
+   ]
+  },
+  {
+   "id": 9151,
+   "a": [
+    "In **Hupbach and colleagues (2007)**, both groups were tested on **List 1**.",
+    "- The **reminder group** recalled **36 percent** of List 1. The group with **no reminder** recalled **45 percent**.",
+    "- The reminder group mixed in **24 percent** of the List 2 objects. The group with no reminder mixed in **5 percent**.",
+    "- So reactivating a memory lets new information become part of it."
    ]
   },
   {
@@ -12239,6 +12783,72 @@ window.THIRD_AIDS = {
    ]
   },
   {
+   "id": 9058,
+   "a": [
+    "**Rundus (1971)** counted the **rehearsals** for each word in a list. The **first words were rehearsed the most**, and the count dropped for later words. Recall dropped in the same way from the first words to the middle words. So more rehearsal goes with better recall, which fits the idea that rehearsal moves the early words into **long-term memory**."
+   ]
+  },
+  {
+   "id": 9059,
+   "a": [
+    "**Glanzer and Cunitz (1966)** added a **30-second counting delay** before recall. The delay **wiped out the recency effect**. The last words were no longer in short-term memory. The **primacy effect remained**. The early words were already in long-term memory. So the two ends of the serial position curve come from two memory systems."
+   ]
+  },
+  {
+   "id": 9060,
+   "a": [
+    "The **physiological approach to coding** asks how a stimulus is represented by the **firing of neurons**. The **mental approach to coding** asks how a stimulus is represented **in the mind**. Visual, auditory and semantic coding are answers from the mental approach."
+   ]
+  },
+  {
+   "id": 9061,
+   "a": [
+    "H.M. had an **intact digit span** and a normal **recency effect**. He showed **no primacy effect**. The recency effect needs only **short-term memory**, which still worked. The primacy effect needs new **long-term memories**, which he could not form. He kept his old memories and could still learn new motor skills."
+   ]
+  },
+  {
+   "id": 9062,
+   "a": [
+    "**Ranganath and D’Esposito (2001)** used a **working memory task** and a **long-term memory task**, both with faces. The **hippocampus** was most active during the **delay of the working memory task**. The **parahippocampal gyrus** stayed active while faces were encoded for the long-term memory task. The parahippocampal gyrus became active again at retrieval. So the hippocampus also takes part in holding new information over a short delay."
+   ]
+  },
+  {
+   "id": 9063,
+   "a": [
+    "**Clive Wearing** had damage to the **medial temporal lobe**, which contains the hippocampus. Like H.M., he had **normal short-term memory** and **impaired long-term memory**. **K.F.** had the reverse pattern. If one task were simply harder, damage would always harm that task first. Each patient fails a different task, so **task difficulty cannot explain the results**. The two kinds of memory are at least partly independent."
+   ]
+  },
+  {
+   "id": 9064,
+   "a": [
+    "**Barclay and Wellman (1986)** tested people on entries from their own diaries. People recognized **94 percent** of their real entries. They accepted **50 percent** of altered entries and **23 percent** of new entries. The errors grew as more time passed. So episodic memory comes with **no guarantee of accuracy**."
+   ]
+  },
+  {
+   "id": 9065,
+   "a": [
+    "**Knowledge shapes what a person notices and remembers.** A person who knows the rules of curling notices and remembers more of a match. So **semantic memory** guides what goes into **episodic memory**. **Source amnesia** is keeping a fact but losing the memory of when and where it was learned."
+   ]
+  },
+  {
+   "id": 9066,
+   "a": [
+    "**K.C.** and **D.B.** had lost **episodic memory**. Both **could not imagine their own future**. D.B. could still imagine **public events**. So imagining a personal future depends on episodic memory. This agrees with **Addis and colleagues (2007)**, who found that remembering the past and imagining the future use a shared network."
+   ]
+  },
+  {
+   "id": 9067,
+   "a": [
+    "**Knowlton and colleagues (1996)** used a **weather-prediction task**, which is learned by practice. **Amnesic patients learned the task** but could not answer questions about it. **Parkinson’s patients showed the reverse.** The two groups form a **double dissociation**. So learning a task by practice is separate from explicit memory for the task."
+   ]
+  },
+  {
+   "id": 9068,
+   "a": [
+    "**Watson and Rayner (1920)** ran the **“Little Albert” experiment**. A **loud noise** was paired with every presentation of a **rat**. The 9-month-old **became frightened by the rat**. This is **classical conditioning**, because a neutral stimulus came to produce the response. Conditioning can also leave a **feeling about a person** whose name cannot be recalled."
+   ]
+  },
+  {
    "id": 9100,
    "a": [
     "**Encoding** is **acquiring information and transforming it into memory**. **Retrieval** is **transferring information from long-term memory to working memory**. Encoding puts information in, and retrieval brings it back out."
@@ -12518,6 +13128,36 @@ window.THIRD_AIDS = {
    "id": 9146,
    "a": [
     "The years are the ones given with each study. **Müller and Pilzecker (1900)** is consolidation, and **Hebb (1948)** is the synapse. **Bransford and Johnson (1972)** is the picture and passage. **Craik and Tulving (1975)** is levels of processing, and **Godden and Baddeley (1975)** is the diving experiment. **Morris and colleagues (1977)** is transfer-appropriate processing. **Eich and Metcalfe (1989)** is mood, and **Grant and colleagues (1998)** is studying in noise or quiet. **Nader and colleagues (2000)** is reconsolidation in rats, and **Hupbach and colleagues (2007)** is reconsolidation in humans. **Gilboa and colleagues (2004)** and **Viskontas and colleagues (2009)** are the multiple trace model. **Gais and colleagues (2006)** and **Wilhelm and colleagues (2011)** are sleep. **Karpicke and Roediger (2008)** is retrieval practice, and **Brunet and colleagues (2008)** is PTSD."
+   ]
+  },
+  {
+   "id": 9147,
+   "a": [
+    "**Craik and Lockhart (1972)** proposed **levels of processing theory**. The **circularity critique** is that depth is **not defined independently of memory performance**. Processing is called deep because memory was good. Then the good memory is explained by deep processing, so the explanation goes in a circle."
+   ]
+  },
+  {
+   "id": 9148,
+   "a": [
+    "The **Von Restorff effect** is also called the **isolation effect**. It is better memory for an item that is **distinctive**. An item that stands out from the others is remembered better."
+   ]
+  },
+  {
+   "id": 9149,
+   "a": [
+    "**Roediger and Karpicke (2006)** showed the **testing effect**. One way of studying was to **reread** the material. The other way was to **practice retrieving** it. **After a delay**, retrieval practice led to better memory than rereading."
+   ]
+  },
+  {
+   "id": 9150,
+   "a": [
+    "**Mantyla (1986)** tested recall with retrieval cues. With cues the person had **generated**, recall was **91 percent**. With cues **another person** had made, recall was **55 percent**. People who had never seen the nouns produced **17 percent** from another person’s cues. So **cues are most effective when a person generates them**."
+   ]
+  },
+  {
+   "id": 9151,
+   "a": [
+    "In **Hupbach and colleagues (2007)**, both groups were tested on **List 1**. The **reminder group** recalled **36 percent** of List 1. The group with **no reminder** recalled **45 percent**. The reminder group mixed in **24 percent** of the List 2 objects. The group with no reminder mixed in **5 percent**. So reactivating a memory lets new information become part of it."
    ]
   },
   {

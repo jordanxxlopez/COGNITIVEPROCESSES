@@ -1,6 +1,6 @@
 // Built by authoring/psyc301/module4/build.py. Do not edit by hand.
 window.FOURTH_PART={
- "revision": "module4-2",
+ "revision": "module4-3",
  "hero": {
   "title": [
    "The cumulative final.",
@@ -1375,19 +1375,18 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "What happens to the serial position curve when recall is delayed by 30 seconds, and what does that show?"
+       },
+       {
+        "module": 15,
+        "q": "What did Rundus (1971) show about the primacy effect?"
+       },
+       {
+        "module": 15,
+        "q": "What did Glanzer and Cunitz (1966) do, and what does the result show?"
        }
       ],
       "missing": [],
-      "unnamed": [
-       {
-        "guide": "Rundus (1971) rehearsal counts",
-        "ref": "15:6"
-       },
-       {
-        "guide": "Glanzer & Cunitz (1966): a 30-s counting delay wipes out recency but leaves primacy",
-        "ref": "15:7"
-       }
-      ]
+      "unnamed": []
      },
      {
       "title": "C. Coding in STM and LTM",
@@ -1431,11 +1430,13 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "What is recognition memory?"
+       },
+       {
+        "module": 15,
+        "q": "What is the difference between the physiological approach and the mental approach to coding?"
        }
       ],
-      "missing": [
-       "Coding: physiological vs. mental approach"
-      ],
+      "missing": [],
       "unnamed": []
      },
      {
@@ -1471,14 +1472,21 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "What is neuropsychology, and why are patients like H.M. and K.F. useful?"
+       },
+       {
+        "module": 15,
+        "q": "What did H.M. show on the serial position curve, and why?"
+       },
+       {
+        "module": 15,
+        "q": "What did Ranganath and D’Esposito (2001) find?"
+       },
+       {
+        "module": 15,
+        "q": "Who was Clive Wearing, and why does the double dissociation rule out task difficulty?"
        }
       ],
-      "missing": [
-       "Ranganath & D’Esposito (2001): face WM vs. LTM tasks; hippocampus most active during the WM delay, parahippocampal gyrus sustained during LTM encoding and reactivated at retrieval",
-       "H.M.: no primacy",
-       "Clive Wearing (medial temporal lobe damage)",
-       "why the double dissociation rules out task difficulty"
-      ],
+      "missing": [],
       "unnamed": []
      },
      {
@@ -1508,12 +1516,13 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "Which patients form the double dissociation for semantic and episodic memory?"
+       },
+       {
+        "module": 15,
+        "q": "What did Barclay and Wellman (1986) find in their diary study?"
        }
       ],
-      "missing": [
-       "Barclay & Wellman (1986): diary study; 94% recognition of real entries, but 50% of altered foils and 23% of new foils accepted, worse with time",
-       "Episodic: no guarantee of accuracy"
-      ],
+      "missing": [],
       "unnamed": []
      },
      {
@@ -1556,18 +1565,14 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "What is the semanticization of remote memories, and what result shows it?"
-       }
-      ],
-      "missing": [
-       "Knowledge shapes what we notice and remember (curling example)",
-       "Levine et al. (2004): overlapping brain regions"
-      ],
-      "unnamed": [
+       },
        {
-        "guide": "source amnesia",
-        "ref": "15:22"
+        "module": 15,
+        "q": "What does the curling example show, and what is source amnesia?"
        }
-      ]
+      ],
+      "missing": [],
+      "unnamed": []
      },
      {
       "title": "G. Memory and imagining the future",
@@ -1586,11 +1591,13 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "Why is simulating the future useful?"
+       },
+       {
+        "module": 15,
+        "q": "What do K.C. and D.B. show about memory and the future?"
        }
       ],
-      "missing": [
-       "K.C. and D.B. could not imagine their own future (D.B. could imagine public events)"
-      ],
+      "missing": [],
       "unnamed": []
      },
      {
@@ -1640,13 +1647,17 @@ window.FOURTH_PART={
        {
         "module": 15,
         "q": "What is classical conditioning, and when does it involve implicit memory?"
+       },
+       {
+        "module": 15,
+        "q": "What did Knowlton and colleagues (1996) find with the weather-prediction task?"
+       },
+       {
+        "module": 15,
+        "q": "What was the “Little Albert” experiment, and how can conditioning explain a feeling about a person?"
        }
       ],
-      "missing": [
-       "Knowlton et al. (1996): weather-prediction task; amnesics learn the task but can’t answer questions about it, Parkinson’s patients show the reverse",
-       "Little Albert",
-       "feelings about a person whose name you can’t recall"
-      ],
+      "missing": [],
       "unnamed": []
      }
     ]
@@ -1703,17 +1714,14 @@ window.FOURTH_PART={
        {
         "module": 16,
         "q": "What did Craik and Tulving (1975) find?"
-       }
-      ],
-      "missing": [
-       "Circularity critique: depth is not defined independently of memory performance"
-      ],
-      "unnamed": [
+       },
        {
-        "guide": "Levels of processing (Craik & Lockhart, 1972)",
-        "ref": "16:4"
+        "module": 16,
+        "q": "Who proposed levels of processing theory, and what is the circularity critique?"
        }
-      ]
+      ],
+      "missing": [],
+      "unnamed": []
      },
      {
       "title": "C. Other factors that aid encoding",
@@ -1751,17 +1759,18 @@ window.FOURTH_PART={
        {
         "module": 16,
         "q": "What did Karpicke and Roediger (2008) find, and what is the retrieval practice effect?"
-       }
-      ],
-      "missing": [
-       "Von Restorff (isolation) effect: distinctive items are remembered better"
-      ],
-      "unnamed": [
+       },
        {
-        "guide": "Testing effect: Roediger & Karpicke (2006)",
-        "ref": "16:13"
+        "module": 16,
+        "q": "What is the Von Restorff effect?"
+       },
+       {
+        "module": 16,
+        "q": "What did Roediger and Karpicke (2006) find?"
        }
-      ]
+      ],
+      "missing": [],
+      "unnamed": []
      },
      {
       "title": "D. Retrieval",
@@ -1782,15 +1791,14 @@ window.FOURTH_PART={
        {
         "module": 16,
         "q": "What is cued recall, and which retrieval cues are most effective?"
+       },
+       {
+        "module": 16,
+        "q": "What did Mantyla (1986) find about retrieval cues?"
        }
       ],
       "missing": [],
-      "unnamed": [
-       {
-        "guide": "Mantyla (1986): cues are most effective when you generate them yourself",
-        "ref": "16:18"
-       }
-      ]
+      "unnamed": []
      },
      {
       "title": "E. Matching conditions at encoding and retrieval",
@@ -1886,9 +1894,7 @@ window.FOURTH_PART={
         "q": "What does the multiple trace model state, and what evidence supports it?"
        }
       ],
-      "missing": [
-       "Viskontas et al. (2009) remember vs. know responses"
-      ],
+      "missing": [],
       "unnamed": []
      },
      {
@@ -1926,11 +1932,13 @@ window.FOURTH_PART={
        {
         "module": 16,
         "q": "What did Brunet and colleagues (2008) find?"
+       },
+       {
+        "module": 16,
+        "q": "What were the numbers in Hupbach and colleagues (2007)?"
        }
       ],
-      "missing": [
-       "Hupbach et al. (2007): the figures 36% vs. 45% and 24% vs. 5%"
-      ],
+      "missing": [],
       "unnamed": []
      },
      {

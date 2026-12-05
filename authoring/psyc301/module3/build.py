@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import ltm_content, ltm_aids, ltm_testbank, ltm_question_versions, ltm_versions
 import enc_content, enc_aids, enc_testbank, enc_question_versions, enc_versions
 import kn_content, kn_aids, kn_testbank, kn_question_versions, kn_versions
+import guide_additions  # study guide items added to Collections 16 and 17; must load after the content files
 
 ROOT = Path(__file__).resolve().parents[3]
 COLLECTIONS = [dict(id=15, number='16', title='Long-Term Memory: Structure', file='Chapter-6-psyc301.pdf',
@@ -32,7 +33,7 @@ VERSIONS = {'A': 'Original', '6': 'Version 6 · natural teaching', '10': 'Versio
 # Home page headline for Module III. Rewrite it when a lecture is added so it covers every lecture.
 HERO = dict(title=['Long-term memory', 'and knowledge.'],
             text='Module III covers the structure of long-term memory, how memories are encoded, retrieved and consolidated, and how knowledge is organized into concepts and categories. Original slides sit beside teaching explanations, personal notes, and practice.')
-bank = dict(hero=HERO, revision='module3-16', modules=[], lectureNumbers={}, lectureQuizSize=50, practiceTestSize=0,
+bank = dict(hero=HERO, revision='module3-17', modules=[], lectureNumbers={}, lectureQuizSize=50, practiceTestSize=0,
             collections=[], questions=[], topics=[], coreReview=[], experiments=[], versions=VERSIONS,
             scripts={k: {} for k in ('6', '10', '12', '14', '16', '18', '20', '21', '22')}, questionVersions={}, likely=[])
 aids = dict(ask=[], cards=[], cardsV4=[], contrasts=[], contrastsV2=[], contrastsV3=[], contrastsV21=[], explainers=[], topicsV4=[],
@@ -153,7 +154,10 @@ for c in COLLECTIONS:
         assert items, title
         aids['ask'].append(dict(module=cid, topic=title, pages=topic_pages[title], questions=[x['q'] for x in items],
                                 answers=[x['a'] for x in items], remember=A.REMEMBER[n]))
-    ordered = sorted([x for x in A.QA if x['kind'] == 'slide'], key=lambda x: (x['slides'][0], x['slides'][-1])) + [x for x in A.QA if x['kind'] == 'relate']
+    by_slide = lambda x: (x['slides'][0], x['slides'][-1])
+    # Items added later come last, so the ids of the earlier items never change.
+    ordered = (sorted([x for x in A.QA if x['kind'] == 'slide' and not x.get('added')], key=by_slide) + [x for x in A.QA if x['kind'] == 'relate']
+               + sorted([x for x in A.QA if x.get('added')], key=by_slide))
     for n, x in enumerate(ordered):
         assert set(x['slides']) <= valid, x['q']
         qid = c['firstQa'] + n
