@@ -22,7 +22,8 @@
  const secondIds=new Set(bundle[2].modules);
  Object.assign(second.lectureNumbers,third.lectureNumbers);
  let scope=2;
- function setScope(n){n=n===3?3:n===1?1:2;if(n===scope)return;scope=n;Object.assign(second,bundle[n])}
+ // Scope 4 is the cumulative Module IV (psyc301-module4.js adds its bundle): Modules II and III together.
+ function setScope(n){n=[1,3,4].includes(n)&&bundle[n]?n:2;if(n===scope)return;scope=n;Object.assign(second,bundle[n])}
  const moduleOf=id=>ids.has(id)?3:secondIds.has(id)?2:1;
  const thirdModules=()=>M.filter(m=>ids.has(m.id));
  const first=()=>thirdModules()[0];
@@ -79,7 +80,7 @@
  },true);
 
  // The shared screens name Module 2 in a few labels. In Module III those labels name Module III.
- const relabel=html=>typeof html!=='string'||scope===2?html:scope===1?html.replaceAll('MODULE 2 · SECOND HALF','MODULE I · MIDTERM 1').replaceAll('MODULE 2 · TEST BANK','MODULE I · TEST BANK').replaceAll('MODULE III','MODULE I')
+ const relabel=html=>typeof html!=='string'||scope===2||scope===4?html:scope===1?html.replaceAll('MODULE 2 · SECOND HALF','MODULE I · MIDTERM 1').replaceAll('MODULE 2 · TEST BANK','MODULE I · TEST BANK').replaceAll('MODULE III','MODULE I')
   .replaceAll('Module 2 · Must know','Module I · Must know').replaceAll('Module 2 · Experiments','Module I · Experiments')
   .replaceAll('all current Module 2 lectures','all Module I lectures').replaceAll('Module 2 questions queued. Exam 1 retries remain in the archive.','Module I questions queued.')
   .replaceAll('Current second-half material · Practice covers the supplied lectures.','Module I material · Practice covers the supplied lectures.')
@@ -106,11 +107,11 @@
  }
 
  // Missed questions from the module that is not open never count toward the open module or the archive.
- const otherIds=()=>new Set([1,2,3].filter(n=>n!==scope).flatMap(n=>bundle[n].questions.map(q=>q.id)));
+ const otherIds=()=>{const open=bundle[scope].modules;return new Set([1,2,3].flatMap(n=>bundle[n].questions).filter(q=>!open.includes(q.module)).map(q=>q.id))};
  const withoutOther=run=>{const all=state.missed,other=otherIds();try{state.missed=all.filter(id=>!other.has(id));return run()}finally{state.missed=all}};
  const beforeNav=nav;nav=function(){return withoutOther(beforeNav)};
  const beforeMissed=missed;missed=function(){return withoutOther(beforeMissed)};
  const beforeStart=startQuiz;startQuiz=function(kind){return kind==='missed'?withoutOther(()=>beforeStart(kind)):beforeStart(kind)};
 
- window.PsycModule3={ids,home,moduleOf,setScope,scope:()=>scope};
+ window.PsycModule3={ids,home,moduleOf,setScope,scope:()=>scope,bundles:bundle};
 })();

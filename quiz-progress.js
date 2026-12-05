@@ -13,12 +13,17 @@
  // in the backup but a new set, covering every lecture, starts.
  const thirdSlot='|module3-'+thirdIds.size;
  // A new Module III set is stamped with the current slot. A set made earlier keeps its own slot.
- const stamp=()=>{if(valid(quiz)&&isThird(quiz)&&String(quiz.kind).startsWith('m2')&&!quiz.thirdSlot)quiz.thirdSlot=thirdSlot};
+ const stamp=()=>{if(valid(quiz)&&!quiz.fourth&&isThird(quiz)&&String(quiz.kind).startsWith('m2')&&!quiz.thirdSlot)quiz.thirdSlot=thirdSlot};
  const isThird=q=>q?thirdIds.has(q.items?.[0]?.module):window.PsycModule3?.scope()===3;
  // Module I uses the same set names too, so its saved sets are kept apart from the Module II sets.
  const firstIds=()=>new Set(window.FIRST_PART?.modules||[]);
  const isFirst=q=>q?firstIds().has(q.items?.[0]?.module):window.PsycModule3?.scope()===1;
- function key(kind,v=version(),q=null){return (kind.startsWith('m2')?v:'archive')+'|'+kind+(kind.startsWith('m2')&&isThird(q)?(q?(q.thirdSlot||'|module3'):thirdSlot):kind.startsWith('m2')&&isFirst(q)?'|module1':'')}
+ // Module IV (the cumulative final) draws from Modules II and III, so its sets are marked when they start and
+ // keep their own slot.
+ const isFourth=q=>q?q.fourth===true:window.PsycModule3?.scope()===4;
+ let marking=false,markedFrom=null;
+ const fresh=(start,fourth)=>{markedFrom=quiz;marking=fourth;try{return start()}finally{marking=false}};
+ function key(kind,v=version(),q=null){return (kind.startsWith('m2')?v:'archive')+'|'+kind+(kind.startsWith('m2')&&isFourth(q)?'|module4':kind.startsWith('m2')&&isThird(q)?(q?(q.thirdSlot||'|module3'):thirdSlot):kind.startsWith('m2')&&isFirst(q)?'|module1':'')}
  function load(){for(const k of [KEY,BACKUP])try{const x=JSON.parse(localStorage.getItem(k)||'null');if(x?.schema===1&&x.sessions&&x.updated>=data.updated)data=x}catch{}}
  load();
  function store(){
@@ -30,6 +35,7 @@
   if(saved)lastSerialized=raw;
  }
  function checkpoint(){
+  if(marking&&quiz&&quiz!==markedFrom&&String(quiz.kind).startsWith('m2'))quiz.fourth=true;
   if(valid(quiz)){
    const k=key(quiz.kind,quiz.questionVersion||version(),quiz),snapshot=copy(quiz);
    snapshot.questionVersion=quiz.questionVersion||version();
@@ -55,7 +61,7 @@
   let normalized=kind;
   if(kind.startsWith('module')&&window.SECOND_HALF?.modules.includes(selected))normalized=kind==='module10'?'m2quick':'m2lecture-'+selected;
   if(restore(normalized)){view='quiz';render();window.scrollTo(0,0);return}
-  const before=quiz;const result=oldStart.apply(this,arguments);if(valid(quiz)){if(quiz!==before)stamp();quiz.questionVersion=version();checkpoint()}return result;
+  const before=quiz,args=arguments,self=this;const result=fresh(()=>oldStart.apply(self,args),isFourth(null));if(valid(quiz)){if(quiz!==before)stamp();quiz.questionVersion=version();checkpoint()}return result;
  };
  const oldRender=render;
  render=function(){
@@ -69,7 +75,7 @@
     fresh.onclick=()=>{
      // Keep the previous attempt before starting another, including completed results.
      checkpoint();data.history=data.history||{};const k=key(quiz.kind,version(),quiz);(data.history[k]??=[]).push(copy(quiz));
-     const kind=quiz.kind;quiz=null;oldStart(kind);stamp();if(valid(quiz))quiz.questionVersion=version();checkpoint();render();
+     const kind=quiz.kind,fourth=isFourth(quiz);quiz=null;fresh(()=>oldStart(kind),fourth);stamp();if(valid(quiz))quiz.questionVersion=version();checkpoint();render();
     };
     const exportButton=document.createElement('button');exportButton.type='button';exportButton.textContent='Export quiz backup';
     exportButton.onclick=()=>{checkpoint();const a=document.createElement('a');const url=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));a.href=url;a.download='psyc301-quiz-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
@@ -84,7 +90,7 @@
   if(kind?.startsWith('m2')){quiz=null;state.quiz=null}
   queueMicrotask(()=>{
    if(kind?.startsWith('m2')){
-    if(!restore(kind)&&wasQuiz){oldStart(kind);stamp();if(valid(quiz))quiz.questionVersion=version()}
+    if(!restore(kind)&&wasQuiz){fresh(()=>oldStart(kind),isFourth(null));stamp();if(valid(quiz))quiz.questionVersion=version()}
     if(wasQuiz)view='quiz';render();
    }checkpoint();
   });
