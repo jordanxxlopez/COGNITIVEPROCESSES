@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-REVISION = 'module4-1'
+REVISION = 'module4-2'
 HERO = {
     'title': ['The cumulative final.', 'Modules II and III in one place.'],
     'text': ('Module IV covers everything in Module II and Module III. That is short-term memory, working memory, '
@@ -77,17 +77,52 @@ def check(items):
     return errors
 
 
+def review(known):
+    """review-guide.json maps the final study guide, section by section, to note pages and to question ids
+    (ids come from dump_questions.cjs). The ids are resolved to the question text here."""
+    path = HERE / 'review-guide.json'
+    if not path.exists():
+        return {'units': []}, []
+    guide = json.loads(path.read_text())
+    dump = json.loads(subprocess.run(['node', str(HERE / 'dump_questions.cjs')], capture_output=True, text=True, check=True).stdout)
+    by_id = {q['id']: q for q in dump['questions']}
+    errors, used = [], set()
+    for unit in guide['units']:
+        for sec in unit['sections']:
+            where = f"review guide {unit['title']} / {sec['title']}"
+            for r in sec['refs']:
+                if r not in known:
+                    errors.append(f'{where}: no such page {r}')
+            resolved = []
+            for qid in sec.get('questions', []):
+                q = by_id.get(qid)
+                if not q:
+                    errors.append(f'{where}: no such question {qid}')
+                elif qid in used:
+                    errors.append(f'{where}: question {qid} used twice')
+                else:
+                    used.add(qid)
+                    resolved.append({'module': q['module'], 'q': q['q']})
+            sec['questions'] = resolved
+            for u in sec.get('unnamed', []):
+                if u['ref'] not in known:
+                    errors.append(f"{where}: no such page {u['ref']}")
+    return guide, errors
+
+
 def main():
     items = json.loads((HERE / 'connections.json').read_text())
     errors = check(items)
+    guide, more = review(pages())
+    errors += more
     if errors:
         print('\n'.join(errors))
         sys.exit(1)
-    data = {'revision': REVISION, 'hero': HERO, 'connections': items}
+    data = {'revision': REVISION, 'hero': HERO, 'connections': items, 'review': guide}
     out = ('// Built by authoring/psyc301/module4/build.py. Do not edit by hand.\n'
            'window.FOURTH_PART=' + json.dumps(data, ensure_ascii=False, indent=1) + ';\n')
     (ROOT / 'psyc301-module4-data.js').write_text(out)
-    print(f'psyc301-module4-data.js: {len(items)} connections, revision {REVISION}')
+    print(f"psyc301-module4-data.js: {len(items)} connections, {sum(len(u['sections']) for u in guide['units'])} review sections, revision {REVISION}")
 
 
 if __name__ == '__main__':

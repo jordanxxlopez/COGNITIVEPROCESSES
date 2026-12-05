@@ -38,6 +38,23 @@ for (const c of own.connections) {
   }
 }
 
+// The review guide follows the six units of the final study guide and names real pages and questions.
+const guide = JSON.parse(read('authoring/psyc301/module4/review-guide.json'));
+assert.equal(own.review.units.length, 6, 'six study guide units');
+assert.deepEqual(JSON.parse(JSON.stringify(own.review.units.map(u => u.sections.map(x => x.title)))), guide.units.map(u => u.sections.map(x => x.title)), 'review guide is stale; run build.py');
+const asked = new Set();
+for (const unit of own.review.units) for (const sec of unit.sections) {
+  assert.ok(sec.lines.length && sec.refs.length, sec.title + ': lines and pages');
+  for (const r of sec.refs) assert.ok(pages.has(r), sec.title + ': no page ' + r);
+  for (const q of sec.questions) {
+    assert.ok(q.q && [...second.modules, ...third.modules].includes(q.module), sec.title + ': question');
+    assert.ok(!asked.has(q.module + '|' + q.q), sec.title + ': question used twice');
+    asked.add(q.module + '|' + q.q);
+  }
+}
+assert.ok(asked.size >= 150, 'review guide questions');
+for (const view of ['m2first', 'm2bytopic', 'm2review', 'm2ask', 'm2connections']) assert.ok(read('psyc301-module4.js').includes(view), view + ' page');
+
 // Scripts load in order: Module III layer, Module I, Module IV data, Module IV layer, course focus.
 const html = read('index.html');
 const order = ['psyc301-module3.js', 'psyc301-module1.js', 'psyc301-module4-data.js', 'psyc301-module4.js', 'psyc301-course-focus.js', 'course-module-buttons.js'].map(f => html.indexOf('src="' + f));

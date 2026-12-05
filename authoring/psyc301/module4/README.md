@@ -14,6 +14,15 @@ and no questions. It is a fourth coverage scope of the shared workspace.
   `quiz-progress.js` (saved sets get the `|module4` slot), `psyc301-videos/videos.js`,
   `course-module-buttons.js` (the switcher label).
 
+## Study pages (same layout as the LING406 and LING285 cumulative modules)
+
+`psyc301-module4.js` draws four pages for Module IV only: Study this first · Final (`m2first`), Notes by topic
+(`m2bytopic`), What you can be asked (`m2ask`, card layout) and the Final review guide (`m2review`). All notes,
+questions and answers are read from Modules II and III. `review-guide.json` maps each section of the final
+study guide to note pages and question ids (ids from `dump_questions.cjs`), with the guide lines the notes do
+not cover (`missing`) and the results the notes teach without the guide's researcher name (`unnamed`).
+Questions on pages the guide does not name are listed last as "Also fair game".
+
 ## Rules
 
 - Fix content in Module II or Module III. Module IV shows it with no rebuild.

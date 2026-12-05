@@ -1,0 +1,1306 @@
+{
+ "units": [
+  {
+   "title": "I. Short-Term & Working Memory",
+   "lectures": "Lectures 11–12",
+   "sections": [
+    {
+     "title": "A. Memory basics",
+     "lines": [
+      "Definition of memory; encoding, storage, retrieval"
+     ],
+     "refs": [
+      "6:2",
+      "6:3"
+     ],
+     "questions": [
+      "cc138aa9",
+      "d9e2ae6b"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "B. Modal model (Atkinson & Shiffrin, 1968)",
+     "lines": [
+      "Sensory memory, short-term memory, long-term memory",
+      "Control processes (rehearsal, memory strategies, attention)"
+     ],
+     "refs": [
+      "6:5",
+      "6:6",
+      "6:7",
+      "6:8",
+      "6:9",
+      "6:10",
+      "6:47"
+     ],
+     "questions": [
+      "8c287cc5",
+      "15d8e230",
+      "8a2f5c08",
+      "40c2b63c",
+      "e486ad96"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "C. Sensory memory",
+     "lines": [
+      "Iconic vs. echoic memory; persistence of vision",
+      "Sperling (1960): whole report, partial report, delayed partial report",
+      "Conclusion: large capacity, fast decay"
+     ],
+     "refs": [
+      "6:11",
+      "6:12",
+      "6:13",
+      "6:14",
+      "6:15",
+      "6:16",
+      "6:17",
+      "6:18"
+     ],
+     "questions": [
+      "1ad6756d",
+      "7dfc712c",
+      "b7037aaa",
+      "568b3928",
+      "1aee5474",
+      "e535cc47"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "D. STM duration",
+     "lines": [
+      "Brown (1958) / Peterson & Peterson (1959): recall falls as the delay gets longer",
+      "Decay vs. proactive interference; effective duration about 15–20 s",
+      "Proactive vs. retroactive interference"
+     ],
+     "refs": [
+      "6:23",
+      "6:24",
+      "6:25",
+      "6:26",
+      "6:27",
+      "6:28",
+      "6:29",
+      "6:30",
+      "6:31",
+      "6:32",
+      "6:33"
+     ],
+     "questions": [
+      "89277c23",
+      "1189df16",
+      "2787ea3b",
+      "fd29799f",
+      "12877746"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "E. STM capacity",
+     "lines": [
+      "Digit span; Miller (1956): 7 ± 2",
+      "Number of items vs. amount of information: Alvarez & Cavanagh (2004), change detection, about 4 items in visual STM",
+      "Chunking: Ericsson et al. (1980) runner with a digit span of 79; Chase & Simon (1973) chess"
+     ],
+     "refs": [
+      "6:19",
+      "6:34",
+      "6:35",
+      "6:36",
+      "6:37",
+      "6:38",
+      "6:39",
+      "6:40",
+      "6:41",
+      "6:42",
+      "6:43",
+      "6:44",
+      "6:45",
+      "6:46"
+     ],
+     "questions": [
+      "b1e56a65",
+      "10dbbfc0",
+      "99686d0b",
+      "0e9e5f1e",
+      "71383d1c",
+      "60a7504c"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "F. Getting information into and through STM",
+     "lines": [
+      "Recoding; maintenance vs. elaborative rehearsal"
+     ],
+     "refs": [
+      "6:20"
+     ],
+     "questions": [
+      "56d7b56a",
+      "3df9cbd5"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "G. Working memory (Baddeley & Hitch, 1974)",
+     "lines": [
+      "How the STM and WM models differ (one store vs. several components; holding vs. manipulating information)",
+      "Phonological loop",
+      "Phonological store and articulatory rehearsal process",
+      "Phonological similarity effect (Conrad, 1964)",
+      "Word-length effect (Welsh vs. English digit span)",
+      "Articulatory suppression",
+      "Visuospatial sketchpad",
+      "Brooks (1968): sentence task vs. “F” task (speaking vs. pointing)",
+      "Mental rotation (Shepard & Metzler, 1971)",
+      "Central executive",
+      "Attention control, inhibition, coordinating the other parts",
+      "Updating, shifting, inhibition (Miyake et al., 2000); the “homunculus” critique",
+      "Episodic buffer (Baddeley, 2000)",
+      "Binds information into episodes; holds about 4 chunks; why it was added",
+      "WM capacity differences: Vogel et al. (2005), ERP measures and filtering efficiency"
+     ],
+     "refs": [
+      "9:2",
+      "9:4",
+      "9:5",
+      "9:7",
+      "9:8",
+      "9:9",
+      "9:10",
+      "9:11",
+      "9:12",
+      "9:13",
+      "9:14",
+      "9:15",
+      "9:17",
+      "9:18",
+      "9:19",
+      "9:20",
+      "9:21",
+      "9:22"
+     ],
+     "questions": [
+      "ce715d9a",
+      "145237fe",
+      "e4f39f7c",
+      "57068619",
+      "5f84f527",
+      "ab3ddd1b",
+      "acdaf6d6",
+      "df5a0410"
+     ],
+     "missing": [],
+     "unnamed": []
+    }
+   ]
+  },
+  {
+   "title": "II. Problem Solving",
+   "lectures": "Lectures 13–14",
+   "sections": [
+    {
+     "title": "A. What is a problem?",
+     "lines": [
+      "Obstacle between present state and goal; the solution is not obvious"
+     ],
+     "refs": [
+      "10:2"
+     ],
+     "questions": [
+      "63478461",
+      "5003f37d"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "B. Gestalt approach",
+     "lines": [
+      "Representation and restructuring (Köhler’s circle problem)",
+      "Insight and the “aha” experience; Metcalfe & Wiebe (1987) warmth ratings, insight vs. non-insight problems"
+     ],
+     "refs": [
+      "10:3",
+      "10:4",
+      "10:5",
+      "10:6",
+      "10:7"
+     ],
+     "questions": [
+      "7aa3c7ee",
+      "c8f38557",
+      "3fe3b7ff",
+      "a0c77481",
+      "7cf4f7fa"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "C. Obstacles to problem solving",
+     "lines": [
+      "Fixation",
+      "Functional fixedness: candle problem, two-string problem",
+      "Mental set: water-jug problem"
+     ],
+     "refs": [
+      "10:8",
+      "10:9",
+      "10:10",
+      "10:11"
+     ],
+     "questions": [
+      "cf4d10a4",
+      "0306ceb5",
+      "c07b64b5",
+      "86237e4e",
+      "d833c22f"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "D. Information-processing approach (Newell & Simon)",
+     "lines": [
+      "Problem space: initial, intermediate and goal states; operators",
+      "Tower of Hanoi",
+      "Means-end analysis and subgoals"
+     ],
+     "refs": [
+      "10:12",
+      "10:13",
+      "10:14",
+      "10:17",
+      "10:18"
+     ],
+     "questions": [
+      "db947baf",
+      "38730f1a",
+      "974516b3",
+      "268b123b",
+      "43cac872"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "E. How a problem is stated",
+     "lines": [
+      "Mutilated-checkerboard problem (“bread and butter” condition)",
+      "Think-aloud protocol"
+     ],
+     "refs": [
+      "10:19",
+      "10:20",
+      "10:21",
+      "10:22"
+     ],
+     "questions": [
+      "6208da30",
+      "ee98dac0",
+      "f41d8d4b",
+      "41f90e43"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "F. Analogical problem solving",
+     "lines": [
+      "Source vs. target problem; analogical transfer",
+      "Russian marriage problem → mutilated checkerboard",
+      "Duncker’s radiation problem and the fortress story",
+      "Gick & Holyoak: noticing, mapping, applying",
+      "Surface vs. structural features; lightbulb problem versions",
+      "Analogical encoding; analogical paradox; in vivo research"
+     ],
+     "refs": [
+      "11:3",
+      "11:4",
+      "11:5",
+      "11:6",
+      "11:7",
+      "11:8",
+      "11:9",
+      "11:10",
+      "11:11",
+      "11:12",
+      "11:13",
+      "11:14",
+      "11:15",
+      "11:16",
+      "11:17"
+     ],
+     "questions": [
+      "370ec204",
+      "1305f82d",
+      "676a8f63",
+      "3e8697c7",
+      "eef74591",
+      "68c8fb3f",
+      "4a222c5f"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "G. Expertise",
+     "lines": [
+      "Chase & Simon (1973): chess masters, game vs. random positions",
+      "Chi et al. (1982): experts sort physics problems by structure, novices by surface features",
+      "Expert strengths and limits (more time analyzing, no edge outside their field, less flexible)"
+     ],
+     "refs": [
+      "11:18",
+      "11:19",
+      "11:20",
+      "11:21",
+      "11:22"
+     ],
+     "questions": [
+      "27e6f415",
+      "661c6f15",
+      "c93514bb",
+      "1cdd6c7d",
+      "f5feb20c"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "H. Creative problem solving",
+     "lines": [
+      "Divergent thinking",
+      "Stages of the creative process",
+      "When too much knowledge hinders creativity"
+     ],
+     "refs": [
+      "11:23",
+      "11:24"
+     ],
+     "questions": [
+      "bca45f8e",
+      "5fb153ec",
+      "5c14f403",
+      "572ca56d"
+     ],
+     "missing": [],
+     "unnamed": []
+    }
+   ]
+  },
+  {
+   "title": "III. Judgment, Decision Making & Reasoning",
+   "lectures": "Lectures 15–16",
+   "sections": [
+    {
+     "title": "A. Key terms",
+     "lines": [
+      "Judgments vs. decisions vs. reasoning"
+     ],
+     "refs": [
+      "12:2"
+     ],
+     "questions": [
+      "35bd464b",
+      "6908e01d"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "B. Inductive reasoning",
+     "lines": [
+      "Argument strength: representativeness, number and quality of observations",
+      "Role in science and everyday life"
+     ],
+     "refs": [
+      "12:2",
+      "12:3",
+      "12:4"
+     ],
+     "questions": [
+      "99eeac37",
+      "1970c667",
+      "38923475",
+      "5a15154b"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "C. Heuristics",
+     "lines": [
+      "Availability heuristic: words starting with r; causes-of-death pairs",
+      "Representativeness heuristic",
+      "Base rates: Robert the librarian vs. farmer; lawyers vs. engineers",
+      "Conjunction rule: the Linda problem",
+      "Law of large numbers: the hospital problem"
+     ],
+     "refs": [
+      "12:5",
+      "12:6",
+      "12:7",
+      "12:8",
+      "12:9",
+      "12:10",
+      "12:11",
+      "12:12",
+      "12:13",
+      "12:14"
+     ],
+     "questions": [
+      "9a9398ce",
+      "ae3e35f9",
+      "bbbd12b9",
+      "b13cd37b",
+      "7abce26f",
+      "8ff71459"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "D. Biases in judgment",
+     "lines": [
+      "Illusory correlations and stereotypes",
+      "Myside bias: Lord et al. (1979), capital punishment",
+      "Confirmation bias: Wason’s 2-4-6 task"
+     ],
+     "refs": [
+      "12:15",
+      "12:16",
+      "12:17"
+     ],
+     "questions": [
+      "5c183d70",
+      "9338fa54",
+      "d188108a",
+      "1d3480ce",
+      "a5437c85"
+     ],
+     "missing": [],
+     "unnamed": [
+      {
+       "guide": "Confirmation bias: Wason’s 2-4-6 task",
+       "ref": "12:17"
+      }
+     ]
+    },
+    {
+     "title": "E. Expected utility approach",
+     "lines": [
+      "Assumptions, advantages and problems",
+      "Bowl choice (7/100 vs. 1/10); driving after 9/11"
+     ],
+     "refs": [
+      "12:18",
+      "12:19",
+      "12:20",
+      "12:21"
+     ],
+     "questions": [
+      "28e0d639",
+      "bb3b2e20",
+      "d8e91ad7",
+      "b3ac57ad",
+      "6e4dd50f"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "F. Sacred values",
+     "lines": [
+      "Food-convoy problem (Ritov & Baron, 1999)",
+      "Sacred value protection model; taboo vs. tragic tradeoffs; moral outrage",
+      "Real-world study: Israeli–Palestinian tradeoff deals"
+     ],
+     "refs": [
+      "12:22",
+      "12:23",
+      "12:24",
+      "12:25",
+      "12:26",
+      "12:27",
+      "12:28",
+      "12:29"
+     ],
+     "questions": [
+      "312a14cc",
+      "c43b6b76",
+      "8a002293",
+      "69a656c9",
+      "0f1a1e81",
+      "72d7975f"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "G. Emotions and decisions",
+     "lines": [
+      "Prefrontal damage; anxiety and optimism",
+      "Expected emotions and risk aversion; Kermer et al. (2006)",
+      "Incidental emotions: Simonsohn (2007, 2009) cloudy days; Lerner et al. (2004) sad/disgust clips and pricing"
+     ],
+     "refs": [
+      "13:2",
+      "13:3",
+      "13:4",
+      "13:5",
+      "13:6"
+     ],
+     "questions": [
+      "a8f4ee2b",
+      "06c529db",
+      "2c89a36e",
+      "5773dbda",
+      "7286fd00",
+      "847f9b6d"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "H. Context and presentation of choices",
+     "lines": [
+      "Physicians’ cesarean decisions after prior cases",
+      "Opt-in vs. opt-out organ donation; status quo bias",
+      "Framing effect (Tversky & Kahneman, 1981): gains → risk aversion, losses → risk taking"
+     ],
+     "refs": [
+      "13:7",
+      "13:8",
+      "13:9",
+      "13:11",
+      "13:12"
+     ],
+     "questions": [
+      "8385bfea",
+      "7acdefcf",
+      "9f3d7e03",
+      "ab80a77f",
+      "3ea3fbbe",
+      "d3935885"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "I. Neuroeconomics",
+     "lines": [
+      "Ultimatum game (Sanfey et al., 2003); rejecting unfair offers; anterior insula"
+     ],
+     "refs": [
+      "13:13",
+      "13:14",
+      "13:15"
+     ],
+     "questions": [
+      "8d8b9866",
+      "b6128b15",
+      "f7802546",
+      "3ab4ad5f"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "J. Deductive reasoning",
+     "lines": [
+      "Syllogisms: premises and conclusion; categorical syllogisms",
+      "Validity vs. truth; belief bias",
+      "Mental model approach (Johnson-Laird)",
+      "Conditional syllogisms (“if p, then q”): the four types and which are valid",
+      "Wason four-card problem; falsification principle",
+      "Concrete version (beer/age); permission schema"
+     ],
+     "refs": [
+      "13:16",
+      "13:17",
+      "13:18",
+      "13:19",
+      "13:20",
+      "13:21",
+      "13:22",
+      "13:23",
+      "13:24",
+      "13:25",
+      "13:26",
+      "13:27",
+      "13:28"
+     ],
+     "questions": [
+      "6b812a58",
+      "394d67f9",
+      "5786cc50",
+      "2e03ca0b",
+      "0536d2b1",
+      "18ae6c03",
+      "2f55a94b"
+     ],
+     "missing": [],
+     "unnamed": []
+    }
+   ]
+  },
+  {
+   "title": "IV. Long-Term Memory: Structure",
+   "lectures": "Lectures 17–18",
+   "sections": [
+    {
+     "title": "A. LTM basics",
+     "lines": [
+      "LTM as the “archive” of past events and learned knowledge; works closely with working memory",
+      "Memory tree: sensory, short-term, long-term → declarative (episodic, semantic) vs. procedural/implicit"
+     ],
+     "refs": [
+      "15:3",
+      "15:4",
+      "15:27"
+     ],
+     "questions": [
+      "703ce7fb",
+      "9b17caef",
+      "d89f7ec7"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "B. Telling LTM from STM: the serial position curve (Murdock, 1962)",
+     "lines": [
+      "Primacy effect: early items get more rehearsal → transfer to LTM; Rundus (1971) rehearsal counts",
+      "Recency effect: last items are still in STM; Glanzer & Cunitz (1966): a 30-s counting delay wipes out recency but leaves primacy"
+     ],
+     "refs": [
+      "15:5",
+      "15:6",
+      "15:7"
+     ],
+     "questions": [
+      "35204e18",
+      "792d356f",
+      "423dacdf",
+      "13c933ca"
+     ],
+     "missing": [],
+     "unnamed": [
+      {
+       "guide": "Rundus (1971) rehearsal counts",
+       "ref": "15:6"
+      },
+      {
+       "guide": "Glanzer & Cunitz (1966): a 30-s counting delay wipes out recency but leaves primacy",
+       "ref": "15:7"
+      }
+     ]
+    },
+    {
+     "title": "C. Coding in STM and LTM",
+     "lines": [
+      "Coding: physiological vs. mental approach; visual, auditory and semantic coding in each store",
+      "Wickens et al. (1976): release from proactive interference when the word category changes → semantic coding in STM",
+      "Sachs (1967): changes in meaning are detected, changes in wording are not, and syntax-only changes are missed more over time → semantic coding in LTM",
+      "Recognition vs. free recall vs. cued recall"
+     ],
+     "refs": [
+      "15:8",
+      "15:9",
+      "15:10",
+      "15:11",
+      "15:12",
+      "15:13",
+      "15:14",
+      "16:18"
+     ],
+     "questions": [
+      "12e4566c",
+      "3983f13c",
+      "863813f8",
+      "0ab43a0c",
+      "6cb1c700",
+      "f660e46e"
+     ],
+     "missing": [
+      "Coding: physiological vs. mental approach"
+     ],
+     "unnamed": []
+    },
+    {
+     "title": "D. Locating memory in the brain",
+     "lines": [
+      "Hippocampus and medial temporal lobe: needed to encode new long-term memories",
+      "H.M.: cannot form new explicit LTMs, no primacy; intact digit span, recency, old memories and new motor skills",
+      "Clive Wearing (medial temporal lobe damage); K.F. (parietal damage): poor STM, normal LTM",
+      "Double dissociation (H.M. vs. K.F.): why it shows partial independence and rules out task difficulty",
+      "Ranganath & D’Esposito (2001): face WM vs. LTM tasks; hippocampus most active during the WM delay, parahippocampal gyrus sustained during LTM encoding and reactivated at retrieval"
+     ],
+     "refs": [
+      "15:15",
+      "15:16"
+     ],
+     "questions": [
+      "5f093881",
+      "c826abe1",
+      "585b4b62",
+      "9bb34431",
+      "d9697592"
+     ],
+     "missing": [
+      "Ranganath & D’Esposito (2001): face WM vs. LTM tasks; hippocampus most active during the WM delay, parahippocampal gyrus sustained during LTM encoding and reactivated at retrieval",
+      "H.M.: no primacy",
+      "Clive Wearing (medial temporal lobe damage)",
+      "why the double dissociation rules out task difficulty"
+     ],
+     "unnamed": []
+    },
+    {
+     "title": "E. Episodic vs. semantic memory (Tulving, 1985)",
+     "lines": [
+      "Episodic: specific events, “mental time travel,” no guarantee of accuracy",
+      "Semantic: facts and concepts, no mental time travel; semantic networks with spreading activation",
+      "Barclay & Wellman (1986): diary study; 94% recognition of real entries, but 50% of altered foils and 23% of new foils accepted, worse with time",
+      "Double dissociation: K.C. (no episodic, intact semantic) vs. the Italian woman after encephalitis (intact episodic, impaired semantic)"
+     ],
+     "refs": [
+      "15:18",
+      "15:19",
+      "15:20",
+      "17:23",
+      "17:26"
+     ],
+     "questions": [
+      "a98bd74a",
+      "32c2f661",
+      "2d6570ca"
+     ],
+     "missing": [
+      "Barclay & Wellman (1986): diary study; 94% recognition of real entries, but 50% of altered foils and 23% of new foils accepted, worse with time",
+      "Episodic: no guarantee of accuracy"
+     ],
+     "unnamed": []
+    },
+    {
+     "title": "F. How episodic and semantic memory interact",
+     "lines": [
+      "Knowledge shapes what we notice and remember (curling example)",
+      "Episodic fades to semantic; source amnesia",
+      "Autobiographical memory; personal semantic memory; Levine et al. (2004): overlapping and distinct brain regions",
+      "Familiarity (semantic) vs. recollection (episodic); remember/know procedure",
+      "Semanticization of remote memories"
+     ],
+     "refs": [
+      "15:21",
+      "15:22",
+      "15:23",
+      "15:24",
+      "15:25"
+     ],
+     "questions": [
+      "740842b8",
+      "8568cf3c",
+      "408491c0",
+      "15143db3",
+      "89ebd3cc",
+      "4ef91bb9"
+     ],
+     "missing": [
+      "Knowledge shapes what we notice and remember (curling example)",
+      "Levine et al. (2004): overlapping brain regions"
+     ],
+     "unnamed": [
+      {
+       "guide": "source amnesia",
+       "ref": "15:22"
+      }
+     ]
+    },
+    {
+     "title": "G. Memory and imagining the future",
+     "lines": [
+      "K.C. and D.B. could not imagine their own future (D.B. could imagine public events)",
+      "Addis et al.: remembering the past and imagining the future activate a shared network"
+     ],
+     "refs": [
+      "15:26"
+     ],
+     "questions": [
+      "e89de724",
+      "2de5c2a0"
+     ],
+     "missing": [
+      "K.C. and D.B. could not imagine their own future (D.B. could imagine public events)"
+     ],
+     "unnamed": []
+    },
+    {
+     "title": "H. Implicit (non-declarative) memory",
+     "lines": [
+      "Procedural (skill) memory: H.M. learns mirror drawing without remembering practice",
+      "Knowlton et al. (1996): weather-prediction task; amnesics learn the task but can’t answer questions about it, Parkinson’s patients show the reverse",
+      "Repetition priming: Graf et al. (1985), amnesics poor on free recall but normal on word completion",
+      "Propaganda effect: Perfect & Askew (1994), ads seen in passing rated more favorably",
+      "Classical conditioning (Little Albert); feelings about a person whose name you can’t recall"
+     ],
+     "refs": [
+      "15:27",
+      "15:29",
+      "15:30",
+      "15:31",
+      "15:32",
+      "15:33",
+      "15:34",
+      "15:35",
+      "15:36",
+      "15:37",
+      "15:38",
+      "15:39"
+     ],
+     "questions": [
+      "b959b33c",
+      "6b2bd6ee",
+      "2c54eb8b",
+      "6db56aa5",
+      "1114c9eb",
+      "5733af18"
+     ],
+     "missing": [
+      "Knowlton et al. (1996): weather-prediction task; amnesics learn the task but can’t answer questions about it, Parkinson’s patients show the reverse",
+      "Little Albert",
+      "feelings about a person whose name you can’t recall"
+     ],
+     "unnamed": []
+    }
+   ]
+  },
+  {
+   "title": "V. LTM: Encoding, Retrieval & Consolidation",
+   "lectures": "Lecture 19",
+   "sections": [
+    {
+     "title": "A. Key terms",
+     "lines": [
+      "Encoding, retrieval, consolidation and reconsolidation",
+      "Maintenance vs. elaborative rehearsal"
+     ],
+     "refs": [
+      "16:3",
+      "16:27",
+      "16:40"
+     ],
+     "questions": [
+      "f5dbe81f",
+      "218fd461"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "B. Levels of processing (Craik & Lockhart, 1972)",
+     "lines": [
+      "Shallow (physical features) vs. deep (meaning) processing",
+      "Craik & Tulving (1975): capital letters, rhyme and sentence-completion questions",
+      "Circularity critique: depth is not defined independently of memory performance"
+     ],
+     "refs": [
+      "16:4",
+      "16:5",
+      "16:6"
+     ],
+     "questions": [
+      "b8f06b02",
+      "67cf9c06",
+      "e7ba1de2"
+     ],
+     "missing": [
+      "Circularity critique: depth is not defined independently of memory performance"
+     ],
+     "unnamed": [
+      {
+       "guide": "Levels of processing (Craik & Lockhart, 1972)",
+       "ref": "16:4"
+      }
+     ]
+    },
+    {
+     "title": "C. Other factors that aid encoding",
+     "lines": [
+      "Visual imagery: interacting images in paired-associate learning (about twice the recall)",
+      "Self-reference effect; generation effect (read vs. generate word pairs)",
+      "Organization and retrieval cues: Bransford & Johnson (1972) balloon passage, picture before vs. after vs. none",
+      "Von Restorff (isolation) effect: distinctive items are remembered better",
+      "Testing effect: Roediger & Karpicke (2006), retrieval practice beats rereading after a delay"
+     ],
+     "refs": [
+      "16:7",
+      "16:9",
+      "16:11",
+      "16:12",
+      "16:13"
+     ],
+     "questions": [
+      "76c549f3",
+      "d0b0c4e9",
+      "8da8e539",
+      "4e6dc1d3",
+      "83aaa662"
+     ],
+     "missing": [
+      "Von Restorff (isolation) effect: distinctive items are remembered better"
+     ],
+     "unnamed": [
+      {
+       "guide": "Testing effect: Roediger & Karpicke (2006)",
+       "ref": "16:13"
+      }
+     ]
+    },
+    {
+     "title": "D. Retrieval",
+     "lines": [
+      "Retrieval cues; most forgetting is a failure to retrieve",
+      "Free recall vs. cued recall",
+      "Mantyla (1986): cues are most effective when you generate them yourself"
+     ],
+     "refs": [
+      "16:17",
+      "16:18"
+     ],
+     "questions": [
+      "68c2bcb9",
+      "09c30717"
+     ],
+     "missing": [],
+     "unnamed": [
+      {
+       "guide": "Mantyla (1986): cues are most effective when you generate them yourself",
+       "ref": "16:18"
+      }
+     ]
+    },
+    {
+     "title": "E. Matching conditions at encoding and retrieval",
+     "lines": [
+      "Encoding specificity: underwater vs. on-land diving study; headphones (noise) vs. quiet study",
+      "State-dependent learning: happy vs. sad mood at study and test",
+      "Transfer-appropriate processing: Morris et al. (1977), rhyme-based test favors rhyme encoding → deeper is not always better"
+     ],
+     "refs": [
+      "16:19",
+      "16:20",
+      "16:21",
+      "16:22",
+      "16:23",
+      "16:24",
+      "16:25"
+     ],
+     "questions": [
+      "3fb72976",
+      "1d3cc5a7",
+      "f2089b4d",
+      "283e3223",
+      "eb7029d4",
+      "ac6f97c6"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "F. Consolidation",
+     "lines": [
+      "Müller & Pilzecker (1900): a second list learned immediately disrupts the first; a 6-min delay protects it",
+      "Synaptic consolidation (fast) vs. systems consolidation (slow)",
+      "Hebb (1948); long-term potentiation (LTP); the memory as a pattern across many synapses",
+      "Standard model: hippocampus links cortical areas, reactivation, then cortex alone suffices",
+      "Retrograde amnesia and graded amnesia",
+      "Multiple trace model: Gilboa et al. (2004) hippocampus active for recent and remote memories; Viskontas et al. (2009) remember vs. know responses"
+     ],
+     "refs": [
+      "16:27",
+      "16:28",
+      "16:29",
+      "16:30",
+      "16:31",
+      "16:32",
+      "16:33",
+      "16:34",
+      "16:35",
+      "16:36",
+      "16:37"
+     ],
+     "questions": [
+      "d87def82",
+      "0dd44b32",
+      "2bda2e8f",
+      "d3b10390",
+      "1a293814",
+      "a16dd768"
+     ],
+     "missing": [
+      "Viskontas et al. (2009) remember vs. know responses"
+     ],
+     "unnamed": []
+    },
+    {
+     "title": "G. Reconsolidation",
+     "lines": [
+      "Retrieved memories become fragile again and can be updated",
+      "Nader et al. (2000): rats, tone–shock fear memory, protein-synthesis blocker after reactivation erases the fear response",
+      "Brunet et al. (2008): PTSD, propranolol after recalling the trauma → smaller heart-rate and skin-conductance response a week later",
+      "Hupbach et al. (2007): reminder group recalled less of list 1 (36% vs. 45%) and mixed in list 2 words (24% vs. 5%)"
+     ],
+     "refs": [
+      "16:40",
+      "16:41",
+      "16:42",
+      "16:43",
+      "16:44"
+     ],
+     "questions": [
+      "68fe5f9d",
+      "8979c779",
+      "064e1f22",
+      "ad959356",
+      "4d42fa86"
+     ],
+     "missing": [
+      "Hupbach et al. (2007): the figures 36% vs. 45% and 24% vs. 5%"
+     ],
+     "unnamed": []
+    },
+    {
+     "title": "H. Improving learning and memory",
+     "lines": [
+      "Elaborate; generate and test; spacing effect; sleep after studying",
+      "Avoid the “illusion of learning” (familiarity is not comprehension)"
+     ],
+     "refs": [
+      "16:15",
+      "16:38"
+     ],
+     "questions": [
+      "bee9f460",
+      "bb43e8f6",
+      "a4f4ae13"
+     ],
+     "missing": [],
+     "unnamed": []
+    }
+   ]
+  },
+  {
+   "title": "VI. Knowledge",
+   "lectures": "Lecture 20",
+   "sections": [
+    {
+     "title": "A. Key terms",
+     "lines": [
+      "Conceptual knowledge, concept, categorization, category",
+      "Why categories are useful (“pointers to knowledge”) and why they are hard to define"
+     ],
+     "refs": [
+      "17:2",
+      "17:3",
+      "17:4",
+      "17:5"
+     ],
+     "questions": [
+      "3b85e81d",
+      "a2b87075",
+      "7ce44d39"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "B. Definitional approach",
+     "lines": [
+      "Membership by meeting a definition; works for geometric shapes, fails for everyday objects",
+      "Family resemblance (Wittgenstein)"
+     ],
+     "refs": [
+      "17:6",
+      "17:7"
+     ],
+     "questions": [
+      "b4a09b16",
+      "375982ee"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "C. Prototype approach",
+     "lines": [
+      "Prototype as an average of members; high vs. low prototypicality (robin vs. ostrich)",
+      "Rosch (1975): typicality ratings; link between prototypicality and family resemblance",
+      "Typicality effect: faster sentence verification, typical members named first, stronger priming (color priming study)"
+     ],
+     "refs": [
+      "17:8",
+      "17:9",
+      "17:10",
+      "17:11",
+      "17:12",
+      "17:13",
+      "17:14"
+     ],
+     "questions": [
+      "d16be2d8",
+      "2d6f251d",
+      "e35568d2",
+      "3396707a",
+      "3250b590",
+      "e74535ab"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "D. Exemplar approach",
+     "lines": [
+      "Category represented by stored examples, not an average",
+      "Explains typicality and atypical cases; exemplars for small categories, prototypes for large ones; we may use both"
+     ],
+     "refs": [
+      "17:15",
+      "17:16"
+     ],
+     "questions": [
+      "705fa42f",
+      "33c0804a",
+      "35fb6ddf"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "E. Hierarchical organization",
+     "lines": [
+      "Superordinate (furniture), basic (table), subordinate (kitchen table)",
+      "Rosch et al. (1976): going up loses many features, going down adds few; people name objects at the basic level",
+      "Expertise and culture: Tanaka & Taylor (1991) bird experts; Coley, Medin & Atran (1997) undergraduates vs. horticulturalists, Itza’ Maya"
+     ],
+     "refs": [
+      "17:17",
+      "17:18",
+      "17:19",
+      "17:20",
+      "17:21",
+      "17:22"
+     ],
+     "questions": [
+      "53e20e7d",
+      "2fb61ffc",
+      "712ffcdc",
+      "426fd271",
+      "6edf3f85"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "F. Semantic networks",
+     "lines": [
+      "Collins & Quillian (1969): nodes, links, hierarchy, inheritance, cognitive economy, exceptions stored at lower nodes",
+      "Prediction: more links to travel → slower (“a canary is a bird” vs. “a canary is an animal”)",
+      "Spreading activation and priming: Meyer & Schvaneveldt lexical decision task",
+      "Criticisms: typicality effects, cognitive economy, “a pig is a mammal” slower than “a pig is an animal”"
+     ],
+     "refs": [
+      "17:23",
+      "17:24",
+      "17:25",
+      "17:26",
+      "17:27",
+      "17:28"
+     ],
+     "questions": [
+      "fb2d6c87",
+      "fb9b5d03",
+      "33b34962",
+      "cff5687f",
+      "20ff4625",
+      "781ba442"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "G. Connectionist approach (parallel distributed processing)",
+     "lines": [
+      "Input, hidden and output units; positive and negative connection weights",
+      "Concepts as distributed patterns of activity",
+      "Learning: error signal, back-propagation, small weight changes over many trials",
+      "Graceful degradation; generalization"
+     ],
+     "refs": [
+      "17:29",
+      "17:30",
+      "17:31",
+      "17:32",
+      "17:33",
+      "17:34",
+      "17:35"
+     ],
+     "questions": [
+      "bfa84534",
+      "ac4d9427",
+      "09f118eb",
+      "0e5ad7e8",
+      "10490abd"
+     ],
+     "missing": [],
+     "unnamed": []
+    },
+    {
+     "title": "H. Categories in the brain",
+     "lines": [
+      "Category-specific impairments; living vs. nonliving double dissociation",
+      "Sensory-functional hypothesis (Warrington & Shallice) and its exceptions",
+      "Semantic category approach",
+      "Multiple-factor approach: mechanical devices; crowding",
+      "Embodied approach: reactivation of sensory and motor areas (hammer example)",
+      "What the approaches agree on (distributed knowledge) and where they differ in emphasis"
+     ],
+     "refs": [
+      "17:37",
+      "17:38",
+      "17:39",
+      "17:40",
+      "17:41",
+      "17:42",
+      "17:43",
+      "17:44"
+     ],
+     "questions": [
+      "6363797a",
+      "92697e19",
+      "ed29d138",
+      "f80ee5e9",
+      "453bb208",
+      "89c879c2",
+      "b8eddf30",
+      "b014586b"
+     ],
+     "missing": [],
+     "unnamed": []
+    }
+   ]
+  }
+ ]
+}
