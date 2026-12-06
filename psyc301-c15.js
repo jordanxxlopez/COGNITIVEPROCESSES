@@ -11,6 +11,7 @@
  const KEYS=['A','20','21','22','r20','r21','r22'];
  if(window.PSYC301_V23?.c15){text['23']=window.PSYC301_V23.c15;LABELS['23']='Version 23 · fuller teaching notes, article by article';KEYS.splice(4,0,'23')}
  if(window.PSYC301_V24?.c15){text['24']=window.PSYC301_V24.c15;LABELS['24']='Version 24 · condensed teaching notes, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'24')}
+ if(window.PSYC301_V25?.c15){text['25']=window.PSYC301_V25.c15;LABELS['25']='Version 25 · my notes, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'25')}
  if(!LABELS[state.explanationVersions[ID]])state.explanationVersions[ID]='22';
  const beforeControl=versionControl,beforeBullets=sectionBullets,beforeSection=sectionHTML;
  const sourceId=(m,s)=>s.sourceModule??m.id;
@@ -26,7 +27,7 @@
   if(sourceId(m,s)!==ID||choice()==='A')return beforeBullets(m,s);
   const now=choice(),script=text[now]&&text[now][s.page];
   if(!script)throw Error('Missing collection 15 text '+now+':'+s.page);
-  const follow=(now==='22'||now==='r22'||now==='23'||now==='24')?'<span class="psyc-v22-follow" hidden></span>':'';
+  const follow=(now==='22'||now==='r22'||now==='23'||now==='24'||now==='25')?'<span class="psyc-v22-follow" hidden></span>':'';
   return script.map((b,i)=>(i?'':follow)+prose(b.text)+(b.children.length?`<ul class="psyc-v10-sub">${b.children.map(c=>`<li>${prose(c)}</li>`).join('')}</ul>`:''));
  };
  const link=(href,label)=>href?` <a href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`:'';

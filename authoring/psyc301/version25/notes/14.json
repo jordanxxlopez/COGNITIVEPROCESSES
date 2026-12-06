@@ -1,0 +1,926 @@
+[
+ {
+  "page": 1,
+  "x": 52,
+  "text": "Course: PSYC 301: Cognitive Processes Title of Lecture: Labs & Articles Date: Week 11 Professor: Bryan Shilowich",
+  "kind": "header"
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 1: Phonological Similarity Effect**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "People recall a list worse when the items sound alike than when they sound different. This is the **phonological similarity effect**, though a better name is the **acoustic similarity effect**, since what matters is how the items sound.",
+  "kind": "text",
+  "id": 1
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The effect appears even when letters are only read silently. Readers must be turning what they see into a sound-based code.",
+  "kind": "text",
+  "id": 2
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "The **phonological loop** explains this recoding with two parts. The **phonological store** holds speech-based traces for about 2 seconds before they fade. The **articulatory control process** turns visual items into sound and refreshes traces before they fade.",
+  "kind": "text",
+  "id": 3
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "In a version of **Murray (1968)**, participants saw lists of similar-sounding or different-sounding letters and clicked them back in order. On some trials they said “one, two, three, four” aloud over and over, which is called **articulatory suppression**.",
+  "kind": "text",
+  "id": 4
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "Suppression keeps the articulatory control process busy, so it cannot turn the letters into sound.",
+  "kind": "text",
+  "id": 5
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The model predicts that suppression removes the similarity effect. When letters are never turned into sound, their sounds cannot be confused, so similar and different lists are recalled about equally well.",
+  "kind": "text",
+  "id": 6
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 2: Neighborhood Size Effect**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "An **orthographic neighborhood** is every word you can make by changing one letter of a target word. The word cat has many neighbors, such as bat, cot, and can, so it is a **large neighborhood word**. The word hippopotamus has none, so it is a **small neighborhood word**.",
+  "kind": "text",
+  "id": 7
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "A **phonological neighborhood** works the same way but changes one sound instead of one letter. The two measures usually go together.",
+  "kind": "text",
+  "id": 8
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "**Roodenrys and colleagues (2002)** had people recall word lists in the order they were shown. People recalled more large neighborhood words than small neighborhood words.",
+  "kind": "text",
+  "id": 9
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "Word knowledge stored in **long-term memory** changes performance on a **short-term memory** task.",
+  "kind": "text",
+  "id": 10
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "This means **memory span** cannot be a pure measure of short-term memory capacity, since long-term knowledge affects it.",
+  "kind": "text",
+  "id": 11
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 3: Brown-Peterson Task**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "**Peterson and Peterson (1959)** showed people a **consonant trigram**, three consonants such as XJF. Then they had people count backward by threes from a three-digit number. This counting was a **distractor task** that kept people from rehearsing the letters.",
+  "kind": "text",
+  "id": 12
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "In this version, the counting lasted 3, 6, 9, 12, or 15 seconds. Each trial ended by asking for either the trigram or the final number.",
+  "kind": "text",
+  "id": 13
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Recall of the trigram got worse as the counting went on longer. Doing math seemed too different from remembering letters to cause interference.",
+  "kind": "text",
+  "id": 14
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The conclusion was that a **short-term memory** system holds information for several seconds. Without active rehearsal, that information fades away.",
+  "kind": "text",
+  "id": 15
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "This finding brought back **decay** as an explanation of forgetting. For about 25 years before, forgetting had been blamed almost entirely on interference.",
+  "kind": "text",
+  "id": 16
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 4: Partial Report**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Early research found that people could report only about 4.5 items from a brief glance. **Sperling (1960)** argued that this limit came from trouble recalling the items, not from what people actually saw.",
+  "kind": "text",
+  "id": 17
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "In his **partial-report** method, a 3 by 3 grid of letters flashed for 50 milliseconds. After it disappeared, a tone told people which row to report. A high tone meant the top row, a middle tone meant the middle row, and a low tone meant the bottom row.",
+  "kind": "text",
+  "id": 18
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "When the tone came right away, people were nearly 100% accurate for whichever row was cued.",
+  "kind": "text",
+  "id": 19
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The cue came after the letters were gone, so people must have been reading the row from a **sensory store**, also called the **iconic store**. This store briefly holds a nearly complete copy of everything in view.",
+  "kind": "text",
+  "id": 20
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The store lasts only a few hundred milliseconds. Items fade while people are still reporting them, which produced the old 4.5-item limit.",
+  "kind": "text",
+  "id": 21
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "When the tone was delayed, recall dropped. With a 1-second delay, recall fell back to about 4.5 items.",
+  "kind": "text",
+  "id": 22
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 5: Modality Effect**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "When a list is heard instead of read silently, people are especially good at recalling the last one or two items. This advantage is called the **modality effect**.",
+  "kind": "text",
+  "id": 23
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Lists that are lip-read or silently mouthed show the same end-of-list advantage.",
+  "kind": "text",
+  "id": 24
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Participants heard or saw the digits 1 through 9 in random order and clicked them back in the same order. Half the trials were heard and half were seen.",
+  "kind": "text",
+  "id": 25
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The effect shaped ideas about **sensory memory**, a store of raw, unprocessed sensory input that acts as a backup for recall.",
+  "kind": "text",
+  "id": 26
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The best explanation, from **Neath and Surprenant (2003)**, is that hearing a list adds extra information about how it sounds. Knowing how the list sounded makes the final item easier to recall.",
+  "kind": "text",
+  "id": 27
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 6: Position Error Effect**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Tasks like remembering a phone number require the right items in the right order. Participants saw letters one at a time and then clicked them back in the order shown.",
+  "kind": "text",
+  "id": 28
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "Most items are recalled in their correct position. When an item is misplaced, it usually lands in a neighboring spot. Item 3, for example, tends to appear in position 2 or 4 and rarely appears far away.",
+  "kind": "text",
+  "id": 29
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "These errors are systematic and predictable. Losing an item’s exact place does not mean losing the item completely.",
+  "kind": "text",
+  "id": 30
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "People still remember roughly where the item belonged. Looking only at percent correct would miss this partial memory.",
+  "kind": "text",
+  "id": 31
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 7: Mental Rotation**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "Most people report having mental images, but self-reports cannot tell us whether images truly differ between people. Researchers instead use tasks that seem to require imagery and measure performance as the task changes.",
+  "kind": "text",
+  "id": 32
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "**Shepard and Metzler (1971)** showed pairs of 3D block shapes, with one shape rotated. People judged whether the shapes were the same or mirror images, and they said they turned one shape in their head until it matched the other.",
+  "kind": "text",
+  "id": 33
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "Here the rotations ranged from 0 to 120 degrees, and only correct answers counted toward reaction time.",
+  "kind": "text",
+  "id": 34
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "Reaction time grew as the angle grew, at about one second for every 50 degrees of rotation.",
+  "kind": "text",
+  "id": 35
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "Mental rotation takes time and happens at a constant speed. Mental images seem to behave much like real images.",
+  "kind": "text",
+  "id": 36
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 8: Typical Reasoning**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "People’s estimates of probability often differ from the true probability. The proposed reason is **heuristics**, mental shortcuts that give up some accuracy for speed. They usually work well enough in daily life, but they can lead to wrong judgments.",
+  "kind": "text",
+  "id": 37
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "One striking error is the **conjunction fallacy**. People sometimes judge that A and B both happening is more likely than A happening alone.",
+  "kind": "text",
+  "id": 38
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "Objectively, two events together can never be more likely than either event by itself.",
+  "kind": "text",
+  "id": 39
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "In a version of **Shafir, Smith, and Osherson (1990)**, participants read short descriptions of people. Then they rated, from 1 (impossible) to 8 (certain), how likely each person was to have a certain job or activity.",
+  "kind": "text",
+  "id": 40
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 9: Decision Making**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "The way choices are presented, or **framed**, can change what people pick, even when the situations are otherwise the same. These are called **framing effects**, and many were summarized by **Kahneman and Tversky (1982)**.",
+  "kind": "text",
+  "id": 41
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "Participants imagined themselves in five situations and chose between two options each time. Each person got one of two question sets, which asked essentially the same questions but presented them differently.",
+  "kind": "text",
+  "id": 42
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The two sets differ only in presentation. Any difference in choices between them comes from framing.",
+  "kind": "text",
+  "id": 43
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "These studies rely on imagined situations, so they depend on people answering honestly. Dishonest answers easily produce invalid results.",
+  "kind": "text",
+  "id": 44
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 10: Wason Selection**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "People find it hard to decide which information actually tests an abstract rule. In the **Wason selection task**, people see a rule and four cards, then choose which cards to turn over.",
+  "kind": "text",
+  "id": 45
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "For the rule “If a card has a D on one side, it has a 3 on the other,” with cards D, K, 3, and 7, the correct picks are D and 7. Most people pick D and 3.",
+  "kind": "text",
+  "id": 46
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The 3 card can only confirm the rule. The 7 card can **falsify** it if a D is on the back.",
+  "kind": "text",
+  "id": 47
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "In a version of **Wason and Shapiro (1971)**, participants tested three **abstract** rules about letters and numbers and three **thematic** rules about everyday life.",
+  "kind": "text",
+  "id": 48
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "For “If you borrow my car, you must fill up the gas tank,” the right cards feel obvious: “borrowed car” and “empty gas tank.”",
+  "kind": "text",
+  "id": 49
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "People test rules well when they have relevant experience and poorly when they don’t. With thematic rules they rely on experience, not logic itself. With abstract rules they must rely on logic alone.",
+  "kind": "text",
+  "id": 50
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 11: Monty Hall**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "In this problem, a prize is behind one of three doors. The contestant picks a door, and the host then opens one of the other two to show that it is empty. The contestant can stay or switch, and many people think the choice makes no difference.",
+  "kind": "text",
+  "id": 51
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Switching is always better. Always switching wins about two-thirds of the time, always staying wins about one-third, and switching at random wins about half.",
+  "kind": "text",
+  "id": 52
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The first pick has a 1 in 3 chance of being right, so there is a 2 in 3 chance the prize is behind one of the other two doors.",
+  "kind": "text",
+  "id": 53
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "When the host shows that one of those doors is empty, that whole 2 in 3 chance now belongs to the remaining door.",
+  "kind": "text",
+  "id": 54
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Most people reason poorly about probability, especially when they must combine events.",
+  "kind": "text",
+  "id": 55
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 12: Risky Decisions**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Framing effects also shape choices about risk, where the context or presentation of options makes a big difference. Many of these effects were summarized by **Kahneman and Tversky (1982)**.",
+  "kind": "text",
+  "id": 56
+ },
+ {
+  "page": 4,
+  "x": 519,
+  "text": "continue",
+  "display": true,
+  "kind": "prompt"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Participants played a wheel-of-fortune game, starting with $1000 and trying to end with as much as possible. On each trial they chose between gambling on the wheel or taking a guaranteed outcome.",
+  "kind": "text",
+  "id": 57
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The gamble listed its odds, such as a 75% chance to win $50 and a 25% chance to lose $85. A larger green area on the wheel meant winning was more likely, and a larger red area meant losing was more likely.",
+  "kind": "text",
+  "id": 58
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The sure option was a guaranteed gain, such as $200, or a guaranteed loss, such as $10.",
+  "kind": "text",
+  "id": 59
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 13: Functional Fixedness in Young Children**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "**Functional fixedness** happens when knowing an object’s usual use makes it harder to use that object in a new way. **German and Defeyter (2000)** tested 5-, 6-, and 7-year-olds on a problem where a toy bear named Bobo needed to reach a toy on a high shelf.",
+  "kind": "text",
+  "id": 60
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The sure options include both gains and losses. The task can reveal whether people’s willingness to gamble changes depending on whether outcomes are framed as gains or as losses.",
+  "kind": "text",
+  "id": 61
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "[CONTINUE]",
+  "kind": "prompt"
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The solution was to flip over a box and stack blocks on top of it. In one condition, the other objects were placed inside the box, which showed its use as a container. In the other condition, the objects sat next to the box.",
+  "kind": "text",
+  "id": 62
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The 6- and 7-year-olds were much slower to use the box as a support when it had been shown holding things. The 5-year-olds were just as fast in both conditions.",
+  "kind": "text",
+  "id": 63
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "When the box was shown as a container, the 5-year-olds solved the problem faster than both older groups.",
+  "kind": "text",
+  "id": 64
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "When the box was not shown as a container, speed improved with age, as usually expected.",
+  "kind": "text",
+  "id": 65
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "Young children seem to be immune to functional fixedness. The authors propose that young children have a looser idea of what an object is for.",
+  "kind": "text",
+  "id": 66
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Young children see an object’s function as whatever goal someone has for it, not one fixed purpose. That flexibility lets them use the box in a new way more easily.",
+  "kind": "text",
+  "id": 67
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 14: Irrelevant Speech and Serial Recall**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "**Leist and colleagues (2023)** tested third-grade children, around 9 years old, and adults. Participants recalled the order of items shown on a screen while ignoring background speech.",
+  "kind": "text",
+  "id": 68
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "In the verbal task, the items were words shown as pictures. In the spatial task, the items were dot locations.",
+  "kind": "text",
+  "id": 69
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Sound conditions were silence, **steady-state speech** with one syllable repeated, and **changing-state speech** with a series of different syllables.",
+  "kind": "text",
+  "id": 70
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "In the verbal task, both age groups did worse with changing-state speech than with silence or steady-state speech. This drop is the **irrelevant speech effect**, and the extra harm from changing syllables is the **changing-state effect**.",
+  "kind": "text",
+  "id": 71
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Children were hurt more than adults, and only children were also hurt by steady-state speech.",
+  "kind": "text",
+  "id": 72
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The disruption did not fade as the task went on.",
+  "kind": "text",
+  "id": 73
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "In the spatial task, speech had no effect on either age group.",
+  "kind": "text",
+  "id": 74
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "Irrelevant speech interferes with something specific to verbal memory, not with general attention. The likely targets are sound-based memory traces or the silent repeating of words, called **articulatory rehearsal**.",
+  "kind": "text",
+  "id": 75
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Children may be more affected because their sound-based representations are less clearly formed, which makes them easier to disrupt.",
+  "kind": "text",
+  "id": 76
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 15: Cognitive Offloading**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "**Cognitive offloading** means using a physical action, like writing something down, to lower the mental demand of a task. **Morrison and Richmond (2020)** had 114 participants hear lists of 2 to 10 letters and repeat them back in order.",
+  "kind": "text",
+  "id": 77
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "In one block, participants had to rely on memory alone. In the other block, they could choose to write the letters on paper.",
+  "kind": "text",
+  "id": 78
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "Participants also completed tests of **working memory capacity**, the amount of information a person can actively hold in mind at once.",
+  "kind": "text",
+  "id": 79
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Offloading improved recall, especially for longer lists. People also chose to offload more often as the lists got longer.",
+  "kind": "text",
+  "id": 80
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "People with lower working memory capacity did not offload more often or benefit more from offloading.",
+  "kind": "text",
+  "id": 81
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "For the shortest lists, memory alone actually worked better than having the option to write.",
+  "kind": "text",
+  "id": 82
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Offloading appears to be a useful strategy for people across a wide range of memory ability. With very short lists, writing things down may carry a small cost that disappears as the load grows.",
+  "kind": "text",
+  "id": 83
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "**Section 16: The Bat-and-Ball Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "In this problem, a bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. Most people answer 10 cents, but the correct answer is 5 cents.",
+  "kind": "text",
+  "id": 84
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "The traditional explanation is **attribute substitution**. People unconsciously replace the hard problem with an easier one by ignoring the phrase “more than.”",
+  "kind": "text",
+  "id": 85
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "**Hoover and Healy (2019)** tested 382 participants online. Each person solved a standard version with the “more than” phrase and a control version without it, where the simple answer is correct.",
+  "kind": "text",
+  "id": 86
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "The problems used new items, such as a pencil and an eraser. Afterward, participants rated their confidence, estimated how many other people solved the problem, and tried to recall and recognize its wording.",
+  "kind": "text",
+  "id": 87
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Most people who answered wrong still remembered the “more than” phrase. Wrong answerers were also less confident on the standard version and thought fewer people would solve it, which is called **error sensitivity**.",
+  "kind": "text",
+  "id": 88
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "Longer response times went with lower confidence.",
+  "kind": "text",
+  "id": 89
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "These errors are mostly not unconscious. People notice the key phrase and sense that something is off, but they fail to use its meaning correctly.",
+  "kind": "text",
+  "id": 90
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "**Section 17: Framing and Defaults Together**",
+  "kind": "heading"
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The **framing effect** is the tendency to choose the safe option when outcomes are described as gains and the risky option when they are described as losses. The **default effect** is the tendency to stick with an option that has already been selected. **Giuliani and colleagues (2023)** combined both effects in one study.",
+  "kind": "text",
+  "id": 91
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "960 participants made a life-or-death decision about a disease and a financial decision about an economic crisis, each worded as gains or as losses.",
+  "kind": "text",
+  "id": 92
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "Each person saw no preselected option, the sure option preselected, or the risky option preselected. When an option was preselected, they were asked whether they wanted to change it.",
+  "kind": "text",
+  "id": 93
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "People showed the classic framing effect and took more risks with lives than with money. A preselected risky option increased risk taking, but a preselected sure option did not make people more cautious overall.",
+  "kind": "text",
+  "id": 94
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Framing and defaults added together, acting mostly independently of each other.",
+  "kind": "text",
+  "id": 95
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "The lives belonged to people in another country, while the money came from the participant’s own savings. That difference in personal stake may explain why people took more risks with lives.",
+  "kind": "text",
+  "id": 96
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "In an extra question after the choice, participants said why they thought the option had been preselected. People who believed it was the most rational choice followed it most often. People who believed experts suggested it mostly ignored it, and people who believed it came from earlier respondents or from chance rejected it most.",
+  "kind": "text",
+  "id": 97
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "This question was asked after the decision, so these beliefs may partly be explanations people made up to justify what they had already chosen.",
+  "kind": "text",
+  "id": 98
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 18: Peer Influence on the Teenage Brain**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Teenagers take more risks in real life than children or adults. In lab tests done alone, though, they reason about risk about as well as adults. **Albert, Chein, and Steinberg (2013)** propose that the missing factor is peers, since teenagers spend so much of their time with other teenagers.",
+  "kind": "text",
+  "id": 99
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "In their experiments, teenagers took more risks in driving games when peers were present, while adults did not change.",
+  "kind": "text",
+  "id": 100
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Even believing that an unseen peer was watching made teenagers prefer smaller immediate rewards over larger delayed ones.",
+  "kind": "text",
+  "id": 101
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Peer presence did not weaken teenagers’ ability to stop an action, but it did increase their focus on immediate rewards.",
+  "kind": "text",
+  "id": 102
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Their explanation is a gap in brain development. The brain’s reward system changes quickly around puberty, while the **cognitive control system** that supports self-regulation matures slowly across the teenage years.",
+  "kind": "text",
+  "id": 103
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Teenagers are especially sensitive to social rewards. Having peers around puts them in a reward-seeking state, which makes the short-term payoff of a risky choice feel more valuable.",
+  "kind": "text",
+  "id": 104
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "As cognitive control matures, teenagers get better at balancing emotion and reasoning, even in exciting situations. This growth shows up as a gradual increase in the ability to resist peer influence.",
+  "kind": "text",
+  "id": 105
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 19: Peers and the Brain’s Reward Circuitry**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "**Chein and colleagues (2011)** used fMRI to scan adolescents (14 to 18), young adults (19 to 22), and adults (24 to 29) while they played a driving game called the **Stoplight game**.",
+  "kind": "text",
+  "id": 106
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "At each intersection, players could stop and lose time or run the light and risk a crash.",
+  "kind": "text",
+  "id": 107
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Each person played once alone and once while told that two friends were watching from the next room.",
+  "kind": "text",
+  "id": 108
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Adolescents took more risks when their friends were watching, but adults did not. Only adolescents showed more activity in reward regions, the **ventral striatum** and **orbitofrontal cortex**, when watched, and that activity predicted risky choices.",
+  "kind": "text",
+  "id": 109
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Adults used the **lateral prefrontal cortex**, a cognitive control region, more than adolescents did, whether or not anyone was watching.",
+  "kind": "text",
+  "id": 110
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "People who reported more resistance to peer influence showed a smaller peer-related boost in ventral striatum activity.",
+  "kind": "text",
+  "id": 111
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Peers increase teenage risk taking by making the reward of a risky choice feel stronger, not by weakening self-control.",
+  "kind": "text",
+  "id": 112
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "The friends could not talk to the player during decisions, so the effect did not come from direct peer pressure.",
+  "kind": "text",
+  "id": 113
+ }
+]

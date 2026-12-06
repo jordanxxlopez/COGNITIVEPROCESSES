@@ -1,0 +1,1153 @@
+[
+ {
+  "page": 1,
+  "x": 52,
+  "text": "Course: PSYC 301: Cognitive Processes Title of Lecture: Problem Solving & Reasoning I Date: Week 7 & 8 Professor: Bryan Shilowich",
+  "kind": "header"
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 1: What Is a Problem?**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "In cognitive psychology, a **problem** is an **obstacle between a present state and a goal**. You are in one situation, you want to be in another, and something stands in the way of getting there. A problem also has a second feature: **the solution is not immediately obvious**. If you already knew exactly what to do, it would just be a task, not a problem.",
+  "kind": "text",
+  "id": 1
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The **present state** is where you start. It is the situation as it exists right now, before you have done anything to change it.",
+  "kind": "text",
+  "id": 2
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The **goal** is the situation you are trying to reach. Problem solving is the mental work that gets you from the present state to the goal when the route between them is unclear.",
+  "kind": "text",
+  "id": 3
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "The **8-puzzle** fits this definition well. It is a three-by-three frame holding eight numbered tiles and one empty space. A tile next to the empty space can slide into it, and that is the only way tiles can move.",
+  "kind": "text",
+  "id": 4
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "In the starting arrangement, the top row reads 8, blank, 6. The middle row reads 5, 4, 7, and the bottom row reads 2, 3, 1. The numbers are badly scrambled.",
+  "kind": "text",
+  "id": 5
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "In the goal arrangement, the blank sits in the top-left corner and the tiles run in order. The top row reads blank, 1, 2. The middle row reads 3, 4, 5, and the bottom row reads 6, 7, 8.",
+  "kind": "text",
+  "id": 6
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The obstacle is the rule that tiles only slide into the empty space. You cannot pick up a tile and drop it where it belongs. You can see the start and you can see the goal, but the series of slides that connects them is not obvious. That gap between a visible start, a visible goal, and an unclear path is exactly what makes something a problem.",
+  "kind": "text",
+  "id": 7
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 2: The Gestalt Approach**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "**Gestalt psychologists** are best known for their work on perception, but their interests went well beyond it. They also studied **learning, problem solving, and even attitudes and beliefs**. **Koffka (1935)** laid out this broad view. What tied all these areas together was that the Gestalt psychologists took a **perceptual approach** to every one of them. They treated thinking about a problem as similar to seeing an object, where the way you organize what is in front of you decides what you notice.",
+  "kind": "text",
+  "id": 8
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "For Gestalt psychologists, problem solving came down to two ideas.",
+  "kind": "text",
+  "id": 9
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The first is **representing a problem in the mind**. Before you can solve a problem, you have to build some internal picture of it. That picture includes what the parts are and how they relate to each other.",
+  "kind": "text",
+  "id": 10
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The second is **restructuring**. Restructuring means **reorganizing the problem’s representation**, so you see the same parts in a new arrangement. In the Gestalt view, a solution often appears at the moment the representation is restructured.",
+  "kind": "text",
+  "id": 11
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Köhler’s “circle” problem** is the classic case of restructuring. A circle has a radius of length r. Inside one quarter of the circle is a rectangle, with one corner at the circle’s center and the opposite corner touching the edge of the circle. A line called x runs across the rectangle, from one corner to the other. The question is simple: if the radius is r, what is the length of line x?",
+  "kind": "text",
+  "id": 12
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Many people first see x as the slanted side of a triangle. They start trying to work out side lengths they do not have, and they get stuck.",
+  "kind": "text",
+  "id": 13
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The problem becomes easy once you restructure it. A rectangle has two diagonals, and they are always equal in length. Line x is one diagonal. The other diagonal runs from the center of the circle out to the corner touching the circle’s edge. That second diagonal is a radius, so its length is r. Since both diagonals are equal, x is also equal to r.",
+  "kind": "text",
+  "id": 14
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Nothing about the figure changes. What changes is how the solver organizes it. Seeing the shape as a rectangle with a hidden radius, rather than as a triangle with unknown sides, makes the answer immediate.",
+  "kind": "text",
+  "id": 15
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Different people might represent this problem differently**. The way a person pictures the problem in their head is likely to differ from the drawing they are given. One person may focus on the triangle, another on the rectangle, and another on the circle. The Gestalt point is that the representation a person forms, and not the drawing alone, controls whether they reach the solution.",
+  "kind": "text",
+  "id": 16
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 3: Insight and Restructuring**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Solutions are often found by **first perceiving the object and then representing it in a different way**. You take in the problem one way, and then you reorganize it. That reorganization is the **restructuring of the problem’s representation**, the same process at work in Köhler’s circle problem.",
+  "kind": "text",
+  "id": 17
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Gestalt psychologists linked restructuring to **insight**. Insight is the **sudden realization of a problem’s solution**. It often involves **discovering a crucial element** of the problem that you had not noticed before, like realizing that the other diagonal of the rectangle is a radius.",
+  "kind": "text",
+  "id": 18
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The Gestalt psychologists believed that **solutions come to people all of a sudden**. In their view, you do not creep toward the answer step by step. Instead, the answer arrives all at once when the representation clicks into a new form.",
+  "kind": "text",
+  "id": 19
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "This sudden moment is called the **“Aha” experience**. One moment the problem seems impossible, and the next moment the solution seems obvious.",
+  "kind": "text",
+  "id": 20
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Other researchers do not necessarily agree** with this view. Their main objection is that **a lot of our problem solving does not require “Aha” experiences**. Many problems are solved by working steadily through a method, one step at a time, with no sudden flash at the end. So insight may describe some problem solving, but not all of it. This disagreement raises a testable question: are there really two different kinds of problems, one solved suddenly and one solved gradually?",
+  "kind": "text",
+  "id": 21
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 4: Metcalfe and Wiebe’s Test of Insight**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "**Metcalfe and Wiebe (1987)** designed an experiment to tell **insight problems** apart from **noninsight problems**. Their goal was to find evidence that these two kinds of problems are actually solved in different ways.",
+  "kind": "text",
+  "id": 22
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The **insight problems** included the **triangle problem** and the **chain problem**. These are problems where the answer seems to depend on seeing the situation in a new way.",
+  "kind": "text",
+  "id": 23
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The **noninsight problems** were **algebra problems**. Algebra is solved by applying known procedures, one step after another.",
+  "kind": "text",
+  "id": 24
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "Their **hypothesis** made opposite predictions for the two kinds of problems.",
+  "kind": "text",
+  "id": 25
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "For **insight problems**, participants **should not be very good at predicting how near they are to a solution**. If the answer arrives suddenly, a person working on it has no sense of getting closer. They feel far away right up until the moment they solve it.",
+  "kind": "text",
+  "id": 26
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "For **noninsight problems**, solving **involves a more methodical process**. Each step brings the person visibly closer to the end. So participants **should know how close they are to the solution**, and their sense of progress should rise steadily.",
+  "kind": "text",
+  "id": 27
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "To measure this sense of progress, participants made **warmth judgments every 15 seconds** while they worked. A warmth judgment is a rating of how close you feel to the answer, like the children’s game of “warmer” and “colder.”",
+  "kind": "text",
+  "id": 28
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "A **“hot”** rating meant the participant felt they were getting close to the solution. A **“cold”** rating meant they felt far from it.",
+  "kind": "text",
+  "id": 29
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "Collecting a rating every 15 seconds gave a running record of each person’s feeling of progress. The researchers could then look back from the moment of solution and see how that feeling changed over time.",
+  "kind": "text",
+  "id": 30
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 5: The Triangle and Chain Problems**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "The **triangle problem** uses ten dots arranged in a triangle that points up. There is one dot on top, then a row of two, a row of three, and a bottom row of four. The task is to **move three of the dots so that the triangle points to the bottom of the page** instead.",
+  "kind": "text",
+  "id": 31
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The difficulty is that most people try to rebuild the whole shape, which seems to need many moves. The solution comes from seeing that most of the dots can stay where they are.",
+  "kind": "text",
+  "id": 32
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "Move the two end dots of the bottom row up to either side of the row of two, which makes a new top row of four. Then move the single top dot down below the remaining two dots of the old bottom row. The row of three stays in place. The result reads four, three, two, one from top to bottom, so the triangle now points down. Only three dots moved.",
+  "kind": "text",
+  "id": 33
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "The **chain problem** starts with **four separate pieces of chain**, each made of three links. The goal is to join them into **a single closed loop**. **Opening a link costs 2 cents, and closing a link costs 3 cents**, and you **only have 15 cents**.",
+  "kind": "text",
+  "id": 34
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The obvious approach is to open one link at the end of each piece and use it to connect to the next piece. That takes four openings and four closings. The four openings cost 8 cents and the four closings cost 12 cents, for a total of 20 cents. That is over budget.",
+  "kind": "text",
+  "id": 35
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The solution is to take one whole piece apart. Open all three of its links, which costs 6 cents. Use those three open links to connect the other three pieces into a loop, then close them, which costs 9 cents. The total is exactly 15 cents.",
+  "kind": "text",
+  "id": 36
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The key is a change in how you see one of the pieces. Instead of treating all four pieces as things to be connected, you treat one of them as a supply of loose links. That shift in representation is the kind of restructuring that defines an insight problem.",
+  "kind": "text",
+  "id": 37
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 6: Warmth Ratings for Insight and Algebra Problems**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The **warmer/colder ratings** from **Metcalfe and Wiebe (1987)** supported their hypothesis. **Insight problems were solved suddenly**, and **noninsight problems were solved gradually**.",
+  "kind": "text",
+  "id": 38
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The results were plotted as the **median warmth rating** against the **time before the solution**. The warmth scale ran from 0, meaning cold, up to 7, meaning solved. The time axis counted backward in 15-second steps, starting one minute before the solution.",
+  "kind": "text",
+  "id": 39
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "For the **algebra problems**, warmth showed a **gradual increase**. Ratings started around 3 a minute before the solution and climbed steadily, step by step, until they reached 7 at the moment of solving. People working on algebra could feel themselves getting closer.",
+  "kind": "text",
+  "id": 40
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "For the **insight problems**, warmth stayed low and flat, at about 2, for most of the final minute. Even 15 seconds before solving, the rating was only about 3. Then it made a **big jump from 3 to 7** at the very end.",
+  "kind": "text",
+  "id": 41
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "The pattern for insight problems means that people had almost no feeling of being close, even seconds before they found the answer. The solution arrived all at once. This is the pattern the Gestalt idea of a sudden “Aha” experience would predict.",
+  "kind": "text",
+  "id": 42
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The contrast between the two curves is the key finding. Algebra produces a steady rise in the feeling of progress, which fits a methodical process. Insight problems produce a long flat stretch followed by a sudden leap, which fits a sudden restructuring. These results give experimental support to the idea that insight problems really are solved differently from noninsight problems.",
+  "kind": "text",
+  "id": 43
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 7: Fixation, Functional Fixedness, and the Candle Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Gestalt psychologists claimed that one of the major **obstacles to problem solving** is **fixation**. Fixation is the **tendency to focus on a specific characteristic of the problem that keeps people from arriving at a solution**. A person locks onto one way of seeing part of the problem, and that view blocks the restructuring the solution requires.",
+  "kind": "text",
+  "id": 44
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "One important type of fixation is **functional fixedness**. Functional fixedness means **restricting the use of an object to its familiar functions**. If you know an object as a tool for one job, it becomes hard to see that it could do a different job.",
+  "kind": "text",
+  "id": 45
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The **candle problem** is a classic test of functional fixedness. You are in a room with a **vertical corkboard mounted on the wall**. You are given a few materials: candles, a box of matches, and some tacks. The task is to **mount a candle on the corkboard so it will burn without dripping wax on the floor**.",
+  "kind": "text",
+  "id": 46
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The solution is to empty the matchbox, tack the box to the corkboard, and set the candle inside it. The box becomes a small shelf that holds the candle and catches the dripping wax.",
+  "kind": "text",
+  "id": 47
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Many people fail to see this. When the matches are inside the box, people see the box as a **container**. **Seeing the matchboxes as containers inhibited using them as supports**. The familiar function of the box got in the way of seeing a new function for it.",
+  "kind": "text",
+  "id": 48
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The strongest evidence comes from changing how the materials are presented. **Participants who were given empty matchboxes were twice as likely to solve the problem**. An empty box is less strongly tied to its job as a container. That makes it easier to see the box as something that could hold up a candle. So the same object leads to very different success rates depending only on whether its usual function is on display.",
+  "kind": "text",
+  "id": 49
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 8: The Two-String Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The **two-string problem** is another test of **functional fixedness**, which again is the tendency to restrict an object to its familiar functions. It falls under the broader obstacle of **fixation**, focusing on one feature of a problem in a way that blocks the solution.",
+  "kind": "text",
+  "id": 50
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "In the two-string problem, two strings hang from the ceiling of a room. The task is to **tie the two strings together**. The difficulty is that the strings are too far apart. When you hold one string, you cannot stretch far enough to reach the other. The room also contains a few objects, including a chair and a pair of pliers lying on the floor.",
+  "kind": "text",
+  "id": 51
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The solution is to tie the pliers to the end of one string and set it swinging. The pliers act as a weight, so **they can be used to create a pendulum**. While that string swings back and forth, you take hold of the other string, and you catch the swinging one when it comes toward you. Now you hold both and can tie them together.",
+  "kind": "text",
+  "id": 52
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Most people have trouble with this because the **function of pliers gets in the way of seeing them as a weight**. Pliers are known as a tool for gripping and twisting. That familiar use makes it hard to notice that they are also just a heavy object that could weigh down a string.",
+  "kind": "text",
+  "id": 53
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 9: Hints, Restructuring, and Mental Set**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "In the **two-string problem**, a hint made a large difference. The experimenter **“accidentally” set one of the strings in motion**, as if brushing past it by chance. Once this hint was provided, **most of the participants were able to solve it**.",
+  "kind": "text",
+  "id": 54
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The hint never told anyone to use the pliers. It only let people see a string swinging. That was enough for most of them to connect swinging motion with the problem and then think of a way to keep the string swinging.",
+  "kind": "text",
+  "id": 55
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "**In Gestalt terms**, **the solution occurred when the participant restructured their representation**. The person stopped seeing the strings as fixed and the pliers as a tool. They started seeing a string that could swing and an object that could weigh it down.",
+  "kind": "text",
+  "id": 56
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "A second obstacle to problem solving is **mental set**. A mental set is **a preconceived notion about how to approach a problem**. It is **based on a person’s past experiences** with that problem or with **similar problems**.",
+  "kind": "text",
+  "id": 57
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "Mental set and functional fixedness are related, but they are not the same. Functional fixedness is about how you see an object. Mental set is about which method you bring to a problem.",
+  "kind": "text",
+  "id": 58
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "A mental set can be helpful when the familiar method works. It becomes an obstacle when a better or simpler method exists, because the familiar approach keeps you from looking for one.",
+  "kind": "text",
+  "id": 59
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The **water-jug problem** is the standard test of mental set. The task is to **figure out how to obtain a required volume of water, given three empty jars for measuring**. You can fill jars, pour water from one jar into another, and empty them, but you have no other way to measure an amount.",
+  "kind": "text",
+  "id": 60
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "**Section 10: The Water-Jug Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "In the water-jug problem, **each problem specifies the capacities of jugs A, B, and C and a final desired quantity**. The capacities are given in quarts. **The task is to figure out how to use the jugs with these capacities to measure out the desired quantity**. Participants work through a series of eight such problems, one after another.",
+  "kind": "text",
+  "id": 61
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The first problem has a jug A that holds 21 quarts, a jug B that holds 127 quarts, and a jug C that holds 3 quarts. The goal is exactly 100 quarts. The solution takes four steps:",
+  "kind": "text",
+  "id": 62
+ },
+ {
+  "page": 6,
+  "x": 89,
+  "text": "1. Fill jug B completely, so it holds 127 quarts.",
+  "kind": "text",
+  "id": 63
+ },
+ {
+  "page": 6,
+  "x": 87,
+  "text": "2. Pour from B into A until A is full. This removes 21 quarts and leaves 106 quarts in B.",
+  "kind": "text",
+  "id": 64
+ },
+ {
+  "page": 6,
+  "x": 87,
+  "text": "3. Pour from B into C until C is full. This removes 3 quarts and leaves 103 quarts in B.",
+  "kind": "text",
+  "id": 65
+ },
+ {
+  "page": 6,
+  "x": 87,
+  "text": "4. Empty C, then fill it from B again. This removes another 3 quarts and leaves exactly 100 quarts in B.",
+  "kind": "text",
+  "id": 66
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "That method can be written as one rule. You take the large jug, subtract jug A once, and subtract jug C twice:",
+  "kind": "text",
+  "id": 67
+ },
+ {
+  "page": 6,
+  "x": 229,
+  "text": "B − A − 2C = desired quantity",
+  "display": true,
+  "kind": "text",
+  "id": 68
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "For the first problem, the numbers work out like this:",
+  "kind": "text",
+  "id": 69
+ },
+ {
+  "page": 6,
+  "x": 251,
+  "text": "127 − 21 − 2(3) = 100",
+  "display": true,
+  "kind": "text",
+  "id": 70
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The same rule solves **every problem in the series**. After the first few problems, participants have used it again and again, and it becomes their mental set. They expect each new problem to need the same long procedure.",
+  "kind": "text",
+  "id": 71
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The last problems in the series also have **much simpler solutions**.",
+  "kind": "text",
+  "id": 72
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "In problem 7, jug A holds 15 quarts and jug C holds 3 quarts, and the goal is 18 quarts. You can simply fill A and C and combine them:",
+  "kind": "text",
+  "id": 73
+ },
+ {
+  "page": 6,
+  "x": 256,
+  "text": "A + C = 15 + 3 = 18",
+  "display": true,
+  "kind": "text",
+  "id": 74
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "In problem 8, jug A holds 28 quarts and jug C holds 3 quarts, and the goal is 25 quarts. You can fill A and pour off enough to fill C once:",
+  "kind": "text",
+  "id": 75
+ },
+ {
+  "page": 6,
+  "x": 256,
+  "text": "A − C = 28 − 3 = 25",
+  "display": true,
+  "kind": "text",
+  "id": 76
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The long rule still works on these problems, but it takes more steps than needed.",
+  "kind": "text",
+  "id": 77
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "The key result is that **the mental set inhibited participants from using the simpler solution**. People who had built up the habit of using kept using it, even when a one-step or two-step answer was right in front of them. Their past experience with similar problems shaped how they approached the new ones. A method that had been helpful earlier became an obstacle that hid the easier path.",
+  "kind": "text",
+  "id": 78
+ },
+ {
+  "page": 7,
+  "x": 342,
+  "text": "B − A − 2C",
+  "display": true,
+  "kind": "text",
+  "id": 79
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "[CONTINUE]",
+  "kind": "prompt"
+ },
+ {
+  "page": 7,
+  "x": 519,
+  "text": "continue",
+  "display": true,
+  "kind": "prompt"
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 11: The Information-Processing Approach**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "A different way of thinking about problems came from **Newell and Simon (1956)**, who created a computer program called the **Logic Theorist**. The Logic Theorist was built to solve logic problems by working through them step by step. This work led to the **information-processing approach** to problem solving.",
+  "kind": "text",
+  "id": 80
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Newell and Simon **described problem solving as a process that involves search**. The Gestalt psychologists focused mainly on two moments, the **initial structure** of a problem and the **new structure achieved when the problem is solved**. Newell and Simon cared about everything that happens in between.",
+  "kind": "text",
+  "id": 81
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "In their view, problem solving is **a search that occurs between the posing of the problem and its solution**. They described it as **“searching for a way to reach a goal”** and as **“getting around road-blocks.”**",
+  "kind": "text",
+  "id": 82
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "So instead of waiting for a sudden reorganization, the solver moves through a series of steps. Each step brings them to a new situation, and they keep searching until they reach the goal.",
+  "kind": "text",
+  "id": 83
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "To describe this search, Newell and Simon used the idea of a **problem space**. The problem space includes every situation a problem can be in, from the start to the finish.",
+  "kind": "text",
+  "id": 84
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "The **initial state** is made up of **the conditions at the beginning of the problem**.",
+  "kind": "text",
+  "id": 85
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "The **intermediate states** are all the situations the problem passes through as the solver makes moves. There can be one intermediate state or a great many.",
+  "kind": "text",
+  "id": 86
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "The **goal state** is **the solution of the problem**. Solving the problem means getting from the initial state to the goal state by moving through intermediate states.",
+  "kind": "text",
+  "id": 87
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 12: Operators and the Tower of Hanoi**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Operators** are the actions that move a problem from one state to another. They come with **rules that specify which moves are allowed and which are not**. Each time the solver applies an operator, it **takes the problem from one state to another**. The operators and their rules decide which paths through the problem space are possible.",
+  "kind": "text",
+  "id": 88
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The **Tower of Hanoi** is a classic problem for studying operators and states. It uses three pegs and a set of disks of different sizes.",
+  "kind": "text",
+  "id": 89
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "In the **initial state**, all the disks sit on the first peg. They are stacked from largest on the bottom to smallest on top.",
+  "kind": "text",
+  "id": 90
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "In the **goal state**, the same stack sits on the third peg in the same order.",
+  "kind": "text",
+  "id": 91
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Three rules limit which moves are allowed.",
+  "kind": "text",
+  "id": 92
+ },
+ {
+  "page": 8,
+  "x": 89,
+  "text": "1. **Disks are moved one at a time** from one peg to another.",
+  "kind": "text",
+  "id": 93
+ },
+ {
+  "page": 8,
+  "x": 87,
+  "text": "2. **A disk can be moved only when there are no disks on top of it**. You can only take the top disk of a stack.",
+  "kind": "text",
+  "id": 94
+ },
+ {
+  "page": 8,
+  "x": 87,
+  "text": "3. **A larger disk cannot be placed on top of a smaller disk**.",
+  "kind": "text",
+  "id": 95
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "These rules are what make the problem hard. Without them, you could just lift the whole stack and set it on the third peg. With them, you have to plan a sequence of single moves that never puts a bigger disk above a smaller one.",
+  "kind": "text",
+  "id": 96
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 13: How Long a Tower of Hanoi Solution Can Take**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Solving the Tower of Hanoi takes a long series of moves, even with only a few disks. A complete solution for a four-disk tower passes through sixteen arrangements, which means fifteen separate moves. In each move, one disk shifts to another peg. Gradually the stack is rebuilt on the third peg, and no larger disk ever sits on a smaller one.",
+  "kind": "text",
+  "id": 97
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The number of moves grows enormously as disks are added. **With 64 disks, it would take a trillion years to solve the problem, even if each move were made in one second and every move were correct**. The rules stay the same as more disks are added, but the problem space becomes huge. The length of the path from the initial state to the goal state grows far faster than the number of disks.",
+  "kind": "text",
+  "id": 98
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 14: The 8-Puzzle as a Problem Space**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The **8-puzzle** can be described in the same terms as the Tower of Hanoi. The scrambled starting arrangement is the **initial state**. Its top row reads 8, blank, 6. Its middle row reads 5, 4, 7, and its bottom row reads 2, 3, 1.",
+  "kind": "text",
+  "id": 99
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The ordered arrangement is the **goal state**. Its top row reads blank, 1, 2. Its middle row reads 3, 4, 5, and its bottom row reads 6, 7, 8.",
+  "kind": "text",
+  "id": 100
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The **operator** is sliding a tile into the empty space. Every slide produces a new **intermediate state**. Solving the puzzle means finding a series of slides that leads from the scrambled arrangement to the ordered one.",
+  "kind": "text",
+  "id": 101
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 15: Searching the 8-Puzzle Problem Space**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "A problem space can be drawn as a **tree of states**. Each box in the tree is one arrangement of the 8-puzzle. Each line connecting two boxes is one move, meaning one use of an operator.",
+  "kind": "text",
+  "id": 102
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "In this tree, the initial state is at the top. Its top row reads 2, 8, 3. Its middle row reads 1, 6, 4, and its bottom row reads 7, blank, 5. The goal state appears far down the tree, at the forty-sixth arrangement. That goal reads 1, 2, 3 on top, then 8, blank, 4 in the middle, then 7, 6, 5 on the bottom.",
+  "kind": "text",
+  "id": 103
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "From the starting arrangement, three different moves are possible. The blank can be filled by the tile to its left, the tile above it, or the tile to its right. So the tree splits into three branches right away.",
+  "kind": "text",
+  "id": 104
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "Each of those new states allows more moves, so each one splits again. After only five levels, the tree already holds forty-six different states.",
+  "kind": "text",
+  "id": 105
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "Only one path through all of these branches leads to the goal. Most branches lead somewhere else.",
+  "kind": "text",
+  "id": 106
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The tree makes the size of the search clear. Even a small puzzle opens up many possible states after just a few moves. A solver who tried every branch would waste a lot of effort, so they need some way to choose which moves are worth making.",
+  "kind": "text",
+  "id": 107
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 16: Means-End Analysis**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "**According to Newell and Simon, we have to search the problem space to find a solution**. The question is how people search it without trying every possible path.",
+  "kind": "text",
+  "id": 108
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "One answer is a strategy called **means-end analysis**. The goal of means-end analysis is to **reduce the difference between the initial state and the goal state**. At each point, you compare where you are with where you want to be. Then you choose a move that makes that difference smaller.",
+  "kind": "text",
+  "id": 109
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "A key part of means-end analysis is creating **subgoals**. Subgoals are **intermediate states that are closer to the goal**. Instead of trying to reach the final goal in one leap, you break the problem into smaller targets. Reaching each one brings you nearer to the solution.",
+  "kind": "text",
+  "id": 110
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "**For the Tower of Hanoi, applying means-end analysis reduces the size of the difference between the initial and goal states**. The full task, moving the whole stack, is too large to plan at once. Setting subgoals turns it into a series of smaller problems that are each easy to solve.",
+  "kind": "text",
+  "id": 111
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 17: Subgoals in the Tower of Hanoi**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "In a three-disk Tower of Hanoi, the biggest difference between the start and the goal is the large disk. It sits at the bottom of the first peg and needs to end up at the bottom of the third peg. Means-end analysis focuses on reducing that difference.",
+  "kind": "text",
+  "id": 112
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The solution can be divided into three subgoals.",
+  "kind": "text",
+  "id": 113
+ },
+ {
+  "page": 10,
+  "x": 89,
+  "text": "1. **Subgoal 1: free up the large disk.** The large disk cannot move while other disks sit on top of it. So the small disk goes to the third peg first. Then the medium disk goes to the second peg. Now the large disk is alone on the first peg.",
+  "kind": "text",
+  "id": 114
+ },
+ {
+  "page": 10,
+  "x": 87,
+  "text": "2. **Subgoal 2: free up the third peg.** The large disk needs an empty third peg to land on, but the small disk is sitting there. So the small disk moves onto the medium disk on the second peg. That leaves the third peg empty.",
+  "kind": "text",
+  "id": 115
+ },
+ {
+  "page": 10,
+  "x": 87,
+  "text": "3. **Subgoal 3: move the large disk onto the third peg.** With both the disk and the peg free, the large disk moves to the third peg. The biggest difference between the current state and the goal state is now gone.",
+  "kind": "text",
+  "id": 116
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "Each subgoal is a smaller problem that is much easier to solve than the whole task. Reaching each subgoal moves the problem into an intermediate state that is closer to the goal. After the large disk is in place, the same kind of reasoning is used to move the two smaller disks on top of it.",
+  "kind": "text",
+  "id": 117
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 18: The Importance of How a Problem Is Stated**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**One of the main contributions of Newell and Simon’s approach** is that it **provided a way to specify the possible pathways from the initial state to the goal state**. By describing states and operators, researchers could map out every route through a problem.",
+  "kind": "text",
+  "id": 118
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "However, **there is more to problem solving than specifying the problem state**. Two problems can have exactly the same structure and still differ in how hard they feel. **How a problem is stated can affect its difficulty**. The wording and presentation of a problem can push people toward a helpful representation or a misleading one.",
+  "kind": "text",
+  "id": 119
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "The **mutilated-checkerboard problem** is a key example of this effect.",
+  "kind": "text",
+  "id": 120
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 19: The Mutilated-Checkerboard Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "A standard checkerboard has **64 squares**. It **can be completely covered by placing 32 dominoes on the board**, with **each domino covering 2 squares**. Thirty-two dominoes times two squares each gives exactly sixty-four squares, so the board is covered with nothing left over.",
+  "kind": "text",
+  "id": 121
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "The **mutilated-checkerboard problem** changes the board. Two opposite corners are removed, which leaves 62 squares. The question is whether **we can now cover the remaining squares with 31 dominoes**.",
+  "kind": "text",
+  "id": 122
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "The counting seems to work. Thirty-one dominoes times two squares each gives sixty-two squares. So many people expect the answer to be yes, and they start trying arrangement after arrangement.",
+  "kind": "text",
+  "id": 123
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "The answer is no. Opposite corners of a checkerboard are always the same color, so removing them takes away two squares of one color. That leaves thirty-two squares of one color and only thirty of the other.",
+  "kind": "text",
+  "id": 124
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "Every domino covers one square of each color. Thirty-one dominoes would need thirty-one squares of each color, but the board no longer has that. So the board cannot be covered, no matter how the dominoes are placed.",
+  "kind": "text",
+  "id": 125
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 20: Problem Statement and Difficulty in the Checkerboard Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**The key to solving the mutilated-checkerboard problem** is understanding two facts.",
+  "kind": "text",
+  "id": 126
+ },
+ {
+  "page": 11,
+  "x": 89,
+  "text": "1. **Each domino covers two squares.**",
+  "kind": "text",
+  "id": 127
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "2. **These two squares must be of different colors.**",
+  "kind": "text",
+  "id": 128
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "Once a solver puts these two facts together with the colors of the removed corners, the answer follows right away. Without them, the solver is left searching through a huge number of possible domino arrangements.",
+  "kind": "text",
+  "id": 129
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "In the experiment, the **conditions differed in how much information was provided about the squares**. There were four versions of the board.",
+  "kind": "text",
+  "id": 130
+ },
+ {
+  "page": 11,
+  "x": 89,
+  "text": "1. A **blank board**, with no colors at all.",
+  "kind": "text",
+  "id": 131
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "2. A **colored board**, with the usual alternating squares.",
+  "kind": "text",
+  "id": 132
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "3. A board with the words **black** and **pink** written on the squares.",
+  "kind": "text",
+  "id": 133
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "4. A board with the words **bread** and **butter** written on the squares.",
+  "kind": "text",
+  "id": 134
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "The problem was **easier to solve when the information provided pointed toward the correct representation of the problem**.",
+  "kind": "text",
+  "id": 135
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "The **“bread and butter” condition emphasized the difference between the squares**. Bread and butter are a familiar pair of different things that always go together. That pairing draws attention to the idea that each domino joins one square of each kind.",
+  "kind": "text",
+  "id": 136
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "**Participants solved this condition twice as fast as the blank condition**. The board, the dominoes, and the rules were identical in every condition. Only the way the squares were labeled changed, and that change alone cut solving time in half.",
+  "kind": "text",
+  "id": 137
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 21: The Think-Aloud Protocol**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "To learn what was happening in people’s minds, researchers used a **think-aloud protocol**. In this method, participants **say aloud what they are thinking while solving a problem**.",
+  "kind": "text",
+  "id": 138
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "Participants are **instructed not to describe what they are doing**. Instead, they **verbalize new thoughts** as those thoughts occur. The point is to capture the thinking, not just the actions.",
+  "kind": "text",
+  "id": 139
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "The **goal** of the method is to find out **what information the participant is attending to while solving the problem**. This gives researchers a record of how a person’s understanding of the problem changes from moment to moment.",
+  "kind": "text",
+  "id": 140
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "In the checkerboard problem, the think-aloud records revealed a **shift in how participants perceived the elements of the problem**.",
+  "kind": "text",
+  "id": 141
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "**Participants got the problem after realizing that the words “bread” and “butter” were important**. Before that, they treated the labels as unimportant decoration. Once they noticed that the labels marked two different kinds of squares, they saw that each domino must cover one of each kind, and the solution followed.",
+  "kind": "text",
+  "id": 142
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "This change is **similar to the Gestalt idea of a representational shift**. The solver reorganizes how they see the problem, and that new representation opens the way to the answer. So even research from the information-processing approach found the kind of restructuring the Gestalt psychologists described.",
+  "kind": "text",
+  "id": 143
+ }
+]

@@ -1,0 +1,1161 @@
+[
+ {
+  "page": 1,
+  "x": 52,
+  "text": "Course: PSYC 301: Cognitive Processes Title of Lecture: Problem Solving & Reasoning II Date: Week 8 & 9 Professor: Bryan Shilowich",
+  "kind": "header"
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 1: Two Views of Problem Solving**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "**Problem solving** can be understood in two main ways. The first view treats problem solving as **reorganization and insight**. In this view, a problem is solved when a person suddenly sees it in a new way and rearranges how the parts of the problem fit together. The solution often seems to arrive all at once, as a moment of **insight**, after the person reorganizes how they represent the problem in their mind.",
+  "kind": "text",
+  "id": 1
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "The second view treats **problem solving as search**. Here, the solution is not a sudden flash. Instead, it comes from a search that takes place between the moment the problem is posed and the moment it is solved. The solver starts in one state, the problem as given, and works step by step toward another state, the solution. Each step moves the solver through the possible paths that could lead to the goal.",
+  "kind": "text",
+  "id": 2
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "There is **more to problem solving than specifying the problem state**. Knowing where you start and where you want to end up does not guarantee that you will find the path between them. Two people can be given the same starting point and the same goal and still differ a great deal in how easily they solve the problem.",
+  "kind": "text",
+  "id": 3
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "One major reason for this difference is that **how a problem is stated can affect its difficulty**. The same underlying problem can feel easy when it is described one way and nearly impossible when it is described another way. The wording and framing guide which features of the problem a person pays attention to, and that in turn shapes which solution paths they consider.",
+  "kind": "text",
+  "id": 4
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The **mutilated-checkerboard problem** is a well-known example of a problem whose difficulty depends heavily on how it is represented. It is explained in detail in Section 4.",
+  "kind": "text",
+  "id": 5
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 2: The Russian Marriage Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "One powerful way to solve a new problem is to **use the solution to a similar problem as a guide**. When a person has already solved one problem, the logic of that solution can sometimes be carried over to a new problem that has the same basic structure, even if the two problems look very different on the surface.",
+  "kind": "text",
+  "id": 6
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "The **Russian marriage problem** is a classic problem used to study this process. In a small Russian village, there were 32 bachelors and 32 unmarried women. After a lot of work, the village matchmaker arranged 32 highly satisfactory marriages, and the village was proud and happy. Then, one drunken night, two bachelors held a test of strength by stuffing each other with pierogies, and both of them died.",
+  "kind": "text",
+  "id": 7
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The question is whether the matchmaker can quickly rearrange things to create **31 heterosexual marriages among the 62 survivors**.",
+  "kind": "text",
+  "id": 8
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The answer is no. After the two bachelors die, the village has 30 men and 32 women. Each heterosexual marriage needs exactly one man and one woman. With only 30 men, no more than 30 such marriages are possible, so 31 marriages cannot be formed no matter how the matchmaker rearranges the couples.",
+  "kind": "text",
+  "id": 9
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "In this version of the problem, the solution feels fairly obvious. The story makes the key fact clear: every pair must contain one member of each type, and the two types are no longer equal in number. That key fact is exactly what makes this problem useful as a guide for solving another problem.",
+  "kind": "text",
+  "id": 10
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 3: The Mutilated-Checkerboard Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The **mutilated-checkerboard problem** uses a standard checkerboard of 64 squares that alternate between two colors. Two squares at opposite corners have been cut away. Those two removed squares are the same color. This leaves 62 squares. The solver also has dominoes, and each domino is exactly the size of two neighboring squares.",
+  "kind": "text",
+  "id": 11
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The question is whether the 62 remaining squares can be completely covered by 31 dominoes, with no overlaps and no gaps.",
+  "kind": "text",
+  "id": 12
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Most people find this problem very hard when it is stated in terms of squares and dominoes. They often try to picture or test many different ways of laying the dominoes on the board. This is a search through a huge number of possible arrangements, and it rarely leads to an answer.",
+  "kind": "text",
+  "id": 13
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The key to the solution is the **color of the squares**. Any domino placed on the board covers two neighboring squares, and neighboring squares are always different colors. That means every domino must cover **one square of each color**.",
+  "kind": "text",
+  "id": 14
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The two removed corner squares were the same color. So the board now has 32 squares of one color but only 30 squares of the other color.",
+  "kind": "text",
+  "id": 15
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Covering 62 squares with 31 dominoes would require 31 squares of each color. The board does not have that, so the covering is **impossible**.",
+  "kind": "text",
+  "id": 16
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "This problem has exactly the same structure as the Russian marriage problem. In both cases, each unit must pair one member of each type, either a man and a woman or a square of each color. In both cases, two members of the same type were removed. The mutilated-checkerboard problem connects directly to the Russian marriage problem through **analogical problem solving**, explained in Section 4.",
+  "kind": "text",
+  "id": 17
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 4: Analogical Problem Solving and Analogical Transfer**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Analogical problem solving** means using the solution to a similar problem to guide the solution to a new problem. The person does not start from nothing. Instead, they recognize that a new problem works like one they already know, and they borrow the reasoning from the familiar problem.",
+  "kind": "text",
+  "id": 18
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "In this case, the **Russian marriage problem** serves as the **source problem**, and the **mutilated-checkerboard problem** serves as the **target problem**.",
+  "kind": "text",
+  "id": 19
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Analogical transfer** is the transfer of a solution from one problem to another. The transfer goes from the source problem to the target problem.",
+  "kind": "text",
+  "id": 20
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "The **target problem** is the problem a person is actually trying to solve. In this example, it is the mutilated checkerboard.",
+  "kind": "text",
+  "id": 21
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The **source problem** is another problem that shares some similarities with the target problem. In this example, it is the Russian marriage problem. Its solution is already known, or is easier to see, so it can serve as a model.",
+  "kind": "text",
+  "id": 22
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "**Learning about the Russian marriage problem improves the ability to solve the mutilated-checkerboard problem.** Once a person understands that marriages require one man and one woman, they are more likely to realize that a domino requires one square of each color.",
+  "kind": "text",
+  "id": 23
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The marriage story makes the pairing rule obvious. The checkerboard hides that same rule behind a visual task of placing pieces.",
+  "kind": "text",
+  "id": 24
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "Analogical transfer works when the solver carries the pairing rule from the source to the target. That move changes the checkerboard from a frustrating search into a simple counting problem.",
+  "kind": "text",
+  "id": 25
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 5: Duncker’s Radiation Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "**Duncker’s radiation problem** is one of the most widely used problems for studying analogical problem solving. It asks the solver to imagine being a doctor whose patient has a malignant tumor in his stomach.",
+  "kind": "text",
+  "id": 26
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "It is impossible to operate on the patient. Unless the tumor is destroyed, the patient will die.",
+  "kind": "text",
+  "id": 27
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "A certain kind of ray can be used to destroy the tumor. If the rays reach the tumor all at once at a high enough intensity, the tumor will be destroyed.",
+  "kind": "text",
+  "id": 28
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The difficulty is that, at this high intensity, the rays will also destroy the healthy tissue they pass through on the way to the tumor. At lower intensities, the rays are harmless to healthy tissue, but they will not affect the tumor either.",
+  "kind": "text",
+  "id": 29
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "The question is what procedure could destroy the tumor with the rays while at the same time avoiding damage to the healthy tissue.",
+  "kind": "text",
+  "id": 30
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "This problem contains a real conflict between two goals. One goal requires strong rays at the tumor. The other goal requires weak rays everywhere else. Most people get stuck because they think of the rays as a single beam with a single intensity.",
+  "kind": "text",
+  "id": 31
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "**Only about 10% of participants arrive at the correct solution** when they are given the radiation problem on its own. This low success rate makes the radiation problem a useful target problem. If a source problem raises the success rate, that rise is evidence of analogical transfer.",
+  "kind": "text",
+  "id": 32
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 6: The Fortress Story**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "The **fortress story** is a source problem designed to have the same underlying structure as the radiation problem, even though it is about military strategy rather than medicine.",
+  "kind": "text",
+  "id": 33
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "A small country was ruled by a dictator from a strong fortress. The fortress stood in the middle of the country and was surrounded by farms and villages. Many roads led to the fortress through the countryside.",
+  "kind": "text",
+  "id": 34
+ },
+ {
+  "page": 3,
+  "x": 105,
+  "text": "A rebel general vowed to capture the fortress. He knew that an attack by his entire army would succeed. He gathered his army at the head of one road and prepared for a full-scale direct attack.",
+  "kind": "text",
+  "id": 35
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Then the general learned that the dictator had planted mines on each of the roads. The mines were set so that small groups of men could pass over them safely, since the dictator needed to move his own troops and workers to and from the fortress. However, any large force would set off the mines.",
+  "kind": "text",
+  "id": 36
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Setting off the mines would blow up the road and also destroy many nearby villages. It therefore seemed impossible to capture the fortress.",
+  "kind": "text",
+  "id": 37
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The conflict in this story matches the conflict in the radiation problem. A large force is needed at the center, but a large force cannot travel along any single route without causing damage. A small force is safe on any route, but a small force alone is not enough to capture the fortress.",
+  "kind": "text",
+  "id": 38
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 7: The Shared Solution of the Fortress and Radiation Problems**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The solution to the fortress story is to **divide the army into small groups and send each group along a different road at the same time**. Each small group can travel over the mines safely. All the groups then arrive at the fortress together, and their combined strength is enough to capture it.",
+  "kind": "text",
+  "id": 39
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The radiation problem is solved in the same way. The doctor can aim **several low-intensity rays at the tumor from different directions at once**.",
+  "kind": "text",
+  "id": 40
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Each individual ray is weak, so it passes through healthy tissue without harming it.",
+  "kind": "text",
+  "id": 41
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "All the rays meet at the tumor. At that single point, their combined intensity is high enough to destroy it.",
+  "kind": "text",
+  "id": 42
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The two problems line up element by element. The **army** matches the **rays**. The **fortress** matches the **tumor**. The **mines on the roads** match the **healthy tissue** that would be damaged. Splitting the army across many roads matches splitting the rays across many directions. In both problems, the key idea is that **many weak forces converging from different directions can add up to one strong force at the center**.",
+  "kind": "text",
+  "id": 43
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 8: Gick and Holyoak and the Three Steps of Analogical Problem Solving**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "When participants first read the fortress story and then tried the radiation problem, **about 30% arrived at the correct solution**. That is a clear improvement over the 10% success rate for the radiation problem alone. Even so, most participants still failed to use the story, even though its solution matched the radiation problem almost perfectly.",
+  "kind": "text",
+  "id": 44
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "**Gick and Holyoak** explained this pattern by breaking analogical problem solving into three steps. Each step must succeed for the analogy to help.",
+  "kind": "text",
+  "id": 45
+ },
+ {
+  "page": 4,
+  "x": 89,
+  "text": "1. **Noticing an analogous relationship.** The person must first recognize that the source problem and the target problem are related. This step is **crucial, and it is the most difficult step**. If a person never realizes that the fortress story has anything to do with the tumor, the story cannot help them, no matter how well they understood it.",
+  "kind": "text",
+  "id": 46
+ },
+ {
+  "page": 4,
+  "x": 87,
+  "text": "2. **Mapping the correspondence between source and target.** Once the relationship is noticed, the person must match the elements of the source problem to the elements of the target problem. In this case, they must link the army to the rays, the fortress to the tumor, and the mined roads to the healthy tissue.",
+  "kind": "text",
+  "id": 47
+ },
+ {
+  "page": 5,
+  "x": 87,
+  "text": "3. **Applying the mapping.** Finally, the person uses those matches to build a parallel solution in the target problem. The plan of splitting the army becomes the plan of splitting the rays into several weaker beams that meet at the tumor.",
+  "kind": "text",
+  "id": 48
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The experimental results point to the **noticing step** as the main bottleneck.",
+  "kind": "text",
+  "id": 49
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "**About 70% of participants were not able to see the correspondences** between the fortress story and the radiation problem on their own.",
+  "kind": "text",
+  "id": 50
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "When participants were **told to think about the story they had read**, the success rate rose to **about 75%**.",
+  "kind": "text",
+  "id": 51
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "This hint did not give them any new information about the solution. It only pointed them toward the story. The large jump shows that most people could map and apply the analogy once they noticed it. What held them back was failing to notice that the analogy existed in the first place.",
+  "kind": "text",
+  "id": 52
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 9: Surface Features and the Difficulty of Noticing**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "Several **factors make the noticing and mapping steps easier**. Understanding these factors helps explain why analogies sometimes help and sometimes go unused.",
+  "kind": "text",
+  "id": 53
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "One main reason noticing is difficult is that people often **focus on surface features**. Surface features are the specific, concrete details of a problem, such as the objects, characters, and setting involved.",
+  "kind": "text",
+  "id": 54
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The fortress story and the tumor problem have very different surface features. One is about armies, roads, mines, and a fortress. The other is about a doctor, rays, healthy tissue, and a tumor in the stomach.",
+  "kind": "text",
+  "id": 55
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "On the surface, nothing about a military attack looks like a medical treatment. People who pay attention mainly to these details do not see that the two problems share the same deeper logic, so they never make the connection.",
+  "kind": "text",
+  "id": 56
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "This raises an experimental question: **can making the surface features of two problems more similar help people notice the analogous relationship between them?** If surface differences block noticing, then a source problem that looks more like the target should be easier to recognize as related.",
+  "kind": "text",
+  "id": 57
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 10: The Lightbulb Problem**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The **lightbulb problem** was created to test whether surface similarity helps people notice an analogy. It has the same structure as the radiation problem, but its details are much closer to the radiation problem than the fortress story’s details are.",
+  "kind": "text",
+  "id": 58
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "In a physics lab at a major university, a very expensive lightbulb that gave off precisely controlled amounts of light was being used in experiments.",
+  "kind": "text",
+  "id": 59
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "One morning, Ruth, the research assistant, came into the lab and found that the lightbulb no longer worked. The filament inside the bulb had broken into two parts.",
+  "kind": "text",
+  "id": 60
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "The glass bulb around the filament was completely sealed, so there was no way to open it.",
+  "kind": "text",
+  "id": 61
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "Ruth knew the lightbulb could be repaired if a brief, high-intensity laser beam were used to fuse the two parts of the filament back into one.",
+  "kind": "text",
+  "id": 62
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The problem has the same conflict as the radiation problem.",
+  "kind": "text",
+  "id": 63
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "A high-intensity laser beam would fuse the filament, but it would also break the fragile glass around it.",
+  "kind": "text",
+  "id": 64
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "At lower intensities, the laser would not break the glass, but it would not fuse the filament either.",
+  "kind": "text",
+  "id": 65
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "The question is what procedure could fuse the filament with the laser while still avoiding breaking the glass.",
+  "kind": "text",
+  "id": 66
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The surface features of this problem are much closer to the radiation problem than the fortress story is. Both involve a **beam of energy**, a **target inside an enclosed structure**, and **fragile material** the beam must pass through. The laser matches the ray, the filament matches the tumor, and the glass matches the healthy tissue.",
+  "kind": "text",
+  "id": 67
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "**Section 11: Surface Similarity Improves Analogical Transfer**",
+  "kind": "heading"
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "In this study, **Duncker’s radiation problem was used as the source problem**, and the lightbulb problem was the target problem.",
+  "kind": "text",
+  "id": 68
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "**About 81% of participants who knew about the radiation problem solved the lightbulb problem.**",
+  "kind": "text",
+  "id": 69
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "In the **control group**, made up of participants who had not been given the radiation problem, **only about 10% solved the lightbulb problem**.",
+  "kind": "text",
+  "id": 70
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The difference between 81% and 10% is very large. Participants who knew the radiation problem used its solution of several weak beams converging on one point. They aimed several low-intensity lasers at the filament from different directions.",
+  "kind": "text",
+  "id": 71
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Compared with the fortress story, the radiation problem made a much better source. The likely reason is that its surface features were close to those of the lightbulb problem. Both involve beams of energy aimed at a target surrounded by something that must not be harmed. **Surface similarity helped participants notice the analogy, and noticing the analogy helped them solve the problem.**",
+  "kind": "text",
+  "id": 72
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "[CONTINUE]",
+  "kind": "prompt"
+ },
+ {
+  "page": 6,
+  "x": 519,
+  "text": "continue",
+  "display": true,
+  "kind": "prompt"
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 12: Surface Features Versus Structural Features**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "The lightbulb problem shows that **high surface similarity helps analogical problem solving**. **Surface features** are the specific elements of a given problem. They include the objects, the setting, and the concrete details, such as a laser, a filament, and a glass bulb. When the source and target share these details, people are more likely to notice that the two problems are related.",
+  "kind": "text",
+  "id": 73
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Problems also have **structural features**. Structural features are the **underlying principle that governs the solution**. They describe the logic of the problem rather than its details.",
+  "kind": "text",
+  "id": 74
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "In the **radiation problem**, the structural feature is that a strong ray destroys tissue. The thing that must be protected is damaged by a strong beam.",
+  "kind": "text",
+  "id": 75
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "In the **lightbulb problem**, the structural feature is that a strong laser breaks the lightbulb. Again, the thing that must be protected is damaged by a strong beam.",
+  "kind": "text",
+  "id": 76
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Both problems share the same underlying principle. A high-intensity beam harms what surrounds the target, so the beam must be split into weaker beams that combine only at the target.",
+  "kind": "text",
+  "id": 77
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "To test the role of structural features directly, researchers created **two versions of the lightbulb problem**. They kept the **surface features the same** in both versions and changed only the **structural features**. Both versions involved Ruth, the lasers, the filament, and the bulb. What differed was the reason the problem existed in the first place. This design made it possible to see whether structural similarity alone affects how well people transfer a solution.",
+  "kind": "text",
+  "id": 78
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 13: Source Problem 1, the Fragile-Glass Version**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "The first source problem is the **fragile-glass version**. In this version, the **source and target have similar structural features**, so its underlying logic matches the radiation problem.",
+  "kind": "text",
+  "id": 79
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "The problem in this version is that a high-intensity laser beam would break the fragile glass surrounding the filament. At lower intensities, the laser would not break the glass, but it would not fuse the filament either. This is the same conflict as the radiation problem. A strong beam damages the surrounding material, and a weak beam does not do the job.",
+  "kind": "text",
+  "id": 80
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "**Ruth’s solution** was to place several lasers in a circle around the lightbulb. She then sent low-intensity laser beams from several directions at once.",
+  "kind": "text",
+  "id": 81
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "The beams all met at the filament. At that point, their combined effect was strong enough to fuse it.",
+  "kind": "text",
+  "id": 82
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "Each spot on the surrounding glass received only a low-intensity beam from each laser. As a result, the glass stayed intact.",
+  "kind": "text",
+  "id": 83
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "**About 69% of participants who read this solution were able to solve the radiation problem.** The fragile-glass version explains both parts of the solution. It explains why the beams must be weak, which is to protect the glass. It also explains why they must converge, which is to fuse the filament. This matches the radiation problem, where weak rays protect healthy tissue and converging rays destroy the tumor.",
+  "kind": "text",
+  "id": 84
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 14: Source Problem 2, the Insufficient-Intensity Version**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The second source problem is the **insufficient-intensity version**. In this version, the **source and target have different structural features**. The details are the same, but the reason for the solution is different.",
+  "kind": "text",
+  "id": 85
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The problem in this version is that the laser could only produce low-intensity beams, and those beams were not strong enough to fuse the filament. A much more intense laser beam was needed. There is no fragile glass in danger here. The only issue is that a single laser is too weak.",
+  "kind": "text",
+  "id": 86
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Ruth’s solution** was exactly the same as in the fragile-glass version. She placed several lasers in a circle around the lightbulb and sent low-intensity beams from several directions at once. The beams met at the filament, and their combined effect was enough to fuse it.",
+  "kind": "text",
+  "id": 87
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Only about 33% of participants who read this solution were able to solve the radiation problem.**",
+  "kind": "text",
+  "id": 88
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "The solution was identical in both versions, and the surface features were identical as well. The only difference was the structural reason for using converging beams.",
+  "kind": "text",
+  "id": 89
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "In the insufficient-intensity version, the beams are combined simply to add up power. That does not match the key conflict in the radiation problem, which is the need to protect the tissue the beams pass through.",
+  "kind": "text",
+  "id": 90
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "The drop from about 69% to about 33% shows that **structural similarity matters**. When the underlying principle of the source matches the target, people transfer the solution much more successfully.",
+  "kind": "text",
+  "id": 91
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 15: Structural Features and Analogical Encoding**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Making structural features more obvious helps analogical problem solving. Structural features** are the underlying principle or principles that govern the solution to a problem. When people can clearly see the principle behind a source problem, they are better able to recognize it in a new problem that looks different.",
+  "kind": "text",
+  "id": 92
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Analogical encoding** is the process of comparing two problems and figuring out the similarities between them.",
+  "kind": "text",
+  "id": 93
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "Analogical encoding is an **effective way to get participants to pay attention to the structural features** that help with problem solving. Comparing two problems pulls attention away from details that differ between them and toward the principle they share.",
+  "kind": "text",
+  "id": 94
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "Having people **compare source stories** may therefore be an effective way to make participants focus on structural features. For example, if a person compares two different stories that both use converging forces, the shared idea of converging forces stands out. The person is then more likely to recognize that same idea in a target problem such as the radiation problem.",
+  "kind": "text",
+  "id": 95
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 16: The Analogical Paradox and In Vivo Research**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The **analogical paradox** describes a puzzling mismatch between laboratory research and everyday life.",
+  "kind": "text",
+  "id": 96
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "In the laboratory, it can be **difficult to get people to apply analogies**. Many participants fail to use a source problem even when its solution fits the target closely.",
+  "kind": "text",
+  "id": 97
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "In real-world settings, however, people **use analogies routinely**. For example, **scientists use about 3 to 15 analogies in a 1-hour lab meeting**. In their own work, people seem to generate and apply analogies easily, even though they struggle with analogies given to them in experiments.",
+  "kind": "text",
+  "id": 98
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "One way to study this paradox is **in vivo problem-solving research**. In this approach, researchers observe people to learn how they solve problems in the real world. Researchers watch problem solving as it naturally happens rather than giving people artificial problems in a lab.",
+  "kind": "text",
+  "id": 99
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "The main **advantage** of in vivo research is its **naturalistic setting**. Researchers see how problems are actually solved in real work, with real goals and real knowledge.",
+  "kind": "text",
+  "id": 100
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "The research also has **disadvantages**. It is **time-consuming**, since researchers must spend long periods observing people as they work. It also **cannot isolate and control variables**. In a natural setting, many factors change at once, so researchers cannot easily tell which factor caused a particular result.",
+  "kind": "text",
+  "id": 101
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 17: What Is an Expert?**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "An **expert** is defined as a person who, by spending a large amount of time learning about a field and practicing and applying that learning, has become **acknowledged as being extremely knowledgeable or skilled in that field**. Expertise is built through long-term study and practice, and it is recognized by others in the field.",
+  "kind": "text",
+  "id": 102
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "For example, a **chess expert** is someone who has spent **10,000 to 20,000 hours** studying and playing chess. This number gives a sense of how much time and effort expertise requires.",
+  "kind": "text",
+  "id": 103
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "**Experts solve problems in their field faster and with a higher success rate than beginners.** This raises the central question of why experts are better. Their advantage could come from how much they know, from how their knowledge is organized, or from the way they approach problems. Each of these possibilities is explained in Sections 18 through 21.",
+  "kind": "text",
+  "id": 104
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 18: Experts Possess More Knowledge, Chase and Simon (1973)**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "One reason experts are better problem solvers is that they **possess more knowledge about their fields**.",
+  "kind": "text",
+  "id": 105
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "**Chase and Simon (1973)** tested this idea using chess. They compared how well a **chess master** and a **beginner** could reproduce the positions of pieces on a chessboard. The beginner had played for **fewer than 100 hours**.",
+  "kind": "text",
+  "id": 106
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "Each person looked at an arrangement of pieces for **5 seconds**. Then they tried to recreate the arrangement from memory.",
+  "kind": "text",
+  "id": 107
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The study had **two conditions**.",
+  "kind": "text",
+  "id": 108
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "In the first condition, the pieces were arranged in **actual game positions**, meaning positions that could occur in a real chess game.",
+  "kind": "text",
+  "id": 109
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "In the second condition, the pieces were arranged **randomly**, in positions that do not follow the patterns of real games.",
+  "kind": "text",
+  "id": 110
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**The experts did much better than the non-experts in the first condition**, when the pieces were placed in real game positions.",
+  "kind": "text",
+  "id": 111
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "The experts had **stored these actual positions in their long-term memory**, or **LTM**. Through years of play, they had seen many of these patterns before.",
+  "kind": "text",
+  "id": 112
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "The positions were accessed in **chunks**. A chunk is a group of pieces that the expert recognizes as a single meaningful unit. Instead of remembering each piece separately, the expert remembers a few familiar patterns, and each pattern contains several pieces.",
+  "kind": "text",
+  "id": 113
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "These chunks were **not available in the random condition**. Random arrangements do not match any familiar pattern stored in memory. Without chunks to rely on, the expert had to remember pieces one by one, just like the beginner. The expert’s advantage came from knowledge of real chess positions, not from a better memory in general.",
+  "kind": "text",
+  "id": 114
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 19: Experts Organize Knowledge Differently, Chi et al. (1982)**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "Experts do not just know more. Their **knowledge is organized so it can be accessed when it is needed** to work on a problem.",
+  "kind": "text",
+  "id": 115
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**Chi et al. (1982)** gave **24 physics problems** to two groups. The **experts** were physics professors. The **novices** were students who had taken one semester of physics.",
+  "kind": "text",
+  "id": 116
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "Both groups were asked to **sort the problems into groups based on how similar they were**. This task revealed what each group treated as the important features of a problem.",
+  "kind": "text",
+  "id": 117
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "The two groups sorted the problems in very different ways.",
+  "kind": "text",
+  "id": 118
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "**Novices sorted the problems based on surface features**. They grouped problems by what the objects in the problems looked like.",
+  "kind": "text",
+  "id": 119
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "**Experts sorted the problems based on structural features**. They grouped problems by the underlying physics principles needed to solve them.",
+  "kind": "text",
+  "id": 120
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "Specific problems from the study make this difference concrete.",
+  "kind": "text",
+  "id": 121
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "A novice grouped **problem 23 and problem 24** together. Both problems involved a block on an **inclined plane**, so they looked alike.",
+  "kind": "text",
+  "id": 122
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "An expert grouped **problem 21 and problem 24** together. Problem 21 involved a block and a spring on a flat surface, and problem 24 involved blocks on an inclined plane. These two problems look different, but both are solved using the same principle, **conservation of energy**.",
+  "kind": "text",
+  "id": 123
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "The expert ignored how the problems looked and focused on how they would be solved. This parallels analogical problem solving. Experts naturally pay attention to the structural features that make problems truly similar, while novices are drawn to surface features.",
+  "kind": "text",
+  "id": 124
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 20: How Experts Approach Problems and the Limits of Expertise**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Experts spend more time analyzing a problem** before they begin to solve it. This gives them a **slower start**, but the strategy usually pays off. Careful analysis helps them understand the structure of the problem and choose the right approach, so they reach the solution more successfully overall.",
+  "kind": "text",
+  "id": 125
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Experts are no better than novices when given problems outside their field.** Their advantage depends on knowledge and organization specific to their area. A chess master’s chunks of chess positions do not help with a physics problem, and a physics professor’s knowledge of energy does not help with chess.",
+  "kind": "text",
+  "id": 126
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Being an expert is not always an advantage.** Experts are **less likely to be open to new ways of looking at problems**.",
+  "kind": "text",
+  "id": 127
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "Being an expert may be a **disadvantage when a problem requires flexible thinking**.",
+  "kind": "text",
+  "id": 128
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "These are problems whose solution may involve **rejecting the usual procedures** in favor of other procedures that are used less often. An expert’s well-practiced methods are usually helpful, but they can also keep the expert from considering an unusual approach that a particular problem requires.",
+  "kind": "text",
+  "id": 129
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 21: Creativity and Creative Problem Solving as a Process**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Creativity** involves several related abilities.",
+  "kind": "text",
+  "id": 130
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "It involves **innovative thinking**, which means approaching a situation in a new way.",
+  "kind": "text",
+  "id": 131
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "It involves producing **novel ideas** that have not been thought of before.",
+  "kind": "text",
+  "id": 132
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "It involves forming **new connections between existing ideas**. A creative solution often comes from linking ideas that were already known but had not been put together.",
+  "kind": "text",
+  "id": 133
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "It involves **divergent thinking**. Divergent thinking is open-ended, and it produces a **large number of potential solutions** rather than one single correct answer.",
+  "kind": "text",
+  "id": 134
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Problem solving is a process.** Most creative problem solving includes far more than just getting an idea. It involves a **lengthy period of trial and error**, in which ideas are tried, tested, and revised.",
+  "kind": "text",
+  "id": 135
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "Creative problem solving moves through a series of **stages**.",
+  "kind": "text",
+  "id": 136
+ },
+ {
+  "page": 11,
+  "x": 89,
+  "text": "1. **Problem generation.** This stage includes **problem finding**, which means identifying that a problem exists. It also includes **fact finding**, which means gathering information about the problem.",
+  "kind": "text",
+  "id": 137
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "2. **Problem formulation.** This stage includes **problem definition**, which means stating clearly what the problem is. It also includes **idea finding**, which means producing possible ways to solve it.",
+  "kind": "text",
+  "id": 138
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "3. **Problem solving.** This stage includes **evaluation**, which means judging which ideas are most promising. It also includes **planning**, which means working out how the chosen idea will be carried out.",
+  "kind": "text",
+  "id": 139
+ },
+ {
+  "page": 11,
+  "x": 87,
+  "text": "4. **Solution implementation.** This final stage is **taking action** to put the solution into practice.",
+  "kind": "text",
+  "id": 140
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 22: Idea Generation and the Cost of Too Much Knowledge**",
+  "kind": "heading"
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "**Generating ideas is only one part of the creative process.** Creativity also requires defining the problem, evaluating options, planning, and taking action. Still, idea generation is essential. **Without ideas, the process stops**, since none of the later stages can happen without something to evaluate, plan, and carry out.",
+  "kind": "text",
+  "id": 141
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "**Too much knowledge can sometimes hinder creative problem solving.** Problems often require **flexible thinking** and a willingness to **reject accepted procedures**.",
+  "kind": "text",
+  "id": 142
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "A person with a great deal of knowledge in a field tends to rely on the standard methods of that field. Those methods work well for familiar problems.",
+  "kind": "text",
+  "id": 143
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "When a problem calls for an unusual approach, that same knowledge can keep the person focused on the usual procedures. This is the same limitation seen in experts, who may be less open to new ways of looking at problems that require flexible thinking.",
+  "kind": "text",
+  "id": 144
+ }
+]

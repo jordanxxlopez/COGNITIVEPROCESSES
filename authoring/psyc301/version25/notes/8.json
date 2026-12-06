@@ -1,0 +1,1561 @@
+[
+ {
+  "page": 1,
+  "x": 52,
+  "text": "Course: PSYC 301: Cognitive Processes Title of Lecture: Short Term Memory Date: Week 6 & 7 Professor: Bryan Shilowich",
+  "kind": "header"
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 1: What Is Memory?**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "**Memory** is the set of processes that let us **retain, retrieve, and use information** after the original information is gone. That information can be a stimulus we saw, an image, an event, an idea, or a skill. The key part of the definition is “no longer present.” If you look at a phone number and then look away, anything you can still do with that number depends on memory.",
+  "kind": "text",
+  "id": 1
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "The definition covers more than facts. It includes images, events, and skills, so memory is involved in knowing how to ride a bike just as much as in knowing a date in history.",
+  "kind": "text",
+  "id": 2
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "Memory is **active any time a past experience affects how you think or behave now or in the future**. It is not something we only use when we sit down and try to remember. Every time something from the past shapes a present thought or action, memory is at work.",
+  "kind": "text",
+  "id": 3
+ },
+ {
+  "page": 1,
+  "x": 105,
+  "text": "At its core, memory is about **the past affecting the present**, and possibly the future. Something you learned yesterday changes what you do today, and it may change what you plan for tomorrow.",
+  "kind": "text",
+  "id": 4
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "The psychologist **Endel Tulving** described **episodic memory** as a kind of **“mental time travel.”** When we remember a specific event from our own lives, we mentally return to that moment and experience parts of it again. This idea captures how memory connects past experience to the present moment.",
+  "kind": "text",
+  "id": 5
+ },
+ {
+  "page": 1,
+  "x": 52,
+  "text": "**Section 2: Memory: Key Terms**",
+  "kind": "heading"
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "**Memory** can be described as an **active system** that **stores, organizes, alters, and recovers information**. The word “active” matters here. Memory does not simply record information like a camera. It organizes what comes in, and it can even change information over time. Recovering stored information is called **retrieval**.",
+  "kind": "text",
+  "id": 6
+ },
+ {
+  "page": 1,
+  "x": 77,
+  "text": "Memory depends on three basic processes that happen in order.",
+  "kind": "text",
+  "id": 7
+ },
+ {
+  "page": 1,
+  "x": 89,
+  "text": "1. **Encoding** is the process of **converting information into a usable form for storage**. Information from the world has to be turned into a form the brain can keep. If information is never encoded, it cannot be stored or remembered later.",
+  "kind": "text",
+  "id": 8
+ },
+ {
+  "page": 1,
+  "x": 87,
+  "text": "2. **Storage** is **holding that encoded information in memory** over time. Storage can last a fraction of a second or many years, depending on the memory system involved.",
+  "kind": "text",
+  "id": 9
+ },
+ {
+  "page": 1,
+  "x": 87,
+  "text": "3. **Retrieval** is **taking memories out of storage** so we can use them. A memory can be stored perfectly well and still be hard to retrieve, which is why we sometimes know that we know something but cannot bring it to mind.",
+  "kind": "text",
+  "id": 10
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The difference between short-term and long-term storage is not only a question for psychology. Early computer scientists faced the same problem when a computer’s working memory, called RAM, could hold only about 16 kilobytes. With so little short-term space, they had to think carefully about what to keep close at hand and what to store long term.",
+  "kind": "text",
+  "id": 11
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 3: Tree of Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "Memory is not one single thing. It can be organized as a **tree**, with **memory** at the top dividing into three main branches. These branches are **sensory memory**, **short-term memory**, and **long-term memory**. Sensory memory and short-term memory are grouped together as the focus here. Both hold information only briefly.",
+  "kind": "text",
+  "id": 12
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Long-term memory** divides further into two kinds.",
+  "kind": "text",
+  "id": 13
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "**Declarative memory** is memory for information we can consciously bring to mind and describe in words.",
+  "kind": "text",
+  "id": 14
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "**Procedural memory** is memory for skills and actions, the kind of knowledge that shows up in what we do.",
+  "kind": "text",
+  "id": 15
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Declarative memory** divides again into two kinds.",
+  "kind": "text",
+  "id": 16
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "**Episodic memory** is memory for specific personal events, the “mental time travel” kind of memory that Tulving described.",
+  "kind": "text",
+  "id": 17
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "**Semantic memory** is memory for general facts and knowledge that are not tied to one specific event in our lives.",
+  "kind": "text",
+  "id": 18
+ },
+ {
+  "page": 2,
+  "x": 52,
+  "text": "**Section 4: The Modal Model of Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The **modal model of memory** was proposed by **Atkinson and Shiffrin in 1968**. It describes memory as a flow of information through **three different types of memory**, with each stage passing information to the next.",
+  "kind": "text",
+  "id": 19
+ },
+ {
+  "page": 2,
+  "x": 89,
+  "text": "1. **Sensory memory** is the initial stage. It holds **all incoming information** for only **seconds or fractions of a second**. Almost everything that reaches our senses enters this stage, but it does not stay long.",
+  "kind": "text",
+  "id": 20
+ },
+ {
+  "page": 2,
+  "x": 87,
+  "text": "2. **Short-term memory** holds about **five to seven items** for about **15 to 20 seconds**. It is much smaller and holds information longer than sensory memory, but it is still brief.",
+  "kind": "text",
+  "id": 21
+ },
+ {
+  "page": 2,
+  "x": 87,
+  "text": "3. **Long-term memory** can hold a **large amount of information** for **years or even decades**.",
+  "kind": "text",
+  "id": 22
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "The model describes a specific path for information.",
+  "kind": "text",
+  "id": 23
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Information from the environment enters as **input** and goes into **sensory memory**.",
+  "kind": "text",
+  "id": 24
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "From sensory memory, some of that information passes into **short-term memory**.",
+  "kind": "text",
+  "id": 25
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Information in short-term memory can be sent into **long-term memory** for storage. Information in long-term memory can also be brought back into short-term memory when we need it. The connection between these two stores runs in both directions.",
+  "kind": "text",
+  "id": 26
+ },
+ {
+  "page": 2,
+  "x": 105,
+  "text": "Short-term memory also produces **output**, meaning it guides what we say and do.",
+  "kind": "text",
+  "id": 27
+ },
+ {
+  "page": 2,
+  "x": 77,
+  "text": "**Rehearsal** is a **control process** that operates on short-term memory. A control process is something the person actively does and can choose to do, rather than a fixed part of the system. The basic form of rehearsal is **maintenance rehearsal**, which means repeating information to keep it active in short-term memory. Rehearsal can also help move information into long-term memory.",
+  "kind": "text",
+  "id": 28
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 5: Modal Model Step A: Information Enters Sensory Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "The modal model can be followed step by step using one everyday example, a person looking up and using a phone number on a computer screen.",
+  "kind": "text",
+  "id": 29
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "In the first step, the person looks at a computer screen full of information. **All of the information on the screen enters sensory memory**. At this point, the person has not chosen anything to focus on. Every word, number, and image on the screen is briefly held in sensory memory at the same time.",
+  "kind": "text",
+  "id": 30
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 6: Modal Model Step B: Attention Moves Information into Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "In the second step, the person **focuses on one phone number, 555-5100**. By paying attention to that number, the person moves it from sensory memory **into short-term memory**.",
+  "kind": "text",
+  "id": 31
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "The rest of the screen stays only in sensory memory and quickly fades. **Attention** is what selects which piece of sensory information gets passed into short-term memory. Anything we do not attend to is lost.",
+  "kind": "text",
+  "id": 32
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 7: Modal Model Step C: Rehearsal Keeps Information in Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "In the third step, the person **rehearses the number** by repeating it to themselves. This repetition **keeps the number in short-term memory** while they make the phone call. This is **maintenance rehearsal**, a control process that loops information back into short-term memory so it does not fade.",
+  "kind": "text",
+  "id": 33
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "While the number is being rehearsed, short-term memory also produces **output**. The person remembers the number well enough to dial it and make the call. Short-term memory is the stage that actually guides the behavior.",
+  "kind": "text",
+  "id": 34
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 8: Modal Model Step D: Storing Information in Long-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "In the fourth step, the person **memorizes the number**, and it is **stored in long-term memory**. The number moves from short-term memory into long-term memory through the process of **storage**.",
+  "kind": "text",
+  "id": 35
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "Once the number is in long-term memory, the person no longer needs to keep repeating it. It can stay there for a long time without any rehearsal.",
+  "kind": "text",
+  "id": 36
+ },
+ {
+  "page": 3,
+  "x": 52,
+  "text": "**Section 9: Modal Model Step E: Retrieval from Long-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 3,
+  "x": 77,
+  "text": "In the final step, at some later time, the person needs the number again. They **retrieve it from long-term memory**, and it **goes back into short-term memory**, where it is remembered.",
+  "kind": "text",
+  "id": 37
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Once the number is back in short-term memory, the person is **aware** of it again and can use it to **make the call again**. Short-term memory is where information becomes part of our awareness. Information sitting in long-term memory is not something we are thinking about until it is retrieved into short-term memory.",
+  "kind": "text",
+  "id": 38
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "The full sequence connects all three stores.",
+  "kind": "text",
+  "id": 39
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Sensory memory takes in everything on the screen.",
+  "kind": "text",
+  "id": 40
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Attention selects one number and moves it into short-term memory.",
+  "kind": "text",
+  "id": 41
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Rehearsal keeps that number active long enough to use it.",
+  "kind": "text",
+  "id": 42
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Storage moves the number into long-term memory.",
+  "kind": "text",
+  "id": 43
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "Retrieval later brings it back into short-term memory so it can guide behavior again.",
+  "kind": "text",
+  "id": 44
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 10: Sensory Memory: Icons and Echoes**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "**Sensory memory** stores an **exact copy of incoming information** for **less than a second**. It is the **first stage of memory**. The word “exact” is important. Sensory memory does not interpret or simplify the input. It holds a brief, raw version of what the senses received.",
+  "kind": "text",
+  "id": 45
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Each sense has its own form of sensory memory. Two kinds are especially well studied.",
+  "kind": "text",
+  "id": 46
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "An **icon** is a **fleeting mental image**, a brief visual representation that persists for a moment after the image itself is gone. Visual sensory memory is called **iconic memory**.",
+  "kind": "text",
+  "id": 47
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "An **echo** is a **brief continuation of a sound in the auditory system** after the sound has ended. Auditory sensory memory is called **echoic memory**. For a moment after someone stops speaking, the sound is still available to be processed.",
+  "kind": "text",
+  "id": 48
+ },
+ {
+  "page": 4,
+  "x": 52,
+  "text": "**Section 11: Properties of Sensory Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Sensory memory can also be defined as **the retention, for brief periods of time, of the effects of sensory stimulation**. The stimulation has ended, but its effects remain in the nervous system for a short time. This information **decays very quickly**, meaning it fades on its own over a very short period.",
+  "kind": "text",
+  "id": 49
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "**Persistence of vision** is the **retention of the perception of light** for a brief moment after the light itself is gone. It explains several everyday experiences.",
+  "kind": "text",
+  "id": 50
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "When someone waves a **sparkler** in the dark, we see a **trail of light** instead of a single moving point. The image of the sparkler at each earlier position persists briefly, so the positions blend together into a line.",
+  "kind": "text",
+  "id": 51
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "A **film** is made of separate still **frames** shown one after another. We see smooth motion instead of a series of pictures. Each frame persists briefly in sensory memory until the next one appears, so the frames blend together.",
+  "kind": "text",
+  "id": 52
+ },
+ {
+  "page": 4,
+  "x": 77,
+  "text": "Sensory memory **holds a large amount of information for a short period of time**. It has three main jobs.",
+  "kind": "text",
+  "id": 53
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "It **collects information** from the environment.",
+  "kind": "text",
+  "id": 54
+ },
+ {
+  "page": 4,
+  "x": 105,
+  "text": "It **holds that information for initial processing**, giving the rest of the system a moment to decide what to attend to.",
+  "kind": "text",
+  "id": 55
+ },
+ {
+  "page": 5,
+  "x": 105,
+  "text": "It **fills in the blanks**, smoothing over gaps in the input. This is why the gaps between film frames go unnoticed.",
+  "kind": "text",
+  "id": 56
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 12: Measuring Sensory Memory: Sperling (1960)**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "**George Sperling (1960)** set out to measure two features of visual sensory memory. He measured its **capacity**, meaning how much it can hold, and its **duration**, meaning how long it lasts.",
+  "kind": "text",
+  "id": 57
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "His basic method was simple. An **array of letters was flashed very quickly on a screen**, and participants were asked to **report as many letters as possible**. Studies built on this design are called **partial report experiments**, named after the most important condition Sperling used.",
+  "kind": "text",
+  "id": 58
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 13: Sperling’s Three Methods**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "Sperling tested participants under three different conditions. The display had three rows of four letters, for a total of 12 letters.",
+  "kind": "text",
+  "id": 59
+ },
+ {
+  "page": 5,
+  "x": 89,
+  "text": "1. In the **whole report method**, participants were asked to **report as many letters as they could see** from the entire display. This is the most direct way to ask how much people saw.",
+  "kind": "text",
+  "id": 60
+ },
+ {
+  "page": 5,
+  "x": 87,
+  "text": "2. In the **partial report method**, participants viewed the letters, and **after** the display disappeared, they heard a **tone**. The tone told them **which row of letters to report**. A high, middle, or low tone pointed to the top, middle, or bottom row. Participants only had to report four letters, and they did not know which row it would be until the display was already gone.",
+  "kind": "text",
+  "id": 61
+ },
+ {
+  "page": 5,
+  "x": 87,
+  "text": "3. In the **delayed partial report method**, everything was the same as in the partial report method, except there was a **short delay between the display of the letters and the tone**. This condition tests how long the information lasts in sensory memory.",
+  "kind": "text",
+  "id": 62
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "The partial report method was the key innovation. The tone came only after the letters were gone, so participants could not know in advance which row to focus on. If they could still report a row accurately, that row must have been held in memory. And since any row could be cued, the same must be true of the entire display.",
+  "kind": "text",
+  "id": 63
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 14: A Delayed Partial Report Trial**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "In a delayed partial report trial, a participant might see the display **X M L T / A F N B / C D Z P**. The top row, X M L T, is the one that gets cued. After the display disappears, there is a short delay, and then the tone signals the top row.",
+  "kind": "text",
+  "id": 64
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "By the time the tone arrives, the participant may be able to report only **one letter**, such as **M**. The other letters in that row have already faded. The delay gave sensory memory time to decay before the participant knew which row to pull from it.",
+  "kind": "text",
+  "id": 65
+ },
+ {
+  "page": 5,
+  "x": 52,
+  "text": "**Section 15: Sperling’s Results**",
+  "kind": "heading"
+ },
+ {
+  "page": 5,
+  "x": 77,
+  "text": "In the **whole report** condition, participants reported an average of **4.5 out of 12 letters**, which is **37.5%**. If this were the only condition, we would conclude that people saw only about four or five letters.",
+  "kind": "text",
+  "id": 66
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "In the **partial report** condition, participants reported an average of **3.3 out of 4 letters**, which is **82%**. They could do this for **any of the rows**, even though they did not know which row would be cued until after the display was gone. This means about 82% of the whole display, not just one row, must have been available in memory at the moment the tone sounded.",
+  "kind": "text",
+  "id": 67
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "In the **delayed partial report** condition, performance dropped to an average of **1 out of 4 letters**, which is **25%**. A short delay before the tone was enough to wipe out most of the information that was available in the immediate partial report condition.",
+  "kind": "text",
+  "id": 68
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Comparing the three conditions explains the gap between them. In the whole report condition, participants had seen far more than four or five letters. The information faded while they were naming the first few letters, so they could not report the rest before it was gone.",
+  "kind": "text",
+  "id": 69
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "**Section 16: What Sperling’s Study Means**",
+  "kind": "heading"
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Sperling was studying **visual sensory memory**, also called **iconic memory**.",
+  "kind": "text",
+  "id": 70
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Before his study, people believed visual sensory memory could hold only about **four or five items**. That belief came from whole report results, where people could name only about that many letters.",
+  "kind": "text",
+  "id": 71
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The other two conditions changed this conclusion in two ways.",
+  "kind": "text",
+  "id": 72
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "It is true that people can **report** only about four or five items before memory **decays**, or fades away.",
+  "kind": "text",
+  "id": 73
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "However, sensory memory actually **encodes the whole scene**. The partial report results show that nearly the entire display was available at first. The limit on whole report comes from how fast the information fades, not from how much sensory memory can take in.",
+  "kind": "text",
+  "id": 74
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "The conclusion is that **sensory memory has a large capacity but a fast decay**. Within just **one second**, most of sensory memory has decayed. The only information that survives is what was moved into **short-term memory through attention**.",
+  "kind": "text",
+  "id": 75
+ },
+ {
+  "page": 6,
+  "x": 52,
+  "text": "**Section 17: The Time Course of Iconic Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "When the delay before the tone is varied, the percentage of letters available to the participant changes in a clear pattern.",
+  "kind": "text",
+  "id": 76
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "With **no delay**, the partial report method shows that most of the letters are available.",
+  "kind": "text",
+  "id": 77
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "As the delay grows, the percentage **drops sharply** during the first fraction of a second. It then keeps falling more slowly.",
+  "kind": "text",
+  "id": 78
+ },
+ {
+  "page": 6,
+  "x": 105,
+  "text": "By a **delay of about one second**, partial report performance has fallen close to the level of the **whole report** condition.",
+  "kind": "text",
+  "id": 79
+ },
+ {
+  "page": 6,
+  "x": 77,
+  "text": "Once that much time has passed, the cue no longer helps. The detailed icon has faded, and the only letters left are the few that were already moved into short-term memory. This pattern gives an estimate of the **duration of iconic memory**, which is **less than about one second**.",
+  "kind": "text",
+  "id": 80
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 18: Short-Term Memory and Memory Span**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "**Short-term memory (STM)** is the **second stage of memory**. It **stores small amounts of information briefly**, and it is **very sensitive to interruption or interference**. If we are distracted, or if other information gets in the way, what we were holding in short-term memory can be lost quickly.",
+  "kind": "text",
+  "id": 81
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "**Everything you know or think about at each moment in time is in short-term memory**. Whatever is currently in your awareness is being held there.",
+  "kind": "text",
+  "id": 82
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "**Memory span** is the number of items short-term memory can hold at once. Short-term memory is limited to about **seven information bits, plus or minus two**:",
+  "kind": "text",
+  "id": 83
+ },
+ {
+  "page": 7,
+  "x": 298,
+  "text": "7 ± 2",
+  "display": true,
+  "kind": "text",
+  "id": 84
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "This means most people can hold somewhere between **five and nine items** at a time. The exact number varies from person to person, but it stays within this narrow range.",
+  "kind": "text",
+  "id": 85
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 19: Storing Information in Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "There are three main ways to work with information so that it stays in short-term memory or moves into long-term memory.",
+  "kind": "text",
+  "id": 86
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "**Recoding** is **reorganizing or modifying information in short-term memory**. Instead of holding information exactly as it came in, we change its form so it is easier to keep. For example, a long string of digits can be regrouped into a few larger units.",
+  "kind": "text",
+  "id": 87
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "**Maintenance rehearsal** is **silently repeating information** to **prolong its presence in short-term memory**. This is what happens when we repeat a phone number to ourselves until we dial it. It keeps the information active, but only as long as we keep repeating it.",
+  "kind": "text",
+  "id": 88
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "**Elaborative rehearsal links new information with existing memories and knowledge in long-term memory**. Instead of just repeating the information, we connect it to things we already know. It is **a good way to transfer information from short-term memory into long-term memory**. New information that connects to existing knowledge has more ways to be stored and found again later.",
+  "kind": "text",
+  "id": 89
+ },
+ {
+  "page": 7,
+  "x": 52,
+  "text": "**Section 20: The Role of Short-Term Memory in Everyday Thinking**",
+  "kind": "heading"
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Short-term memory **stores small amounts of information for a brief duration**. Its contents come from two directions.",
+  "kind": "text",
+  "id": 90
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "It holds **new information received from the sensory stores**, which is the information we have just paid attention to.",
+  "kind": "text",
+  "id": 91
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "It also holds **information recalled from long-term memory**, which is information we have retrieved because we need it right now.",
+  "kind": "text",
+  "id": 92
+ },
+ {
+  "page": 7,
+  "x": 77,
+  "text": "Short-term memory supports many of the most basic mental activities in daily life.",
+  "kind": "text",
+  "id": 93
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "It lets us **understand sentences**. We have to hold the beginning of a sentence in mind until we reach the end so the whole meaning comes together.",
+  "kind": "text",
+  "id": 94
+ },
+ {
+  "page": 7,
+  "x": 105,
+  "text": "It lets us **do arithmetic**. We hold numbers and partial results while working through a problem.",
+  "kind": "text",
+  "id": 95
+ },
+ {
+  "page": 8,
+  "x": 519,
+  "text": "continue",
+  "display": true,
+  "kind": "prompt"
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "It lets us **dial a phone number**, keeping the digits in mind while pressing them.",
+  "kind": "text",
+  "id": 96
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "It lets us **navigate from one place to another**, keeping track of where we are going and what turn comes next.",
+  "kind": "text",
+  "id": 97
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "It lets us **know where we are and what we are doing right now**.",
+  "kind": "text",
+  "id": 98
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Short-term memory is responsible for **a great deal of our mental lives**. **Everything we think about or know at a particular moment involves short-term memory**, which makes **short-term memory our window on the present**. Without it, we could not keep track of the present moment long enough to understand it or act on it.",
+  "kind": "text",
+  "id": 99
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "[CONTINUE]",
+  "kind": "prompt"
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 21: Clive Wearing**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Clive Wearing** is a real case that has been recorded in several video documentaries. The film **Memento** tells a fictional story about a similar condition. In both, a person struggles to carry the present moment forward in memory. These cases make clear how much ordinary life depends on keeping track of what just happened and what we are doing right now.",
+  "kind": "text",
+  "id": 100
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 22: Two Key Issues in Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Short-term memory raises the same two questions as sensory memory.",
+  "kind": "text",
+  "id": 101
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "**Duration** is **how long things stay in memory**. **Rehearsal** seems to **extend duration**. Repeating information keeps it in short-term memory longer than it would last on its own.",
+  "kind": "text",
+  "id": 102
+ },
+ {
+  "page": 8,
+  "x": 105,
+  "text": "**Capacity** is **how many things fit in memory at one time**. **Chunking** seems to **extend capacity**. Grouping information into larger units lets us hold more in the same limited space.",
+  "kind": "text",
+  "id": 103
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Short-term memory is **complicated to study** since people use **control processes** so often. People naturally rehearse, regroup, and use other strategies without being told to. Any experiment that wants to measure the true duration or capacity of short-term memory has to find a way to stop or account for those strategies.",
+  "kind": "text",
+  "id": 104
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The **Brown-Peterson task** was designed to solve this problem for duration.",
+  "kind": "text",
+  "id": 105
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 23: The Brown-Peterson Task**",
+  "kind": "heading"
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "**Brown (1958)** and **Peterson and Peterson (1959)** ran the **same kind of study at about the same time** and found the **same results**. For that reason, the procedure is usually called the **Brown-Peterson task**.",
+  "kind": "text",
+  "id": 106
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "Each trial follows four steps.",
+  "kind": "text",
+  "id": 107
+ },
+ {
+  "page": 8,
+  "x": 89,
+  "text": "1. The participant is given **three letters and one number**.",
+  "kind": "text",
+  "id": 108
+ },
+ {
+  "page": 8,
+  "x": 87,
+  "text": "2. The participant immediately starts **counting backward from that number by threes**.",
+  "kind": "text",
+  "id": 109
+ },
+ {
+  "page": 8,
+  "x": 87,
+  "text": "3. Counting continues through a **delay of 3 to 18 seconds**.",
+  "kind": "text",
+  "id": 110
+ },
+ {
+  "page": 8,
+  "x": 87,
+  "text": "4. At the end of the delay, the participant tries to **recall the three letters**.",
+  "kind": "text",
+  "id": 111
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "An example series of trials might look like this. On the first trial, the letters are F Z L and the number is 45. On the second, the letters are B H M and the number is 87. On the third, the letters are X C G and the number is 98.",
+  "kind": "text",
+  "id": 112
+ },
+ {
+  "page": 8,
+  "x": 77,
+  "text": "The counting step is the key to the design. Counting backward by threes takes effort and keeps the participant busy. They cannot silently repeat the letters during the delay. This **prevents rehearsal**, so the task can measure how long information lasts in short-term memory without rehearsal.",
+  "kind": "text",
+  "id": 113
+ },
+ {
+  "page": 8,
+  "x": 52,
+  "text": "**Section 24: Brown-Peterson Results on the First Trial**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "On the **very first trial**, recall is **high at both a 3-second delay and an 18-second delay**. Recall after 18 seconds is only slightly lower than recall after 3 seconds.",
+  "kind": "text",
+  "id": 114
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "This result matters. If the passage of time alone caused forgetting, recall after 18 seconds should already be much worse on the first trial. Instead, the letters are still remembered well.",
+  "kind": "text",
+  "id": 115
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 25: Brown-Peterson Results on the Third Trial**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "By the **third trial**, recall after a 3-second delay is still high. Recall after an **18-second delay has dropped noticeably**.",
+  "kind": "text",
+  "id": 116
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The delay is the same as on the first trial. What has changed is that the participant has already done two earlier trials. Something about those earlier trials is making the long delay harder.",
+  "kind": "text",
+  "id": 117
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 26: Brown-Peterson Results Many Trials Later**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "**Many trials later**, recall after a 3-second delay remains high. Recall after an **18-second delay has fallen almost to zero**.",
+  "kind": "text",
+  "id": 118
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The longer the series of trials continues, the worse memory becomes after long delays. Short delays stay mostly unaffected.",
+  "kind": "text",
+  "id": 119
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 27: Brown-Peterson Results Averaged Over All Trials**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "When results are **averaged over all trials**, recall after 3 seconds is high and recall after 18 seconds is much lower.",
+  "kind": "text",
+  "id": 120
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "This averaged result was the original finding. Taken by itself, it looks like a simple story. It seems that information fades from short-term memory as time passes. The trial-by-trial results make that story more complicated.",
+  "kind": "text",
+  "id": 121
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 28: Delay Interacts with Trial Position**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "The Brown and Peterson studies found that the **percentage of letters recalled decreases with longer delays**.",
+  "kind": "text",
+  "id": 122
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "However, this pattern **interacts with where in the series of trials each trial occurs**. Two factors work together here. The effect of the delay depends on how many trials came before.",
+  "kind": "text",
+  "id": 123
+ },
+ {
+  "page": 9,
+  "x": 105,
+  "text": "**Recall after long delays decreases as the series of trials gets longer**. Early in the series, a long delay barely hurts recall. Later in the series, the same delay causes much more forgetting.",
+  "kind": "text",
+  "id": 124
+ },
+ {
+  "page": 9,
+  "x": 52,
+  "text": "**Section 29: Decay, Interference, and the Duration of Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "**Brown** and **Peterson and Peterson** were interested in the **decay** of short-term memory. Decay is the idea that a **memory trace vanishes simply because time has passed**.",
+  "kind": "text",
+  "id": 125
+ },
+ {
+  "page": 9,
+  "x": 77,
+  "text": "Their studies turned out to demonstrate another type of forgetting in short-term memory called **proactive interference**. In proactive interference, **what is already in short-term memory affects the ability to add new things**.",
+  "kind": "text",
+  "id": 126
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "In the Brown-Peterson task, the letters from earlier trials build up. Those older letters get in the way of remembering the letters on the current trial. That explains why forgetting grows over the series of trials, even though the delay stays the same.",
+  "kind": "text",
+  "id": 127
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "The larger conclusion is that **forgetting in short-term memory happens through both decay and interference**. When rehearsal is prevented, the **effective duration of short-term memory is about 15 to 20 seconds**.",
+  "kind": "text",
+  "id": 128
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 30: Interference Theories**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**Interference theories** describe forgetting as **“memories interfering with memories.”**",
+  "kind": "text",
+  "id": 129
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "According to these theories, forgetting is **not caused by the mere passage of time**. It is caused by **one memory competing with another memory or replacing it**. When two memories are similar, they can get in each other’s way when we try to retrieve one of them.",
+  "kind": "text",
+  "id": 130
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "There are **two types of interference**. They differ in which memory is causing the problem. These two types are **retroactive interference** and **proactive interference**.",
+  "kind": "text",
+  "id": 131
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 31: Retroactive Interference**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**Retroactive interference** happens when a **new memory interferes with remembering old information**. The interference works backward in time. Something learned later makes it harder to recall something learned earlier.",
+  "kind": "text",
+  "id": 132
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "For example, after you get a **new phone number**, it can interfere with your ability to **remember your old phone number**. The new number takes over, and the old one becomes hard to retrieve.",
+  "kind": "text",
+  "id": 133
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 32: Proactive Interference**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**Proactive interference** is the **opposite of retroactive interference**. It happens when an **old memory interferes with remembering new information**. The interference works forward in time. Something learned earlier makes it harder to recall something learned later.",
+  "kind": "text",
+  "id": 134
+ },
+ {
+  "page": 10,
+  "x": 105,
+  "text": "For example, memories of **where you parked your car on campus over the past week** can interfere with your ability to **find your car today**. The older parking spots compete with today’s spot, and it becomes hard to pick out the right one.",
+  "kind": "text",
+  "id": 135
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "**Both proactive and retroactive interference are worst for routine events**. When events are very similar to one another, like parking in the same area every day, the memories compete strongly. **Unusual events are less prone to interference**. Something that stands out from the routine has fewer similar memories to compete with.",
+  "kind": "text",
+  "id": 136
+ },
+ {
+  "page": 10,
+  "x": 52,
+  "text": "**Section 33: The Capacity of Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 10,
+  "x": 77,
+  "text": "Information is not only **lost rapidly** from short-term memory. There is also a **limit to how much information can be held** there at once.",
+  "kind": "text",
+  "id": 137
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Capacity varies from person to person**, and it is measured with a task called **digit span**.",
+  "kind": "text",
+  "id": 138
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "In a digit span task, a person sees or hears a string of digits and then tries to repeat it back. The strings start short, such as 2 1 4, and then grow longer. The next might be 3 9 6 7, then 6 4 9 7 8, then 7 3 8 2 0 1.",
+  "kind": "text",
+  "id": 139
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 34: Measuring Digit Span**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "In a longer version of the task, the strings grow from **four digits** all the way up to **ten digits**, one digit at a time. The shortest string is 2 1 4 9, and the longest is 5 8 5 2 9 8 1 6 3 7.",
+  "kind": "text",
+  "id": 140
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "Your **digit span** is the **number of digits in the longest string you can recall completely correctly**. If you get every string right up to seven digits and then make a mistake on eight, your digit span is seven.",
+  "kind": "text",
+  "id": 141
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 35: Miller’s Magical Number Seven**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**George Miller** published a classic paper in **Psychological Review** titled **“The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information.”** In it, Miller wrote that he had been “persecuted by an integer.” The number seven kept showing up across many different kinds of studies as a limit on how much people could process at once.",
+  "kind": "text",
+  "id": 142
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 36: Items Versus Amount of Information**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Miller (1956)** proposed that people can remember **about seven, plus or minus two**, of many kinds of items. The same limit applies to **digits**, **words**, **numbers with multiple digits**, and **phrases**.",
+  "kind": "text",
+  "id": 143
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "This is a surprising claim. A multi-digit number or a phrase contains much more raw information than a single digit, yet each one counts as one item.",
+  "kind": "text",
+  "id": 144
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "Some researchers have suggested a different way to describe capacity. Instead of counting the **“number of items,”** they argue capacity should be described in terms of the **“amount of information.”** On this view, complex items take up more of short-term memory than simple ones.",
+  "kind": "text",
+  "id": 145
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Alvarez and Cavanagh (2004)** tested this idea.",
+  "kind": "text",
+  "id": 146
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "They used **colored squares** as simple items, along with **more complex objects**.",
+  "kind": "text",
+  "id": 147
+ },
+ {
+  "page": 11,
+  "x": 105,
+  "text": "They measured memory using the **change detection procedure**.",
+  "kind": "text",
+  "id": 148
+ },
+ {
+  "page": 11,
+  "x": 52,
+  "text": "**Section 37: Multiple Forms of Short-Term Memory**",
+  "kind": "heading"
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "There may be **multiple forms of short-term memory**, each specific to a **modality**, such as vision or hearing. Some may even be specific to a **domain**, meaning a particular type of content. Theorists still argue about **how many forms exist and how specific they are**.",
+  "kind": "text",
+  "id": 149
+ },
+ {
+  "page": 11,
+  "x": 77,
+  "text": "**Visual short-term memory (VSTM)**, as measured with the **change detection task**, may have a **smaller capacity** than memory for lists of **digits** or **unrelated words**. The 7 ± 2 limit may not apply the same way to every type of material.",
+  "kind": "text",
+  "id": 150
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "As the **number of items increases**, the task becomes **harder**.",
+  "kind": "text",
+  "id": 151
+ },
+ {
+  "page": 12,
+  "x": 52,
+  "text": "**Section 38: The Change Detection Procedure**",
+  "kind": "heading"
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "A change detection trial has several parts.",
+  "kind": "text",
+  "id": 152
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "First, a display of **colored squares** appears briefly. This first display, called **S1**, lasts **100 milliseconds**.",
+  "kind": "text",
+  "id": 153
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "Next comes a **blank gap of 900 milliseconds**. During the gap, the participant has to hold the display in visual short-term memory.",
+  "kind": "text",
+  "id": 154
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "Then a second display, called **S2**, appears for **2000 milliseconds**. It either matches the first display exactly or has one item changed, such as a square that switched color.",
+  "kind": "text",
+  "id": 155
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "The participant makes a **same or different judgment**. They decide whether anything changed between the two displays.",
+  "kind": "text",
+  "id": 156
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "The task measures how many items a person can hold in visual short-term memory. If all the items are held, any change can be detected. If only some are held, a change to an item that was not held will be missed.",
+  "kind": "text",
+  "id": 157
+ },
+ {
+  "page": 12,
+  "x": 52,
+  "text": "**Section 39: Change Detection Results**",
+  "kind": "heading"
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "When displays contain **colored squares**, accuracy is **nearly perfect** with small numbers of items. **Accuracy falls off dramatically when there are more than four items**. Performance keeps dropping as the display grows larger.",
+  "kind": "text",
+  "id": 158
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "The same pattern appears with **oriented lines**. Accuracy declines as the set size grows, and it declines in a similar way whether people have to detect a change in **orientation only**, **color only**, or a **conjunction** of the two.",
+  "kind": "text",
+  "id": 159
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "These results suggest that we can hold only about **three to four items in visual working memory** at a time. That is smaller than the seven, plus or minus two, that Miller described for digits and words.",
+  "kind": "text",
+  "id": 160
+ },
+ {
+  "page": 12,
+  "x": 52,
+  "text": "**Section 40: Capacity Depends on Stimulus Complexity**",
+  "kind": "heading"
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "In the **Alvarez and Cavanagh** study, participants’ ability to make the same or different judgment **depended on the complexity of the stimuli**.",
+  "kind": "text",
+  "id": 161
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "Capacity was measured for four types of items, which ranged from simple to complex. Capacity went down as complexity went up.",
+  "kind": "text",
+  "id": 162
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "**Colored squares**, the simplest items, had the **highest capacity**, a bit over four items.",
+  "kind": "text",
+  "id": 163
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "**Chinese characters** had a lower capacity, a bit under three items.",
+  "kind": "text",
+  "id": 164
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "**Random polygons** were lower still, at about two items.",
+  "kind": "text",
+  "id": 165
+ },
+ {
+  "page": 12,
+  "x": 105,
+  "text": "**Shaded cubes**, the most complex items, had the **lowest capacity**, less than two items.",
+  "kind": "text",
+  "id": 166
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "This finding supports the **amount of information** view. The more information each item contains, the fewer items fit into visual short-term memory.",
+  "kind": "text",
+  "id": 167
+ },
+ {
+  "page": 12,
+  "x": 77,
+  "text": "One correction applies to the stimuli. The items labeled “Chinese characters” are actually **radicals**, the smaller parts that combine to form Chinese characters. One of the radicals in the stimulus set is also written incorrectly.",
+  "kind": "text",
+  "id": 168
+ },
+ {
+  "page": 13,
+  "x": 52,
+  "text": "**Section 41: Chunking**",
+  "kind": "heading"
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "We can hold **much more** in short-term memory when information is **organized into chunks**.",
+  "kind": "text",
+  "id": 169
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "**Chunking** is **combining smaller units into larger, meaningful units** to **improve capacity**. Short-term memory still holds a limited number of items. Chunking makes each item carry more information.",
+  "kind": "text",
+  "id": 170
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "**Ericsson and coworkers (1980)** trained a college student who reached a **digit span of 79** digits.",
+  "kind": "text",
+  "id": 171
+ },
+ {
+  "page": 13,
+  "x": 105,
+  "text": "The student did not expand his short-term memory. He **chunked the digits into meaningful running times**. Running was a sport he knew well. A string of digits became a set of familiar race times, and each time counted as one chunk.",
+  "kind": "text",
+  "id": 172
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "**Chase and Simon (1973)** studied **chess players**. They found that skilled players **chunk information based on meaningful positions within a game of chess**. An expert sees a group of pieces as one familiar pattern instead of many separate pieces.",
+  "kind": "text",
+  "id": 173
+ },
+ {
+  "page": 13,
+  "x": 52,
+  "text": "**Section 42: Chase and Simon’s Chess Study**",
+  "kind": "heading"
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "In the **Chase and Simon (1973)** study, **chess masters** and **beginners** briefly looked at a chessboard and then tried to recreate it. Researchers measured the number of **correct piece placements**.",
+  "kind": "text",
+  "id": 174
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "When the pieces were in **meaningful arrangements**, taken from real games, **masters placed far more pieces correctly than beginners**.",
+  "kind": "text",
+  "id": 175
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "When the pieces were in **random arrangements**, the advantage **disappeared**. Masters and beginners performed **about the same**, and both did poorly.",
+  "kind": "text",
+  "id": 176
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "This pattern rules out the idea that masters simply have larger short-term memories. If they did, they would also do better with random boards. Their advantage comes from **chunking**. Meaningful positions match patterns already stored in long-term memory. Random positions do not, so the masters’ knowledge cannot help them group the pieces.",
+  "kind": "text",
+  "id": 177
+ },
+ {
+  "page": 13,
+  "x": 52,
+  "text": "**Section 43: Control Processes**",
+  "kind": "heading"
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "In the modal model, **control processes** are **active processes that the person can control**. They are separate from the fixed structure of the memory stores. They are things a person chooses to do with information.",
+  "kind": "text",
+  "id": 178
+ },
+ {
+  "page": 13,
+  "x": 77,
+  "text": "There are several kinds of control processes.",
+  "kind": "text",
+  "id": 179
+ },
+ {
+  "page": 13,
+  "x": 105,
+  "text": "**Maintenance rehearsal** is **repeating a stimulus over and over** to keep it in short-term memory.",
+  "kind": "text",
+  "id": 180
+ },
+ {
+  "page": 13,
+  "x": 105,
+  "text": "**Strategies used to make a stimulus more memorable** include chunking and connecting new information to existing knowledge. Building a **“memory palace”** is an ancient strategy of this kind for making information easier to remember.",
+  "kind": "text",
+  "id": 181
+ },
+ {
+  "page": 13,
+  "x": 105,
+  "text": "**Strategies of attention** help you **focus on specific stimuli**. Attention determines which information moves from sensory memory into short-term memory.",
+  "kind": "text",
+  "id": 182
+ },
+ {
+  "page": 14,
+  "x": 77,
+  "text": "Short-term memory depends on many different control processes. Describing all of them in detail leads to the idea of **working memory**, a more active view of how we hold and use information in the present.",
+  "kind": "text",
+  "id": 183
+ }
+]
