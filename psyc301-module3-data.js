@@ -7,7 +7,7 @@ window.THIRD_PART = {
   ],
   "text": "Module III covers the structure of long-term memory, how memories are encoded, retrieved and consolidated, and how knowledge is organized into concepts and categories. Original slides sit beside teaching explanations, personal notes, and practice."
  },
- "revision": "module3-18",
+ "revision": "module3-19",
  "modules": [
   15,
   16,
@@ -5350,7 +5350,8 @@ window.THIRD_PART = {
   "20": "Version 20 · natural teaching transcript",
   "21": "Version 21 · natural teaching notes with following slides",
   "22": "Version 22 · natural teaching notes with researchers and years",
-  "23": "Version 23 · fuller teaching notes, slide by slide"
+  "23": "Version 23 · fuller teaching notes, slide by slide",
+  "24": "Version 24 · condensed teaching notes, slide by slide"
  },
  "scripts": {
   "6": {
@@ -29208,6 +29209,2150 @@ window.THIRD_PART = {
    "17:44": [
     {
      "text": "Three approaches describe how categories are represented in the brain, and they agree on one thing. Information about concepts is **distributed across many structures in the brain**. None of them places a concept in one single location.",
+     "children": []
+    },
+    {
+     "text": "The approaches differ in which **type of information** they treat as most important.",
+     "children": [
+      "The **category-specific approach**, which is the semantic category approach, emphasizes specialized areas of the brain and the networks connecting them.",
+      "The **multiple-factor approach** emphasizes the role of many different features and properties.",
+      "The **embodied approach** emphasizes activity caused by the sensory and motor properties of objects."
+     ]
+    }
+   ]
+  },
+  "24": {
+   "15:1": [],
+   "15:2": [],
+   "15:3": [
+    {
+     "text": "**Long-term memory (LTM)** is the system that stores information for long periods of time. It is described as an **“archive”** of information about **past events** and **knowledge learned**, which is a store a person can go back to when something from the past is needed.",
+     "children": []
+    },
+    {
+     "text": "Long-term memory **works closely with working memory**. Working memory holds the information a person is using right now, and it draws on long-term memory to make sense of that information.",
+     "children": []
+    },
+    {
+     "text": "The storage in long-term memory **stretches** from a few moments ago to as far back as one can remember, so it holds very recent events as well as very old ones. Those memories are not equally rich, because **more recent memories are more detailed** and older ones keep fewer details.",
+     "children": []
+    }
+   ],
+   "15:4": [
+    {
+     "text": "A student who has just sat down in class shows where the two memory systems divide time. The thought **“I just sat down,”** from about **30 seconds ago**, is still held in **short-term memory (STM)**, and everything before that point belongs to **long-term memory (LTM)**.",
+     "children": []
+    },
+    {
+     "text": "Long-term memory holds events from very different distances back in time.",
+     "children": [
+      "The student remembers walking to class **5 minutes ago**, shopping for clothes **yesterday** and going to the football game with Jim **last week**.",
+      "The student also remembers starting college **one year ago** and elementary school **10 years ago**."
+     ]
+    },
+    {
+     "text": "These are all long-term memories, even the walk to class from only 5 minutes ago, because a memory only has to come from before the last 30 seconds or so. The recent ones are rich in detail while the old ones are faint, which fits the rule that **more recent memories are more detailed**.",
+     "children": []
+    }
+   ],
+   "15:5": [
+    {
+     "text": "**Murdoch (1962)** used the **serial position curve** to study the distinction between short-term and long-term memory. A list of words was read to participants, and after the list ended they **wrote down all the words they remembered**, in any order.",
+     "children": []
+    },
+    {
+     "text": "The **serial position curve** plots the **percent recalled** for each word against its **serial position**, which is the place the word held in the list. The list on this graph had 20 words, so position 1 was presented first and position 20 last.",
+     "children": []
+    },
+    {
+     "text": "Recall was high at both ends of the list and low in the middle.",
+     "children": [
+      "Words at the beginning were recalled better than words in the middle, which is the **primacy effect**. The first word was recalled about 55 percent of the time.",
+      "Words in the middle were recalled the least, at roughly 25 to 30 percent.",
+      "Words at the end were recalled best of all, which is the **recency effect**. Recall climbed steeply and reached about 95 percent for the final word."
+     ]
+    },
+    {
+     "text": "So how well a word was recalled depended on where it sat in the list, and Murdoch (1962) used this uneven curve to separate short-term memory from long-term memory.",
+     "children": []
+    }
+   ],
+   "15:6": [
+    {
+     "text": "The **primacy effect** is better memory for the stimuli presented at the **beginning** of a list, so on the serial position curve the first few words are recalled more often than the words in the middle. It happens because the early words get **more time to be rehearsed**, which means repeated.",
+     "children": [
+      "The first word can be rehearsed alone, while each later word has to share rehearsal time with all the words before it.",
+      "More rehearsal makes a word **more likely to enter long-term memory (LTM)**, so at the time of the test the early words are recalled from long-term memory."
+     ]
+    },
+    {
+     "text": "Counting rehearsals supports this explanation. Participants repeated the words out loud during the list, and the **mean number of rehearsals**, the average count, was recorded for each position.",
+     "children": [
+      "The first word was rehearsed the most, and the number of rehearsals dropped quickly over the first few words and kept sliding toward the end of the list.",
+      "Recall for the early positions fell in the same way as rehearsals, so the two lines fall together and more rehearsal goes with better recall.",
+      "At the end of the list the two lines separate, because recall climbs steeply while rehearsals stay at their lowest."
+     ]
+    },
+    {
+     "text": "**Rundus (1971)** made the rehearsal counts. He counted how many times each word in the list was rehearsed, and the first words were rehearsed the most.",
+     "children": []
+    }
+   ],
+   "15:7": [
+    {
+     "text": "The **recency effect** is better memory for the stimuli presented at the **end of the list**. The explanation is that these words are **still in short-term memory (STM)** when recall begins, so participants can write them down straight away.",
+     "children": []
+    },
+    {
+     "text": "The evidence comes from delaying recall on a list of 15 words.",
+     "children": [
+      "With **no delay**, recall rises sharply for the last words, from about 30 percent in the middle to nearly 60 percent for the final word.",
+      "With a **30-second delay** before recall, that rise is gone, and the last three words are recalled only about 22 to 26 percent of the time, which is no better than the middle words. So the **30-second delay eliminates the recency effect**."
+     ]
+    },
+    {
+     "text": "After 30 seconds the last words are no longer held in short-term memory, so their advantage disappears. The primacy effect remains after the delay, because the early words are held in long-term memory.",
+     "children": []
+    },
+    {
+     "text": "So the serial position curve shows two memory systems at work, with the **primacy effect** coming from **long-term memory** and the **recency effect** coming from **short-term memory**.",
+     "children": []
+    },
+    {
+     "text": "**Glanzer and Cunitz (1966)** ran the delay test. People counted for **30 seconds** before recall. The counting delay wiped out the recency effect and left the primacy effect.",
+     "children": [
+      "Counting kept people from rehearsing the last words, so those words were lost from short-term memory."
+     ]
+    }
+   ],
+   "15:8": [
+    {
+     "text": "**Coding** is the form in which information is represented in memory. The same word can be held by how it looks, by how it sounds or by what it means.",
+     "children": []
+    },
+    {
+     "text": "**Visual** and **auditory** coding occur in both short-term and long-term memory. **Semantic** coding, which represents information by its meaning, also occurs in both systems.",
+     "children": []
+    },
+    {
+     "text": "**Wickens and colleagues (1976)** demonstrated semantic coding in short-term memory by showing that **interference was enhanced by the meanings of words**.",
+     "children": [
+      "Interference is when earlier words make later words harder to remember.",
+      "Interference built up when trial after trial came from the same meaning category, and recall recovered when the category changed. That can only happen if short-term memory registers what the words mean."
+     ]
+    },
+    {
+     "text": "Coding can be studied in two ways. The **physiological approach to coding** asks how a stimulus is represented by the firing of neurons. The **mental approach to coding** asks how a stimulus is represented in the mind.",
+     "children": [
+      "Visual, auditory and semantic coding belong to the mental approach."
+     ]
+    }
+   ],
+   "15:9": [
+    {
+     "text": "In **Wickens and colleagues (1976)**, each trial presented three words for participants to recall. There were four trials and two groups, and the groups differed only in the meaning categories of the words.",
+     "children": []
+    },
+    {
+     "text": "The **fruits group** received fruit names on **all four trials**, so the category never changed.",
+     "children": [
+      "The trials were banana, peach and apple, then plum, apricot and lime, then melon, lemon and grape, and finally orange, cherry and pineapple."
+     ]
+    },
+    {
+     "text": "The **professions followed by fruits group** received professions on **Trials 1 to 3** and fruits on **Trial 4**.",
+     "children": [
+      "Trial 1 was lawyer, firefighter and teacher, Trial 2 was dancer, minister and executive, and Trial 3 was grocer, doctor and editor.",
+      "On Trial 4 this group received orange, cherry and pineapple, so the category switched from professions to fruits."
+     ]
+    },
+    {
+     "text": "Both groups received exactly the same fruit words on Trial 4, so any difference in recall on that trial must come from the words that came before it.",
+     "children": []
+    }
+   ],
+   "15:10": [
+    {
+     "text": "The results of **Wickens and colleagues (1976)** plot the **percent recalled** on each of the four trials, with one graph for each group.",
+     "children": []
+    },
+    {
+     "text": "In the **fruits group**, recall dropped from about 86 percent on Trial 1 to a little under 40 percent on Trial 2, and kept sliding to below 30 percent on Trial 4.",
+     "children": [
+      "This drop is **proactive interference (PI)**, which occurs when information learned earlier interferes with learning new information. The earlier fruit names made the later ones harder to remember."
+     ]
+    },
+    {
+     "text": "In the **professions followed by fruits group**, recall also fell across the first three trials, from a little over 80 percent to about 30 percent, because the professions interfered with one another.",
+     "children": [
+      "On Trial 4, when the words changed to fruits, recall rose again to about 70 percent. This recovery is **release from proactive interference**, or release from PI.",
+      "Recall recovered because fruits belong to a different meaning category, so the earlier professions did not interfere with them."
+     ]
+    },
+    {
+     "text": "So interference depended on the **meanings of the words**, which can only happen if short-term memory was coding by meaning. **Wickens and colleagues (1976)** showed **semantic coding in short-term memory**.",
+     "children": []
+    }
+   ],
+   "15:11": [
+    {
+     "text": "Long-term memory uses **semantic coding**, which means it represents information by its **meaning**.",
+     "children": []
+    },
+    {
+     "text": "One way to measure this is with **recognition memory**, which is the **identification of a previously encountered stimulus**. A person is shown an item and judges whether it was presented before.",
+     "children": []
+    },
+    {
+     "text": "**Sachs (1967)** used recognition memory to ask whether participants remember the **wording** of a sentence or its **meaning**.",
+     "children": [
+      "After a delay, participants could tell when the meaning of a sentence had changed but not when only the wording had changed. So people remembered the **meaning**."
+     ]
+    }
+   ],
+   "15:12": [
+    {
+     "text": "In **Sachs (1967)**, participants listened to **tape-recorded passages of connected prose**, such as short stories or historical passages. One sentence in each passage was the target, such as the **original target sentence** “He sent a letter about it to Galileo, the great Italian scientist.”",
+     "children": []
+    },
+    {
+     "text": "The manipulation was the **delay before the test**. After the target sentence, the recording was interrupted **immediately**, which is 0 syllables later, or **after 80 syllables**, which is about 27 seconds, or **after 160 syllables**, which is about 46 seconds.",
+     "children": [
+      "Participants then received a **surprise recognition test**, so they had not been told that a test on the sentence was coming."
+     ]
+    },
+    {
+     "text": "Participants judged whether a test sentence was **identical** to the one they heard or had been **changed** in one of three ways.",
+     "children": [
+      "A **semantic change** altered the meaning, as in “Galileo, the great Italian scientist, sent him a letter about it,” where who sent the letter is reversed.",
+      "A **syntactic change**, or passive-active change, altered the grammar but kept the meaning, as in “A letter about it was sent to Galileo, the great Italian scientist.”",
+      "A **formal change**, or word-order change, altered the surface wording but kept the meaning, as in “He sent Galileo, the great Italian scientist, a letter about it.”"
+     ]
+    },
+    {
+     "text": "Only the semantic change altered the meaning, so the test can separate memory for meaning from memory for exact wording.",
+     "children": []
+    }
+   ],
+   "15:13": [
+    {
+     "text": "At **0 syllables delay**, the immediate test, participants in **Sachs (1967)** accurately spotted changes in wording and grammar as well as changes in meaning. They could do this because the sentence was **still active in working memory**.",
+     "children": []
+    },
+    {
+     "text": "**After a delay of 80 or 160 syllables**, memory for wording and memory for meaning came apart.",
+     "children": [
+      "**Memory for exact wording and grammar** fell to **near-chance levels**, the score a person gets by guessing, so participants could not tell whether the sentence had been active or passive.",
+      "**Memory for meaning remained very high**, at about **80 percent** accuracy, and participants immediately noticed when the meaning had changed."
+     ]
+    },
+    {
+     "text": "These results mark the difference between **gist** memory, which keeps the general, abstract meaning of an experience, and **verbatim** memory, which keeps the exact words.",
+     "children": [
+      "**Long-term memory stores the gist** of an experience instead of a verbatim tape recording of the exact words. This is semantic coding in long-term memory."
+     ]
+    }
+   ],
+   "15:14": [
+    {
+     "text": "**Visual coding** holds information by how it looks, and it occurs in both systems.",
+     "children": [
+      "In short-term memory, it is holding an image in the mind to reproduce a visual pattern that was just seen, as in **Della Sala and colleagues (1999)**.",
+      "In long-term memory, it is visualizing what the Lincoln Memorial in Washington, D.C., looked like when you saw it last summer."
+     ]
+    },
+    {
+     "text": "**Auditory coding** holds information by how it sounds, and it occurs in both systems.",
+     "children": [
+      "In short-term memory, it is representing the sounds of letters in the mind just after hearing them, as in **Conrad (1964)**.",
+      "In long-term memory, it is repeating a song you have heard many times before, over and over in your mind."
+     ]
+    },
+    {
+     "text": "**Semantic coding** holds information by what it means, and it occurs in both systems.",
+     "children": [
+      "In short-term memory, it is placing words in a short-term memory task into categories based on their meaning, as in **Wickens and colleagues (1976)**.",
+      "In long-term memory, it is recalling the general plot of a novel you read last week, which matches what **Sachs** found."
+     ]
+    }
+   ],
+   "15:15": [
+    {
+     "text": "**Neuropsychology** studies the behavior of people with brain damage to learn what different brain areas do. Two patients show that short-term and long-term memory depend on different parts of the brain.",
+     "children": []
+    },
+    {
+     "text": "**H.M.** had surgery that **removed his hippocampus**.",
+     "children": [
+      "He **retained short-term memory (STM)** but was **unable to transfer information to long-term memory (LTM)**, so he was **unable to form new long-term memories**."
+     ]
+    },
+    {
+     "text": "**K.F.** had an accident that **damaged the parietal lobe**, and K.F. showed the opposite pattern from H.M.",
+     "children": [
+      "K.F. had **impaired short-term memory**, shown by a **reduced digit span**, which is the number of digits a person can repeat back in order.",
+      "K.F. still had **functional long-term memory** and was able to form and hold new memories."
+     ]
+    },
+    {
+     "text": "On memory tests, H.M. had an **intact digit span** and a normal **recency effect**, and he showed **no primacy effect**.",
+     "children": [
+      "The recency effect needs only short-term memory. The primacy effect needs new long-term memories, which H.M. could not form.",
+      "H.M. kept his old memories and could still learn new motor skills.",
+      "The **hippocampus** and the **medial temporal lobe** around it are needed to encode new long-term memories."
+     ]
+    }
+   ],
+   "15:16": [
+    {
+     "text": "A **double dissociation** occurs when one patient has function A intact and function B impaired, and another patient has function A impaired and function B intact. This pattern means the two functions rely on **different mechanisms**.",
+     "children": []
+    },
+    {
+     "text": "Here function A is short-term memory and function B is long-term memory.",
+     "children": [
+      "**H.M. and Clive Wearing** have short-term memory that is OK and long-term memory that is impaired.",
+      "**K.F.** has short-term memory that is impaired and long-term memory that is OK."
+     ]
+    },
+    {
+     "text": "Together these patients form **a double dissociation for STM and LTM**, because each kind of memory can be damaged while the other still works. So short-term and long-term memory are served by different mechanisms in the brain.",
+     "children": []
+    },
+    {
+     "text": "**Clive Wearing** had damage to the **medial temporal lobe**, the part of the brain that contains the hippocampus.",
+     "children": []
+    },
+    {
+     "text": "The double dissociation shows that short-term and long-term memory are at least **partly independent**. It also **rules out task difficulty**.",
+     "children": [
+      "If one task were simply harder, damage would always harm that task first. No patient would then show the reverse pattern."
+     ]
+    },
+    {
+     "text": "**Ranganath and D’Esposito (2001)** scanned people during a working memory task and a long-term memory task with faces. The **hippocampus** was most active during the delay of the working memory task.",
+     "children": [
+      "The **parahippocampal gyrus** stayed active while faces were encoded for the long-term memory task, and it became active again at retrieval.",
+      "So the hippocampus also takes part in holding new information over a short delay."
+     ]
+    }
+   ],
+   "15:17": [],
+   "15:18": [
+    {
+     "text": "**Endel Tulving (1985)** distinguished two kinds of long-term memory by the experience that goes with each one.",
+     "children": []
+    },
+    {
+     "text": "**Episodic memory** involves **mental time travel**, which means going back in the mind to a specific event in one’s own past.",
+     "children": [
+      "Episodic memory is **tied to personal experience**, and remembering is reliving, so the person experiences the event again in the mind.",
+      "Tulving (1985) described this experience as **“self-knowing.”**"
+     ]
+    },
+    {
+     "text": "**Semantic memory** does **not** involve mental time travel, because it holds **general knowledge and facts**.",
+     "children": [
+      "Tulving (1985) described this experience as **“knowing,”** because a person can know a fact without returning to the moment it was learned."
+     ]
+    },
+    {
+     "text": "Reliving an event does **not guarantee that the memory is accurate**. **Barclay and Wellman (1986)** ran a diary study and tested people on entries from their own diaries.",
+     "children": [
+      "People recognized **94 percent** of their real entries.",
+      "They also accepted **50 percent** of entries that had been altered and **23 percent** of entries that were new.",
+      "The errors grew as more time passed."
+     ]
+    }
+   ],
+   "15:19": [
+    {
+     "text": "**K.C.** had a **damaged hippocampus**, and the damage affected one kind of long-term memory and spared the other.",
+     "children": [
+      "K.C. had **no episodic memory**, so he cannot relive past events.",
+      "K.C.’s **semantic memory was intact**, so he can remember general information about the past without reliving any of it."
+     ]
+    },
+    {
+     "text": "An **Italian woman, L.P.**, showed the opposite pattern.",
+     "children": [
+      "She had **impaired semantic memory**, so her general knowledge and facts were impaired.",
+      "Her **episodic memory was intact**, so she can remember past events and create new event memories."
+     ]
+    },
+    {
+     "text": "Together the two patients show that episodic and semantic memory can be damaged **separately**.",
+     "children": []
+    }
+   ],
+   "15:20": [
+    {
+     "text": "Two patients are compared on semantic memory and on episodic memory.",
+     "children": [
+      "**K.C.** has semantic memory that is OK and episodic memory that is poor.",
+      "The **Italian woman L.P.** has semantic memory that is poor and episodic memory that is OK."
+     ]
+    },
+    {
+     "text": "These two patients form **a double dissociation for semantic and episodic memory**, because one kind of memory can be lost while the other is preserved, in both directions. So episodic memory and semantic memory rely on different mechanisms.",
+     "children": []
+    }
+   ],
+   "15:21": [
+    {
+     "text": "Brain imaging gives a second kind of evidence that episodic and semantic memory are separate. **Levine and colleagues (2004)** used **fMRI**, a brain scan that shows which areas are active.",
+     "children": []
+    },
+    {
+     "text": "The fMRI result is that retrieving episodic memories and retrieving semantic memories **activate different areas of the brain**.",
+     "children": [
+      "In the brain image, the yellow areas are regions associated with episodic memories and the blue areas are regions associated with semantic memories.",
+      "The yellow and blue areas fall in different places, so the two kinds of retrieval do not use exactly the same brain regions."
+     ]
+    },
+    {
+     "text": "This agrees with the patients K.C. and L.P., who show the same separation through brain damage that the imaging shows through brain activity.",
+     "children": []
+    },
+    {
+     "text": "The two kinds of retrieval also activated some of the same areas. So the brain regions for episodic and semantic memory are **partly overlapping and partly distinct**.",
+     "children": []
+    }
+   ],
+   "15:22": [
+    {
+     "text": "Episodic and semantic memory are separate, but they also interact.",
+     "children": []
+    },
+    {
+     "text": "Episodic memory can be **lost**, leaving **only semantic memory**. When a person acquires knowledge, the memory may **start as episodic** and then **“fade” to semantic**.",
+     "children": [
+      "A person first remembers the event of learning a fact, and later keeps the fact but loses when and where it was learned.",
+      "What remains is semantic, because the person knows the fact without reliving how it was learned."
+     ]
+    },
+    {
+     "text": "Semantic memory can also be **enhanced** when it is **associated with episodic memory**, so knowledge connected to a personal experience is easier to remember.",
+     "children": []
+    },
+    {
+     "text": "**Autobiographical memory** is memory for **specific experiences** from a person’s own life, and it includes **both semantic and episodic** components.",
+     "children": [
+      "**Personal semantic memories** are semantic memories that have personal significance, such as facts about one’s own life."
+     ]
+    },
+    {
+     "text": "**Knowledge shapes what a person notices and remembers.** A person who knows the rules of curling, a sport played on ice, notices and remembers more of a match than a person who does not know them.",
+     "children": [
+      "So semantic memory guides what goes into episodic memory.",
+      "Keeping a fact but losing the memory of when and where it was learned is called **source amnesia**."
+     ]
+    }
+   ],
+   "15:23": [
+    {
+     "text": "**Episodic memory** is **memory for specific personal experiences**. It involves mental time travel back in time to achieve a feeling of reliving the experience.",
+     "children": [
+      "An example is “I remember going to get coffee at Le Buzz yesterday morning and talking with Gil and Mary about their bike trip.”"
+     ]
+    },
+    {
+     "text": "**Semantic memory** is **memory for facts**.",
+     "children": [
+      "An example is “There is a Starbucks down the road from Le Buzz,” which is knowledge that does not require reliving any event."
+     ]
+    },
+    {
+     "text": "**Autobiographical memory** is people’s memories for experiences from their own lives. These memories have **episodic components**, which are relived specific events, and **semantic components**, which are facts related to those events and are called **personal semantic memories**.",
+     "children": [
+      "An example is “I met Gil and Mary at Le Buzz yesterday morning. We sat at our favorite table near the window, which is often difficult to get in the morning when the coffee shop is busy.”",
+      "Meeting Gil and Mary yesterday is the episodic part, and knowing that the window table is hard to get is the personal semantic part."
+     ]
+    }
+   ],
+   "15:24": [
+    {
+     "text": "**Forgetting increases** as the interval after **encoding**, which means storing the memory, gets longer. So the more time that passes after an event is stored, the less of it is remembered.",
+     "children": []
+    },
+    {
+     "text": "Forgetting is **not an “all-or-nothing” process**, because part of a memory can be lost while another part remains.",
+     "children": [
+      "**Familiarity** is associated with **semantic memory**, because the person knows something without recalling how it was learned.",
+      "**Recollection** is associated with **episodic memory**, because the person recalls the details of the original experience."
+     ]
+    },
+    {
+     "text": "The **remember/know procedure** measures the two. A participant is presented with a stimulus and gives one of three responses.",
+     "children": [
+      "The response is **“remember”** when the stimulus is familiar and the circumstances of meeting it can be recalled, which reflects episodic memory.",
+      "The response is **“know”** when the stimulus is familiar but those circumstances cannot be recalled, which reflects semantic memory.",
+      "The response is **“don’t know”** when the stimulus is not remembered at all."
+     ]
+    },
+    {
+     "text": "This procedure reveals the **semanticization of remote memories**, which is the **loss of episodic details for memories of long-ago events**.",
+     "children": []
+    }
+   ],
+   "15:25": [
+    {
+     "text": "The remember/know procedure was applied to events from **10 years ago or less** and events from **40 to 50 years ago**. The measure was the **proportion of events** that received each response.",
+     "children": []
+    },
+    {
+     "text": "For events from 10 years or less ago, “know” was the most common response, at a little over half of the events. About a third were “remember,” and only about one in ten were “don’t know.”",
+     "children": []
+    },
+    {
+     "text": "For events from 40 to 50 years ago, the pattern changed.",
+     "children": [
+      "**“Remember” responses dropped sharply**, to roughly 15 percent of the events.",
+      "**“Know” responses stayed nearly the same**, at a little under half, while “don’t know” rose to about a third."
+     ]
+    },
+    {
+     "text": "So **episodic details are lost over time** while semantic memory for the same events largely remains. This pattern is the **semanticization of remote memories**.",
+     "children": []
+    }
+   ],
+   "15:26": [
+    {
+     "text": "**Addis and colleagues (2007)** connected episodic memory to imagining the future with the **constructive episodic simulation hypothesis**.",
+     "children": []
+    },
+    {
+     "text": "The hypothesis states that episodic memories are **extracted and recombined** to create **simulations of future events**, which are imagined versions of events that have not happened yet.",
+     "children": [
+      "Details from past experiences are taken out of memory and put together in new ways."
+     ]
+    },
+    {
+     "text": "This ability helps us to **anticipate future needs** and to **guide future behaviors**, because a person can prepare for a future event before it occurs.",
+     "children": []
+    },
+    {
+     "text": "Simulating the future has an **adaptive function**, which means it helps a person do well in daily life, and this function is similar to the function of mind wandering.",
+     "children": []
+    },
+    {
+     "text": "Patients support the link between memory and the future. **K.C.** and **D.B.** had lost episodic memory, and they **could not imagine their own future**.",
+     "children": [
+      "D.B. could still imagine public events.",
+      "So imagining a personal future depends on episodic memory."
+     ]
+    }
+   ],
+   "15:27": [
+    {
+     "text": "**Long-term memory** divides into two branches.",
+     "children": [
+      "**Explicit memory** is **conscious**, which means the person is aware of remembering.",
+      "**Implicit memory** is **not conscious**, so experience affects behavior without the person being aware of remembering."
+     ]
+    },
+    {
+     "text": "**Explicit memory** has two types, **episodic memory** for personal events and **semantic memory** for facts and knowledge.",
+     "children": []
+    },
+    {
+     "text": "**Implicit memory** has three types, which are **procedural memory**, **priming** and **conditioning**.",
+     "children": []
+    }
+   ],
+   "15:28": [],
+   "15:29": [
+    {
+     "text": "**Implicit memory** occurs when a person learns from experience and that learning is **not accompanied by conscious remembering**. The experience changes behavior, but the person is not aware of using a memory.",
+     "children": []
+    },
+    {
+     "text": "There are three kinds of implicit memory, which are **procedural memory**, **priming** and **conditioning**, and each one is a way that past experience affects present behavior without conscious remembering.",
+     "children": []
+    }
+   ],
+   "15:30": [
+    {
+     "text": "**Procedural memory** is **skill memory**, which is **memory for actions**, such as tying shoes, typing and riding a bicycle.",
+     "children": []
+    },
+    {
+     "text": "A person has **no memory of where or when** the skill was learned, and people perform procedures without being **consciously aware of how** to do them.",
+     "children": [
+      "A skilled person carries out the action correctly but often cannot explain the individual steps."
+     ]
+    },
+    {
+     "text": "People who **cannot form new long-term memories** can still **learn new skills**, and **H.M.** is an example.",
+     "children": [
+      "H.M. practiced a **mirror-drawing task**, and the number of errors he made on each trial was recorded over ten trials on each of three days, in data adapted from **Milner (1965)**.",
+      "On Day 1 his errors started high and dropped steadily with practice. On Day 2 they started lower than they had on Day 1 and kept falling, and by Day 3 they stayed very low across nearly all trials.",
+      "Each day he kept the improvement from the day before, so the skill was stored in long-term memory even though he could not form new explicit memories."
+     ]
+    },
+    {
+     "text": "**Knowlton and colleagues (1996)** used a **weather-prediction task**, which is learned by practice. **Amnesic patients learned the task** but could not answer questions about it.",
+     "children": [
+      "**Patients with Parkinson’s disease showed the reverse.** They could answer questions about the task but did not learn it.",
+      "So learning a task and remembering facts about the task can be separated."
+     ]
+    }
+   ],
+   "15:31": [
+    {
+     "text": "In the **mirror-tracing task** of **Brenda Milner (1962)**, **H.M.** traced the outline of a **five-pointed star** while seeing his hand and the star only **through a mirror**.",
+     "children": [
+      "The mirror reverses the visual feedback left to right and up to down, so the task was very difficult at first."
+     ]
+    },
+    {
+     "text": "Over **three consecutive days of practice**, H.M.’s **speed and accuracy improved dramatically**, and his errors were cut down to almost zero.",
+     "children": [
+      "He improved **at the exact same rate as healthy participants**."
+     ]
+    },
+    {
+     "text": "The striking paradox is that every single day, when researchers brought the apparatus into the room, H.M. claimed he had **never seen the task before**. Yet his hands performed the skill effortlessly.",
+     "children": [
+      "He could not form new explicit memories, so he had no memory of practicing, but the skill itself was learned and kept because **procedural memory is implicit**."
+     ]
+    }
+   ],
+   "15:32": [
+    {
+     "text": "**Priming** occurs when the presentation of one stimulus **changes a person’s response to a later test stimulus**. The **priming stimulus** comes first and the **test stimulus** comes later.",
+     "children": []
+    },
+    {
+     "text": "In **repetition priming**, the test stimulus is the **same as or similar to** the priming stimulus.",
+     "children": []
+    },
+    {
+     "text": "Repetition priming is called **implicit memory** because the person **may or may not remember the original presentation** of the priming stimuli. The earlier presentation changes the response even without any conscious memory of it.",
+     "children": []
+    },
+    {
+     "text": "**Graf and colleagues (1985)** tested this in patients with amnesia, which is a loss of memory.",
+     "children": []
+    }
+   ],
+   "15:33": [
+    {
+     "text": "In the **study phase** of **Graf and colleagues (1985)**, participants read a list of common words, such as MOTEL, STUDY and WINDOW, and **rated how much they liked each word**.",
+     "children": [
+      "The participants included both **amnesic patients** and **healthy control participants**, and the words on this list were the priming stimuli."
+     ]
+    },
+    {
+     "text": "In the **test phase**, each participant was given one of two memory tests, and both used a three-letter word stem such as MOT as the cue.",
+     "children": [
+      "The **explicit memory test** was **cued recall**. Participants were explicitly asked to use the stem as a clue to **recall a word from the earlier study list**.",
+      "The **implicit memory test** was **word-stem completion**, a priming test. Participants were told to complete the same stem with the **first word that comes to mind**, and the study list was not mentioned."
+     ]
+    },
+    {
+     "text": "Because the stems were the same, any difference between the two tests comes from whether participants were asked to remember the list.",
+     "children": []
+    }
+   ],
+   "15:34": [
+    {
+     "text": "On the **explicit test** in **Graf and colleagues (1985)**, which was cued recall, healthy controls recalled far more words, and the **amnesic patients recalled far fewer** and struggled severely to remember the study list.",
+     "children": []
+    },
+    {
+     "text": "On the **implicit test**, word-stem completion, the amnesic patients completed the stems with the **studied words** at the **exact same elevated rate as the healthy controls**, about **50 percent** of the time.",
+     "children": [
+      "For the stem MOT, they wrote the studied word MOTEL instead of MOTHER or MOTOR.",
+      "This happened even though the amnesic patients often did not remember ever seeing a word list."
+     ]
+    },
+    {
+     "text": "So **priming does not depend on conscious remembering**, because the amnesic patients had impaired explicit memory and intact implicit memory.",
+     "children": []
+    }
+   ],
+   "15:35": [
+    {
+     "text": "Three groups took part in **Graf and colleagues (1985)**.",
+     "children": [
+      "**AMN** stands for **amnesic patients** with severe anterograde amnesia, which is the loss of the ability to form new explicit memories. They included patients with Korsakoff’s syndrome, a memory disorder linked to long-term alcohol use, and patients with hippocampal damage.",
+      "**ALC** stands for **alcoholic controls**, patients with a history of chronic alcohol use but without Korsakoff’s amnesia. This crucial control group proves the deficit was not simply caused by alcoholism.",
+      "**INPT** stands for **medical inpatients**, hospitalized patients with no neurological or alcohol-related memory impairments, who give a healthy memory baseline."
+     ]
+    },
+    {
+     "text": "In **recall**, the amnesic group scored **far lower** than the other two groups, recalling only about 15 percent of the words while the other two each recalled a little under 40 percent.",
+     "children": []
+    },
+    {
+     "text": "In the **implicit memory test**, the amnesic group scored **as high** as the other two groups, with all three completing about 40 percent of the words or a little above.",
+     "children": [
+      "The amnesic patients were at about 43 percent, which was slightly the highest of the three."
+     ]
+    },
+    {
+     "text": "So the amnesic patients were impaired only on the test that required conscious remembering, which is the test of explicit memory.",
+     "children": []
+    }
+   ],
+   "15:36": [
+    {
+     "text": "**Perfect and Askew (1994)** studied priming in everyday experience by using advertisements.",
+     "children": []
+    },
+    {
+     "text": "The **propaganda effect** is that people are more likely to rate a statement as **being true** when they have **read or heard it before**.",
+     "children": []
+    },
+    {
+     "text": "The propaganda effect involves **implicit memory**, because it can occur when people are **not aware** of previously seeing or hearing the statement.",
+     "children": []
+    },
+    {
+     "text": "This has **implications for advertisements**, because an ad a person has seen before can be rated more favorably later even when the person does not remember seeing it.",
+     "children": []
+    }
+   ],
+   "15:37": [
+    {
+     "text": "In the **study phase** of **Perfect and Askew (1994)**, participants flipped through a magazine and read several articles. The pages also contained **25 real advertisements** for unfamiliar products and brands, placed alongside the articles.",
+     "children": []
+    },
+    {
+     "text": "The two groups differed in what they were told about the ads.",
+     "children": [
+      "The **incidental group** was told **only to read the articles** and was not told to look at or memorize the ads, which matches how people normally glance past ads.",
+      "The **intentional group** was explicitly told to **look at and pay attention to the advertisements**."
+     ]
+    },
+    {
+     "text": "In the **test phase**, participants were shown **50 advertisements**, the 25 seen ads mixed with 25 new ones, and completed two tasks.",
+     "children": [
+      "The **explicit memory test** was **recognition**, in which participants identified which ads they remembered seeing in the magazine.",
+      "The **implicit memory test** was a **preference or liking rating**, in which participants rated how much they liked each ad on a 1-to-7 scale. It asks them to remember nothing, which is why it counts as implicit."
+     ]
+    }
+   ],
+   "15:38": [
+    {
+     "text": "In **Perfect and Askew (1994)**, **explicit recognition was poor** for the incidental readers, who recognized only about **11 percent** of the ads they had flipped past, which is barely above guessing.",
+     "children": []
+    },
+    {
+     "text": "**Implicit liking was high**, because participants rated the **previously seen ads as significantly more appealing and likable** than the brand-new ads, even though they did not consciously remember seeing them.",
+     "children": []
+    },
+    {
+     "text": "This is the **propaganda effect**. **Repeated exposure** to a statement, brand or advertisement makes people more likely to rate it as **true, credible or likable** later.",
+     "children": [
+      "The effect occurs even when people have zero conscious memory of ever seeing it before, and even if they initially doubted it."
+     ]
+    }
+   ],
+   "15:39": [
+    {
+     "text": "**Classical conditioning** involves pairing a **neutral stimulus**, which causes no reaction at first, with a **reflexive response**, which is an automatic reaction. After the pairing, the neutral stimulus alone produces the response.",
+     "children": []
+    },
+    {
+     "text": "Classical conditioning involves **implicit memory** when the person has **forgotten about the original pairing** of the stimulus and the response.",
+     "children": []
+    },
+    {
+     "text": "One everyday example is a fear of dogs after a childhood bite. An adult feels an automatic spike in heart rate and anxiety around large dogs, even though the adult was bitten as a toddler and has no conscious memory of the incident.",
+     "children": []
+    },
+    {
+     "text": "A second example is a song that triggers sudden sadness or nostalgia. Hearing an old song from a stressful period in life causes a sudden tight feeling in the chest before the person consciously remembers why.",
+     "children": []
+    },
+    {
+     "text": "The **“Little Albert” experiment** of **Watson and Rayner (1920)** is an example of classical conditioning. A loud noise was paired with every presentation of a rat, and the 9-month-old became frightened by the rat.",
+     "children": [
+      "The rat was the neutral stimulus, and the fear came from the loud noise.",
+      "Conditioning can also leave a feeling about a person. Someone can feel good or bad on meeting a person and still be unable to recall the person’s name."
+     ]
+    }
+   ],
+   "16:1": [],
+   "16:2": [],
+   "16:3": [
+    {
+     "text": "**Encoding** is the process of acquiring information and transforming it into memory, which is how information gets into long-term memory, or LTM.",
+     "children": []
+    },
+    {
+     "text": "**Retrieval** is the process of transferring information from long-term memory to working memory. Encoding puts information in, and retrieval brings it back out so it can be used.",
+     "children": []
+    },
+    {
+     "text": "**Maintenance rehearsal** is the repetition of stimuli. It maintains the information but **does not transfer it to long-term memory**.",
+     "children": [
+      "Repeating a phone number keeps it available, but once the repetition stops the number is usually lost, because repetition alone does not store it."
+     ]
+    },
+    {
+     "text": "**Elaborative rehearsal** uses meanings and connections to help **transfer information to long-term memory**. The person thinks about what the information means and links it to things they already know.",
+     "children": [
+      "Both kinds of rehearsal keep information active, but only elaborative rehearsal moves it into long-term memory."
+     ]
+    }
+   ],
+   "16:4": [
+    {
+     "text": "**Levels of processing theory** states that memory depends on **how information is encoded**. What matters is the **depth of processing** an item receives, and not simply how long it is studied.",
+     "children": []
+    },
+    {
+     "text": "**Shallow processing** gives little attention to meaning and focuses on **physical features**, such as what a word looks like. Because the meaning is mostly ignored, it leads to **poor memory**.",
+     "children": []
+    },
+    {
+     "text": "**Deep processing** gives close attention to **meaning**, so the person thinks about what the item means and how it relates to other things. Deep processing leads to **better memory**.",
+     "children": [
+      "So the same item can be remembered well or poorly depending on which kind of processing it gets."
+     ]
+    },
+    {
+     "text": "Levels of processing theory was proposed by **Craik and Lockhart (1972)**.",
+     "children": []
+    },
+    {
+     "text": "A criticism of the theory is that it is **circular**. Depth of processing is **not defined independently of memory performance**.",
+     "children": [
+      "Processing is called deep because memory was good, and then the good memory is explained by deep processing.",
+      "This is called the **circularity critique**."
+     ]
+    }
+   ],
+   "16:5": [
+    {
+     "text": "In **Craik and Tulving (1975)**, participants answered a question about each word, and the kind of question set how deeply the word was processed. This let the researchers control the depth of processing themselves.",
+     "children": []
+    },
+    {
+     "text": "**Shallow processing**, also called structural or visual processing, focused on the **physical appearance** of the word.",
+     "children": [
+      "The question was “Is the word in capital letters?” for a word such as TABLE, so the participant only had to look at the letters and never used the meaning."
+     ]
+    },
+    {
+     "text": "**Intermediate processing**, also called phonemic or acoustic processing, focused on the **sound** of the word.",
+     "children": [
+      "The question was “Does the word rhyme with weight?” for a word such as crate, which goes further than appearance but still does not reach meaning."
+     ]
+    },
+    {
+     "text": "**Deep processing**, also called semantic or meaning processing, focused on **meaning and context** using a fill-in-the-blank sentence.",
+     "children": [
+      "The question asked whether a word such as FRIEND fits in “He met a ______ in the street,” so the participant had to think about what the word means and whether it makes sense there."
+     ]
+    }
+   ],
+   "16:6": [
+    {
+     "text": "Each trial in **Craik and Tulving (1975)** had three steps. A **question** was asked, a **word** was presented, and the participant **answered**, so for the capital letters question and the word bird, written in small letters, the answer was “No.”",
+     "children": []
+    },
+    {
+     "text": "Memory for the words was tested afterward, and the **percent correct** depended on the question asked about each word.",
+     "children": [
+      "After the **capital letters** question it was lowest, at about 15 percent, and after the **rhyme** question it was higher, at about 48 percent.",
+      "After the **fill in the blanks** question it was highest, at about 80 percent."
+     ]
+    },
+    {
+     "text": "Memory rose step by step from appearance to sound to meaning, even though the words were the same kind in every condition and only the depth of the question changed. So **deeper processing leads to better memory**, which is what **levels of processing theory** predicts.",
+     "children": []
+    }
+   ],
+   "16:7": [
+    {
+     "text": "Several other factors **aid encoding**. They are **visual imagery**, the **self-reference effect**, the **generation effect**, **organizing to-be-remembered information**, **relating words to survival value** and **retrieval practice**.",
+     "children": [
+      "**Visual imagery** means forming a mental image that connects the items to be remembered.",
+      "The **self-reference effect** is better memory for information that is related to oneself.",
+      "The **generation effect** is better memory for material a person generates than for material the person only reads."
+     ]
+    },
+    {
+     "text": "One comparison tested visual imagery with word pairs such as boat and tree.",
+     "children": [
+      "The **repetition group** simply repeated the pair, saying boat-tree, boat-tree, boat-tree, while the **imagery group** formed an image of a boat sitting in a tree.",
+      "Percent correct recall was a little over 5 percent for repetition and about 13 percent for imagery, so recall was **more than twice as high** with imagery.",
+      "Forming the image connects the two words to each other, which repetition alone does not do."
+     ]
+    },
+    {
+     "text": "The **Von Restorff effect**, also called the **isolation effect**, is better memory for an item that is **distinctive**.",
+     "children": [
+      "An item that stands out from the others is remembered better."
+     ]
+    }
+   ],
+   "16:8": [],
+   "16:9": [
+    {
+     "text": "**Bransford and Johnson (1972)** presented information that was **difficult to comprehend**, so participants read a passage that was hard to understand on its own. The three groups differed in whether and when they saw a drawing that helped explain it.",
+     "children": [
+      "**Experimental Group 1** saw the drawing **before** reading the passage, and **Experimental Group 2** saw it **after** reading the passage.",
+      "The **Control Group** did not see the drawing at all."
+     ]
+    },
+    {
+     "text": "**Group 1 outperformed the others**, because having a **mental framework of comprehension** aided memory encoding and retrieval.",
+     "children": [
+      "Group 2 saw the same drawing but did not get the same benefit, because a framework that arrives after the reading cannot organize the sentences while they are being encoded."
+     ]
+    }
+   ],
+   "16:10": [],
+   "16:11": [
+    {
+     "text": "**Bransford and Johnson (1972)** used a drawing of one scene, which Group 1 saw before reading the passage. A man plays a guitar on the street below a tall building, while a loudspeaker held up by balloons hangs in front of a woman’s high window.",
+     "children": []
+    },
+    {
+     "text": "With the drawing seen first, each sentence of the hard passage can be placed into **one organized scene**, and that scene is the **mental framework** that aided memory. Participants who had it could place each sentence as they read it.",
+     "children": []
+    }
+   ],
+   "16:12": [
+    {
+     "text": "**Karpicke and Roediger (2008)** ran a study-and-test experiment with **word pairs**. All groups first studied and were tested on all the pairs, and then the three groups differed in what they kept studying and what they kept being tested on.",
+     "children": [
+      "**Group 1** studied all the words and was tested on all the words in all sessions.",
+      "**Group 2** studied only the words it had missed in previous tests but was tested on all the words, so it had **less studying**.",
+      "**Group 3** studied all the words but was tested only on the words it had missed in previous tests, so it had **less testing**."
+     ]
+    },
+    {
+     "text": "Group 3’s later performance was **lower than that of Groups 1 and 2**. Only the group that gave up some testing did worse, so testing memory retrieval can improve memory, which is the **retrieval practice effect**.",
+     "children": []
+    },
+    {
+     "text": "**Roediger and Karpicke (2006)** showed the **testing effect**. After a delay, people who had practiced retrieving the material remembered more than people who had reread it.",
+     "children": []
+    }
+   ],
+   "16:13": [
+    {
+     "text": "In the **first study and test session** of **Karpicke and Roediger (2008)**, every group studied all pairs and was tested on all pairs. The groups differed only in the **repeat study and test sessions**.",
+     "children": [
+      "**Group 1** kept studying and being tested on all pairs.",
+      "**Group 2**, the less studying group, studied only the pairs it had not recalled in previous tests, but it was still tested on all pairs.",
+      "**Group 3**, the less testing group, studied all pairs but was tested only on the pairs it had not recalled in previous tests.",
+      "So Group 2 dropped already recalled pairs from studying, while Group 3 dropped them from testing."
+     ]
+    },
+    {
+     "text": "On a test after one week, Group 1 and Group 2 both scored **81 percent**, while Group 3 scored only **36 percent**.",
+     "children": [
+      "Cutting back on studying cost nothing, but cutting back on testing cut later memory to less than half, so being tested is what kept the pairs in memory."
+     ]
+    }
+   ],
+   "16:14": [],
+   "16:15": [
+    {
+     "text": "The first principle of effective studying is to **elaborate**, which means to associate what you are learning with what you already know.",
+     "children": []
+    },
+    {
+     "text": "The second principle is to **generate questions and self-test**, because self-testing is retrieval practice and it improves later memory.",
+     "children": []
+    },
+    {
+     "text": "The third principle is to **take breaks**. The **spacing effect** is that memory is better for multiple short study sessions than for one long session.",
+     "children": [
+      "In addition, **consolidation is enhanced by sleep** after studying, and consolidation is the process that makes a new memory more permanent."
+     ]
+    },
+    {
+     "text": "The fourth principle is to avoid the **“illusion of learning,”** because **familiarity does not mean comprehension**. Rereading makes material feel familiar, and that feeling can be mistaken for understanding.",
+     "children": []
+    }
+   ],
+   "16:16": [],
+   "16:17": [
+    {
+     "text": "**Retrieval** is the process of transferring information from long-term memory back into working memory, which is consciousness. Stored information is not in awareness until it is retrieved.",
+     "children": []
+    },
+    {
+     "text": "**Most of our failures of memory** are **failures to retrieve**. The information is often still stored, but the person cannot reach it at that moment, so forgetting often means the memory cannot be reached rather than that it is gone.",
+     "children": [
+      "This is why the conditions at retrieval, such as which cues are available, matter so much for memory."
+     ]
+    }
+   ],
+   "16:18": [
+    {
+     "text": "In **cued recall**, a cue, which is a word or other stimulus related to the information, is presented to aid recall. Cued recall gives **better performance than free recall**, where the person recalls without any cues.",
+     "children": [
+      "This fits the idea that most of our failures of memory are failures to retrieve, because the cue helps reach information that is stored but hard to reach."
+     ]
+    },
+    {
+     "text": "Retrieval cues are most effective when they are **created by the person who uses them**, and a comparison of three conditions, measured as the percent of words produced, supports this.",
+     "children": [
+      "Participants remembered **91 percent** of the nouns with retrieval cues they had generated themselves, but only **55 percent** with cues another person had generated.",
+      "A third group never saw the nouns and was given the other person’s cues, and it produced **17 percent**, which is how much could be guessed from the cues alone.",
+      "Both groups that saw the nouns scored well above guessing, but a person’s own cues were far more effective than someone else’s."
+     ]
+    },
+    {
+     "text": "These results come from **Mantyla (1986)**, who showed that cues are most effective when a person generates them.",
+     "children": []
+    }
+   ],
+   "16:19": [
+    {
+     "text": "**Encoding specificity** is the principle that we learn information **together with its context**, such as the place where learning occurs. Because the context is stored with the information, it can later act as a retrieval cue.",
+     "children": []
+    },
+    {
+     "text": "**Baddeley’s (1975) “diving experiment”** tested this principle. Divers learned words in one location and were tested in the same location or a different one.",
+     "children": [
+      "The best recall occurred when **encoding and retrieval occurred in the same location**, because that place was present again to help bring the words back."
+     ]
+    }
+   ],
+   "16:20": [
+    {
+     "text": "In **Godden and Baddeley’s (1975) diving experiment**, words were learned either **underwater** or **on land** and recalled either underwater or on land, which gives four conditions. The measure was the **average percent of words recalled**.",
+     "children": []
+    },
+    {
+     "text": "When the learning and recall locations **matched**, recall was **32 percent** underwater and **38 percent** on land.",
+     "children": []
+    },
+    {
+     "text": "When the locations **did not match**, recall dropped to **23 percent** for learning underwater and recalling on land, and **24 percent** for learning on land and recalling underwater.",
+     "children": [
+      "Neither location was better on its own, because recalling on land gave the highest score for words learned on land and the lowest for words learned underwater.",
+      "So each location helped only the words learned there, which is the pattern encoding specificity predicts."
+     ]
+    }
+   ],
+   "16:21": [
+    {
+     "text": "Three experiments share the same design, in which participants study in one of two conditions and are tested in the same condition or the other one.",
+     "children": []
+    },
+    {
+     "text": "In **Godden and Baddeley’s (1975) “diving” experiment**, the condition was a place, so participants studied and were tested underwater or on land, and recall was best when the two places matched.",
+     "children": []
+    },
+    {
+     "text": "In **Grant and colleagues’ (1998) “studying” experiment**, participants studied and were tested in noise or in quiet.",
+     "children": [
+      "Those who studied in noise did best when tested in noise, and those who studied in quiet did best when tested in quiet."
+     ]
+    },
+    {
+     "text": "In **Eich and Metcalfe’s (1989) “mood” experiment**, participants studied and were tested while sad or happy.",
+     "children": [
+      "Those who learned while sad recalled more when tested while sad, and those who learned while happy recalled more when tested while happy.",
+      "Both mismatched conditions scored only 17, compared with 27 for matched sad and 32 for matched happy, so the matched happy condition was highest."
+     ]
+    },
+    {
+     "text": "Whether the context was a place, a noise level or a mood, memory was best when the **conditions at retrieval matched the conditions at encoding**.",
+     "children": []
+    }
+   ],
+   "16:22": [
+    {
+     "text": "**State-dependent learning** is learning that is associated with a particular **internal state**, which is a condition of the person, such as a mood. The state present during learning is stored with the information.",
+     "children": []
+    },
+    {
+     "text": "Memory is better if a person’s **mood at encoding matches the mood during retrieval**, because being in the same mood again helps bring the information back.",
+     "children": [
+      "This is the same kind of match as encoding specificity, but for an internal state instead of an outside context such as a location.",
+      "So the mood experiment of **Eich and Metcalfe (1989)** is also an encoding specificity experiment, and it fits both terms."
+     ]
+    }
+   ],
+   "16:23": [
+    {
+     "text": "**Transfer-appropriate processing** is the principle that memory task results improve if the **type of processing** used during encoding is the same as the type during retrieval. The match is between the kinds of thinking done at the two times.",
+     "children": []
+    },
+    {
+     "text": "**Morris and colleagues (1977)** tested this with two kinds of encoding followed by the same rhyming test.",
+     "children": [
+      "With **rhyming-based encoding**, participants did a rhyming task and scored **49 percent** on the rhyming test.",
+      "With **meaning-based encoding**, participants did a meaning task and scored only **33 percent** on the same test."
+     ]
+    },
+    {
+     "text": "For the rhyme group the processing at encoding and at retrieval was the same type, and for the meaning group it was not. Meaning-based encoding is deeper, but matching the type of processing mattered more than depth for that test.",
+     "children": []
+    }
+   ],
+   "16:24": [
+    {
+     "text": "In the **encoding phase** of **Morris and colleagues (1977)**, participants read target words such as eagle or train and answered one of two types of yes or no questions, which were the two encoding conditions.",
+     "children": [
+      "**Semantic processing**, which is deep, asked whether the word fits in “The ______ had a silver engine,” so it focused on meaning.",
+      "**Rhyme processing**, which is shallow, asked a question such as “Does the word rhyme with legal?” so it focused on sound."
+     ]
+    },
+    {
+     "text": "In the **retrieval phase**, instead of only giving a standard meaning-based recognition test as Craik and Tulving did, Morris and colleagues gave each participant one of two tests.",
+     "children": [
+      "The **standard recognition test** asked participants to identify the exact studied words from a list of new distractors, which are words that were not studied. This test favors meaning, or semantic, processing.",
+      "The **rhyming recognition test** asked participants to identify test words that rhyme with studied words, such as seeing regal and recognizing that it rhymes with eagle.",
+      "Because the rhyming test asks about the sound of the studied words, it matches rhyme processing."
+     ]
+    }
+   ],
+   "16:25": [
+    {
+     "text": "**Morris and colleagues (1977)** had one key result for each memory test.",
+     "children": []
+    },
+    {
+     "text": "On the **standard recognition test**, **semantic processing beat rhyme processing**, 84 percent to 63 percent, which replicated the classic finding of Craik and Tulving. When the test is about the words themselves, deeper encoding gives better memory.",
+     "children": []
+    },
+    {
+     "text": "On the **rhyming recognition test**, **rhyme processing beat semantic processing**, 49 percent to 33 percent, so here shallow encoding gave better memory than deep encoding, which reverses the first result.",
+     "children": []
+    },
+    {
+     "text": "Each kind of encoding did best on the test that required the same kind of processing. This is **transfer-appropriate processing**, so deep processing is not always best.",
+     "children": []
+    }
+   ],
+   "16:26": [],
+   "16:27": [
+    {
+     "text": "**Consolidation** transforms new memories from a **fragile state** to a **more permanent state**, so a memory that could be disrupted easily becomes more resistant to disruption.",
+     "children": []
+    },
+    {
+     "text": "Consolidation comes in two kinds, which differ in speed and in where they take place.",
+     "children": [
+      "**Synaptic consolidation** is **rapid** and occurs at synapses, the small gaps where one neuron passes a signal to another.",
+      "**Systems consolidation** is **gradual** and involves the reorganization of neural circuits, which concerns how groups of neurons in different brain areas come to be connected over a long period."
+     ]
+    }
+   ],
+   "16:28": [
+    {
+     "text": "**Synaptic consolidation** is a **structural change at the synapse**, and it is the **faster** process because the change happens at one connection between two neurons.",
+     "children": []
+    },
+    {
+     "text": "**Systems consolidation** is the **reorganization of a neural circuit**, and it is the **slow** process because the change happens across a network of many connected neurons.",
+     "children": [
+      "So the two work at different scales and speeds, and a single synapse is one connection inside that larger circuit."
+     ]
+    }
+   ],
+   "16:29": [
+    {
+     "text": "In **Müller and Pilzecker (1900)**, participants memorized a list of **nonsense syllables**, List A, with syllables such as ZOF, BIK and TUP, using paired-associate learning.",
+     "children": []
+    },
+    {
+     "text": "The manipulation was the **timing of interference**. After List A, participants learned a second list, List B, and the researchers varied the **time delay** between the two lists.",
+     "children": [
+      "The **immediate group** learned List B within seconds of finishing List A, with no delay.",
+      "The **delayed group** had a **6-minute break** of quiet rest after List A before learning List B.",
+      "Both groups were later tested on their memory for List A, the first list."
+     ]
+    },
+    {
+     "text": "Recall of List A was **28 percent** for the immediate group and **48 percent** for the delayed group.",
+     "children": [
+      "Both groups learned the same two lists, so learning the second list right away interfered with the first list, and a 6-minute rest protected it."
+     ]
+    }
+   ],
+   "16:30": [
+    {
+     "text": "**Müller and Pilzecker** proposed the **perseveration-consolidation hypothesis**, which states that neural activity continues, or “perseverates,” for a short period after an experience ends.",
+     "children": []
+    },
+    {
+     "text": "This period after learning is required for the fragile memory trace to **consolidate**, or harden, into a stable long-term memory. So the memory is not finished at the moment learning ends.",
+     "children": []
+    },
+    {
+     "text": "If a new cognitive task interrupts this window, **consolidation is disrupted and the memory is lost**.",
+     "children": [
+      "This explains their result, because the immediate group began the second list during this window and lost the first list, while the delayed group rested through it."
+     ]
+    }
+   ],
+   "16:31": [
+    {
+     "text": "**Hebb (1948)** proposed that learning and memory are represented in the brain by **physiological changes at the synapse**. These changes provide a **neural record of experience**, a physical trace left in the connections between neurons.",
+     "children": []
+    },
+    {
+     "text": "**Long-term potentiation (LTP)** is the enhanced firing of neurons after repeated stimulation, so when a synapse is stimulated again and again, the receiving neuron responds more strongly than before.",
+     "children": [
+      "It involves **structural changes**, because the synapse itself changes physically, and **enhanced responding**, because the changed synapse produces more firing to the same stimulus."
+     ]
+    }
+   ],
+   "16:32": [
+    {
+     "text": "Long-term potentiation can be followed in three stages at one synapse, where neuron A sends a signal to neuron B.",
+     "children": [
+      "At the **first presentation of a stimulus**, neuron A releases a small amount of signal and neuron B fires at a low rate, with only a few nerve impulses.",
+      "With **continued presentation of the stimulus**, the repeated activity at the synapse leads to **structural changes**."
+     ]
+    },
+    {
+     "text": "**Later, when the same stimulus is presented again**, more signal crosses the changed synapse and neuron B shows **increased firing**, which is **long-term potentiation (LTP)**.",
+     "children": [
+      "The stimulus is the same as at the start, so the larger response comes from the change that the repeated activity made in the synapse."
+     ]
+    }
+   ],
+   "16:33": [
+    {
+     "text": "The **standard model of consolidation** describes systems consolidation, and in this model **the activity of the hippocampus fades with time** after encoding. The hippocampus is a brain area, and the cortex is the outer layer of the brain.",
+     "children": []
+    },
+    {
+     "text": "The model can be followed in three stages.",
+     "children": [
+      "At first, the hippocampus links together the cortical areas that were active during the experience, while the connections among those cortical areas are still weak.",
+      "Over time, the connections **among the cortical areas grow stronger** and the connections with the hippocampus weaken.",
+      "In the end, the cortical areas are connected directly, so the **hippocampus is no longer needed** for that memory."
+     ]
+    },
+    {
+     "text": "So in the standard model, the hippocampus is essential for recent memories but not for remote memories, which are memories of events from long ago.",
+     "children": []
+    }
+   ],
+   "16:34": [
+    {
+     "text": "The **standard model of consolidation** is based partly on observation of memory loss that follows injury or trauma, because what people forget gives evidence about how memories are consolidated.",
+     "children": []
+    },
+    {
+     "text": "**Retrograde amnesia** is the loss of memory for events **prior to the trauma**, so the person cannot remember things that happened before the injury.",
+     "children": []
+    },
+    {
+     "text": "**Graded amnesia** means that memory for **recent events is more fragile** than memory for remote events, which are events from long ago.",
+     "children": [
+      "The loss is worst for events just before the injury and less severe for earlier events.",
+      "This fits the standard model, because recent memories have had less time to be consolidated, while older ones have had time to become stable."
+     ]
+    }
+   ],
+   "16:35": [
+    {
+     "text": "Memory loss after an injury is described by its direction in time on a line running from the past to the future, with the **injury** marked on it.",
+     "children": [
+      "**Retrograde** amnesia concerns the **past**, which is the period before the injury, and **anterograde** amnesia concerns the **future**, which is the period after the injury."
+     ]
+    },
+    {
+     "text": "**Graded amnesia** lies on the retrograde side. It affects the period just before the injury most strongly, and the loss becomes smaller for events further back, so **remote memory** is the least affected.",
+     "children": []
+    }
+   ],
+   "16:36": [
+    {
+     "text": "The **multiple trace model of consolidation** states that the hippocampus stays involved in memories, including old ones, which gives it a longer-lasting role than in the standard model.",
+     "children": []
+    },
+    {
+     "text": "**Gilboa and colleagues (2004)** found that the hippocampus is activated during retrieval of **both recent and remote memories**.",
+     "children": [
+      "This supports the multiple trace model, because in the standard model the hippocampus would not be needed for remote memories, so its activity during their retrieval does not fit that model."
+     ]
+    },
+    {
+     "text": "**Viskontas and colleagues (2009)** found that the **response of the hippocampus can change over time**, so its involvement can remain and change as a memory gets older.",
+     "children": []
+    },
+    {
+     "text": "**Viskontas and colleagues (2009)** measured this with **remember and know responses**.",
+     "children": [
+      "A remember response means the person relives the event. A know response means the item is only familiar."
+     ]
+    }
+   ],
+   "16:37": [
+    {
+     "text": "The **multiple trace model process** has two stages, and it starts the same way as the standard model, with the hippocampus connected to the cortical areas while the connections among those areas are still weak.",
+     "children": []
+    },
+    {
+     "text": "Later, the connections among the cortical areas become stronger, but the **hippocampus stays connected** to them, so it keeps taking part in the memory.",
+     "children": [
+      "This is the difference from the standard model, in which the connections with the hippocampus fade away."
+     ]
+    }
+   ],
+   "16:38": [
+    {
+     "text": "**Gais and colleagues (2006)** found that memory consolidation appears to be **enhanced during sleep**.",
+     "children": [
+      "One reason is that sleeping stops **interference from environmental stimuli**, so no new experiences arrive to disrupt the memories being consolidated."
+     ]
+    },
+    {
+     "text": "**Wilhelm and colleagues (2011)** found that **some memories are consolidated more than others**, so sleep does not strengthen every memory equally.",
+     "children": [
+      "Memory for a task was stronger when participants **expected to be tested** after awaking, so memories a person expects to need are more likely to be strengthened."
+     ]
+    }
+   ],
+   "16:39": [],
+   "16:40": [
+    {
+     "text": "When a memory is retrieved, it becomes fragile and has to be consolidated again, and this process is called **reconsolidation**. Retrieval returns the memory to a state like that of a new memory.",
+     "children": []
+    },
+    {
+     "text": "**Nader and colleagues (2000)** studied reconsolidation in a rat experiment, and **Hupbach and colleagues (2007)** ran a human reconsolidation experiment.",
+     "children": []
+    },
+    {
+     "text": "Because of reconsolidation, memory is a **“work in progress”** that is constantly constructed and remodeled in response to learning and conditions.",
+     "children": [
+      "A stored memory is not fixed, because each retrieval makes it fragile and open to change again."
+     ]
+    }
+   ],
+   "16:41": [
+    {
+     "text": "In **Nader and colleagues (2000)**, researchers trained rats to associate a tone with a mild electric shock, until the tone alone triggered **freezing**, a fear response. Freezing with no shock means the rats had a memory linking the tone to the shock.",
+     "children": []
+    },
+    {
+     "text": "After the fear memory had consolidated, the researchers played the tone again, which **reactivated the memory**.",
+     "children": [
+      "Some rats then received **anisomycin**, a drug that **inhibits protein synthesis**, in the amygdala, a brain area involved in fear.",
+      "Other rats received a control infusion in its place."
+     ]
+    },
+    {
+     "text": "When tested later, the rats that got anisomycin after memory reactivation showed **substantially reduced freezing**, while the control rats **retained the fear response**.",
+     "children": []
+    },
+    {
+     "text": "The conclusion is that even established memories may **require protein synthesis to become stable again after retrieval**.",
+     "children": [
+      "The memory had already consolidated, yet blocking protein synthesis after reactivation weakened it, so retrieval had made it fragile again."
+     ]
+    }
+   ],
+   "16:42": [
+    {
+     "text": "In **Hupbach and colleagues (2007)**, participants first learned a list of objects, **List 1**. Two days later they learned **List 2** under one of two conditions.",
+     "children": [
+      "Some returned to the same experimental context and were **reminded of the first session** before learning List 2, which reactivated their memory of List 1.",
+      "Other participants learned List 2 **without the same reminder**."
+     ]
+    },
+    {
+     "text": "When tested on List 1 two days afterward, participants who had the reminder were more likely to make one kind of mistake. They recalled objects from **List 2 as belonging to List 1**.",
+     "children": []
+    },
+    {
+     "text": "The conclusion is that reactivating an existing memory can allow **new information to become integrated into that memory**, because objects learned right after the reminder became part of it.",
+     "children": [
+      "This matters because reconsolidation can involve **updating memories**, and not simply strengthening them."
+     ]
+    },
+    {
+     "text": "The reminder group recalled **36 percent** of List 1, and the group with no reminder recalled **45 percent**.",
+     "children": [
+      "The reminder group mixed in **24 percent** of the List 2 objects, and the group with no reminder mixed in **5 percent**."
+     ]
+    }
+   ],
+   "16:43": [
+    {
+     "text": "**Posttraumatic stress disorder (PTSD)** causes **severe emotional responses to traumatic memories**, and reconsolidation suggests a way to weaken those responses because a retrieved memory becomes fragile.",
+     "children": []
+    },
+    {
+     "text": "**Brunet and colleagues (2008)** set out to test whether **blocking reconsolidation after memory retrieval** reduces physiological PTSD symptoms, which are responses of the body.",
+     "children": [
+      "The participants were individuals diagnosed with **chronic** posttraumatic stress disorder."
+     ]
+    }
+   ],
+   "16:44": [
+    {
+     "text": "The procedure of **Brunet and colleagues (2008)** had three steps.",
+     "children": [
+      "In **reactivation**, participants wrote a detailed script of their traumatic event, and recalling it this way made the memory fragile, or labile.",
+      "In the **intervention**, immediately after recall, participants received either **propranolol**, a beta-blocker that blocks stress hormones in the amygdala, or a **placebo**.",
+      "In the **test one week later**, researchers measured heart rate and skin conductance as physiological stress responses while participants listened to their trauma script."
+     ]
+    },
+    {
+     "text": "The propranolol group showed **significantly lower physiological fear responses** than the placebo group, yet **factual memory remained intact**.",
+     "children": [
+      "Only the intense emotional charge was blunted, so participants still remembered what happened, but the memory produced a weaker stress response in the body."
+     ]
+    }
+   ],
+   "16:45": [],
+   "17:1": [],
+   "17:2": [
+    {
+     "text": "**Conceptual knowledge** is the knowledge that lets us recognize objects and events and make **inferences** about their properties. An inference is a conclusion about something we have not observed directly, so conceptual knowledge tells us what a thing is and also lets us work out what it is probably like.",
+     "children": []
+    },
+    {
+     "text": "A **concept** is a **mental representation** that is used for a variety of cognitive functions. It is the form in which the mind holds an idea so that the idea can be used in thinking.",
+     "children": [
+      "A concept can be the meaning of an object, an event or an abstract idea.",
+      "A concept can also be the mental representation of a class or of an individual, so it can stand for a whole group of things or for one single thing."
+     ]
+    },
+    {
+     "text": "**Categorization** is the process by which things are placed into groups, and those groups are called **categories**.",
+     "children": [
+      "A **category** is all the possible examples of a particular concept. The concept is the mental representation, and the category is the full set of things that the concept covers.",
+      "Our knowledge of the world is organized in categories, so what we know is sorted into these groups."
+     ]
+    }
+   ],
+   "17:3": [
+    {
+     "text": "The category **“cat”** includes many different animals, such as tabbies, Siamese cats, Persian cats and wild cats. They are different kinds of cat, but they all belong to the same category.",
+     "children": []
+    },
+    {
+     "text": "Once you identify something as a cat, you can **assume a number of things about it**, such as its anatomy and its behavior, before you have observed them in this one animal.",
+     "children": [
+      "You can assume that it has whiskers, meows and purrs, and is a feline related to lions and tigers.",
+      "You can assume that it catches mice, likes milk and fish, and likes to rub up against people and objects.",
+      "You can also assume that it is difficult to train and that it sleeps a lot but is more active at night."
+     ]
+    },
+    {
+     "text": "This is good because we do not have to treat each new cat we encounter as **sui generis**, which means one of a kind. Without the category every cat would have to be learned from the start, but with it, what we know about cats in general carries over to the new cat.",
+     "children": []
+    }
+   ],
+   "17:4": [
+    {
+     "text": "Categories help us understand **individual cases that we have not encountered before**. A person who recognizes a new animal as a cat already knows a great deal about it, even though this animal is new to them.",
+     "children": []
+    },
+    {
+     "text": "Categories are called **“pointers to knowledge,”** because once an item is placed in a category, the category points to everything we already know about that kind of thing.",
+     "children": [
+      "A category provides a wealth of **general information** about an item, so knowing the category gives us many facts at once.",
+      "A category also lets us identify the **special characteristics** of a particular item, because knowing what cats are usually like makes it easy to notice what is unusual about one cat."
+     ]
+    },
+    {
+     "text": "If there were no such things as categories, we would have a very hard time dealing with the world, because nothing we knew about one object could be carried over to another.",
+     "children": []
+    }
+   ],
+   "17:5": [
+    {
+     "text": "Categories are useful, but they are also complicated, and two cases about the category “cat” make the problem clear.",
+     "children": [
+      "Suppose I cut a cat’s whiskers off, or show that it can easily be trained. Having whiskers and being hard to train are usual properties of cats, yet the animal is **still a cat** without them.",
+      "Suppose I start meowing and purring, and I already sleep quite a bit and tend to be active at night. I now have several properties of cats, yet I am **still not a cat**."
+     ]
+    },
+    {
+     "text": "Both ideas seem like absurd propositions, but **explaining why turns out to be very hard**. The answers feel obvious, yet it is difficult to state the rule behind them.",
+     "children": [
+      "A cat can lose a usual property and stay a cat, and a person can have several cat properties without becoming one, so **no single property decides whether something is a cat**.",
+      "Because of this, a list of required properties does not work as a rule for membership in the category."
+     ]
+    }
+   ],
+   "17:6": [
+    {
+     "text": "The **definitional approach to categorization** decides category membership by checking whether the object meets the **definition of the category**. If the object fits the definition it is a member, and if it does not fit it is not.",
+     "children": []
+    },
+    {
+     "text": "This approach does not work well, and how well it works depends on the kind of thing being categorized.",
+     "children": [
+      "It works well for some things, such as **geometric objects**. A square can be defined as a figure with four equal sides and four right angles, and every square fits that definition.",
+      "It does not work for **natural objects** and **human-made objects**, which make up our everyday categories."
+     ]
+    },
+    {
+     "text": "The reason is that the members of everyday categories **do not all have the same defining features**. An armchair, a straight wooden chair, a round cushioned chair and a rock that someone sits on can all be called chairs, but they come in such different forms that no one definition covers all of them.",
+     "children": []
+    }
+   ],
+   "17:7": [
+    {
+     "text": "**Wittgenstein** proposed the idea of **family resemblance** to deal with the problem that definitions often do not include all the members of a category. A definition that fits some members leaves other members out.",
+     "children": []
+    },
+    {
+     "text": "Family resemblance means that the things in a category **resemble one another in a number of ways**. Membership comes from this overlap among the members and not from one fixed definition.",
+     "children": [
+      "This allows for some **variation within a category**, because members do not all have to share one defining feature.",
+      "They only have to overlap with other members in several features, so two members can differ from each other and still both belong."
+     ]
+    },
+    {
+     "text": "This leads to a different view of how we categorize. Categorization may be based on working out how **similar** an object is to some **standard representation** of the category, rather than on checking it against a definition.",
+     "children": []
+    }
+   ],
+   "17:8": [
+    {
+     "text": "A **prototype** is a representation of the **“typical” member of a category**, so the word prototype here simply means typical.",
+     "children": [
+      "The prototype has the characteristic features that describe what members of that concept are like.",
+      "It is an **average** of the category members that a person has encountered in the past, so it is built up from experience with many members."
+     ]
+    },
+    {
+     "text": "In the **prototype approach to categorization**, we decide whether an object belongs to a category by **comparing the object to a prototype** that represents the category. The object is judged by how well it matches the prototype, and not by whether it meets a definition.",
+     "children": []
+    },
+    {
+     "text": "For the category “bird,” the prototype is not a sparrow, a robin or a blue jay. It is an average of the birds a person has seen, so it is an average bird and not any one real bird.",
+     "children": []
+    }
+   ],
+   "17:9": [
+    {
+     "text": "Not all birds are like robins, blue jays or sparrows, because owls and penguins are also birds. These variations within a category are **differences in typicality**.",
+     "children": []
+    },
+    {
+     "text": "**Rosch (1975)** measured typicality with a rating task. Participants saw a category title, such as birds, and a list of about 50 members of the category, and they rated how well each member represented the category title.",
+     "children": [
+      "The scale ran from 1 to 7, where 1 meant a very good example of the category and 7 meant a poor example."
+     ]
+    },
+    {
+     "text": "For the category **birds**, the ratings spread across the whole scale. Sparrow was rated 1.18, a very good example, owl was rated a little lower and penguin fell near the middle, while bat was rated 6.15, close to the poor end.",
+     "children": []
+    },
+    {
+     "text": "For the category **furniture**, the same spread appeared. Chair and sofa were rated 1.04, china closet was a fairly good example and mirror fell near the middle, while telephone was rated 6.68, close to the poor end.",
+     "children": []
+    },
+    {
+     "text": "So people agree that some members are **better examples of a category** than others. Members rated near 1 are the typical ones, and members rated near 7 are the atypical ones.",
+     "children": []
+    }
+   ],
+   "17:10": [
+    {
+     "text": "**High prototypicality** means that a category member closely resembles the category prototype, so it is a **“typical” member** of the category. For the category “bird,” a **robin** is a high-prototypicality member, because it is very close to the average bird.",
+     "children": []
+    },
+    {
+     "text": "**Low prototypicality** means that a category member does not closely resemble the category prototype. For the category “bird,” an **ostrich** is a low-prototypicality member, because it still belongs to the category but is far from the typical member.",
+     "children": []
+    }
+   ],
+   "17:11": [
+    {
+     "text": "Prototypicality is related to **family resemblance**, which means that the things in a category resemble one another in a number of ways.",
+     "children": []
+    },
+    {
+     "text": "**Rosch and Mervis (1975)** studied this link by asking participants to list as many characteristics and attributes as they could that they felt were common to each of several objects.",
+     "children": [
+      "The instructions gave bicycles as an example, with common characteristics such as two wheels, pedals, handlebars, that you ride on them and that they do not use fuel.",
+      "Participants had about a minute for each item, and the items included chair, sofa, mirror and telephone."
+     ]
+    },
+    {
+     "text": "Chairs, sofas, tables and other “more prototypical” items of furniture **share many characteristics with one another**, whereas a mirror or a telephone shares relatively few. So the items with **high prototypicality** are the ones with **high family resemblance**.",
+     "children": []
+    },
+    {
+     "text": "This relationship matters for arguments about how to model categorical knowledge, for example with connectionist networks.",
+     "children": []
+    }
+   ],
+   "17:12": [
+    {
+     "text": "The **typicality effect** is the finding that prototypical objects are **processed preferentially**, which means they are handled faster and before other objects.",
+     "children": []
+    },
+    {
+     "text": "One way to measure the effect is a **sentence verification task**, in which participants read a sentence such as “An apple is a fruit” or “A pomegranate is a fruit” and answer yes or no.",
+     "children": [
+      "Responses were **faster for prototypical items**, so people verified “An apple is a fruit” faster than “A pomegranate is a fruit.”",
+      "Reaction time rose steadily as prototypicality went from high to medium to low, from about 520 milliseconds for apple to about 650 milliseconds for pomegranate."
+     ]
+    },
+    {
+     "text": "A second piece of evidence comes from listing. When participants list as many objects in a category as possible, they tend to list the **most prototypical members first**.",
+     "children": []
+    }
+   ],
+   "17:13": [
+    {
+     "text": "Prototypical category members are **more affected by a priming stimulus**. A priming stimulus, or prime, is something presented first that can change how quickly a person responds to what follows.",
+     "children": []
+    },
+    {
+     "text": "In a color experiment, participants heard a prime such as the word “green.” Two seconds later they saw a pair of colors side by side, and they pressed a key as quickly as possible if the two colors were the same.",
+     "children": [
+      "When the two colors were the same and were **good examples** of green, the “same” response took **610 milliseconds**.",
+      "When the two colors were the same and were **poor examples** of green, which were light greens, the “same” response took **780 milliseconds**.",
+      "In a third kind of pair the two colors were different, so no “same” response was called for."
+     ]
+    },
+    {
+     "text": "So after the prime, the good examples were judged faster than the poor examples, which means the prime helped the prototypical greens more than the less typical greens.",
+     "children": []
+    }
+   ],
+   "17:14": [
+    {
+     "text": "The priming result can be explained with prototypes. Hearing the word “green” leads a person to form a **prototype for green**, which is a good, typical green, and the pair of colors that appears is compared with it.",
+     "children": [
+      "A pair of good green examples is a **good match** to the prototype, so the person responds quickly.",
+      "A pair of light green examples is a **poor match** to the prototype, so the person responds more slowly."
+     ]
+    },
+    {
+     "text": "So the prime speeds the response most when the test colors are close to the prototype, because the prime calls up the typical member and typical members match it best.",
+     "children": []
+    }
+   ],
+   "17:15": [
+    {
+     "text": "In the **exemplar approach**, a concept is represented by **multiple examples** rather than by a single averaged prototype. These stored examples are called **exemplars**.",
+     "children": [
+      "The examples are **actual category members**, not abstract averages.",
+      "To categorize something, a person compares the new item to the stored examples and judges how much it is like them."
+     ]
+    },
+    {
+     "text": "This approach can explain **Rosch’s results**, because objects that are like more of the exemplars are classified faster. A sparrow is like many stored birds, so it is classified quickly.",
+     "children": []
+    },
+    {
+     "text": "The exemplar approach is both similar to the prototype view and different from it.",
+     "children": [
+      "It is **similar** because in both approaches, representing a category is not the same as defining it.",
+      "It is **different** because the exemplar representation is **not abstract**. A prototype is an average, but the exemplar representation consists of descriptions of specific examples."
+     ]
+    }
+   ],
+   "17:16": [
+    {
+     "text": "The exemplar approach explains the **typicality effect**, and it has two further strengths.",
+     "children": [
+      "It takes **atypical cases** into account. Rather than comparing a penguin to an “average” bird, we keep in memory that there are some birds that do not fly.",
+      "It deals with **variable categories**, which are categories whose members differ a great deal from one another."
+     ]
+    },
+    {
+     "text": "As for which approach we use, we **may use both**, because each may suit a different size of category.",
+     "children": [
+      "**Exemplars** may work best for small categories, which have few members.",
+      "**Prototypes** may work best for larger categories, which have many members."
+     ]
+    }
+   ],
+   "17:17": [
+    {
+     "text": "**Rosch’s research** indicates that there are **different levels of categories**, which form a hierarchy running from general at the top to specific at the bottom.",
+     "children": [
+      "The **superordinate level**, also called the global level, is the most general, such as “furniture.”",
+      "The **basic level** is in the middle, such as “table,” with chair and bed at the same level under furniture.",
+      "The **subordinate level**, also called the specific level, is the most detailed, such as “kitchen table,” with dining room table, kitchen chair, single bed and double bed at the same level."
+     ]
+    },
+    {
+     "text": "Two matters follow from this hierarchy. One is whether it is just an intuitive description of different levels of categories, or whether it is how concepts are organized in the mind. The other is what is “basic” about the “basic level.”",
+     "children": []
+    },
+    {
+     "text": "The evidence is that the basic level is special in the mind, because it is the level where a name **carries a lot of information without being overly specific**. Going above it loses a lot of information, going below it gains only a little, and people name objects at this level.",
+     "children": []
+    }
+   ],
+   "17:18": [
+    {
+     "text": "**Rosch and colleagues (1976)** tested whether the basic level is special. Participants listed as many features as they could that would be common to all or most of the objects in a category, for categories at each of the three levels.",
+     "children": [
+      "For the global category furniture they listed about 3 common features, for the basic category table about 9, and for the specific category kitchen table about 10.3."
+     ]
+    },
+    {
+     "text": "Going above the basic level results in a **large loss of information**, because the count drops from about 9 to about 3. Many fewer features are shared by members of “furniture” than by members of “table.”",
+     "children": []
+    },
+    {
+     "text": "Going below the basic level results in **little gain of information**, because the count rises only from about 9 to about 10.3. “Kitchen tables” do not have a ton more in common with one another than “tables” do.",
+     "children": []
+    },
+    {
+     "text": "So the basic level is the level at which a category name carries a lot of information without becoming overly specific.",
+     "children": []
+    }
+   ],
+   "17:19": [
+    {
+     "text": "Two objects are shown, an electric guitar and a fish, with the instruction **“Quick, name these objects.”** Most people say **“guitar”** and **“fish,”** which are basic-level names.",
+     "children": [
+      "For the guitar, a person could have said “instrument,” which is more general, or “Stratocaster,” which is more specific.",
+      "For the fish, a person could have said “animal” or “trout.” Those names are all correct, but they are not the ones that come to mind first."
+     ]
+    }
+   ],
+   "17:20": [
+    {
+     "text": "When participants are asked to name these objects, they name them by their **basic-level name**, even though each object could be named at three levels.",
+     "children": [
+      "They say **guitar**, rather than Stratocaster, which is specific, or instrument, which is global.",
+      "They say **fish**, rather than trout, which is specific, or animal, which is global."
+     ]
+    },
+    {
+     "text": "This is further evidence that the basic level is special, because it is the level people use first when they name an object.",
+     "children": []
+    }
+   ],
+   "17:21": [
+    {
+     "text": "Rosch’s experiments were carried out on **college undergraduates**. They found a category level, called “basic,” that reflects the everyday experience of college undergraduates, so it may belong to that group and not to everyone.",
+     "children": []
+    },
+    {
+     "text": "**Coley, Medin and Atran (1997)** asked both undergraduates and horticulturalists, who are people who work with plants, to walk around campus and name 44 different plants as specifically as possible.",
+     "children": [
+      "75 percent of the undergraduates used the name **“trees,”** even though they were asked to be specific.",
+      "The horticulturalists used specific categories instead, such as **“oak.”**"
+     ]
+    },
+    {
+     "text": "Culture matters in the same way. People of the **Guatemalan Itzaj culture** call an oak tree an “oak” and not a tree, so for people who speak their language, “oak” behaves like a **basic-level category**.",
+     "children": []
+    },
+    {
+     "text": "So the level that is basic is not fixed, because it depends on a person’s experience and culture.",
+     "children": []
+    }
+   ],
+   "17:22": [
+    {
+     "text": "**Tanaka and Taylor (1991)** asked **bird experts and non-experts** to name images of objects, to see which category level each group used for the birds.",
+     "children": [
+      "Experts responded by naming the **species** of the birds, such as “sparrow” and “robin.” About three quarters of their responses were specific names.",
+      "Non-experts mostly responded with the basic-level name **“bird,”** so about three quarters of their responses were basic names, which is the reverse of the experts."
+     ]
+    },
+    {
+     "text": "The reason is that experts had learned to pay attention to features of birds that non-experts were unaware of, and that knowledge changed the level at which they named the birds.",
+     "children": []
+    },
+    {
+     "text": "So a person’s **knowledge** and the **properties of objects** are both important factors in categorization.",
+     "children": []
+    }
+   ],
+   "17:23": [
+    {
+     "text": "In the **semantic network** approach, concepts are arranged in networks that represent the way concepts are organized in the mind.",
+     "children": []
+    },
+    {
+     "text": "**Collins and Quillian (1969)** proposed a model of this kind, which describes how concepts and properties are associated in the mind.",
+     "children": [
+      "A **node** is a category or concept, so canary, bird and animal are each a node.",
+      "Concepts are linked by **structured pointers** such as “is a” and “has,” so a canary “is a” bird and a bird “has” feathers. Other pointers work the same way, as in a bird “can” fly and a canary “is” yellow."
+     ]
+    },
+    {
+     "text": "The model is **hierarchical**, and it runs from more specific concepts to more general ones.",
+     "children": [
+      "Canary is below bird, bird is below animal, and animal is below living thing.",
+      "On the plant side, rose is below flower, flower is below plant, and plant is below living thing."
+     ]
+    }
+   ],
+   "17:24": [
+    {
+     "text": "**Inheritance** means that lower-level items share the properties of higher-level items. A canary is a bird, so it has the properties of birds, and a bird is an animal, so a canary also has the properties of animals.",
+     "children": []
+    },
+    {
+     "text": "**Cognitive economy** means that shared properties are stored only at higher-level nodes, so a property that holds for a whole group is stored once, at the node for the group.",
+     "children": [
+      "Including “can fly” for every node would be inefficient, so “can fly” is stored once at bird and not again at canary and robin.",
+      "“Has skin” and “can move” are stored at animal, and the canary node holds only what is special to canaries, which is that it can sing and is yellow."
+     ]
+    },
+    {
+     "text": "**Exceptions** are stored at lower nodes. For example, “ostrich” would have the property “can’t fly,” while “can fly” stays at bird because most birds can fly.",
+     "children": []
+    }
+   ],
+   "17:25": [
+    {
+     "text": "The network is organized as a hierarchy, with general concepts at the top and specific ones at the bottom, so connecting a specific concept with a more general one means moving up through the levels.",
+     "children": []
+    },
+    {
+     "text": "This gives a **testable prediction**. The time it takes for a person to retrieve information about a concept should be determined by the **distance that must be traveled through the network**, so more levels should mean a longer response time.",
+     "children": []
+    },
+    {
+     "text": "The prediction was supported for category statements. It takes longer to answer “yes” to **“A canary is an animal”** than to **“A canary is a bird,”** because animal is two levels above canary and bird is one.",
+     "children": [
+      "“A canary is a canary” crosses no levels and was fastest, at a little over 1,000 milliseconds, and “A canary is a bird” and then “A canary is an animal” took longer."
+     ]
+    },
+    {
+     "text": "The same rise appeared for property statements. “A canary can sing” crosses no levels, “A canary can fly” crosses one, and “A canary has skin” crosses two, and mean response time rose across these three.",
+     "children": [
+      "So for both kinds of statement, response time rose with the number of levels to be traversed."
+     ]
+    }
+   ],
+   "17:26": [
+    {
+     "text": "**Spreading activation** is a property of semantic networks. **Activation** is the arousal level of a node, which means how active that node is at a given moment.",
+     "children": []
+    },
+    {
+     "text": "When a node is activated, activity spreads out along all the links connected to it, so it travels to the nodes linked to it.",
+     "children": []
+    },
+    {
+     "text": "Concepts that receive activation are **primed**, which means they are more easily accessed from memory.",
+     "children": [
+      "For example, activating “robin” sends activation along its link to “bird,” and from “bird” it spreads to “canary,” “ostrich” and “animal.”",
+      "So canary, ostrich and animal are primed, even though only robin was activated at the start."
+     ]
+    }
+   ],
+   "17:27": [
+    {
+     "text": "**Meyer and Schvaneveldt** tested for spreading activation with a **lexical decision task** using pairs of words. In a lexical decision task, a person decides as quickly as possible whether the letter strings are real words.",
+     "children": []
+    },
+    {
+     "text": "There were four kinds of pairs.",
+     "children": [
+      "Some pairs were two nonwords, such as Fundt and Glurb, and some had one nonword and one word, such as Bleem and Dress.",
+      "Some pairs were two unrelated words, such as chair and money, and some were two related words, such as bread and wheat."
+     ]
+    },
+    {
+     "text": "People were **faster to respond to related pairs** than to unrelated pairs.",
+     "children": [
+      "Reaction time was about 855 milliseconds for associated words such as bread and wheat, and about 940 milliseconds for unassociated words such as chair and money.",
+      "This is because reading the first word spread activation to related words, so the second word was already primed and easier to access."
+     ]
+    },
+    {
+     "text": "Many studies involving **semantic priming** have produced similar results, including the CogLab demonstration.",
+     "children": []
+    }
+   ],
+   "17:28": [
+    {
+     "text": "The model of **Collins and Quillian** has been criticized on three grounds.",
+     "children": []
+    },
+    {
+     "text": "First, the model **cannot explain typicality effects**. The **typicality effect** is that reaction times for statements about an object are faster for more typical members of a category.",
+     "children": [
+      "The model instead predicts equally fast reaction times to both “canary” and “ostrich,” because both are one node away from “bird” and only distance matters in the model."
+     ]
+    },
+    {
+     "text": "Second, the idea of **cognitive economy** is questioned, because there is some evidence that people store specific properties of concepts right at the node for the concept.",
+     "children": []
+    },
+    {
+     "text": "Third, some **sentence-verification results** are problematic for the model.",
+     "children": [
+      "“A pig is a mammal” is verified more slowly than “A pig is an animal.”",
+      "In the network mammal is closer to pig than animal is, so the model predicts the opposite."
+     ]
+    }
+   ],
+   "17:29": [
+    {
+     "text": "The **connectionist approach** is a “new” approach to networks that came in the late 80’s, which means the late 1980s.",
+     "children": [
+      "It was based on criticism of **structured networks**, the kind of network in which each concept has its own node.",
+      "It was also based on advances in understanding how information is represented in the brain."
+     ]
+    },
+    {
+     "text": "**Connectionism** is an approach to creating **computer models** for representing cognitive processes, so a connectionist network is a computer model meant to work the way a cognitive process works.",
+     "children": []
+    },
+    {
+     "text": "Connectionism is also called **parallel distributed processing**, because knowledge is represented in the **distributed activity of many units**. No single unit holds a concept, and the knowledge is spread across many units that are active together.",
+     "children": []
+    },
+    {
+     "text": "**Weights** determine, at each connection, how strongly an incoming signal will activate the unit that receives it.",
+     "children": []
+    }
+   ],
+   "17:30": [
+    {
+     "text": "A connectionist network is made of **units**, which are inspired by the neurons in the brain. **Patterns of activity** in these units represent concepts and their properties, so a concept is a pattern across many units and not one unit.",
+     "children": []
+    },
+    {
+     "text": "The **lines** between units are connections that transfer activation between the units, and they are inspired by axons, the parts of neurons that carry signals to other neurons.",
+     "children": []
+    },
+    {
+     "text": "The units are arranged in three layers.",
+     "children": [
+      "**Input units** are activated by stimuli from the environment, so they are where a signal enters the network.",
+      "**Hidden units** lie between the input and output units, receiving signals from the input units and passing them on.",
+      "**Output units** receive input from the hidden units."
+     ]
+    },
+    {
+     "text": "A **connection weight** determines how signals sent from one unit either increase or decrease the activity in the unit that receives them.",
+     "children": []
+    }
+   ],
+   "17:31": [
+    {
+     "text": "Connection weights differ from one connection to another, and the kind of weight sets the effect of a signal.",
+     "children": [
+      "**High connection weights** result in a strong tendency to excite the receiving unit, so a signal across a high weight makes that unit much more active.",
+      "**Negative connection weights** can decrease excitation or inhibit activation of the receiving unit, so a signal across a negative weight makes that unit less active."
+     ]
+    },
+    {
+     "text": "The activation of units in a network **depends on two things**.",
+     "children": [
+      "One is the **signal that originates in the input units**, which is what the stimulus puts into the network.",
+      "The other is the **connection weights throughout the network**, which decide how that signal is passed on from unit to unit."
+     ]
+    },
+    {
+     "text": "A stimulus is represented by the **pattern of activity** that is distributed across the other units, so no one unit stands for the stimulus.",
+     "children": []
+    }
+   ],
+   "17:32": [
+    {
+     "text": "For the network to operate properly, the connection weights have to be **adjusted through a learning process**, because the weights decide what the network produces.",
+     "children": []
+    },
+    {
+     "text": "Learning occurs in four steps, one after another.",
+     "children": [
+      "First the network responds to a stimulus, and then it produces a **“guess,”** which is the response it gives with the weights it has at that moment.",
+      "It is then provided with the **correct response**.",
+      "Last, it **modifies its weights** to increase the match between its response and the correct response."
+     ]
+    },
+    {
+     "text": "The example network has concept units for pine, oak, rose, daisy, robin, canary, sunfish and salmon, and relation units for “is a,” “is,” “can” and “has.”",
+     "children": [
+      "These connect through representation units and hidden units to property units, such as grow, move, swim, fly and sing.",
+      "When the concept unit for canary and the relation unit for “can” are activated, the correct response is activity in the property units grow, move, fly and sing."
+     ]
+    }
+   ],
+   "17:33": [
+    {
+     "text": "The **error signal** is the difference between the actual activity of each output unit and the correct activity, so it measures how far the network’s response is from the right answer.",
+     "children": []
+    },
+    {
+     "text": "In **back-propagation**, the error signal is transmitted back through the circuit, from the output units toward the earlier units. This indicates **how the weights should be changed** to allow the output signal to match the correct signal.",
+     "children": []
+    },
+    {
+     "text": "The process **repeats until the error signal is zero**.",
+     "children": [
+      "Initially there is weak and undifferentiated activation of the property units, with many errors. Undifferentiated means the activity is about the same across units.",
+      "Error signals are then sent back, and changes are made in the connection weights."
+     ]
+    },
+    {
+     "text": "Each learning experience causes only a **small change in the connection weights**, so learning is gradual and takes many repetitions.",
+     "children": []
+    }
+   ],
+   "17:34": [
+    {
+     "text": "The activity of the **hidden units** changes as the network learns. It is shown for rose, daisy and canary after **0, 250, 750 and 2,500 learning trials**.",
+     "children": []
+    },
+    {
+     "text": "At 0 trials the patterns for the three concepts look alike, with low and about even activity, so the network does not yet tell them apart.",
+     "children": []
+    },
+    {
+     "text": "As learning continues, the patterns become different.",
+     "children": [
+      "By 250 and 750 trials, some hidden units are much more active than others, and the pattern for canary has begun to separate from the other two.",
+      "By 2,500 trials, **rose and daisy** have similar patterns, and **canary** has a different pattern."
+     ]
+    },
+    {
+     "text": "So the network has learned to represent similar concepts with similar patterns of activity and different concepts with different patterns.",
+     "children": []
+    }
+   ],
+   "17:35": [
+    {
+     "text": "In connectionist networks, information about each concept is contained in the **distributed pattern of activity** across a number of units, and not in any one place.",
+     "children": []
+    },
+    {
+     "text": "The operation of connectionist networks is **not totally disrupted by damage**. **Graceful degradation** means that disruption of performance occurs gradually as parts of the system are damaged, so performance gets worse little by little instead of stopping all at once.",
+     "children": []
+    },
+    {
+     "text": "Connectionist networks can explain **generalization of learning**, because the slow learning process creates a network that is capable of handling a **wide range of inputs**.",
+     "children": []
+    }
+   ],
+   "17:36": [],
+   "17:37": [
+    {
+     "text": "Different areas of the brain may be **specialized to process information about different categories**, and the evidence comes from patients.",
+     "children": [
+      "There is a **double dissociation** for “living things” and “nonliving things,” because some patients have trouble with living things and not nonliving things, and other patients show the reverse.",
+      "Each side is a **category-specific memory impairment**, in which a person loses the ability to identify one type of object but keeps the ability to identify other types."
+     ]
+    },
+    {
+     "text": "These findings raise the matter of whether different semantic categories, which are categories of meaning, “live” in different parts of the brain. The areas involved are **mostly in the temporal lobe**.",
+     "children": []
+    }
+   ],
+   "17:38": [
+    {
+     "text": "The **sensory-functional hypothesis** states that our ability to differentiate **living things** and **artifacts**, which are human-made objects, depends on two systems. One is a semantic memory system that distinguishes **sensory attributes**, and the other is a system that distinguishes **function**.",
+     "children": []
+    },
+    {
+     "text": "The hypothesis predicts that a patient who cannot identify living things should have a **more general impairment in processing sensory attributes**, so the trouble should show up wherever sensory attributes matter.",
+     "children": []
+    },
+    {
+     "text": "This is because animals and other natural kinds are more strongly associated with their **sensory attributes**, whereas artifacts are more strongly associated with their **uses**. Ratings of animals and artifacts fit this.",
+     "children": [
+      "Animals were rated higher than artifacts on color and on motion, and artifacts were rated much higher than animals on performed action."
+     ]
+    }
+   ],
+   "17:39": [
+    {
+     "text": "The **sensory-functional hypothesis** predicts that deficits in processing **sensory attributes** should go with deficits in recognizing **animals**, but not with deficits in recognizing artifacts.",
+     "children": []
+    },
+    {
+     "text": "**Warrington and Shallice** found evidence for this in two patients, **K.C. and E.W.**",
+     "children": [
+      "Both patients were about 90 percent correct for nonanimals, which were nonliving things, fruits and vegetables.",
+      "Both did much worse for living animals, with K.C. a little under 50 percent correct and E.W. even lower."
+     ]
+    },
+    {
+     "text": "Other studies confirmed this, and they further found an association between **functional attributes and artifacts**.",
+     "children": []
+    },
+    {
+     "text": "But there are **a number of exceptions** to this overall pattern, so the hypothesis does not explain every patient.",
+     "children": []
+    }
+   ],
+   "17:40": [
+    {
+     "text": "The **semantic category approach** proposes that there are **specific neural circuits in the brain for specific categories**. A neural circuit is a set of connected neurons that work together, and these circuits are distributed over a number of different cortical areas.",
+     "children": []
+    },
+    {
+     "text": "There may be a limited number of categories that are **innately determined** because of their importance for survival, which means their circuits are present from birth and not learned.",
+     "children": []
+    },
+    {
+     "text": "A different possibility is that the unusual impairments are haphazard results of the strokes that people have late in life, so they would not reveal built-in circuits for categories.",
+     "children": [
+      "One reported case, for example, was a category-specific naming deficit for medical terms after a hemorrhage."
+     ]
+    }
+   ],
+   "17:41": [
+    {
+     "text": "The **multiple factors approach** looks at **how concepts are divided up within a category**, rather than identifying specific brain areas or networks for different concepts.",
+     "children": []
+    },
+    {
+     "text": "**Mechanical devices**, such as musical instruments, overlap with two other groups.",
+     "children": [
+      "They overlap with **artifacts**, because they involve performing actions.",
+      "They overlap with **animals**, because they involve sound and motion."
+     ]
+    },
+    {
+     "text": "As a result, mechanical devices have a **widely distributed semantic representation**, lying in regions that are important for representing both living things and artifacts.",
+     "children": []
+    },
+    {
+     "text": "For this reason, patients may be able to identify mechanical devices even if they perform poorly for other types of artifacts, because damage that harms other artifacts can leave this widely spread knowledge usable.",
+     "children": []
+    }
+   ],
+   "17:42": [
+    {
+     "text": "Another factor that differentiates animals and artifacts is **crowding**, which occurs when different concepts within a category **share many properties**.",
+     "children": [
+      "For example, “animals” all share “eyes,” “legs” and “the ability to move,” so one animal is similar to many others.",
+      "In contrast, artifacts share fewer properties, so the category is less crowded."
+     ]
+    },
+    {
+     "text": "So patients with category-specific impairments **may not have a category impairment at all**.",
+     "children": [
+      "They may have difficulty recognizing living things because they have difficulty **distinguishing between items that share similar features**.",
+      "Living things share many properties, so a general problem with telling similar items apart would show up mainly for living things."
+     ]
+    }
+   ],
+   "17:43": [
+    {
+     "text": "In the **embodied approach**, our knowledge of concepts is based on **reactivation of the sensory and motor processes** that occur when we interact with the object. Sensory processes handle what we perceive, and motor processes handle movement.",
+     "children": []
+    },
+    {
+     "text": "Using a hammer is the example.",
+     "children": [
+      "When we use a hammer, different **sensory areas** are activated because of its size and shape, and **motor areas** involved in carrying out the actions of using it are activated too.",
+      "When we see a hammer, or see the word “hammer,” the **same areas** get activated."
+     ]
+    },
+    {
+     "text": "So there is an **interaction between action and perception**, and brain imaging fits this, because different motor areas are active for leg and foot actions, arm and hand actions, and face and mouth actions.",
+     "children": []
+    }
+   ],
+   "17:44": [
+    {
+     "text": "Three approaches describe how categories are represented in the brain, and they agree that information about concepts is **distributed across many structures in the brain**.",
      "children": []
     },
     {

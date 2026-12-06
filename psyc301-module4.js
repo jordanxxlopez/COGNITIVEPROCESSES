@@ -33,11 +33,11 @@
   .replaceAll('Procedures, results, and explanations from the current lectures.','Procedures, results, and explanations from every collection of Module II and Module III.');
 
  // One version control for the workspace pages. Its choice is given to every collection that has that version.
- const VERSIONS=['A','6','10','12','14','16','18','20','21','22','23'];
+ const VERSIONS=['A','6','10','12','14','16','18','20','21','22','23','24'];
  const has=(id,v)=>{
   if(v==='A')return true;
   if(P.ids.has(id)){const m=moduleBy(id);return Boolean(third.versions[v]&&third.scripts[v]&&m.sections.every(s=>s.sourceOnly||third.scripts[v][id+':'+s.page]))}
-  if(id===14)return ['20','21','22'].includes(v)||(v==='23'&&Boolean(window.PSYC301_V23?.c15));
+  if(id===14)return ['20','21','22'].includes(v)||((v==='23'||v==='24')&&Boolean(window['PSYC301_V'+v]?.c15));
   return Boolean(window['PSYC301_V'+v]?.scope?.includes(id));
  };
  // The newest version that every collection having it is set to. Version 23 exists for Module III only, so it counts as shared when Collections 16 to 18 are on it.
