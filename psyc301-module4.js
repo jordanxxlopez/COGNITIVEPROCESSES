@@ -33,14 +33,15 @@
   .replaceAll('Procedures, results, and explanations from the current lectures.','Procedures, results, and explanations from every collection of Module II and Module III.');
 
  // One version control for the workspace pages. Its choice is given to every collection that has that version.
- const VERSIONS=['A','6','10','12','14','16','18','20','21','22'];
+ const VERSIONS=['A','6','10','12','14','16','18','20','21','22','23'];
  const has=(id,v)=>{
   if(v==='A')return true;
   if(P.ids.has(id)){const m=moduleBy(id);return Boolean(third.versions[v]&&third.scripts[v]&&m.sections.every(s=>s.sourceOnly||third.scripts[v][id+':'+s.page]))}
   if(id===14)return ['20','21','22'].includes(v);
   return Boolean(window['PSYC301_V'+v]?.scope?.includes(id));
  };
- const shared=()=>{const v=String(state.explanationVersions[modules[0]]||'A');return VERSIONS.includes(v)&&modules.every(id=>!has(id,v)||String(state.explanationVersions[id]||'A')===v)?v:''};
+ // The newest version that every collection having it is set to. Version 23 exists for Module III only, so it counts as shared when Collections 16 to 18 are on it.
+ const shared=()=>{const now=id=>String(state.explanationVersions[id]||'A');return [...VERSIONS].reverse().find(v=>modules.some(id=>has(id,v)&&now(id)===v)&&modules.every(id=>!has(id,v)||now(id)===v))||''};
  function control(){
   const now=shared();
   return `<label class="explanation-version">Explanation version <select data-explanation-version="module4" aria-label="Explanation version for every Module IV collection">${now?'':'<option value="" selected>Each collection keeps its own version</option>'}${VERSIONS.filter(v=>third.versions[v]).map(v=>`<option value="${v}"${v===now?' selected':''}>${esc(third.versions[v])}</option>`).join('')}</select></label>`;
