@@ -46,7 +46,7 @@ V27 = {
  6: [("The **position error effect** is about memory for **order**, not only for the items themselves. A phone number is an example, because its digits must come back in order.", []),
      ("People saw letters one at a time and then reported them in the order shown. In general, items were reported in the **correct position**.", []),
      ("When an item is put in the wrong place, the error is **systematic** and not random. The item usually lands in an **adjacent position**.",
-      ["Take the third item. It tends to turn up in slot two or slot four, and it rarely turns up at either end."]),
+      ["For example, the third item tends to turn up in slot two or slot four, and it rarely turns up at either end."]),
      ("Losing an item's place is **not the same as losing the item**. Even so, people keep a rough sense of where each item belonged. This is known as **approximate position information**.",
       ["Scoring only percent correct treats every order error as total loss, so it misses this partial memory."])],
  7: [("Most people say they use **mental images**, for example when they count the windows in their home. Yet what people say about their own imagery cannot be trusted.",

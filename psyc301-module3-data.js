@@ -37759,7 +37759,7 @@ window.THIRD_PART = {
      ]
     },
     {
-     "text": "This points to a new view of how we sort things. Categorization may be based on determining how **similar** an object is to some **standard representation** of a category. We compare the object with that standard instead of testing it against a definition.",
+     "text": "On this view, categorization may be based on determining how **similar** an object is to some **standard representation** of a category. We compare the object with that standard instead of testing it against a definition.",
      "children": []
     }
    ],

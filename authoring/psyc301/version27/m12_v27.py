@@ -2,8 +2,8 @@
 Written fresh from each page in the voice of Version 25 (see V27-BRIEF.md)."""
 
 V27 = {
- 2: [("We start with two terms. A **decision** means the process of making choices between alternatives. Choosing which class to take or which road to drive are both decisions.",
-      ["For something to count as a decision, at least two courses of action must be open to us. We then commit to one of them."]),
+ 2: [("A **decision** means the process of making choices between alternatives. Choosing which class to take or which road to drive are both decisions.",
+      ["For something to count as a decision, at least two courses of action must be open to us, because a decision is a choice between them."]),
      ("**Reasoning** means the process of drawing conclusions. When we reason, we start from information we already hold and arrive at something new, like a belief or a prediction.", []),
      ("The two terms are linked through **judgments**. Decisions are based on judgments we make, and applying these judgments can involve various reasoning processes.",
       ["A judgment is our estimate of how likely an option is to turn out well, or how much it is worth. So reasoning shapes our judgments, and our judgments shape our decisions."]),
@@ -130,7 +130,7 @@ V27 = {
        ["A stereotype about a group may lead people to pay particular attention to behaviors associated with that stereotype. When a group member does something that fits, people notice it and store it.",
         "This attention creates an illusory correlation that reinforces the stereotype. Fitting behaviors get counted. The many behaviors that do not fit slip by unnoticed.",
         "The stereotype then looks backed by evidence, even though that evidence was collected in a lopsided way. The lopsided evidence makes the stereotype stronger still."]),
-      ("There is also a link to availability. Illusory correlation is closely related to the **availability heuristic** because selective attention to the stereotypical behaviors makes these behaviors more **“available.”**",
+      ("Illusory correlation is also closely related to the **availability heuristic** because selective attention to the stereotypical behaviors makes these behaviors more **“available.”**",
        ["Later, when people judge how often the group shows those behaviors, the stereotypical cases come back easily. That ease makes the behaviors seem more common than they are."])],
  16: [("**Lord and colleagues (1979)** looked at **confirmation bias** using a hotly debated topic, capital punishment.",
        ["Two kinds of people took part. Some were in favor of capital punishment, and some were against it. Both kinds read one and the same article, which held evidence for either side.",
@@ -167,8 +167,8 @@ V27 = {
       ("The utility approach also runs into **problems**.",
        ["Problem one is that value is **not necessarily money**. People care about plenty of other things, like safety, comfort and fairness. Measuring everything in dollars misses much of what matters to people.",
         "A further problem lies in the fact that many decisions do not maximize the probability of the best outcome. People often make choices that a purely rational sum would turn down."]),
-      ("Together these problems point to one conclusion. **People are not utility maximization machines.**",
-       ["Take gambling. People gamble in casinos all the time, even though they know that the odds are very much against them. Gamblers lose money on average, so a strict utility maximizer would stay away.",
+      ("These problems lead to the conclusion that **people are not utility maximization machines.**",
+       ["Gambling is a good example. People gamble in casinos all the time, even though they know that the odds are very much against them. Gamblers lose money on average, so a strict utility maximizer would stay away.",
         "So many people gamble regardless because other things feed into their choices. These include the thrill and the hope of hitting it big."])],
  20: [("In one study, S were given the opportunity to earn up to **$7**. They got **$1** for each red jellybean they drew.", []),
       ("On each draw, they chose between **two different bowls**.",

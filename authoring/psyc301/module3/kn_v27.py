@@ -42,7 +42,7 @@ V27 = {
      ("Under family resemblance, things in a category **resemble one another in a number of ways**. Belonging comes from many overlapping likenesses, and not from one required feature.",
       ["In a real family, one child may have the father’s nose and another the mother’s eyes. There is no feature that every member has, yet the family members still look alike.",
        "This idea **allows for some variation** within a category. A member may be missing a few typical features and still be part of the category if it overlaps enough with the others."]),
-     ("This points to a new view of how we sort things. Categorization may be based on determining how **similar** an object is to some **standard representation** of a category. We compare the object with that standard instead of testing it against a definition.", [])],
+     ("On this view, categorization may be based on determining how **similar** an object is to some **standard representation** of a category. We compare the object with that standard instead of testing it against a definition.", [])],
  8: [("A **prototype** stands for the **“typical”** member of a category. In this sense, the word prototype just means typical.",
       ["A prototype is made of **characteristic features**. These features describe what members of that concept are usually like.",
        "A prototype is an **average of category members** encountered in the past. It is built up from experience with many members, and it is not one real object."]),

@@ -83,7 +83,7 @@ window.PSYC301_V27 = {
     ]
    },
    {
-    "text": "The diagram traces a path. **Input** from the world reaches sensory memory first, and part of it moves along into short-term memory.",
+    "text": "**Input** from the world reaches sensory memory first, and part of it moves along into short-term memory.",
     "children": [
      "Short-term and long-term memory pass information both ways. New material can be sent down for keeping, and stored material can be brought back up when it is needed.",
      "The **output**, which is what we say or do, comes from short-term memory."
@@ -551,7 +551,7 @@ window.PSYC301_V27 = {
   ],
   "6:34": [
    {
-    "text": "STM loses information fast, and that is only half of the story. STM also has a ceiling on **how much information can be held** in it at once.",
+    "text": "STM loses information fast, and it also has a ceiling on **how much information can be held** in it at once.",
     "children": []
    },
    {
@@ -972,13 +972,13 @@ window.PSYC301_V27 = {
     ]
    },
    {
-    "text": "The three effects tell one story. Verbal material is kept as sound and refreshed by an inner voice. Memory suffers when that voice is slow, when it is busy, or when sounds are too alike.",
+    "text": "Words are held as sounds and kept fresh by silently repeating them to ourselves. Recall gets worse when that repeating is slow, when it is blocked, or when the sounds in the list are too alike.",
     "children": []
    }
   ],
   "9:8": [
    {
-    "text": "The basic effect is simple. **Words that sound similar are confused by people.** The mix-ups come from sound, not from meaning or appearance.",
+    "text": "**Words that sound similar are confused by people.** The mix-ups come from sound, not from meaning or appearance.",
     "children": []
    },
    {
@@ -1157,7 +1157,7 @@ window.PSYC301_V27 = {
     ]
    },
    {
-    "text": "The two Brooks tasks belong together. For the sentence, pointing won. For the F, speaking won.",
+    "text": "For the sentence, pointing won. For the F, speaking won.",
     "children": [
      "This reversal shows that neither way of answering is easier in general.",
      "What counts is whether the answer uses the same system as the memory. One shared store could not produce this reversal, so the two kinds of memory must be separate."
@@ -2017,7 +2017,7 @@ window.PSYC301_V27 = {
    {
     "text": "Source problem 1 is the **fragile-glass version**. In this version the **source and target have similar structural features**. Its underlying logic matches the radiation problem.",
     "children": [
-     "Here is the problem in this version. A high-intensity laser beam would break the fragile glass surrounding the filament. At lower intensities the laser would not break the glass, but neither would it fuse the filament.",
+     "In this version, a high-intensity laser beam would break the fragile glass surrounding the filament. At lower intensities the laser would not break the glass, but neither would it fuse the filament.",
      "This is the same conflict as in the radiation problem. A strong beam damages what surrounds the target, and a weak beam does not do the job."
     ]
    },
@@ -2037,7 +2037,7 @@ window.PSYC301_V27 = {
    {
     "text": "The second source problem is called the **insufficient-intensity version**. In it, the **source and target have different structural features**. The details stay the same, but the reason for the solution changes.",
     "children": [
-     "Here is the problem in this version. The laser generated only low-intensity beams that were not strong enough to fuse the filament. A much more intense laser beam was needed.",
+     "In this version, the laser generated only low-intensity beams that were not strong enough to fuse the filament. A much more intense laser beam was needed.",
      "No fragile glass is in danger here. The only trouble is that one laser is too weak."
     ]
    },
@@ -2089,8 +2089,8 @@ window.PSYC301_V27 = {
    {
     "text": "An **expert** puts a large amount of time into learning about a field. That person also spends the time practicing and applying that learning. Over the years, they have become acknowledged as being extremely knowledgeable or skilled in that field.",
     "children": [
-     "There are two parts to this. One part is putting in a great deal of time. The other part is having people in the field recognize your skill.",
-     "Take a **chess expert** as an example. A chess expert has put **10,000 to 20,000 hours** into studying and playing chess."
+     "Being an expert has two parts. One is putting in a great deal of time, and the other is having people in the field recognize your skill.",
+     "For example, a **chess expert** has put **10,000 to 20,000 hours** into studying and playing chess."
     ]
    },
    {
@@ -2193,9 +2193,9 @@ window.PSYC301_V27 = {
    {
     "text": "**Creativity** involves several related things.",
     "children": [
-     "There is **innovative thinking**. This means coming at a situation in a new way.",
-     "There are **novel ideas**, which no one has had before. There are also **new connections between existing ideas**, where ideas that were already known get linked for the first time.",
-     "There is **divergent thinking**. Divergent thinking is open-ended. It produces a large number of potential “solutions” instead of one correct answer."
+     "**Innovative thinking** means coming at a situation in a new way.",
+     "**Novel ideas** are ideas that no one has had before. **New connections between existing ideas** are made when ideas that were already known get linked for the first time.",
+     "**Divergent thinking** is open-ended. It produces a large number of potential “solutions” instead of one correct answer."
     ]
    },
    {
@@ -2228,9 +2228,9 @@ window.PSYC301_V27 = {
   "12:1": [],
   "12:2": [
    {
-    "text": "We start with two terms. A **decision** means the process of making choices between alternatives. Choosing which class to take or which road to drive are both decisions.",
+    "text": "A **decision** means the process of making choices between alternatives. Choosing which class to take or which road to drive are both decisions.",
     "children": [
-     "For something to count as a decision, at least two courses of action must be open to us. We then commit to one of them."
+     "For something to count as a decision, at least two courses of action must be open to us, because a decision is a choice between them."
     ]
    },
    {
@@ -2584,7 +2584,7 @@ window.PSYC301_V27 = {
     ]
    },
    {
-    "text": "There is also a link to availability. Illusory correlation is closely related to the **availability heuristic** because selective attention to the stereotypical behaviors makes these behaviors more **“available.”**",
+    "text": "Illusory correlation is also closely related to the **availability heuristic** because selective attention to the stereotypical behaviors makes these behaviors more **“available.”**",
     "children": [
      "Later, when people judge how often the group shows those behaviors, the stereotypical cases come back easily. That ease makes the behaviors seem more common than they are."
     ]
@@ -2688,9 +2688,9 @@ window.PSYC301_V27 = {
     ]
    },
    {
-    "text": "Together these problems point to one conclusion. **People are not utility maximization machines.**",
+    "text": "These problems lead to the conclusion that **people are not utility maximization machines.**",
     "children": [
-     "Take gambling. People gamble in casinos all the time, even though they know that the odds are very much against them. Gamblers lose money on average, so a strict utility maximizer would stay away.",
+     "Gambling is a good example. People gamble in casinos all the time, even though they know that the odds are very much against them. Gamblers lose money on average, so a strict utility maximizer would stay away.",
      "So many people gamble regardless because other things feed into their choices. These include the thrill and the hope of hitting it big."
     ]
    }
@@ -3904,7 +3904,7 @@ window.PSYC301_V27 = {
    {
     "text": "When an item is put in the wrong place, the error is **systematic** and not random. The item usually lands in an **adjacent position**.",
     "children": [
-     "Take the third item. It tends to turn up in slot two or slot four, and it rarely turns up at either end."
+     "For example, the third item tends to turn up in slot two or slot four, and it rarely turns up at either end."
     ]
    },
    {
