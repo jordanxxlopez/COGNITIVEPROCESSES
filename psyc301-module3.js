@@ -45,10 +45,10 @@
  const choice=id=>third.versions[state.explanationVersions[id]]?state.explanationVersions[id]:'22';
  const plain=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
  const prose=t=>`<span class="psyc-v6-prose" data-v6-spoken="${esc(t.replace(/\*\*/g,''))}">${plain(t)}</span>`;
- const FOLLOW={'21':'<span class="psyc-v21-follow" hidden></span>','22':'<span class="psyc-v22-follow" hidden></span>','23':'<span class="psyc-v22-follow" hidden></span>','24':'<span class="psyc-v22-follow" hidden></span>','25':'<span class="psyc-v22-follow" hidden></span>','26':'<span class="psyc-v22-follow" hidden></span>'};
+ const FOLLOW={'21':'<span class="psyc-v21-follow" hidden></span>','22':'<span class="psyc-v22-follow" hidden></span>','23':'<span class="psyc-v22-follow" hidden></span>','24':'<span class="psyc-v22-follow" hidden></span>','25':'<span class="psyc-v22-follow" hidden></span>','26':'<span class="psyc-v22-follow" hidden></span>','27':'<span class="psyc-v22-follow" hidden></span>'};
  function control(m){
   const now=choice(m.id);
-  return `<label class="explanation-version">Explanation version <select data-explanation-version="${m.id}" aria-label="Explanation version for ${esc(m.title)}">${['A','6','10','12','14','16','18','20','21','22','23','24','25','26'].filter(k=>third.versions[k]).map(k=>[k,third.versions[k]]).map(([k,label])=>`<option value="${k}"${k===now?' selected':''}>${esc(label)}</option>`).join('')}</select></label>`;
+  return `<label class="explanation-version">Explanation version <select data-explanation-version="${m.id}" aria-label="Explanation version for ${esc(m.title)}">${['A','6','10','12','14','16','18','20','21','22','23','24','25','26','27'].filter(k=>third.versions[k]).map(k=>[k,third.versions[k]]).map(([k,label])=>`<option value="${k}"${k===now?' selected':''}>${esc(label)}</option>`).join('')}</select></label>`;
  }
  versionControl=function(m){
   if(ids.has(m.id))return control(m);

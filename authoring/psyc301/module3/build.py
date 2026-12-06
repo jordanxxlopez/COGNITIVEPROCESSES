@@ -16,6 +16,9 @@ import ltm_v24, enc_v24, kn_v24  # Version 24: Version 23 condensed (authoring/p
 sys.path.insert(0, str(Path(__file__).parents[1] / 'version24'))
 import check_v24
 sys.path.insert(0, str(Path(__file__).parents[1] / 'version25'))
+import ltm_v27, enc_v27, kn_v27  # Version 27: written fresh from the slides the way Version 25 reads (version27/V27-BRIEF.md)
+sys.path.insert(0, str(Path(__file__).parents[1] / 'version27'))
+import check_v27
 import ltm_v26, enc_v26, kn_v26  # Version 26: Version 24 rewritten the way Version 25 reads (version26/V26-BRIEF.md)
 sys.path.insert(0, str(Path(__file__).parents[1] / 'version26'))
 import check_v26
@@ -24,15 +27,15 @@ import v25  # Version 25: the owner's own notes, word for word, slide by slide (
 ROOT = Path(__file__).resolve().parents[3]
 COLLECTIONS = [dict(id=15, number='16', title='Long-Term Memory: Structure', file='Chapter-6-psyc301.pdf',
                     sourcePdf='sources/CogPsych_Ch06_LTM_F26.pdf', media='media/long-term-memory',
-                    content=ltm_content, v23=ltm_v23.V23, v24=ltm_v24.V24, v26=ltm_v26.V26, key='ltm', added=guide_additions.ADDED['ltm'], versions=ltm_versions, aids=ltm_aids, testbank=ltm_testbank, questionVersions=ltm_question_versions,
+                    content=ltm_content, v23=ltm_v23.V23, v24=ltm_v24.V24, v26=ltm_v26.V26, v27=ltm_v27.V27, key='ltm', added=guide_additions.ADDED['ltm'], versions=ltm_versions, aids=ltm_aids, testbank=ltm_testbank, questionVersions=ltm_question_versions,
                     testbankSource='testbank-source-ch06.json', chapter=6, firstQuestion=9001, firstQa=9000),
                dict(id=16, number='17', title='Long-Term Memory: Encoding, Retrieval, and Consolidation', file='Chapter-7-psyc301.pdf',
                     sourcePdf='sources/CogPsych_Ch07_LTM_Encoding_F26.pdf', media='media/ltm-encoding',
-                    content=enc_content, v23=enc_v23.V23, v24=enc_v24.V24, v26=enc_v26.V26, key='enc', added=guide_additions.ADDED['enc'], versions=enc_versions, aids=enc_aids, testbank=enc_testbank, questionVersions=enc_question_versions,
+                    content=enc_content, v23=enc_v23.V23, v24=enc_v24.V24, v26=enc_v26.V26, v27=enc_v27.V27, key='enc', added=guide_additions.ADDED['enc'], versions=enc_versions, aids=enc_aids, testbank=enc_testbank, questionVersions=enc_question_versions,
                     testbankSource='testbank-source-ch07.json', chapter=7, firstQuestion=9101, firstQa=9100),
                dict(id=17, number='18', title='Knowledge', file='CogPsych_Ch09 F26.pdf',
                     sourcePdf='sources/CogPsych_Ch09_Knowledge_F26.pdf', media='media/knowledge',
-                    content=kn_content, v23=kn_v23.V23, v24=kn_v24.V24, v26=kn_v26.V26, key='kn', added=[], versions=kn_versions, aids=kn_aids, testbank=kn_testbank, questionVersions=kn_question_versions,
+                    content=kn_content, v23=kn_v23.V23, v24=kn_v24.V24, v26=kn_v26.V26, v27=kn_v27.V27, key='kn', added=[], versions=kn_versions, aids=kn_aids, testbank=kn_testbank, questionVersions=kn_question_versions,
                     testbankSource='testbank-source-ch09.json', chapter=9, firstQuestion=9201, firstQa=9200)]
 BANNED = ['coworkers', 'need not', 'the lecture says', 'the lecture gives', 'the lecture describes', 'the slide', 'pictured', 'thus', 'hence']
 
@@ -42,13 +45,14 @@ VERSIONS = {'A': 'Original', '6': 'Version 6 · natural teaching', '10': 'Versio
             '23': 'Version 23 · fuller teaching notes, slide by slide',
             '24': 'Version 24 · condensed teaching notes, slide by slide',
             '25': 'Version 25 · my notes, slide by slide',
-            '26': 'Version 26 · teaching notes in my style, slide by slide'}
+            '26': 'Version 26 · teaching notes in my style, slide by slide',
+            '27': 'Version 27 · rewritten teaching notes in my style, slide by slide'}
 # Home page headline for Module III. Rewrite it when a lecture is added so it covers every lecture.
 HERO = dict(title=['Long-term memory', 'and knowledge.'],
             text='Module III covers the structure of long-term memory, how memories are encoded, retrieved and consolidated, and how knowledge is organized into concepts and categories. Original slides sit beside teaching explanations, personal notes, and practice.')
-bank = dict(hero=HERO, revision='module3-21', modules=[], lectureNumbers={}, lectureQuizSize=50, practiceTestSize=0,
+bank = dict(hero=HERO, revision='module3-22', modules=[], lectureNumbers={}, lectureQuizSize=50, practiceTestSize=0,
             collections=[], questions=[], topics=[], coreReview=[], experiments=[], versions=VERSIONS,
-            scripts={k: {} for k in ('6', '10', '12', '14', '16', '18', '20', '21', '22', '23', '24', '25', '26')}, questionVersions={}, likely=[])
+            scripts={k: {} for k in ('6', '10', '12', '14', '16', '18', '20', '21', '22', '23', '24', '25', '26', '27')}, questionVersions={}, likely=[])
 aids = dict(ask=[], cards=[], cardsV4=[], contrasts=[], contrastsV2=[], contrastsV3=[], contrastsV21=[], explainers=[], topicsV4=[],
             qaBank=[], qaV3=[], qaV4=[], qaV5=[], testbank=dict(modules=[], questions=[]))
 
@@ -106,6 +110,7 @@ for c in COLLECTIONS:
     pages = sorted(p.name for p in (ROOT / c['media']).glob('slide-*.webp'))
     assert [s['page'] for s in src.SECTIONS] == list(range(1, len(pages) + 1)), 'every source slide, in order'
     assert set(c['v23']) == {s['page'] for s in src.SECTIONS if s['original']}, 'Version 23 has every teaching slide and no other'
+    assert not check_v27.issues(c['key'])[0], ('Version 27', c['key'], check_v27.issues(c['key'])[0][:5])
     assert not check_v26.issues(c['key'])[0], ('Version 26', c['key'], check_v26.issues(c['key'])[0][:5])
     assert not check_v24.issues(c['key'])[0], ('Version 24', c['key'], check_v24.issues(c['key'])[0][:5])
     mine = v25.pages(c['key'])
@@ -142,6 +147,8 @@ for c in COLLECTIONS:
         bank['scripts']['23'][key] = [] if empty else v23
         # Version 24 is Version 23 condensed, and ends with the same added study guide points.
         bank['scripts']['24'][key] = [] if empty else [dict(text=t, children=list(ch)) for t, ch in c['v24'][s['page']]] + (s['v22'][-extra:] if extra else [])
+        # Version 27 is written fresh from the slides, and ends with the same added study guide points.
+        bank['scripts']['27'][key] = [] if empty else [dict(text=t, children=list(ch)) for t, ch in c['v27'][s['page']]] + (s['v22'][-extra:] if extra else [])
         # Version 26 is Version 24 rewritten the way Version 25 reads, and ends with the same added study guide points.
         bank['scripts']['26'][key] = [] if empty else [dict(text=t, children=list(ch)) for t, ch in c['v26'][s['page']]] + (s['v22'][-extra:] if extra else [])
         # Version 25 is the owner's own notes placed on this slide, word for word, with nothing added.
