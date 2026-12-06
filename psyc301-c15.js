@@ -13,6 +13,7 @@
  if(window.PSYC301_V24?.c15){text['24']=window.PSYC301_V24.c15;LABELS['24']='Version 24 · condensed teaching notes, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'24')}
  if(window.PSYC301_V25?.c15){text['25']=window.PSYC301_V25.c15;LABELS['25']='Version 25 · my notes, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'25')}
  if(window.PSYC301_V26?.c15){text['26']=window.PSYC301_V26.c15;LABELS['26']='Version 26 · teaching notes in my style, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'26')}
+ if(window.PSYC301_V29?.c15){text['29']=window.PSYC301_V29.c15;LABELS['29']='Version 29 · teaching notes without filler sentences, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'29')}
  if(window.PSYC301_V27?.c15){text['27']=window.PSYC301_V27.c15;LABELS['27']='Version 27 · rewritten teaching notes in my style, article by article';KEYS.splice(KEYS.indexOf('r20'),0,'27')}
  if(!LABELS[state.explanationVersions[ID]])state.explanationVersions[ID]='22';
  const beforeControl=versionControl,beforeBullets=sectionBullets,beforeSection=sectionHTML;
@@ -29,7 +30,7 @@
   if(sourceId(m,s)!==ID||choice()==='A')return beforeBullets(m,s);
   const now=choice(),script=text[now]&&text[now][s.page];
   if(!script)throw Error('Missing collection 15 text '+now+':'+s.page);
-  const follow=(now==='22'||now==='r22'||now==='23'||now==='24'||now==='25'||now==='26'||now==='27')?'<span class="psyc-v22-follow" hidden></span>':'';
+  const follow=(now==='22'||now==='r22'||now==='23'||now==='24'||now==='25'||now==='26'||now==='27'||now==='29')?'<span class="psyc-v22-follow" hidden></span>':'';
   return script.map((b,i)=>(i?'':follow)+prose(b.text)+(b.children.length?`<ul class="psyc-v10-sub">${b.children.map(c=>`<li>${prose(c)}</li>`).join('')}</ul>`:''));
  };
  const link=(href,label)=>href?` <a href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`:'';
