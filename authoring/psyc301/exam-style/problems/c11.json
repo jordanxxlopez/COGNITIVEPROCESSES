@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c11-01",
+    "collection": "11",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Functional fixedness",
+    "stem": "Sam needs to hold a door open and has only a heavy coffee mug, a pen and a backpack. He sees the mug only as something to drink from, so he never thinks to set it against the door. What is blocking him?",
+    "options": ["Mental set", "Functional fixedness", "Insight", "Means-end analysis"],
+    "correct": 1,
+    "explain": "Functional fixedness restricts an object to its familiar function. Sam sees the mug only as a cup, so its weight, the property he needs, never becomes available to him.",
+    "traps": {
+      "0": "Mental set is also a kind of fixation, so the two are easy to swap. But mental set is about sticking with a familiar method from past problems, while Sam is stuck on the familiar use of one object.",
+      "2": "Insight is the sudden realization of a solution. Sam has not reached a solution at all, so there is no insight here yet.",
+      "3": "Means-end analysis is a search strategy that reduces the difference to the goal through subgoals. It describes how to proceed, not what is blocking him."
+    }
+  },
+  {
+    "id": "c11-02",
+    "collection": "11",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Problem space and operators",
+    "stem": "In the Tower of Hanoi, the rule says a larger disk can never be placed on top of a smaller disk. In Newell and Simon's (1956) problem space terms, what is this rule?",
+    "options": ["An operator", "An intermediate state", "A subgoal", "The goal state"],
+    "correct": 0,
+    "explain": "Operators are rules that say which moves are allowed and which are not. The size rule limits every move along the route, so it is an operator.",
+    "traps": {
+      "1": "Intermediate states are the arrangements reached along the way, and the rule applies to them, which makes this tempting. But the rule is not an arrangement, it limits how one arrangement can change into another.",
+      "2": "A subgoal is a condition worth reaching, like freeing the large disk. The size rule is not something to reach, it is a limit on how to reach things.",
+      "3": "The goal state is the finished stack on the target peg. The size rule has to hold on the way there too, so it is not the goal itself."
+    }
+  },
+  {
+    "id": "c11-03",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Mental set",
+    "stem": "In the water-jug problems, people solve the early problems with B − A − 2C. On problem 8 (A = 28, B = 59, C = 3, goal 25), many still use B − A − 2C even though A − C gives 25 directly. What is this?",
+    "options": ["Functional fixedness", "Restructuring", "Mental set", "Means-end analysis"],
+    "correct": 2,
+    "explain": "A mental set is a preconceived idea about how to solve a problem, based on past experience. Repeated success with one method leads people to bring it to a new problem and miss the simpler route.",
+    "traps": {
+      "0": "Both are forms of fixation, so the shared idea pulls people in. But functional fixedness is about seeing an object only in its usual role, and here nothing is wrong with how the jugs are seen, the problem is the method.",
+      "1": "Restructuring is what would help, by seeing the jugs in a new way. The stem describes the failure to do that, not the change itself.",
+      "3": "The solvers are reducing the difference to the goal, so this can sound right. But the key fact is that past success fixed one method, which is what mental set names."
+    }
+  },
+  {
+    "id": "c11-04",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Restructuring",
+    "stem": "In Köhler's circle problem, people must find line x when the radius is r. They get stuck until they see that x is one diagonal of a rectangle whose other diagonal is a radius, so x = r. In Gestalt terms, what happened?",
+    "options": ["They applied an operator", "They used means-end analysis", "They broke a mental set", "They restructured the problem"],
+    "correct": 3,
+    "explain": "Restructuring means reorganizing how the problem is represented. Seeing the rectangle and its equal diagonals makes a hidden relationship usable, so the answer appears.",
+    "traps": {
+      "0": "Operators are a real part of problem solving, but they are rules for legal moves in a problem space. Nothing here is a move, the change is in how the figure is seen.",
+      "1": "Means-end analysis works through subgoals step by step. The solution here comes from a change in representation, not from reducing the difference one step at a time.",
+      "2": "Breaking a mental set can lead to a new solution too, which makes it tempting. But no method was built up from earlier problems, so there was no set to break."
+    }
+  },
+  {
+    "id": "c11-05",
+    "collection": "11",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Subgoals in the Tower of Hanoi",
+    "stem": "In a three disk Tower of Hanoi, the solver moves the smallest disk to the third peg and the middle disk to the middle peg. The largest disk is still on the first peg. What has this achieved?",
+    "options": ["The goal state, since the stack is now spread out", "A subgoal, freeing the large disk", "An illegal move, since the large disk has not moved", "A restructuring of the problem representation"],
+    "correct": 1,
+    "explain": "The large disk cannot move while smaller disks sit on it. Clearing them off is the first subgoal, a condition that makes part of the larger task possible even though the stack is not finished.",
+    "traps": {
+      "0": "The puzzle has changed a lot, which can feel like progress to the goal. But the goal state is the full stack on the target peg, and none of the disks is there in order yet.",
+      "2": "It can seem wrong to move small disks before the big one. But each move moved one free disk and kept the size rule, so both moves were legal.",
+      "3": "Restructuring is a change in how the problem is represented. Here the representation stays the same and the solver works through moves in the problem space."
+    }
+  },
+  {
+    "id": "c11-06",
+    "collection": "11",
+    "difficulty": 6,
+    "move": "apply-principle",
+    "topic": "Functional fixedness in the candle problem",
+    "stem": "In the candle problem, people must mount a candle on a corkboard using a candle, matches in a box, and tacks. People given the matchbox empty were twice as likely to solve it. Why?",
+    "options": ["An empty box weakens its fixed role as a container", "An empty box removes a mental set from earlier problems", "Fewer objects make the problem space smaller", "An empty box makes the goal state clearer"],
+    "correct": 0,
+    "explain": "The solution is to tack the box to the board as a platform. Separating the box from the matches makes it easier to treat it as an object with another use, so functional fixedness is weaker.",
+    "traps": {
+      "1": "Mental set is a close kind of fixation. But mental set comes from a method learned on earlier problems, and there were no earlier problems here.",
+      "2": "Fewer things to search through sounds like it should help. But the same objects are present in both versions, only the matches are out of the box.",
+      "3": "The goal is the same in both versions, a burning candle with no wax on the floor. What changed is how the box is seen, not what counts as a solution."
+    }
+  },
+  {
+    "id": "c11-07",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Mental set versus functional fixedness",
+    "stem": "Which case shows a mental set rather than functional fixedness?",
+    "options": ["A coin is seen only as money, not as a tool to turn a screw", "A hammer is never thought of as a weight for a swinging string", "A shoe is seen only as footwear, not as a way to prop a window", "After five puzzles solved by one method, a person uses it on a sixth with a quicker answer"],
+    "correct": 3,
+    "explain": "A mental set is an expectation about the method of solving, built from past experience with similar problems. Only the last case is about a method carried over from earlier problems.",
+    "traps": {
+      "0": "This is a fixation, so it can look like a set. But it is about the familiar function of one object, which makes it functional fixedness.",
+      "1": "This one echoes the two-string problem, so it feels like a classic mental set case. But the block is the familiar tool role of the object, which is functional fixedness.",
+      "2": "Like the coin, the shoe is locked into its everyday use. That is functional fixedness, because no earlier problems built up a habit of method."
+    }
+  },
+  {
+    "id": "c11-08",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "name-the-principle",
+    "topic": "Problem statement and representation",
+    "stem": "In the mutilated-checkerboard problem, a board labeled with the words bread and butter was solved twice as fast as a blank board. What is the best explanation?",
+    "options": ["The labels broke a mental set from earlier problems", "The labels added new operators for placing dominoes", "The labels pointed to the pairing, changing the representation", "The labels made trial and error placement go faster"],
+    "correct": 2,
+    "explain": "Bread and butter suggests that each domino needs one of each kind of square. That points the solver toward the pairing constraint, so the way the problem is stated changes the representation and the speed of solving.",
+    "traps": {
+      "0": "A sudden faster solution can look like a broken set. But there was no series of earlier problems to build a set, the help came from the wording of this one problem.",
+      "1": "The domino rules really are constraints on moves. But they were the same in every condition, so the labels did not change what moves were allowed.",
+      "3": "Speed went up, so faster trying seems natural. But the useful representation gives a reason that applies to every placement, so trial and error is not needed at all."
+    }
+  },
+  {
+    "id": "c11-09",
+    "collection": "11",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Insight and warmth judgments",
+    "stem": "Metcalfe and Wiebe (1987) had people rate how warm, meaning how close to the answer, they felt every 15 seconds. The Gestalt view says insight comes from a sudden change in representation. Which result would have been a PROBLEM for that view?",
+    "options": ["Warmth on the triangle problem rising steadily long before the answer", "Warmth on algebra problems rising gradually toward the answer", "Warmth on the chain problem staying low, then jumping near the answer", "Insight solvers feeling far from the answer just before they solved it"],
+    "correct": 0,
+    "explain": "If insight is a sudden restructuring, people should not feel steady progress on an insight problem. A steady rise on the triangle problem would mean insight is reached step by step, which goes against the Gestalt account.",
+    "traps": {
+      "1": "This is a real result, so it feels like it must matter. But algebra is a noninsight problem, and the gradual rise is exactly what a methodical process predicts.",
+      "2": "This is the actual insight result, a jump from about 3 to 7. It supports the Gestalt view, since the answer arrives all at once.",
+      "3": "This sounds strange, so it can look like a problem. But it is just what sudden insight predicts, since the answer is close even though the person does not feel close."
+    }
+  },
+  {
+    "id": "c11-10",
+    "collection": "11",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Mutilated checkerboard",
+    "stem": "An 8 by 8 checkerboard has two opposite corner squares removed, leaving 62 squares. Each domino covers two side by side squares. Can 31 dominoes cover the board, and why?",
+    "options": ["Yes, because 31 dominoes cover exactly 62 squares", "Only after trying every possible placement can we tell", "No, because the corners left the board with unequal colors", "No, because a domino cannot reach the squares near a corner"],
+    "correct": 2,
+    "explain": "Every domino covers one dark and one light square. The two removed corners are the same color, so one color now has fewer squares than the other, and no arrangement of dominoes can cover the board.",
+    "traps": {
+      "0": "The area matches perfectly, which is why this is the intuitive answer. But equal area does not mean the dominoes can be laid legally, because each one must cover one square of each color.",
+      "1": "Trial and error feels like the careful choice. But the color imbalance gives a reason that applies to every possible arrangement, so no placement attempts are needed.",
+      "3": "This gets the right yes or no but for a made up reason. Squares next to a missing corner can still be covered, the real obstacle is the color count."
+    }
+  }
+]

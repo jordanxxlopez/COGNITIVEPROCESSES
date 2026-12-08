@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c14-01",
+    "collection": "14",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Status quo bias",
+    "stem": "A company enrolls every new worker in its retirement savings plan unless the worker fills out a form to leave it. Almost everyone stays enrolled. At a second company workers must fill out a form to join, and few do. Which idea best explains the difference?",
+    "options": ["The framing effect", "The status quo bias", "Risk aversion", "Belief bias"],
+    "correct": 1,
+    "explain": "Many people do nothing when a decision is hard, so they end up with whatever the default is. This is the status quo bias, the same reason opt-out countries have far higher organ donor consent than opt-in countries.",
+    "traps": {
+      "0": "The two companies do present the choice differently, so framing sounds right. But framing is about stating the same outcomes as gains or losses, and here the key is which option happens if people do nothing.",
+      "2": "Staying in a plan can sound like the safe choice. But risk aversion is choosing a sure outcome over a gamble, and no gamble is offered here.",
+      "3": "Belief bias is about judging a syllogism valid because its conclusion is believable. It has nothing to do with enrollment choices."
+    }
+  },
+  {
+    "id": "c14-02",
+    "collection": "14",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Validity versus truth",
+    "stem": "All fish are animals. All animals can fly. Therefore, all fish can fly. How should this syllogism be judged?",
+    "options": ["Invalid, because the conclusion is false", "Invalid, because one premise is false", "Valid, and the conclusion is true", "Valid, but the conclusion is false"],
+    "correct": 3,
+    "explain": "The conclusion follows from the premises, so the form is valid. It is false only because the second premise is false. Validity is about whether the conclusion follows, not about whether it matches the world.",
+    "traps": {
+      "0": "A false conclusion feels like proof of bad reasoning. But a valid form with a false premise can still give a false conclusion.",
+      "1": "The premise really is false, so this half matches. But a false premise affects truth, not validity, and the form here is the same as a valid syllogism.",
+      "2": "It gets validity right. But fish cannot fly, so the conclusion is not true."
+    }
+  },
+  {
+    "id": "c14-03",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Expected emotions",
+    "stem": "Sam turns down a fair bet because he is sure losing would make him miserable for days. Later he loses a similar bet by accident and feels only a little bad by the next morning. Which idea, studied by Kermer and colleagues (2006), explains his choice?",
+    "options": ["Expected emotions", "Incidental emotions", "The status quo bias", "Flattened emotions"],
+    "correct": 0,
+    "explain": "Sam predicted how a loss would feel, and that prediction pushed him toward the safe choice. People tend to predict that a loss will hurt more than it really does, because they do not count on their own coping mechanisms.",
+    "traps": {
+      "1": "Both are emotions that shape a choice, so the names blur together. But incidental emotions are unrelated to the decision, like a mood from the weather, while Sam's feeling is about the outcome of the bet.",
+      "2": "Turning down the bet means keeping things as they are, so this seems to fit. But the reason given is a predicted feeling about losing, which is what expected emotions describe.",
+      "3": "Flattened emotions come from prefrontal damage and weaken feeling. Sam expects a strong feeling, which is the opposite."
+    }
+  },
+  {
+    "id": "c14-04",
+    "collection": "14",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Incidental emotions",
+    "stem": "Simonsohn (2007) found that university admissions decisions weighted applicants' academic records more heavily on cloudy days than on sunny days. Which kind of influence does this show?",
+    "options": ["Expected emotions guiding a risky choice", "A framing effect from the wording of the file", "An incidental emotion carrying into a decision", "Risk aversion produced by fear of loss"],
+    "correct": 2,
+    "explain": "The weather had nothing to do with the applicants, yet it changed what the decision makers focused on. Feelings that come from the surroundings and not from the decision itself are incidental emotions.",
+    "traps": {
+      "0": "Emotion is clearly involved, so this is the nearby choice. But expected emotions are predicted feelings about the outcome, and the officers were not predicting anything about the weather.",
+      "1": "The decision changed while the applicant stayed the same, which is also true of framing. But nothing about how the files were worded changed, only the weather outside.",
+      "3": "Weighting academics more might look like playing it safe. But no gamble or possible loss is described, so risk aversion does not explain it."
+    }
+  },
+  {
+    "id": "c14-05",
+    "collection": "14",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Ultimatum game",
+    "stem": "In the ultimatum game of Sanfey and colleagues (2003), a responder is offered $2 of a $10 pot, with the proposer keeping $8. How does acceptance compare when the offer comes from a human partner versus a computer partner?",
+    "options": ["Accepted nearly always from both, as utility theory predicts", "Accepted equally often, because the money is the same", "Accepted more often from a human, because people trust people", "Accepted less often from a human, because unfairness makes people angry"],
+    "correct": 3,
+    "explain": "The $8 and $2 offer was accepted about 53 percent of the time from a human and about 85 percent from a computer. People got angry at unfair human offers and were less angry with a computer, so they rejected the human offers more.",
+    "traps": {
+      "0": "Utility theory does say to accept any offer, because $2 beats nothing. But real responders often rejected low offers, so the theory's prediction failed here.",
+      "1": "The money really is identical, so a purely outcome-based view says the partner should not matter. It did matter, because the emotional reaction to a human's unfairness was stronger.",
+      "2": "This sounds friendly and reasonable. It reverses the result, since the human offers were the ones rejected more often."
+    }
+  },
+  {
+    "id": "c14-06",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Mood and buying and selling prices",
+    "stem": "In Lerner and colleagues (2004), one group watched a sad film clip before pricing a set of highlighters. Compared with the neutral group, what did the sad group do?",
+    "options": ["Lowered both the selling price and the buying price", "Lowered the selling price and raised the buying price", "Raised both the selling price and the buying price", "Kept both prices the same, because the clip was unrelated"],
+    "correct": 1,
+    "explain": "Sadness lowered the price people would sell for and raised the price they would pay, both relative to the neutral group. Even an emotion unrelated to the choice changed how much the same object seemed worth.",
+    "traps": {
+      "0": "This is the disgust pattern, so it is easy to mix up with sadness. The two moods did not act the same way on the buying price.",
+      "2": "If a mood made objects seem more valuable, both prices would rise. Sadness pushed the two prices in opposite directions instead.",
+      "3": "The clip really was unrelated to highlighters, which makes no effect sound logical. But incidental emotions still carried into the pricing."
+    }
+  },
+  {
+    "id": "c14-07",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Framing effect",
+    "stem": "A factory will lose 900 jobs. Version 1 offers Plan A, which saves 300 jobs for sure, or Plan B, a 1/3 chance to save all 900 and a 2/3 chance to save none. Version 2 offers Plan C, where 600 jobs are lost for sure, or Plan D, a 1/3 chance that no jobs are lost and a 2/3 chance that all 900 are lost. Based on Tversky and Kahneman (1981), what will most people choose?",
+    "options": ["A in Version 1 and C in Version 2", "B in Version 1 and D in Version 2", "A in Version 1 and D in Version 2", "The same plan type in both, since outcomes match"],
+    "correct": 2,
+    "explain": "Version 1 is stated as jobs saved, a gain frame, so most people take the sure option. Version 2 is stated as jobs lost, a loss frame, so most take the gamble. The outcomes are identical, so the switch comes only from the wording.",
+    "traps": {
+      "0": "A and C are the same outcome, so choosing both looks consistent and rational. But the loss wording pushes most people toward the gamble.",
+      "1": "This treats people as risk takers across the board. In the gain frame most avoid the risk and take the sure plan.",
+      "3": "This is what people should do if only the outcomes mattered. The framing effect is the finding that they do not."
+    }
+  },
+  {
+    "id": "c14-08",
+    "collection": "14",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Conditional syllogisms",
+    "stem": "The first premise of each argument is \"If the alarm rings, the store is closed.\" Which argument is valid?",
+    "options": ["The store is not closed, so the alarm did not ring", "The store is closed, so the alarm rang", "The alarm did not ring, so the store is not closed", "The alarm rang, so the store may or may not be closed"],
+    "correct": 0,
+    "explain": "This is modus tollens, not q so not p. If the alarm always means the store is closed, then a store that is not closed means the alarm did not ring. It is valid, though only about 60 percent judge it correctly.",
+    "traps": {
+      "1": "It sounds natural, and only about 40 percent judge this form correctly. But the store could be closed for another reason, so q does not prove p.",
+      "2": "It feels like a fair mirror of the rule. But the rule says nothing about what happens when the alarm does not ring, so not p does not give not q.",
+      "3": "It sounds cautious, which feels safe. But this is the modus ponens case, and when p is true q must follow, so the hedge is wrong."
+    }
+  },
+  {
+    "id": "c14-09",
+    "collection": "14",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Belief bias and mental models",
+    "stem": "All roses are flowers. Some flowers fade quickly. Therefore, some roses fade quickly. How should this syllogism be judged?",
+    "options": ["Valid, because each statement is true", "Valid, because roses are a kind of flower", "Invalid, because the first premise is false", "Invalid, because the fast-fading flowers may not be roses"],
+    "correct": 3,
+    "explain": "A mental model where every rose is a flower but the fast-fading flowers are all tulips fits both premises and breaks the conclusion. One such exception is enough, so the conclusion does not follow.",
+    "traps": {
+      "0": "Every statement sounds reasonable, so it feels sound. That is belief bias, and 71 percent of participants called invalid syllogisms with believable conclusions valid.",
+      "1": "Roses do fall inside flowers, so it seems the property should pass down. But only some flowers fade quickly, and that some may leave out every rose.",
+      "2": "It reaches the right verdict for a wrong reason. The first premise is true, and the problem is the form, not the facts."
+    }
+  },
+  {
+    "id": "c14-10",
+    "collection": "14",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Wason four-card problem",
+    "stem": "Each card has a shape on one side and a color on the other. The rule is \"If a card has a circle on one side, it is red on the other side.\" The cards show a circle, a square, red and blue. Which cards must you turn over to test the rule?",
+    "options": ["The circle and red", "The circle and blue", "The circle, red and blue", "Only the circle"],
+    "correct": 1,
+    "explain": "The rule is broken only by a circle that is not red. The circle could hide blue, and the blue card could hide a circle, so both must be checked. This follows the falsification principle.",
+    "traps": {
+      "0": "This is the confirmation answer, like the 46 percent who chose the 4 card. A red card cannot break the rule whatever shape is on its back, so turning it over tests nothing.",
+      "2": "People who know red alone is a mistake may still keep it just in case. But red can only confirm the rule, so it is an extra card, not a needed one.",
+      "3": "It checks the obvious case and stops. It misses the blue card, the only other card that could show a circle without red."
+    }
+  }
+]

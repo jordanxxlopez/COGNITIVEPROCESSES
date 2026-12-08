@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c12-01",
+    "collection": "12",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Source and target problems",
+    "stem": "People first read a story about a general who splits his army to capture a fortress. Then they try to solve the radiation problem about destroying a tumor. In analogical problem solving, what is the radiation problem?",
+    "options": ["The source problem", "The target problem", "A surface feature", "A structural feature"],
+    "correct": 1,
+    "explain": "The target problem is the one currently being solved. The fortress story is the source, because it is the earlier problem whose solution might guide the new one.",
+    "traps": {
+      "0": "The radiation problem is often used as a source in other studies, which causes the mix up. Here it is the problem being solved, so it is the target.",
+      "2": "Surface features are parts of a problem, like the tumor or the ray. The radiation problem as a whole is not a feature, it is the target.",
+      "3": "Structural features are the principles behind a solution, like converging weak forces. That describes what the two problems share, not the role the radiation problem plays."
+    }
+  },
+  {
+    "id": "c12-02",
+    "collection": "12",
+    "difficulty": 4,
+    "move": "close-concepts",
+    "topic": "Surface versus structural features",
+    "stem": "In the fragile-glass lightbulb problem, Ruth must fuse a broken filament inside a sealed bulb. Which of these is a structural feature of the problem?",
+    "options": ["The repair tool is a laser", "The broken part is a filament", "A strong beam would break what surrounds the target", "The bulb is expensive and kept in a laboratory"],
+    "correct": 2,
+    "explain": "Structural features are the principles that govern the solution. The fact that a strong beam harms the surrounding glass is the constraint that forces several weak beams to converge.",
+    "traps": {
+      "0": "The laser matters to the story, so it feels essential. But it is a specific object, which makes it a surface feature like the rays in the radiation problem.",
+      "1": "The filament is the target, so it seems central. But naming the object is a surface detail, while the structure is the relationship between the target and its surroundings.",
+      "3": "These details describe the setting and make the problem feel real. They do not change how the problem is solved, so they are surface features."
+    }
+  },
+  {
+    "id": "c12-03",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Noticing, mapping and applying",
+    "stem": "After reading the fortress story, about 30% of people solved the radiation problem. When they were simply told to think about the story they had read, success rose to about 75%. Which step of analogical problem solving was mostly failing?",
+    "options": ["Noticing that the story is relevant", "Mapping the fortress onto the tumor", "Applying the mapping to make a solution", "Encoding the story into memory"],
+    "correct": 0,
+    "explain": "The story was already in memory, and a simple reminder more than doubled success. So the hard part was recognizing that the source was relevant, which is noticing.",
+    "traps": {
+      "1": "Mapping is the step where parts are matched, so it sounds like the hard work. But the reminder did not teach any mapping, it only pointed to the story, so mapping was not the main block.",
+      "2": "Applying comes last and produces the answer, so it can seem like the weak link. But once people were told to use the story, most could apply it.",
+      "3": "Forgetting the story would also cause failure. But everyone had just read it, and a reminder works only if the story is already stored."
+    }
+  },
+  {
+    "id": "c12-04",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Expert and novice problem sorting",
+    "stem": "In Chi and colleagues (1982), a student with one semester of physics put problems 23 and 24 in the same group because both show a block on an inclined plane. What is the student grouping by?",
+    "options": ["Structural features", "Underlying principles like energy", "Analogical encoding", "Surface features"],
+    "correct": 3,
+    "explain": "Novices grouped problems by surface features, the objects and setups they can see. Both problems contain an incline, so they look alike even though that is not the principle used to solve them.",
+    "traps": {
+      "0": "Structural features are what the experts used. They grouped by the principle governing the solution, not by a shared incline.",
+      "1": "The experts grouped problems 21 and 24 by conservation of energy. The student ignored that principle and went by appearance.",
+      "2": "Sorting does involve comparing problems, which sounds like analogical encoding. But analogical encoding means comparing to find structural similarities, and this student found only a visual one."
+    }
+  },
+  {
+    "id": "c12-05",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Analogical paradox",
+    "stem": "In lab studies, people often fail to use a source story that was handed to them. Yet scientists use about 3 to 15 analogies in a one hour lab meeting. What is this contrast called?",
+    "options": ["The analogical paradox", "Analogical encoding", "Analogical transfer", "In vivo problem solving"],
+    "correct": 0,
+    "explain": "The analogical paradox is the contrast between how hard analogies are to apply in lab tasks and how often people use them in real settings.",
+    "traps": {
+      "1": "Analogical encoding sounds like a general name for analogy use. But it is the specific process of comparing two problems to find their shared structure.",
+      "2": "Analogical transfer is the move from a source to a target, which both settings involve. It names the process, not the contrast between lab and real world.",
+      "3": "In vivo research is how the scientists' meetings were observed, so the keyword fits. But it names the research method, not the contrast itself."
+    }
+  },
+  {
+    "id": "c12-06",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "How experts approach problems",
+    "stem": "An expert physicist and a beginner both get a new problem in physics. What is the expert most likely to do differently at the very start?",
+    "options": ["Start writing a solution sooner than the beginner", "Sort the problem by the objects it shows", "Spend more time analyzing before proceeding", "Try steps by trial and error until one works"],
+    "correct": 2,
+    "explain": "Experts spend more time analyzing a problem before going ahead. The start can be slower, but finding the relevant relationships first pays off, so they solve faster overall.",
+    "traps": {
+      "0": "Experts are faster and more successful overall, so a faster start feels natural. But their speed comes after a longer opening analysis.",
+      "1": "Sorting by objects is what novices did in Chi and colleagues (1982). Experts sorted by the principle that governs the solution.",
+      "3": "Trial and error appears in creative problem solving, which makes it sound familiar. But it is not what sets experts apart, since their advantage comes from analysis and organized knowledge."
+    }
+  },
+  {
+    "id": "c12-07",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Surface similarity and noticing",
+    "stem": "About 81% of people who knew the radiation problem solved the lightbulb problem, compared with about 10% of a control group. After the fortress story, only about 30% solved the radiation problem. What best explains why radiation helped more as a source?",
+    "options": ["Only radiation and lightbulb share structure", "Radiation and lightbulb share surface features", "The lightbulb problem is easier for everyone", "Radiation requires no mapping step"],
+    "correct": 1,
+    "explain": "Both radiation and lightbulb involve a beam aimed at an internal target. That surface similarity makes the connection easier to notice, while the fortress and the tumor look nothing alike.",
+    "traps": {
+      "0": "Shared structure is what makes any analogy work, so it sounds like the reason. But the fortress and radiation problems share the same converging structure too, so structure alone cannot explain the gap.",
+      "2": "A higher number can suggest an easier problem. But the control group solved the lightbulb problem only about 10% of the time, so the problem itself is hard.",
+      "3": "Similar looking problems do feel easier to match. But mapping still has to happen, and what surface similarity mainly helps is noticing the source."
+    }
+  },
+  {
+    "id": "c12-08",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Limits of expertise",
+    "stem": "Experts solve problems in their field faster and more often than beginners. In which situation can an expert's knowledge actually work against them?",
+    "options": ["A problem that needs rejecting the usual method for a rarely used one", "A problem from a completely different field", "A hard problem in their field with many steps", "A meaningful position from a real game in their field"],
+    "correct": 0,
+    "explain": "A highly familiar approach can stay the preferred one even when the task needs another. When a problem calls for a less used procedure, relying on the established method becomes a disadvantage.",
+    "traps": {
+      "1": "Experts do lose their edge outside their field, which makes this tempting. But there they are no better than novices, which is losing an advantage, not being hurt by knowledge.",
+      "2": "Hard problems sound like where things go wrong. But inside their field, analysis and organized knowledge are exactly what help experts on difficult problems.",
+      "3": "This is where Chase and Simon (1973) found the master did much better. Familiar chunks from long-term memory help here, they do not hurt."
+    }
+  },
+  {
+    "id": "c12-09",
+    "collection": "12",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Structural features and transfer",
+    "stem": "Two source stories both have Ruth aim several weak lasers at a filament. In one, a strong beam would break fragile glass. In the other, the laser simply cannot make a strong beam. About 69% then solved the radiation problem after the first, but only about 33% after the second. Why?",
+    "options": ["The fragile-glass story had more similar surface features", "Only the fragile-glass story used converging beams", "The weak-laser story was harder to remember", "Only the fragile-glass story shares the reason for converging"],
+    "correct": 3,
+    "explain": "The radiation problem needs convergence because a strong ray damages healthy tissue. Only the fragile-glass story has that same surrounding damage constraint, so its structure matches the target.",
+    "traps": {
+      "0": "Surface similarity did help in other comparisons, so it is the first thing to check. But both stories use the same bulb, filament and lasers, so their surface features are the same.",
+      "1": "Converging beams are the visible solution, so it seems like the key difference. But both stories used the same converging procedure, and only the reason for it differed.",
+      "2": "A memory problem could lower transfer. But nothing suggests one story was harder to recall, and the stories differ only in their underlying constraint."
+    }
+  },
+  {
+    "id": "c12-10",
+    "collection": "12",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Mapping the Russian marriage problem",
+    "stem": "A student solves the Russian marriage problem, where two of 32 bachelors die and 30 men and 32 women remain. Next she gets the mutilated checkerboard with two opposite corners removed. Which mapping lets the first solution transfer?",
+    "options": ["Each domino is a person, and each color is one marriage", "Dominoes are marriages, colors are the groups, the lost corners are the lost bachelors", "62 squares match 62 people, so 31 dominoes fit as 31 marriages do", "The lost corners match the two women who are left without partners"],
+    "correct": 1,
+    "explain": "A marriage needs one person from each group, just as a domino needs one square of each color. Removing two bachelors and removing two same colored corners both leave an imbalance, so neither 31 marriages nor 31 dominoes is possible.",
+    "traps": {
+      "0": "This keeps the idea of pairs but swaps the roles. A domino is the pairing, like a marriage, and the colors are the two kinds of member being paired.",
+      "2": "Dividing 62 by two feels like solid math, and it is the classic wrong answer. But 31 marriages are impossible with 30 men, so this mapping carries over a false conclusion.",
+      "3": "The two leftover women are real, which makes the match feel right. But they are the result of the imbalance, and they match the extra squares of one color, while the removed corners match the removed bachelors."
+    }
+  }
+]

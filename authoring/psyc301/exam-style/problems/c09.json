@@ -1,0 +1,130 @@
+[
+  {
+    "id": "c09-01",
+    "collection": "09",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Retroactive and proactive interference",
+    "stem": "Dana moved last month and now writes her new address every day. A form asks for her previous address, and every time she tries to recall it, the new address comes to mind instead. What kind of forgetting is this?",
+    "options": ["Proactive interference", "Decay", "Retroactive interference", "Limited capacity of short-term memory"],
+    "correct": 2,
+    "explain": "The target is the old address and the competitor is the newer one. A new memory is disrupting an old memory, so the interference works backward in time, which is retroactive interference.",
+    "traps": {
+      "0": "Proactive interference is the other named type, so it is easy to grab. But proactive means old information blocks new information, and here the new address blocks the old one.",
+      "1": "Decay is tempting because the old address has not been used for a while. But she is not drawing a blank, since a competing memory keeps coming up, and that is interference.",
+      "3": "Capacity limits are about how many items fit in short-term memory at once. One address is well within that limit, so capacity is not the problem."
+    }
+  },
+  {
+    "id": "c09-02",
+    "collection": "09",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Elaborative rehearsal",
+    "stem": "Two students learn the term \"episodic memory.\" Ana repeats the definition silently ten times. Ben links it to his own tenth birthday party and how he can mentally travel back to it. Which process did Ben use, and why should it last longer?",
+    "options": ["Maintenance rehearsal, because it keeps the term active", "Elaborative rehearsal, because it ties the term to what he knows", "Recoding, because it changes the term into a shorter form", "Chunking, because it packs the term into one larger unit"],
+    "correct": 1,
+    "explain": "Ben connected the new term to a personal experience already in long-term memory. That is elaborative rehearsal, and it builds several paths back to the information, so it moves it into long-term memory better.",
+    "traps": {
+      "0": "This is what Ana did. Repeating keeps the term active in short-term memory only while the repetition goes on, so it leaves a weaker lasting trace.",
+      "2": "Recoding is a real way to store information in short-term memory, but it changes the form, like turning letters into an acronym. Ben did not change the form, he added meaning.",
+      "3": "Chunking also uses long-term knowledge, which makes it sound right. But chunking groups several small units into one to fit more in short-term memory, and Ben had only one term to learn."
+    }
+  },
+  {
+    "id": "c09-03",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Sperling partial report method",
+    "stem": "A researcher wants to know how much a brief visual store holds. The problem is that people lose letters while they are still naming the earlier ones. Which design solves this problem, as in Sperling (1960)?",
+    "options": ["Flash the array, then play a tone that says which row to report", "Flash the array, then ask for every letter people can see", "Play a tone that says which row to watch, then flash the array", "Flash the array, wait one second, then play a tone for one row"],
+    "correct": 0,
+    "explain": "A cue given after the display forces people to hold the whole array, and a row of four is short enough to report before it fades. Good recall of whichever row is cued shows that every row was held.",
+    "traps": {
+      "1": "This is whole report, the method that created the problem. Naming many letters takes longer than the memory lasts, so it mixes the size of the store with how fast it empties.",
+      "2": "A short report sounds like the fix, but a cue before the display lets people look only at the row they need. Then the score no longer tells how much of the whole array was stored.",
+      "3": "This is delayed partial report, a real condition in the same study. It measures how fast the store fades, and by one second the scores drop to the whole report level, so it cannot show the full capacity."
+    }
+  },
+  {
+    "id": "c09-04",
+    "collection": "09",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Chunking and expertise",
+    "stem": "In Chase and Simon (1973), chess masters recalled about three times as many pieces as beginners from real game positions. On boards with random arrangements, masters and beginners did about the same. What explains the masters' advantage?",
+    "options": ["Masters have a larger short-term memory span", "Masters rehearse each piece more during viewing", "Masters keep a longer lasting iconic image of the board", "Masters chunk familiar groups of pieces using chess knowledge"],
+    "correct": 3,
+    "explain": "Real positions match patterns stored in long-term memory, so a master holds each familiar group of pieces as one chunk. Random boards match no stored patterns, so the advantage disappears.",
+    "traps": {
+      "0": "Recalling three times as many pieces looks like a bigger memory. But if masters had a bigger store they would also win on random boards, and they did not.",
+      "1": "Maintenance rehearsal does keep items active. But rehearsal would help on random boards just as much, so it cannot explain an advantage that vanishes there.",
+      "2": "The board was viewed briefly, so sensory memory sounds relevant. Yet iconic memory holds an exact copy of any input, meaningful or not, so it predicts no gap between real and random boards."
+    }
+  },
+  {
+    "id": "c09-05",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Decay versus proactive interference",
+    "stem": "Brown (1958) and Peterson and Peterson (1959) blocked rehearsal with counting backward by 3s and expected letters to fade simply because time passed. Which result is a PROBLEM for that pure decay account?",
+    "options": ["Averaged over trials, recall after 18 seconds is far lower than after 3 seconds", "Recall after 3 seconds stays very high on every trial", "Recall after 18 seconds gets worse the more trials came before it", "Recall drops when counting fills the delay instead of rehearsal"],
+    "correct": 2,
+    "explain": "Every long delay lasts the same 18 seconds, so pure decay predicts the same loss on every trial. Instead the loss grows as earlier trigrams pile up, which points to proactive interference.",
+    "traps": {
+      "0": "This is the result most often reported, so it feels central. But a steep drop with longer delay is exactly what decay predicts, so it supports decay rather than causing trouble for it.",
+      "1": "This is true, but a short delay leaves little time for decay. So decay also predicts high recall at 3 seconds, and the result does not count against it.",
+      "3": "Blocking rehearsal is the design choice that lets time act alone. Forgetting without rehearsal fits the decay idea, so this is not the problem."
+    }
+  },
+  {
+    "id": "c09-06",
+    "collection": "09",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Capacity of visual short-term memory",
+    "stem": "In change detection, remembering both the color and the angle of each bar was about as easy as remembering color alone. But Alvarez and Cavanagh (2004) found capacity fell from about 4.4 colored squares to about 1.6 shaded cubes. Which statement fits both findings?",
+    "options": ["Objects are stored as wholes, so complexity has no effect on capacity", "The limit counts objects, but a detailed object uses up more of it", "Visual short-term memory holds 7 ± 2 objects of any kind", "Complex objects fade faster from iconic memory than simple ones"],
+    "correct": 1,
+    "explain": "Each object still counts as one item, which is why a second simple feature costs little. But complex objects carry more visual detail, so fewer of them fit, and capacity depends on the amount of information in each object.",
+    "traps": {
+      "0": "This is half right because the conjunction test does suggest whole objects. But it ignores the drop from squares to cubes, which shows complexity clearly matters.",
+      "2": "Miller (1956) is the familiar capacity number, so it comes to mind first. But visual short-term memory held only about three to four simple items, and even fewer complex ones.",
+      "3": "This mixes up the stores. The task tests memory over a 900 millisecond gap with S1 gone, and the result is about how much fits in visual short-term memory, not about how fast an icon fades."
+    }
+  },
+  {
+    "id": "c09-07",
+    "collection": "09",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Sperling and the whole report limit",
+    "stem": "Before Sperling (1960), people thought visual sensory memory held only 4 to 5 items, because that is what whole report gave. In his study, partial report fell to about the whole report level when the tone came about 1 second late. What does this show about the 4 to 5 item limit?",
+    "options": ["The limit is set by decay during the report, not by how much was stored", "Visual sensory memory really can hold only 4 to 5 items", "The delay let new input interfere with the stored letters", "Attention had already moved the letters into long-term memory"],
+    "correct": 0,
+    "explain": "With an immediate cue about 82% of any row was available, so nearly the whole array was stored. By one second most of it had faded, and naming letters takes longer than the icon lasts, so whole report is limited by decay rather than capacity.",
+    "traps": {
+      "1": "This was the older view, and whole report scores seem to back it. But the immediate partial report score shows about 10 of the 12 letters were stored at the start.",
+      "2": "Interference is a real cause of forgetting in short-term memory. But nothing was shown during the delay, so there was no new input to compete with the letters.",
+      "3": "Attention does move a few items onward, but only into short-term memory. Letters that reached long-term memory would not vanish within one second."
+    }
+  },
+  {
+    "id": "c09-08",
+    "collection": "09",
+    "difficulty": 9,
+    "move": "close-concepts",
+    "topic": "Chunking and the 7 ± 2 limit",
+    "stem": "With training, the college student in Ericsson and colleagues (1980) reached a digit span of 79. He was a runner and grouped the digits into race times. A classmate says this proves short-term memory has no fixed limit, which goes against Miller (1956). Which reply is best?",
+    "options": ["The classmate is right, because 79 is far beyond nine units", "It fits Miller, because the digits sat in sensory memory, which is large", "It goes against Miller, because capacity is really amount of information", "It fits Miller, because each unit was a race time holding several digits"],
+    "correct": 3,
+    "explain": "Miller (1956) counts units, and a unit can be a long number or a phrase. The runner still held only a few units, but each one was a meaningful race time packed with digits, so chunking raised the digits without raising the number of units.",
+    "traps": {
+      "0": "The raw number 79 is striking, so it feels like the limit broke. But 7 ± 2 counts units, not raw digits, and his store still held only a few units.",
+      "1": "Sperling (1960) did show that sensory memory has a large capacity. But it fades within about a second, so it cannot hold digits long enough for a span test.",
+      "2": "The information view is a real proposal, which makes this sound advanced. But that view is about detailed items taking up more room, and it does not explain how grouping lets more digits fit. Chunking explains that."
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "c18-01",
+    "collection": "18",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Basic level naming",
+    "stem": "You are shown a photo of a beagle and told to name it as fast as you can. You are not a dog expert. Which name are you most likely to give?",
+    "options": [
+      "Animal",
+      "Dog",
+      "Beagle",
+      "Mammal"
+    ],
+    "correct": 1,
+    "explain": "People name objects at the basic level first, just as they say guitar and fish. For this animal the basic level name is dog.",
+    "traps": {
+      "0": "Animal is true, but it is the global level. Going that high throws away a lot of information, so it is not the first name people use.",
+      "2": "Beagle is the most precise name, which makes it feel like the best answer. It is the specific level, and non-experts rarely start there.",
+      "3": "Mammal is also correct, but it is a general category above dog. People do not name objects at that level first."
+    }
+  },
+  {
+    "id": "c18-02",
+    "collection": "18",
+    "difficulty": 4,
+    "move": "predict-result",
+    "topic": "Typicality effect",
+    "stem": "In a sentence verification task, people press yes as fast as they can for sentences of the form \"A ___ is a bird.\" Which item should get the fastest yes?",
+    "options": [
+      "Sparrow",
+      "Owl",
+      "Penguin",
+      "Bat"
+    ],
+    "correct": 0,
+    "explain": "In Rosch (1975), sparrow was rated the most typical bird of these items, at 1.18. The typicality effect says prototypical members are processed faster, so sparrow gets the quickest yes.",
+    "traps": {
+      "1": "Owls are clearly birds, so this seems safe. But owl was rated less typical, at 2.96, so it should be slower than sparrow.",
+      "2": "Penguin is a bird, but it is a poor example with a rating of 4.53. Low typicality means a slower yes.",
+      "3": "Bat sat on the bird rating list, which makes it look like a member. It got the worst rating, 6.15, because a bat is not a bird at all, so the right response to it is no."
+    }
+  },
+  {
+    "id": "c18-03",
+    "collection": "18",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Exemplar approach",
+    "stem": "A child sees a new animal and decides it is a dog because it looks a lot like her neighbor's terrier and her aunt's poodle. Which approach to categorization does this match?",
+    "options": [
+      "The prototype approach",
+      "The exemplar approach",
+      "The definitional approach",
+      "The semantic network approach"
+    ],
+    "correct": 1,
+    "explain": "In the exemplar approach, a category is stored as several actual members, and a new item is compared to those stored examples. She compares the animal to two specific dogs she knows.",
+    "traps": {
+      "0": "The prototype approach also compares a new item to a stored representation. But that representation is one abstract average, not real individual dogs.",
+      "2": "The definitional approach checks a list of defining features. She does not check a definition, she checks resemblance to specific dogs.",
+      "3": "Semantic networks link concepts with pointers such as is a. They describe how knowledge is organized, not how she matched the animal to known dogs."
+    }
+  },
+  {
+    "id": "c18-04",
+    "collection": "18",
+    "difficulty": 5,
+    "move": "predict-result",
+    "topic": "Rosch and colleagues (1976) basic level",
+    "stem": "People list features that are common to most members of three categories, vehicle, car and sports car. Based on Rosch and colleagues (1976), which pattern is expected?",
+    "options": [
+      "Few for vehicle, many more for car, slightly more for sports car",
+      "Equal gains from vehicle to car and from car to sports car",
+      "Most for vehicle, because it covers the most objects",
+      "Few for vehicle and car, many for sports car"
+    ],
+    "correct": 0,
+    "explain": "Rosch and colleagues (1976) found about 3 features for furniture, 9 for table and 10.3 for kitchen table. Going above the basic level loses a lot of information, and going below it gains only a little.",
+    "traps": {
+      "1": "A steady rise sounds tidy, but the gains are lopsided. The big jump is from the global level to the basic level, and the next step adds little.",
+      "2": "A larger category has more members, but those members share fewer features. So the global level has the fewest common features.",
+      "3": "This treats the most specific level as special. The basic level is where most of the information is already gained."
+    }
+  },
+  {
+    "id": "c18-05",
+    "collection": "18",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Meyer and Schvaneveldt lexical decision and spreading activation",
+    "stem": "In a lexical decision task, people decide as fast as possible whether both letter strings in a pair are real words. Which pair should get the fastest yes, and why?",
+    "options": [
+      "Nurse and window, because both are common words",
+      "Nurse and plimp, because only one string must be checked",
+      "Nurse and doctor, because the first word spreads activation to the second",
+      "Nurse and doctor, because related words look alike"
+    ],
+    "correct": 2,
+    "explain": "Meyer and Schvaneveldt found faster responses for associated words, about 855 milliseconds, than for unrelated words, about 940 milliseconds. Reading the first word spreads activation to related nodes, so the second word is primed.",
+    "traps": {
+      "0": "Common words are easy, which makes this tempting. But unrelated pairs were slower than related pairs, because no activation spreads between them.",
+      "1": "This pair needs a no answer, because plimp is not a word. The question asks which pair gets the fastest yes.",
+      "3": "This picks the right pair for the wrong reason. Nurse and doctor do not look alike, and the speed up comes from meaning, not spelling."
+    }
+  },
+  {
+    "id": "c18-06",
+    "collection": "18",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Expertise and the basic level",
+    "stem": "A dog breeder and a college student name photos of dogs. The breeder says \"collie\" and \"terrier,\" while the student says \"dog\" every time. What does this best show?",
+    "options": [
+      "The basic level is fixed and the same for everyone",
+      "The breeder is using the global level",
+      "The breeder's photos were more typical",
+      "Knowledge can shift which level acts as basic"
+    ],
+    "correct": 3,
+    "explain": "Tanaka and Taylor (1991) found the same pattern with bird experts, who named species while non-experts said bird. Experts attend to features others miss, so their knowledge changes the level they name at.",
+    "traps": {
+      "0": "Rosch's basic level was found in college undergraduates, which can make it seem universal. Experts and other cultures, such as the Itzaj, show that it depends on experience.",
+      "1": "This reverses the levels. Collie and terrier are more specific than dog, so the breeder is naming at the specific level.",
+      "2": "Typicality affects how fast an item is judged, not which level of name people choose. Both people saw the same photos."
+    }
+  },
+  {
+    "id": "c18-07",
+    "collection": "18",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Criticism of Collins and Quillian (1969)",
+    "stem": "Which result is a problem for the semantic network model of Collins and Quillian (1969)?",
+    "options": [
+      "\"A salmon is a fish\" is verified faster than \"A salmon is an animal\"",
+      "Reading \"bread\" speeds up the response to \"wheat\"",
+      "\"A robin is a bird\" is verified faster than \"An ostrich is a bird\"",
+      "\"A robin has feathers\" is verified faster than \"A robin breathes\""
+    ],
+    "correct": 2,
+    "explain": "Robin and ostrich are both one link away from bird, so the model predicts equal times. The robin is faster because it is more typical, and the model cannot explain typicality effects.",
+    "traps": {
+      "0": "This is the classic distance result, so it feels like the famous finding. The model predicts it, because animal is farther up the hierarchy than fish.",
+      "1": "This is spreading activation, which is a property of semantic networks. It supports the network idea rather than breaking it.",
+      "3": "Feathers is stored at bird, one level up, while breathing would be stored higher at animal. The model predicts this property result too."
+    }
+  },
+  {
+    "id": "c18-08",
+    "collection": "18",
+    "difficulty": 8,
+    "move": "predict-result",
+    "topic": "Cognitive economy and exceptions",
+    "stem": "Using the logic of the Collins and Quillian (1969) network, which statement about an ostrich should be verified fastest?",
+    "options": [
+      "\"An ostrich can't fly\"",
+      "\"An ostrich has feathers\"",
+      "\"An ostrich is an animal\"",
+      "\"An ostrich is a living thing\""
+    ],
+    "correct": 0,
+    "explain": "Exceptions are stored at the lower node, so \"can't fly\" sits right at the ostrich node and needs no travel. Feathers is stored at bird, and animal and living thing are higher still, so those take longer.",
+    "traps": {
+      "1": "Feathers seems like the most basic fact about any bird. But under cognitive economy it is stored once at bird, so one link must be traveled.",
+      "2": "This is a true category statement, but animal is two levels above ostrich. More distance means a slower answer.",
+      "3": "Living thing is at the very top of the hierarchy, so this statement needs the longest trip through the network."
+    }
+  },
+  {
+    "id": "c18-09",
+    "collection": "18",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Cognitive economy",
+    "stem": "Some evidence shows that people store specific properties of a concept right at that concept's own node, even when the property is shared with the higher category. Which part of the Collins and Quillian (1969) model does this challenge most directly?",
+    "options": [
+      "Spreading activation",
+      "Inheritance",
+      "The hierarchy from specific to general",
+      "Cognitive economy"
+    ],
+    "correct": 3,
+    "explain": "Cognitive economy says shared properties are stored only once, at the higher node. Finding them stored at the lower node too means the network is not as economical as the model claims.",
+    "traps": {
+      "0": "Spreading activation concerns how activity travels along links. Where a property is stored does not change that idea.",
+      "1": "Inheritance is closely tied to cognitive economy, so this is the near miss. Inheritance says lower items share higher properties, and that can still be true even if a copy is stored low.",
+      "2": "The finding is about where properties sit, not about whether categories are ordered from specific to general."
+    }
+  },
+  {
+    "id": "c18-10",
+    "collection": "18",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Sensory-functional hypothesis",
+    "stem": "A patient after brain damage has great trouble identifying animals but identifies tools well. According to the sensory-functional hypothesis, what other problem should this patient have?",
+    "options": [
+      "Trouble judging what objects are used for",
+      "Trouble processing sensory attributes such as color and motion",
+      "Trouble with every category equally",
+      "Trouble with short-term memory for objects"
+    ],
+    "correct": 1,
+    "explain": "The hypothesis says animals are known mainly by sensory attributes and artifacts mainly by their uses. So losing animals should go with a wider problem in processing sensory attributes, which Warrington and Shallice found.",
+    "traps": {
+      "0": "This flips the two systems. Function goes with artifacts, and this patient handles tools well.",
+      "2": "The patient's problem is selective, which is the whole point of a category specific impairment. A general loss would not spare tools.",
+      "3": "Short-term memory is not part of this hypothesis. It is about two semantic memory systems, one for sensory attributes and one for function."
+    }
+  },
+  {
+    "id": "c18-11",
+    "collection": "18",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Multiple factors approach",
+    "stem": "A patient does poorly at identifying most artifacts such as hammers and cups, yet identifies musical instruments well. Which explanation fits best?",
+    "options": [
+      "The sensory-functional hypothesis, because instruments are known by their use",
+      "Crowding, because instruments share many features with one another",
+      "An innate circuit for instruments, because they matter for survival",
+      "Instruments involve actions, sound and motion, so their representation is widely spread"
+    ],
+    "correct": 3,
+    "explain": "In the multiple factors approach, mechanical devices such as musical instruments overlap with artifacts through actions and with animals through sound and motion. Their representation is spread across regions for both, so they can survive damage that hurts other artifacts.",
+    "traps": {
+      "0": "This sounds like the standard account of artifacts, which is why it tempts. But if instruments were known only by use, they should be lost along with the other artifacts.",
+      "1": "Crowding is a real factor, but it makes items harder to tell apart, not easier. It would predict worse performance, not spared instruments.",
+      "2": "The semantic category approach does allow a few innate circuits for categories important to survival. That idea does not explain why instruments are spared, which comes from how they overlap with both artifacts and animals."
+    }
+  },
+  {
+    "id": "c18-12",
+    "collection": "18",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Graceful degradation in connectionist networks",
+    "stem": "A connectionist network has been trained until it correctly names the properties of many concepts. Researchers then delete a small number of its hidden units. What happens to its performance?",
+    "options": [
+      "It fails completely on the concepts those units stood for",
+      "It stops working, because every unit is needed",
+      "It declines a little, spread across many concepts",
+      "Nothing changes, because knowledge sits in the input units"
+    ],
+    "correct": 2,
+    "explain": "Each concept is stored as a distributed pattern of activity across many units, not in one place. Losing a few units weakens many patterns slightly, so performance drops gradually. This is graceful degradation.",
+    "traps": {
+      "0": "This assumes each concept lives in its own unit, as a node does in a structured network. In a connectionist network no single unit holds a concept.",
+      "1": "Damage does hurt the network, so total failure can seem likely. But operation is not totally disrupted, because the knowledge is distributed.",
+      "3": "Input units only take in stimuli from the environment. Knowledge is held in the connection weights and the patterns across hidden units, so deleting hidden units does matter."
+    }
+  }
+]

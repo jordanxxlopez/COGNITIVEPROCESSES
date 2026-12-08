@@ -1,0 +1,130 @@
+[
+  {
+    "id": "c15-01",
+    "collection": "15",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Brown-Peterson task",
+    "stem": "In the Brown-Peterson task, people study a few consonants and then count backwards before trying to recall them. What is the counting backwards there to do?",
+    "options": ["Block rehearsal of the letters", "Create interference from similar letters", "Make the letters sound alike", "Measure how fast people can count"],
+    "correct": 0,
+    "explain": "Counting keeps people from rehearsing the letters. The longer the counting lasted, the worse the recall, so Peterson and Peterson (1959) concluded that short-term memory loses information through decay unless it is rehearsed.",
+    "traps": {
+      "1": "Interference is the other famous cause of forgetting, so it comes to mind. But counting is so unlike remembering letters that Peterson and Peterson (1959) judged interference an unlikely cause.",
+      "2": "Sound-alike items belong to the phonological similarity effect. Counting backwards does not change how the letters sound.",
+      "3": "Counting speed is not what was measured. The outcome was recall of the letters after the distraction."
+    }
+  },
+  {
+    "id": "c15-02",
+    "collection": "15",
+    "difficulty": 4,
+    "move": "predict-result",
+    "topic": "Cognitive offloading",
+    "stem": "Morrison and Richmond (2020) let people write items down to reduce memory demands, which is cognitive offloading. What did they find?",
+    "options": ["Offloading hurt memory, most of all at heavy loads", "Only people with weak memory chose to offload", "Offloading helped memory, and people offloaded more as load grew", "People offloaded less as the lists got longer"],
+    "correct": 2,
+    "explain": "Writing things down improved memory, especially when there was a lot to hold, and people used it more as the load grew. Memory ability did not predict who offloaded, so it may work as a compensatory strategy across abilities.",
+    "traps": {
+      "0": "Relying on a tool can sound like it would weaken memory. In this study the measured memory was better with offloading, not worse.",
+      "1": "The word compensatory makes it sound like only weak rememberers would use it. But memory ability did not predict who offloaded.",
+      "3": "This reverses the pattern. People turned to offloading more, not less, as the demands grew."
+    }
+  },
+  {
+    "id": "c15-03",
+    "collection": "15",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Partial report",
+    "stem": "Sperling (1960) flashed a brief display and then gave a cue right after it saying which part to report. Observers reported the cued part almost perfectly, whichever part was cued. What does this show?",
+    "options": ["People perceive only a small part of a brief display", "Rehearsal is needed to keep the display in memory", "Hearing the display adds extra information", "A sensory store briefly held nearly the whole display"],
+    "correct": 3,
+    "explain": "Since any cued part could be reported almost perfectly, nearly all of the display must have been available. The usual limit comes from the time needed to report, because the iconic store fades while people are reporting.",
+    "traps": {
+      "0": "This was the earlier view that partial report overturned. The small span came from recall, not from what people perceived.",
+      "1": "Rehearsal matters in the Brown-Peterson task, so it is a familiar idea. Here the display was gone before any rehearsal could happen, and the store was very short-lived.",
+      "2": "This is the explanation for the modality effect. Sperling's display was visual, so it does not apply."
+    }
+  },
+  {
+    "id": "c15-04",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Phonological similarity and articulatory suppression",
+    "stem": "A list of letters is shown on a screen. One version uses letters that sound alike, the other uses letters that sound different. People must repeat a word out loud the whole time, which is articulatory suppression. What happens to the cost of sound-alike letters?",
+    "options": ["It grows, because the loop is now overloaded", "It disappears, because the letters are not recoded into speech", "It stays the same, because the letters were still read", "It reverses, so sound-alike lists are recalled better"],
+    "correct": 1,
+    "explain": "Seen letters only cause sound-based confusions because the articulatory control process turns them into speech. Suppression keeps that process busy, so the speech code never forms and the similarity cost goes away.",
+    "traps": {
+      "0": "A busier system sounds like it should make every problem worse. But the cost depends on recoding into speech, and suppression stops the recoding.",
+      "2": "The effect does appear with silent reading, which makes this tempting. That happens only because reading is normally recoded into speech, and suppression blocks that step.",
+      "3": "Removing a cost is different from flipping it. Nothing in the finding makes sound-alike lists easier than different-sounding lists."
+    }
+  },
+  {
+    "id": "c15-05",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Irrelevant speech effect",
+    "stem": "Leist and colleagues (2022) found that speech people were told to ignore hurt serial recall of verbal items but not of spatial items, in children and adults. Which account does this fit best?",
+    "options": ["Phonological interference with verbal material", "Attention being captured by any sound", "Changing-state speech disrupting any ordered list", "Decay of items while they are held"],
+    "correct": 0,
+    "explain": "If ignored speech simply grabbed attention or disrupted any ordered task, spatial recall should suffer too. Only verbal recall suffered, so the effect is specific to verbal material, which points to phonological interference.",
+    "traps": {
+      "1": "Distracting sounds do feel like they steal attention. But attention capture would hurt spatial recall too, and it did not.",
+      "2": "Changing-state speech does hurt more than steady-state speech, so this account is familiar. But it predicts harm to any serial task, and spatial order was spared.",
+      "3": "Decay is the Brown-Peterson explanation of forgetting. It does not explain why ignored speech would harm only verbal items."
+    }
+  },
+  {
+    "id": "c15-06",
+    "collection": "15",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Bat-and-ball problem",
+    "stem": "Kahneman and Frederick (2002) said people get the bat-and-ball problem wrong through unconscious attribute substitution, neglecting \"more than\" and answering an easier question. Which finding from Hoover and Healy (2019) challenges that idea?",
+    "options": ["Wrong reasoners were less confident than on a control version", "Wrong reasoners mostly remembered and recognized \"more than\"", "Wrong reasoners rarely noticed the words \"more than\"", "Most people gave the intuitive answer"],
+    "correct": 1,
+    "explain": "If people simply neglected \"more than\", they should not remember it. Hoover and Healy (2019) found most wrong reasoners did remember it but apparently did not use its meaning, so substitution cannot be confirmed as the cause.",
+    "traps": {
+      "0": "This is a real finding, but it comes from De Neys and colleagues (2013), not from Hoover and Healy (2019). Lower confidence also does not show whether the phrase was overlooked.",
+      "2": "This is what attribute substitution predicts, so it is the familiar version. A finding the model predicts cannot challenge it.",
+      "3": "The intuitive wrong answer is the error being explained. It is the starting point both accounts agree on, not evidence against either."
+    }
+  },
+  {
+    "id": "c15-07",
+    "collection": "15",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Functional fixedness in young children",
+    "stem": "German and Defeyter (2000) first showed children a box used as a container, then gave them a problem that needed the box as a support. How did the youngest children compare with the older ones?",
+    "options": ["The youngest were slowed most, because they know less", "Both ages were slowed by the same amount", "The youngest were not slowed and were even faster", "Neither age was slowed by the demonstration"],
+    "correct": 2,
+    "explain": "Older children were slower to use the box as a support after seeing it as a container, but the youngest children were immune. Younger children have a more fluid idea of function, so one demonstrated use did not lock the object in.",
+    "traps": {
+      "0": "This follows the usual rule that older children solve problems better. Here more experience with what objects are for is exactly what caused the fixedness.",
+      "1": "It treats functional fixedness as a fixed feature of thinking at every age. The study found an age difference.",
+      "3": "It is half right, since the youngest were not slowed. But the older children were, which is the key result."
+    }
+  },
+  {
+    "id": "c15-08",
+    "collection": "15",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Monty Hall problem",
+    "stem": "A prize is behind one of three doors. You pick a door. The host, who always does this, opens one of the other doors to show no prize. Should you stay or switch?",
+    "options": ["It makes no difference, since two doors are left", "Stay, because your first choice was random", "Stay, because the host may be trying to trick you", "Switch, because the other door now holds the larger chance"],
+    "correct": 3,
+    "explain": "Your first pick keeps its original low chance. The larger chance that the prize was behind one of the other doors now sits entirely on the one door still closed, so switching wins more often.",
+    "traps": {
+      "0": "This is the intuitive answer most people give, because two closed doors look like an even split. But the host's choice was not random, so the two doors do not have equal chances.",
+      "1": "A random first pick sounds fair, but that is why it stays a weak pick. Opening a door does not improve the chance of the door you already chose.",
+      "2": "Doubting the host feels street smart. But the problem states that the host always plays fair this way, so trickery is not part of it."
+    }
+  }
+]

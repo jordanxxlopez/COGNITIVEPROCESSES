@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c13-01",
+    "collection": "13",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Availability heuristic",
+    "stem": "After a week of news stories about shark attacks, Maya says she is more likely to die from a shark attack than from asthma. Asthma actually kills far more people. Which shortcut best explains her judgment?",
+    "options": ["The availability heuristic", "The representativeness heuristic", "The law of large numbers", "The conjunction rule"],
+    "correct": 0,
+    "explain": "Shark attacks are dramatic and were just in the news, so examples come to mind easily. The availability heuristic treats ease of remembering as if it showed how often something happens.",
+    "traps": {
+      "1": "It is also a shortcut, so it sounds right. But representativeness judges by how much a case resembles a category, and nothing here is about resemblance.",
+      "2": "This one sounds technical and is about frequency. But it describes how larger samples become more representative, and Maya is not comparing sample sizes.",
+      "3": "The conjunction rule is about two events together being no more likely than either alone. Her judgment compares two single causes, so no conjunction is involved."
+    }
+  },
+  {
+    "id": "c13-02",
+    "collection": "13",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Taboo and tragic tradeoffs",
+    "stem": "A hospital has one donor heart and two children who will die without it. The doctor must choose which child gets it. According to the Sacred Value Protection Model of Tetlock and colleagues (2000), what kind of tradeoff is this?",
+    "options": ["A taboo tradeoff", "A secular tradeoff", "A tragic tradeoff", "A material incentive"],
+    "correct": 2,
+    "explain": "Both sides of the choice are a child's life, so one sacred value is weighed against another sacred value. That is a tragic tradeoff, and it draws less moral outrage than trading a sacred value for money.",
+    "traps": {
+      "0": "A life is at stake, so it feels like the forbidden kind of choice. But a taboo tradeoff mixes a sacred value with a secular one such as money, and no money is involved here.",
+      "1": "This sounds like the neutral opposite of sacred. But secular values are ordinary exchangeable goods, and here both options are lives.",
+      "3": "This term comes from the negotiation studies, where money was added to a deal. Nothing is being offered as payment in this choice."
+    }
+  },
+  {
+    "id": "c13-03",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Myside bias",
+    "stem": "Fans of two rival teams watch the same replay of a disputed call. Fans of each team say the replay clearly supports their own team. Which idea, shown by Lord and colleagues (1979), does this match?",
+    "options": ["Illusory correlation", "Myside bias", "Base-rate neglect", "The availability heuristic"],
+    "correct": 1,
+    "explain": "Both groups judge the same evidence but each weighs it toward the view they already hold. That is the myside bias, the same pattern Lord and colleagues (1979) found when supporters and opponents of capital punishment read one article.",
+    "traps": {
+      "0": "Illusory correlation also involves expectations shaping what is noticed. But it means seeing a relationship between two things that is not there, and nobody here is linking two variables.",
+      "2": "This is a famous error and sounds like ignoring evidence. But base-rate neglect is about ignoring how common a category is, and no category frequencies are involved.",
+      "3": "Memory does play a role in many biases, which makes this tempting. But the fans are not judging how often something happens, they are judging what one piece of evidence means."
+    }
+  },
+  {
+    "id": "c13-04",
+    "collection": "13",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Illusory correlation",
+    "stem": "Leo believes that people from one town are rude. Whenever someone from that town is curt with him he notices and remembers it, and polite encounters with them slip by. Over time he feels more sure that the town and rudeness go together. What is the best name for the relationship Leo believes in?",
+    "options": ["The availability heuristic", "The conjunction rule", "Base-rate neglect", "An illusory correlation"],
+    "correct": 3,
+    "explain": "Leo perceives a strong relationship between a group and a behavior that the evidence does not support. That belief is an illusory correlation, and his stereotype keeps it going because he attends to matching cases.",
+    "traps": {
+      "0": "This is the half-right answer, because the rude cases are easier to recall and availability is part of how the belief is kept. But the question asks for the relationship he believes in, and a perceived link that is not really there is an illusory correlation.",
+      "1": "The conjunction rule concerns two conditions together being no more probable than one alone. Leo is linking a group with a behavior, not judging the probability of a combined event.",
+      "2": "Ignoring evidence sounds like base-rate neglect. But base-rate neglect means a description overrides category frequencies, and Leo is not judging category membership."
+    }
+  },
+  {
+    "id": "c13-05",
+    "collection": "13",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Probability versus number of winners",
+    "stem": "A fair offers two raffle jars. Jar A holds 2 winning tickets among 20. Jar B holds 15 winning tickets among 200. Based on the jellybean bowl results, which jar will most people pick, and why?",
+    "options": ["Jar A, because people calculate the better chance", "Jar A, because a smaller jar seems more personal", "Jar B, because the count of winners draws attention", "Jar B, because it really gives the better chance"],
+    "correct": 2,
+    "explain": "Jar A gives a 10 percent chance and Jar B only 7.5 percent. Most people still choose the jar with more winners, just as most chose 7 red beans out of 100 over 1 out of 10, because the larger count draws attention away from the total.",
+    "traps": {
+      "0": "This is what expected utility theory says a rational chooser should do, so it feels like the correct rational answer. But the bowl results showed that most people do not follow the actual probabilities.",
+      "1": "It gets the jar wrong for the right reason and adds a reason no result supports. The finding was about the count of winners pulling people toward the bigger container.",
+      "3": "Many people pick B, so this half matches. But 15 out of 200 is a lower chance than 2 out of 20, so the reason given is false."
+    }
+  },
+  {
+    "id": "c13-06",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "logic-trap",
+    "topic": "Confirmation bias in the number-rule task",
+    "stem": "You are told that 3, 6, 9 fits a hidden rule. You suspect the rule is \"add 3 each time.\" Which triple is the best test of whether your suspicion is too narrow?",
+    "options": ["1, 7, 20", "12, 15, 18", "30, 33, 36", "6, 9, 12"],
+    "correct": 0,
+    "explain": "Only 1, 7, 20 breaks your add 3 idea while still fitting a broader rule such as any increasing numbers. If it gets a yes, your hypothesis is too narrow. The other three can only confirm what you already believe, which is confirmation bias.",
+    "traps": {
+      "1": "It fits your hypothesis, so a yes feels like progress. But a yes here also fits many broader rules, so it cannot show your idea is wrong.",
+      "2": "Using bigger numbers feels like a fresh test. It still follows add 3, so it only confirms, which is exactly what kept people stuck in the 2, 4, 6 task.",
+      "3": "It continues the given sequence, so it feels safe. A safe test is the problem, because it cannot separate your rule from the real one."
+    }
+  },
+  {
+    "id": "c13-07",
+    "collection": "13",
+    "difficulty": 8,
+    "move": "predict-result",
+    "topic": "Law of large numbers",
+    "stem": "About half of all students are girls. School X has classes of about 12 students and School Y has classes of about 60. Over a year, which school will have more classes where over 70 percent of the students are girls?",
+    "options": ["School Y, because it has more girls in total", "School X, because small groups vary more", "About the same, because both are half girls", "School Y, because large groups are more representative"],
+    "correct": 1,
+    "explain": "A small group can stray far from the population proportion because only a few people decide its makeup. By the law of large numbers, the larger classes stay closer to half, so extreme classes happen more often at School X.",
+    "traps": {
+      "0": "School Y does have more girls overall. But the question is about how often a class crosses a percentage, not about the total number of girls.",
+      "2": "This is the most popular answer in the hospital problem. It treats the shared population proportion as enough and ignores how much small samples vary.",
+      "3": "The reason is true, since larger samples are more representative. But that is exactly why School Y has fewer extreme classes, so the answer runs the right idea the wrong way."
+    }
+  },
+  {
+    "id": "c13-08",
+    "collection": "13",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Limits of expected utility theory",
+    "stem": "Expected utility theory says a rational person with full information chooses the option with the greatest expected benefit. Which finding is a PROBLEM for the theory?",
+    "options": ["Non-absolutists grow less angry when money is added to a deal", "People choose the option with the higher expected payoff when it is clear", "People given only 70 lawyers and 30 engineers use those numbers well", "Most people refuse to reroute trucks that would save 900 more lives"],
+    "correct": 3,
+    "explain": "Ritov and Baron (1999) found that 63 percent would not reroute the convoy, even though rerouting saves 1,000 people at a cost of 100. Rejecting the option with the better net count is a choice the theory does not predict.",
+    "traps": {
+      "0": "It comes from the sacred values studies, so it feels like evidence against rational choice. But a person who likes a deal more when a benefit is added is acting the way the theory expects.",
+      "1": "This is the theory's own prediction, so it is a familiar example. A result the model predicts cannot be a problem for it.",
+      "2": "It is a real finding about base rates, so it sounds relevant. But it shows people using numbers correctly, which does not challenge the theory."
+    }
+  },
+  {
+    "id": "c13-09",
+    "collection": "13",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Sacred values and material incentives",
+    "stem": "A peace deal asks two groups to give up a claim to a disputed holy site. Group 1 treats the site as a sacred value. Group 2 strongly opposes the deal but does not treat the site as sacred. Negotiators then add a large yearly cash payment. Based on Ginges and colleagues (2007), what happens to anger and disgust?",
+    "options": ["Anger rises in Group 1 and falls in Group 2", "Anger falls in both groups", "Anger rises in both groups", "Anger stays the same in Group 1 and falls in Group 2"],
+    "correct": 0,
+    "explain": "For moral absolutists, adding money to a sacred tradeoff makes the deal more objectionable, so anger, disgust and support for violence go up. Non-absolutists respond the opposite way, so the payment lowers their anger.",
+    "traps": {
+      "1": "This follows the rule that a better deal should be more welcome. It holds for Group 2, but for people holding a sacred value the money turns the offer into a taboo tradeoff.",
+      "2": "This over-generalizes the backfire result. Only those treating the issue as sacred reacted badly, and Group 2 became less angry.",
+      "3": "It is tempting because absolutists refuse the deal no matter the benefit, so money might seem to change nothing. But the payment did more than fail, it made them angrier."
+    }
+  },
+  {
+    "id": "c13-10",
+    "collection": "13",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Conjunction rule",
+    "stem": "Dev is described as quiet, careful with money, fond of spreadsheets and active in a local birdwatching club. Which statement must be true?",
+    "options": ["\"Accountant and birdwatcher\" is more likely than \"accountant\"", "\"Birdwatcher and accountant\" is more likely than \"birdwatcher\"", "\"Accountant\" is at least as likely as \"accountant and birdwatcher\"", "\"Accountant and birdwatcher\" is equal to \"accountant\""],
+    "correct": 2,
+    "explain": "Every accountant who birdwatches is also an accountant, so the combined set sits inside the larger one. By the conjunction rule, the combination can never be more probable than either part alone, whatever the description says.",
+    "traps": {
+      "0": "The detailed version fits the description, so it feels more likely. That is the representativeness pull behind the Linda problem, where about 82 percent chose the conjunction.",
+      "1": "Students who spot the trap in the first option may flip the order and think it is safe. The rule works the same way in either order, so a combination cannot beat birdwatcher alone.",
+      "3": "It sounds careful and avoids saying more likely. But the two are equal only if every accountant birdwatches, so it does not have to be true."
+    }
+  }
+]

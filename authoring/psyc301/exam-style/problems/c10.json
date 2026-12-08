@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c10-01",
+    "collection": "10",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Phonological loop",
+    "stem": "A friend tells you a short list of things to buy, and you keep it in mind by silently saying the words over and over until you reach the store. Which part of working memory is doing most of this job?",
+    "options": ["Phonological loop", "Visuospatial sketchpad", "Central executive", "Episodic buffer"],
+    "correct": 0,
+    "explain": "The list is verbal, and silent repetition is the articulatory rehearsal process. The phonological loop holds verbal and auditory information and keeps it active through rehearsal.",
+    "traps": {
+      "1": "The sketchpad also holds information for a short time, so it can sound right. But it handles visual and spatial information, like shapes and locations, not the sounds of words.",
+      "2": "The executive directs attention and coordinates the other parts, so it is always involved somewhere. But it is not a store, and the repeating itself happens in the loop.",
+      "3": "The buffer binds information into episodes, which sounds useful for a list. But plain repetition of a few words only needs the verbal store and its rehearsal process."
+    }
+  },
+  {
+    "id": "c10-02",
+    "collection": "10",
+    "difficulty": 4,
+    "move": "predict-result",
+    "topic": "Phonological similarity effect",
+    "stem": "In a task like Conrad (1964), the letter T is flashed briefly and the participant writes down what they saw. Which wrong letter are they most likely to write?",
+    "options": ["I", "P", "L", "F"],
+    "correct": 1,
+    "explain": "Errors follow the spoken names of letters, so a seen letter is confused with one whose name sounds like it. The names of T and P rhyme, so P is the likely error even though the letter was seen, not heard.",
+    "traps": {
+      "0": "I shares the tall straight stroke of T, so it looks like a natural mix up for something seen. But confusions by shape were less likely than confusions by sound.",
+      "2": "L is built from straight lines like T, which makes a visual error seem likely. Yet the letter is kept as a sound, and the name of L does not sound like the name of T.",
+      "3": "F has a bar across the top like T, so it is the most tempting shape match. But Conrad (1964) found that substitutions by look, like F for E, were less likely than substitutions by sound."
+    }
+  },
+  {
+    "id": "c10-03",
+    "collection": "10",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Word-length effect",
+    "stem": "Ellis and Hennelly (1980) tested children who spoke both Welsh and English. The children had a shorter digit span in Welsh than in English, even though they knew both languages. Which effect explains this?",
+    "options": ["Phonological similarity effect", "Articulatory suppression", "Word-length effect", "Binding in the episodic buffer"],
+    "correct": 2,
+    "explain": "Welsh number names take longer to say, so fewer of them can be rehearsed in the same short time. Span tracks how much can be said in about 1.5 to 2 seconds, which is the word-length effect.",
+    "traps": {
+      "0": "This effect is also about the sounds of language, so the shared keyword pulls people in. But it is about items being confused because they sound alike, not about how long they take to say.",
+      "1": "Suppression also lowers verbal memory. But it means speaking something else while memorizing, and nothing in this task added competing speech.",
+      "3": "The buffer combines information into connected episodes. A list of digits has no shared meaning to bind, and the language difference comes from pronunciation time."
+    }
+  },
+  {
+    "id": "c10-04",
+    "collection": "10",
+    "difficulty": 5,
+    "move": "predict-result",
+    "topic": "Mental rotation",
+    "stem": "In a study like Shepard and Metzler (1971), people judge whether two block objects match. The pairs are turned apart within the flat viewing plane by a small, a medium or a large angle. Which reaction time pattern is expected?",
+    "options": ["About the same time for every angle", "Faster times as the angle gets larger", "Slower times only for depth rotation", "Slower times as the angle gets larger"],
+    "correct": 3,
+    "explain": "People turn the object in mind until the two line up. A larger angle needs a larger mental turn, so reaction time rises with angle in a roughly straight line.",
+    "traps": {
+      "0": "This would hold if people just compared two stored images. But the task needs an active turn of a spatial representation, and that takes longer for bigger angles.",
+      "1": "A big angle makes the objects look more different, which can seem easier to judge. But the judgment is about whether they match once aligned, and bigger turns take more time.",
+      "2": "Depth rotation sounds harder, so it is tempting to think only it costs time. But the rising pattern was found for pairs turned within the flat viewing plane, which is what this stem describes."
+    }
+  },
+  {
+    "id": "c10-05",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Executive functions",
+    "stem": "In a mental math task, the rule changes on every trial, so a person adds the two numbers on one trial and subtracts them on the next. Which executive function from Miyake and colleagues (2000) is this task stressing most?",
+    "options": ["Shifting", "Updating", "Inhibition", "Articulatory rehearsal"],
+    "correct": 0,
+    "explain": "Shifting means changing the task or operation being performed. Here the operation flips between adding and subtracting, so the demand falls mainly on shifting.",
+    "traps": {
+      "1": "The numbers change on every trial, which looks like updating. But updating means changing the information being held, and the key change here is in the operation.",
+      "2": "The old rule might pull at the person, so inhibition sounds plausible. But the task is built around switching the operation itself, which is the definition of shifting.",
+      "3": "Mental math with numbers can involve saying them silently. But rehearsal belongs to the phonological loop, and it is not one of the three executive functions."
+    }
+  },
+  {
+    "id": "c10-06",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "model-vs-finding",
+    "topic": "Working memory versus short-term memory",
+    "stem": "To work out 43 × 6 in your head, you hold the 8 from 3 × 6 while you multiply 6 × 4 and add the carried 1. Why does this task fit Baddeley and Hitch (1974) better than the modal model's short-term memory?",
+    "options": ["The 8 is too large a number for a short-term store", "It needs holding and working on information at once", "The answer must be pulled from long-term memory", "The digits are seen, so only visual memory is used"],
+    "correct": 1,
+    "explain": "The modal model treats short-term memory as passive storage. The calculation needs the 8 kept available while other numbers are changed, and working memory is defined as storage plus manipulation.",
+    "traps": {
+      "0": "Capacity limits are real, so it is tempting to blame size. But one digit is easy to hold, and the problem is doing operations at the same time as holding it.",
+      "2": "Long-term knowledge does help, and the central executive can pull from it. But the answer 258 is built during the task, not retrieved whole.",
+      "3": "You may see the problem in your head, which links to the sketchpad. But the task also involves verbal rehearsal and control, so the point is the mix of storage and processing."
+    }
+  },
+  {
+    "id": "c10-07",
+    "collection": "10",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Articulatory suppression and word length",
+    "stem": "Normally people remember more short words than long words. A new group must say \"the, the, the\" aloud while studying the same lists. What should happen to the short word advantage?",
+    "options": ["It grows, because long words suffer most from the extra speech", "It flips, so long words are now remembered better", "It shrinks, because neither list gets ordinary rehearsal", "It stays the same, because suppression only affects sound similarity"],
+    "correct": 2,
+    "explain": "Short words win because they can be rehearsed faster. Saying a word aloud keeps the phonological loop busy, so neither list gets ordinary rehearsal, and the advantage is reduced.",
+    "traps": {
+      "0": "It seems logical that the longer items would be hurt more. But the advantage comes from rehearsal speed, and once rehearsal is blocked there is less for short words to gain.",
+      "1": "Going from a short word advantage to its opposite feels like a big effect of suppression. But suppression only removes the advantage, and nothing makes long words easier.",
+      "3": "Suppression does reduce the phonological similarity effect, so this sounds half right. But it reduces the word-length effect too, because both depend on speech based rehearsal."
+    }
+  },
+  {
+    "id": "c10-08",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Brooks dual task interference",
+    "stem": "A person holds the floor plan of their home in mind and, room by room, decides whether it has a window. They can answer by saying \"yes\" or \"no\" aloud, or by pointing to YES and NO printed on a sheet. Based on Brooks (1968), which response should be easier?",
+    "options": ["Pointing, because pointing was easier in the sentence task", "Both the same, since the remembered house does not change", "Pointing, because any speech causes articulatory suppression", "Speaking, because pointing adds a spatial demand to a spatial memory"],
+    "correct": 3,
+    "explain": "A floor plan is visual and spatial, so it sits in the visuospatial sketchpad. Pointing to spatially arranged answers competes with it, while speaking uses the phonological loop, so speaking is easier, as in the F task.",
+    "traps": {
+      "0": "Pointing did win in the sentence task, so it is easy to treat it as the general rule. But that held because the sentence was verbal, and here the remembered material is spatial.",
+      "1": "The memory load really is the same in both conditions. But difficulty depends on whether the response uses the same kind of representation as the memory, so the response format matters.",
+      "2": "Speaking does compete with verbal rehearsal, which makes this sound correct. But the house is held in the sketchpad, so speech hardly competes with it."
+    }
+  },
+  {
+    "id": "c10-09",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Episodic buffer",
+    "stem": "The three part model of Baddeley and Hitch (1974) has a phonological loop, a visuospatial sketchpad and a central executive. Which finding led Baddeley (2000) to add the episodic buffer, because those three parts cannot explain it?",
+    "options": ["Seen letters are confused with letters whose names sound alike", "People recall about 16 words of a meaningful sentence, beyond their span for unrelated words", "Reaction time rises as two objects are turned further apart", "Pointing is easier than speaking while holding a sentence"],
+    "correct": 1,
+    "explain": "Meaning lets sentence words be held as connected material, which needs long-term language knowledge bound with verbal information. The episodic buffer binds the loop, the sketchpad and long-term memory into integrated episodes of about four chunks.",
+    "traps": {
+      "0": "This is the well known Conrad (1964) result, so it feels important. But it is explained by the phonological loop turning seen letters into sounds.",
+      "2": "Mental rotation is a striking finding about working memory. But it shows an active operation in the visuospatial sketchpad, which the original model already has.",
+      "3": "Brooks (1968) is a classic test of the model. But it is explained by the loop and the sketchpad being partly separate, which is the original model's own claim."
+    }
+  },
+  {
+    "id": "c10-10",
+    "collection": "10",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Filtering efficiency and capacity",
+    "stem": "In Vogel and colleagues (2005), the brain response during the retention interval grows with the number of items held. For low capacity people, two red targets plus two blue distractors gave a response close to four red targets. For high capacity people, it stayed close to two targets. What is the best conclusion?",
+    "options": ["Low capacity people let distractors into working memory, using up room", "Low capacity people remembered more, because their response was larger", "Any visible object enters working memory, whatever a person's capacity", "Low capacity causes poor filtering, as the correlation proves"],
+    "correct": 0,
+    "explain": "A response near the four item level means the blue bars were being held along with the red ones. Irrelevant items take up the limited system, so part of a low capacity score reflects poor filtering of distractors.",
+    "traps": {
+      "1": "A bigger signal sounds like better memory. But the larger response reflects holding the irrelevant blue bars, which only crowds out the targets.",
+      "2": "Distractors did raise the response for one group, so it can seem universal. But high capacity people showed little change, so visible objects do not have to enter memory.",
+      "3": "Capacity and filtering efficiency really are positively correlated. But a correlation does not show which one causes the other, so the word proves goes too far."
+    }
+  }
+]

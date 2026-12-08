@@ -1,0 +1,170 @@
+[
+  {
+    "id": "c19-01",
+    "collection": "19",
+    "difficulty": 3,
+    "move": "predict-result",
+    "topic": "Photo-taking-impairment effect",
+    "stem": "Henkel (2014) led students through an art museum, where they looked at some objects and photographed others. What happened to memory for objects they photographed whole?",
+    "options": [
+      "It was better, because the photo gave a second look",
+      "It was worse, for the objects and their details",
+      "It was the same as for objects only observed",
+      "It was better only for where the objects were"
+    ],
+    "correct": 1,
+    "explain": "Photographing a whole object led people to remember fewer objects and fewer details about them and their locations. This is the photo-taking-impairment effect.",
+    "traps": {
+      "0": "Taking a photo feels like extra attention to the object. But photographing whole objects left people remembering less, not more.",
+      "2": "No effect sounds like a safe middle answer. The study found a clear cost for photographed objects.",
+      "3": "Locations were tested, which makes this sound specific and plausible. Memory for locations was worse too, not better."
+    }
+  },
+  {
+    "id": "c19-02",
+    "collection": "19",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "ChatGPT and retention",
+    "stem": "Barcaui (2025) randomly assigned students to study a topic with ChatGPT or with traditional methods, then gave a surprise test weeks later. The ChatGPT group remembered less. How does Barcaui explain this?",
+    "options": [
+      "The ChatGPT group simply studied for less time",
+      "Students with AI experience were confused by the tool",
+      "The tool gave students wrong information",
+      "The tool removed the effortful work that builds lasting memory"
+    ],
+    "correct": 3,
+    "explain": "Barcaui explains the result with cognitive offloading. The tool takes away desirable difficulties such as effortful retrieval, generating answers and elaboration, which are what build durable memory.",
+    "traps": {
+      "0": "The ChatGPT group did study for less time, so this is the obvious suspect. But the gap remained when study time was taken into account.",
+      "1": "It points at experience with AI, which was measured. But prior AI experience did not protect students, and nothing suggests experienced users did worse.",
+      "2": "Wrong answers from an AI tool are a common worry. The explanation offered is about the missing mental effort, not the accuracy of the tool."
+    }
+  },
+  {
+    "id": "c19-03",
+    "collection": "19",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Production effect",
+    "stem": "MacLeod and colleagues (2010) found that words read aloud are remembered better than words read silently, but only when aloud and silent words are mixed in one list. What explanation did they give?",
+    "options": [
+      "Producing a word makes its memory distinctive",
+      "Reading aloud makes processing deeper",
+      "Reading aloud matches the test conditions",
+      "Reading aloud adds more study time"
+    ],
+    "correct": 0,
+    "explain": "Saying a word adds unique information to its memory, so it is more distinctive. At test that extra information helps a person tell the produced words apart from the other items.",
+    "traps": {
+      "1": "Depth from levels of processing is the best known account of better memory. But reading aloud does not add meaning, and depth would not explain why the effect needs a mixed list.",
+      "2": "It borrows the logic of encoding specificity, where a cue works because it was part of the original encoding. But that idea does not explain why the advantage appears only in mixed lists.",
+      "3": "Extra time is an easy explanation for any memory gain. It would not explain why the advantage vanishes when whole lists are read aloud."
+    }
+  },
+  {
+    "id": "c19-04",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "model-vs-finding",
+    "topic": "Prototype abstraction",
+    "stem": "Posner and Keele (1968) taught people to sort distortions of dot patterns without ever showing the prototype patterns. Which test result supports the idea that people abstracted the prototype?",
+    "options": [
+      "The unseen prototype was classified worse than studied patterns",
+      "The unseen prototype was classified about like new distortions",
+      "The unseen prototype was classified about as well as studied patterns",
+      "The studied patterns were classified worse than new distortions"
+    ],
+    "correct": 2,
+    "explain": "A pattern never seen should be hard to classify unless its central tendency was stored. The unseen prototype did about as well as the studied patterns and better than new distortions, so the prototype was abstracted during learning.",
+    "traps": {
+      "0": "It seems logical that something never seen would be harder. But that is the result you would expect if no prototype were formed.",
+      "1": "The prototype is new to the learner, so grouping it with other new items seems fair. But it did better than new distortions, which is the key evidence.",
+      "3": "This flips the normal advantage for studied items. Nothing in the result suggests studied patterns were harder to classify."
+    }
+  },
+  {
+    "id": "c19-05",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Familiarity misattribution",
+    "stem": "In İnan and Tekman (2022), a verb was flashed before each childhood event, either too briefly to see or long enough to see. When did a matching verb raise people's confidence that the event had happened to them?",
+    "options": [
+      "Only when the verb was seen",
+      "Only when the verb was unseen",
+      "When the verb was seen or unseen",
+      "Never, because memory of one's past is fixed"
+    ],
+    "correct": 1,
+    "explain": "An unseen matching verb made the event feel familiar, and people credited that feeling to their own past. When they could see the verb, they knew where the familiarity came from, so it had no effect.",
+    "traps": {
+      "0": "A visible verb seems like the stronger push, so it feels like it should matter more. But seeing the source let people discount the familiarity.",
+      "2": "It assumes any fluent processing works the same way. Awareness of the source removed the effect.",
+      "3": "Autobiographical memory feels solid and personal. But ease of processing did shape these judgments when its source was hidden."
+    }
+  },
+  {
+    "id": "c19-06",
+    "collection": "19",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Memory search",
+    "stem": "In Sternberg (1966), reaction time rose in a straight line as the memory set grew, and the slope was the same for yes and no answers. What kind of search does this show?",
+    "options": [
+      "Parallel, comparing all items at once",
+      "Serial and self-terminating, stopping at a match",
+      "Serial and exhaustive, checking every item",
+      "Direct access, with no comparison needed"
+    ],
+    "correct": 2,
+    "explain": "Each added item costs the same extra time, so items are compared one at a time. Since yes answers took just as long per item as no answers, people kept checking every item even after finding a match.",
+    "traps": {
+      "0": "Comparing everything at once sounds efficient. But then set size would not add time, and it did.",
+      "1": "This is half right, since the search is serial. But stopping at a match would make yes answers rise more slowly than no answers, and the slopes were the same.",
+      "3": "It describes simply knowing the answer. That predicts flat reaction times, not a rise with set size."
+    }
+  },
+  {
+    "id": "c19-07",
+    "collection": "19",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Prior knowledge in memory aging",
+    "stem": "Chen and colleagues (2022) had adults judge whether an object was likely or unlikely in a scene, then gave a surprise recognition test with exact images and similar lures. What happened for pairs judged congruent with prior knowledge?",
+    "options": [
+      "More correct recognition and more false memories",
+      "More correct recognition and fewer false memories",
+      "Less correct recognition and fewer false memories",
+      "No change, because prior knowledge fades with age"
+    ],
+    "correct": 0,
+    "explain": "Congruent pairs were recognized more, but they also drew more false memories, especially in middle-aged and older adults. Prior knowledge is a double-edged sword, and older adults rely on it more.",
+    "traps": {
+      "1": "This follows the usual rule that knowledge makes memory better across the board. Here the same knowledge also made similar lures feel familiar.",
+      "2": "It treats congruence as a cost. Recognition of the exact images actually went up.",
+      "3": "Prior knowledge does not fade in this study. Older adults leaned on it more, which is why their errors rose."
+    }
+  },
+  {
+    "id": "c19-08",
+    "collection": "19",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Reversing rich false memories",
+    "stem": "Oeberst and colleagues (2021) planted rich false memories of childhood events and then used source sensitization and false memory sensitization. What happened to false memories and true memories?",
+    "options": [
+      "Both false and true memories dropped sharply",
+      "False memories dropped but true memories rose",
+      "Neither changed, because planted memories feel as real as true ones",
+      "False memories returned to early levels and true memories barely changed"
+    ],
+    "correct": 3,
+    "explain": "The two techniques reversed the build-up of false memories back to the level of the first interview, while true memories were barely affected. False memories depend on the context of remembering and can be undone without harming true ones.",
+    "traps": {
+      "0": "Teaching people to doubt their memories sounds like it should make them doubt everything. But true memories held up.",
+      "1": "It gets the false memories right and adds an extra benefit. The finding was that true memories were barely affected, not that they grew.",
+      "2": "Rich false memories can feel vivid, so they might seem permanent. The study showed they could be reversed, and a year later most people rejected the false events."
+    }
+  }
+]
