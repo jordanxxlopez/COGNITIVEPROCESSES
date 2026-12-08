@@ -36,6 +36,7 @@
  const VERSIONS=['A','6','10','12','14','16','18','20','21','22','23','24','25','26','27','29','30','31'];
  const has=(id,v)=>{
   if(v==='A')return true;
+  if(id===18)return Boolean(window.C19_TEXT?.[v]);  // Collection 19 keeps its own versions (psyc301-c19.js)
   if(P.ids.has(id)){const m=moduleBy(id);return Boolean(third.versions[v]&&third.scripts[v]&&m.sections.every(s=>s.sourceOnly||third.scripts[v][id+':'+s.page]))}
   if(id===14)return ['20','21','22'].includes(v)||((v==='23'||v==='24'||v==='25'||v==='26'||v==='27'||v==='29'||v==='30'||v==='31')&&Boolean(window['PSYC301_V'+v]?.c15));
   return Boolean(window['PSYC301_V'+v]?.scope?.includes(id));

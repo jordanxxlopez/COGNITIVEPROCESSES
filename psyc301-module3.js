@@ -33,7 +33,8 @@
  for(const m of thirdModules()){
   m.lectureNumber=third.lectureNumbers[m.id];
   m.title=m.lectureNumber+' · '+m.title.replace(/^\d+ · /,'');
-  if(!third.versions[state.explanationVersions[m.id]])state.explanationVersions[m.id]='22';
+  // Collection 19 (Articles and Labs) has its own version list in psyc301-c19.js.
+  if(!third.versions[state.explanationVersions[m.id]]&&!(m.id===18&&window.C19_LABELS?.[state.explanationVersions[m.id]]))state.explanationVersions[m.id]='22';
   for(const s of m.sections){
    const groups=third.coreReview.filter(g=>g.module===m.id&&g.pages.includes(s.page));
    s.examPriorityE={mustKnow:groups.length>0,guideTopic:groups.map(g=>g.title).join(' · '),questionIds:third.questions.filter(q=>q.module===m.id&&q.page===s.page).map(q=>q.id),reasons:groups.length?['Selected essential distinction, finding, or experimental inference']:[]};

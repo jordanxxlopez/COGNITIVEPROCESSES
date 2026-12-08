@@ -1,0 +1,434 @@
+{
+ "title": "Sternberg Search",
+ "kind": "lab",
+ "original": [
+  "In <strong>Sternberg's (1966)</strong> memory search task, people hold a short list, the <strong>memory set</strong>, and then decide as fast as possible whether a single <strong>probe</strong> was in it.",
+  "<strong>Reaction time rose in a straight line with set size</strong>, so each extra item added the same amount of time. The slope was the <strong>same for yes and no answers</strong>.",
+  "So people compare the probe with the items <strong>one at a time</strong> (<strong>serial</strong> search) and check <strong>every item</strong> even after a match (<strong>exhaustive</strong> search)."
+ ],
+ "v20": [
+  {
+   "text": "**Sternberg (1966)** asked how people search **short-term memory**. People held a short list of digits, the **memory set**, and then saw a single **probe** and decided as fast as possible whether it was in the set.",
+   "children": [
+    "The size of the memory set changed from trial to trial, from one item to several.",
+    "The measure was **reaction time**, the time from the probe to the yes or no answer."
+   ]
+  },
+  {
+   "text": "**Reaction time increased in a straight line** as the memory set got bigger, so each added item cost the same extra time.",
+   "children": [
+    "The scanning was very fast, many items per second.",
+    "The line had the **same slope for yes and no answers**."
+   ]
+  },
+  {
+   "text": "**Sternberg (1966)** concluded that the search is **serial**, comparing the probe with one item at a time, and **exhaustive**, checking every item before answering.",
+   "children": [
+    "If the search stopped at a match, yes answers would rise more slowly with set size than no answers, because a match is found partway through the list on average.",
+    "The equal slopes mean people keep scanning the whole set even after they find the probe."
+   ]
+  }
+ ],
+ "v21": [
+  {
+   "text": "People hold a short list of items in mind and then decide whether a **probe item** was in the list. The time to answer is measured.",
+   "children": [
+    "The list, called the **memory set**, changes in size from trial to trial."
+   ]
+  },
+  {
+   "text": "**Each extra item adds** the same amount of time, so reaction time climbs in a straight line with set size.",
+   "children": [
+    "The climb is the **same for yes and no answers**."
+   ]
+  },
+  {
+   "text": "The search goes **one item at a time** and checks **every item**, even after a match.",
+   "children": [
+    "A search that stopped at the match would make yes answers grow more slowly than no answers."
+   ]
+  }
+ ],
+ "v22": [
+  {
+   "text": "**Sternberg (1966)** gave people a short **memory set** of digits and then a single **probe**, and measured how fast they decided whether the probe was in the set.",
+   "children": [
+    "The size of the memory set changed from trial to trial."
+   ]
+  },
+  {
+   "text": "**Reaction time rose in a straight line** with set size, and the slope was the **same for yes and no answers**.",
+   "children": [
+    "The scanning was very fast, many items per second."
+   ]
+  },
+  {
+   "text": "**Sternberg (1966)** concluded that short-term memory is searched **serially** and **exhaustively**, with every item checked even after a match.",
+   "children": [
+    "A self-terminating search would give yes answers a shallower slope than no answers."
+   ]
+  }
+ ],
+ "r20": [
+  {
+   "text": "Sternberg (1966) studied how people search a short list held in memory. A person saw a **memory set** of a few digits, then a single **probe digit**, and answered yes or no as quickly as possible.",
+   "children": [
+    "The set had a different number of items on different trials.",
+    "**Reaction time** was the main measure."
+   ]
+  },
+  {
+   "text": "**Each extra item added the same time**, so reaction time formed a straight line against set size.",
+   "children": [
+    "Yes answers and no answers rose at the **same rate**.",
+    "The comparison of each item was very fast."
+   ]
+  },
+  {
+   "text": "The search is **serial**, one item at a time, and **exhaustive**, covering the whole set before the answer.",
+   "children": [
+    "Stopping at a match would have made yes answers rise more slowly than no answers, and that did not happen."
+   ]
+  }
+ ],
+ "r21": [
+  {
+   "text": "A short list is held in mind, a **probe** appears, and the person says whether it was in the list as fast as possible.",
+   "children": []
+  },
+  {
+   "text": "Answers get slower by the **same step for each added item**, for both **yes and no** answers.",
+   "children": []
+  },
+  {
+   "text": "The probe is compared with the items **one at a time**, and **all items** are checked before answering.",
+   "children": [
+    "Stopping at the match would have made yes answers rise more slowly."
+   ]
+  }
+ ],
+ "r22": [
+  {
+   "text": "Sternberg (1966) gave people a short **memory set** of digits and then a **probe**, and measured how fast they said whether the probe was in the set.",
+   "children": []
+  },
+  {
+   "text": "**Reaction time rose in a straight line** with set size, with the **same slope for yes and no answers**.",
+   "children": [
+    "Each comparison was very fast."
+   ]
+  },
+  {
+   "text": "The search is **serial** and **exhaustive**, so every item is checked even after a match.",
+   "children": [
+    "A search that stopped at a match would have given yes answers a shallower slope."
+   ]
+  }
+ ],
+ "v23": [
+  {
+   "text": "**Sternberg (1966)** asked how people search **short-term memory**. On each trial a person saw a short list of digits, the **memory set**, and then a single **probe** digit, and decided as fast as possible whether the probe had been in the set.",
+   "children": [
+    "The size of the memory set changed from trial to trial, from a single item up to several items.",
+    "The measure was **reaction time**, the time from the probe to the yes or no answer.",
+    "In the lab version, the same task is run with letters or digits and reaction time is plotted against set size."
+   ]
+  },
+  {
+   "text": "**Reaction time increased in a straight line** as the memory set got bigger, so each added item cost the same extra amount of time.",
+   "children": [
+    "The scanning was very fast, many items per second, well below what a person could do by saying the items to themselves.",
+    "The line had the **same slope for yes and no answers**.",
+    "The starting point of the line reflects steps that happen once per trial, such as taking in the probe and making the response."
+   ]
+  },
+  {
+   "text": "**Sternberg (1966)** concluded that the search is **serial**, comparing the probe with one item at a time, and **exhaustive**, checking every item in the set before answering.",
+   "children": [
+    "If the search stopped as soon as it found a match, yes answers would rise more slowly with set size than no answers, because a match is found partway through the list on average.",
+    "No answers always need a full search, so a stopping search predicts different slopes.",
+    "The equal slopes mean people keep scanning the whole set even after they find the probe."
+   ]
+  }
+ ],
+ "v24": [
+  {
+   "text": "**Sternberg (1966)** asked how people search **short-term memory**. A person saw a short **memory set** of digits and then a single **probe**, and decided as fast as possible whether the probe was in the set. The set size changed from trial to trial, and the measure was **reaction time**.",
+   "children": []
+  },
+  {
+   "text": "**Reaction time rose in a straight line** with set size, so each added item cost the same extra time. The scanning was very fast, many items per second. The slope was the **same for yes and no answers**, and the starting point of the line reflects steps that happen once per trial, such as taking in the probe and responding.",
+   "children": []
+  },
+  {
+   "text": "**Sternberg (1966)** concluded that the search is **serial**, one item at a time, and **exhaustive**, covering every item before the answer. A search that stopped at the match would find yes answers partway through the set on average, so yes answers would rise more slowly than no answers. The equal slopes mean people keep scanning after a match.",
+   "children": []
+  }
+ ],
+ "v30": [
+  {
+   "text": "**Sternberg (1966)** studied how people search a short list they hold in mind. People saw a few digits, called the **memory set**, and then one **probe** digit.",
+   "children": [
+    "They decided as fast as they could whether the probe was in the set, and the time to answer was measured.",
+    "The number of digits in the set changed from one trial to another."
+   ]
+  },
+  {
+   "text": "**Reaction time went up in a straight line** as the set got bigger. Each extra digit added the same small amount of time.",
+   "children": [
+    "Each check was very fast, so people could scan many items in one second.",
+    "The line went up at the **same rate for yes and no answers**."
+   ]
+  },
+  {
+   "text": "Sternberg concluded that people check the items **one at a time**, which is a **serial** search. They also check **every item**, even after a match, which is an **exhaustive** search.",
+   "children": [
+    "If people stopped at the match, yes answers would grow more slowly than no answers, and that did not happen."
+   ]
+  }
+ ],
+ "v31": [
+  {
+   "text": "**Sternberg (1966)** studied how people search a short list that they hold in mind. People first saw a few digits, called the **memory set**, and then saw one **probe** digit.",
+   "children": [
+    "The people decided as fast as they could whether the probe was in the set, and the researcher measured the time to answer.",
+    "The number of digits in the set changed from one trial to another."
+   ]
+  },
+  {
+   "text": "**Reaction time went up in a straight line** as the set got bigger. Each extra digit added the same small amount of time.",
+   "children": [
+    "Each check of one digit was very fast, so people could scan many items in one second.",
+    "The line went up at the **same rate for yes and no answers**."
+   ]
+  },
+  {
+   "text": "Sternberg concluded that people check the items **one at a time**, which is a **serial** search. People also check **every item** before they answer, even after they find a match, which is an **exhaustive** search.",
+   "children": [
+    "If people stopped at the match, yes answers would grow more slowly than no answers, but the two kinds of answers grew at the same rate."
+   ]
+  }
+ ],
+ "media": {
+  "imageFile": "media/collection19/lab-sternberg-search.jpg",
+  "credit": "Jungeblut, Hagemann, Löffler and Schubert (2021), Fig. 3",
+  "description": "Mean reaction time in the Sternberg memory scanning task rising with memory set size, shown for a higher and a lower general intelligence group. Related modern replication of the task, not Sternberg's (1966) own figure and not the exact CogLab task.",
+  "doi": "10.5334/joc.158",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086728/",
+  "license": "https://creativecommons.org/licenses/by/4.0/ This is an open-access article distributed under the terms of the Creative Commons Attribution 4.0 International License (CC-BY 4.0).",
+  "videos": [],
+  "kind": "related"
+ },
+ "questions": [
+  {
+   "kind": "researcher",
+   "stem": "What did Sternberg (1966) find as the memory set got larger?",
+   "options": [
+    "Reaction time rose in a straight line, with the same slope for yes and no answers.",
+    "Reaction time stayed the same, because all items were checked at the same moment.",
+    "Reaction time rose for no answers only, because yes answers stopped at the match.",
+    "Reaction time fell, because a larger set gave people more practice with the items."
+   ],
+   "correct": 0,
+   "why": "Sternberg (1966) found that each added item increased reaction time by the same amount, and the increase was the same for yes and no answers. A flat line would mean parallel search, and different slopes would mean a search that stops at the match.",
+   "college": {
+    "stem": "Which pattern did Sternberg (1966) observe in reaction time as memory set size increased?",
+    "options": [
+     "A linear increase, with equal slopes for positive and negative responses.",
+     "No change with set size, consistent with simultaneous comparison of all items.",
+     "An increase for negative responses only, consistent with stopping at a match.",
+     "A decrease with set size, consistent with practice effects on larger sets."
+    ]
+   },
+   "simple": {
+    "stem": "What happened to answer time in Sternberg (1966) when the list got longer?",
+    "options": [
+     "It went up by the same step for each item, for yes and no answers alike.",
+     "It stayed the same, because all the items were checked at once.",
+     "It went up for no answers only, because yes answers stopped early.",
+     "It went down, because longer lists gave more practice."
+    ]
+   }
+  },
+  {
+   "kind": "definition",
+   "stem": "What does an exhaustive search mean in Sternberg's (1966) task?",
+   "options": [
+    "The probe is compared with every item in the memory set, even after a match is found.",
+    "The search stops as soon as the probe matches an item in the memory set.",
+    "All items in the memory set are compared with the probe at the same moment.",
+    "The person searches long-term memory for every word that resembles the probe."
+   ],
+   "correct": 0,
+   "why": "Exhaustive means the whole memory set is scanned before the answer, even on yes trials where a match has already been found. Stopping at the match is a self-terminating search, and checking everything at once is a parallel search.",
+   "college": {
+    "stem": "In Sternberg's (1966) account, what defines an exhaustive search of short-term memory?",
+    "options": [
+     "Every item in the memory set is compared with the probe regardless of when a match occurs.",
+     "Comparison terminates at the first item that matches the probe.",
+     "All memory set items are compared with the probe simultaneously.",
+     "The probe is compared with related items stored in long-term memory."
+    ]
+   },
+   "simple": {
+    "stem": "What is an exhaustive search?",
+    "options": [
+     "Checking every item in the list, even after finding a match.",
+     "Stopping the check as soon as a match is found.",
+     "Checking all the items at the very same moment.",
+     "Searching all of long-term memory for similar words."
+    ]
+   }
+  },
+  {
+   "kind": "design",
+   "stem": "Why did Sternberg (1966) compare the slopes for yes answers and no answers?",
+   "options": [
+    "A search that stops at the match predicts a shallower slope for yes answers, so equal slopes point to exhaustive search.",
+    "Yes answers are always faster, so the comparison measured how quickly people pressed a button.",
+    "No answers depend on long-term memory, so the comparison separated two memory systems.",
+    "Equal slopes would show that every item is compared at the same moment, in parallel."
+   ],
+   "correct": 0,
+   "why": "With a self-terminating search, a yes answer is found partway through the set on average, so yes answers would grow about half as fast as no answers. Sternberg (1966) found equal slopes, which fits an exhaustive search.",
+   "college": {
+    "stem": "What was the logic of comparing positive and negative response slopes in Sternberg (1966)?",
+    "options": [
+     "A self-terminating search predicts shallower positive slopes, so equal slopes support exhaustive scanning.",
+     "Positive responses are faster, so the comparison isolated motor response speed.",
+     "Negative responses require long-term retrieval, so the comparison dissociated memory systems.",
+     "Equal slopes would indicate parallel comparison of all items."
+    ]
+   },
+   "simple": {
+    "stem": "Why did Sternberg (1966) look at yes answers and no answers separately?",
+    "options": [
+     "Stopping at a match would make yes answers grow more slowly, so equal growth means every item is checked.",
+     "Yes answers are faster, so he wanted to measure finger speed.",
+     "No answers use long-term memory, so he wanted to separate two memories.",
+     "Equal growth would mean all the items are checked at once."
+    ]
+   }
+  },
+  {
+   "kind": "application",
+   "stem": "A person holds four letters in mind and then sees a probe that matches the first letter. According to Sternberg (1966), what happens?",
+   "options": [
+    "The person still compares the probe with all four letters before answering yes.",
+    "The person answers at once, because the match is the first item checked.",
+    "The person compares the probe with all four letters at the same moment.",
+    "The person answers no, because matches early in the list are usually missed."
+   ],
+   "correct": 0,
+   "why": "Sternberg's (1966) serial exhaustive search means the probe is compared with each item in turn and the scan continues through the whole set, even after an early match. So yes answers take as long as no answers for the same set size.",
+   "college": {
+    "stem": "A probe matches the first item of a four-item memory set. Under Sternberg's (1966) model, how is the probe processed?",
+    "options": [
+     "It is compared serially with all four items before the positive response.",
+     "Scanning terminates at the first item and a positive response follows.",
+     "It is compared with all four items simultaneously.",
+     "It is rejected, because early items are often missed during scanning."
+    ]
+   },
+   "simple": {
+    "stem": "Someone holds four letters in mind and the test letter matches the first one. What does Sternberg (1966) say happens?",
+    "options": [
+     "The person still checks all four letters, one at a time, before saying yes.",
+     "The person says yes right away after checking the first letter.",
+     "The person checks all four letters at the same moment.",
+     "The person says no, because early letters are often missed."
+    ]
+   }
+  }
+ ],
+ "qa": [
+  {
+   "q": "What did Sternberg (1966) find in the memory search task?",
+   "a": "Sternberg (1966) found that reaction time rose in a straight line as the memory set got bigger, so each added item cost the same time. The slope was the same for yes and no answers. He concluded that short-term memory is searched serially and exhaustively.",
+   "deep": [
+    "**Sternberg (1966)** measured how fast people decided whether a **probe** was in a **memory set**.",
+    "- **Reaction time rose in a straight line** with set size.",
+    "- The slope was the **same for yes and no answers**.",
+    "- The search is **serial** and **exhaustive**."
+   ],
+   "score": 9,
+   "who": "Sternberg (1966)",
+   "note": null
+  },
+  {
+   "q": "Why do equal slopes for yes and no answers point to an exhaustive search?",
+   "a": "A search that stopped at the match would find a yes answer partway through the set on average, so yes answers would grow more slowly with set size than no answers. No answers always need the full set. Because both slopes were the same, people must scan the whole set even after a match.",
+   "deep": [
+    "**Equal slopes rule out stopping at the match.**",
+    "- A **self-terminating search** finds yes answers partway through the set.",
+    "- That would give **yes answers a shallower slope**.",
+    "- **Sternberg (1966)** found equal slopes, so the search is **exhaustive**."
+   ],
+   "score": 8,
+   "who": "Sternberg (1966)",
+   "note": null
+  }
+ ],
+ "remember": "Sternberg (1966) found that reaction time rises in a straight line with memory set size, equally for yes and no answers, so short-term memory is searched serially and exhaustively.",
+ "card": {
+  "title": "Sternberg · memory scanning",
+  "researcher": "Sternberg (1966)",
+  "pages": [
+   2
+  ],
+  "aim": "How do people search a short list held in short-term memory?",
+  "manipulated": "The number of items in the memory set, and whether the probe was in the set or not.",
+  "measured": "Reaction time to decide whether the probe was in the memory set.",
+  "found": "Reaction time rose in a straight line with set size, with the same slope for yes and no answers.",
+  "means": "People compare the probe with each item in turn and check every item, a serial exhaustive search.",
+  "trap": "Yes answers do not stop at the match. The equal slopes are the evidence that the search keeps going.",
+  "blocks": [
+   {
+    "text": "**Sternberg (1966)** showed a short **memory set** and then a **probe**.",
+    "children": []
+   },
+   {
+    "text": "**Reaction time rose in a straight line** with set size, the **same for yes and no answers**.",
+    "children": []
+   },
+   {
+    "text": "The search is **serial** and **exhaustive**.",
+    "children": []
+   }
+  ]
+ },
+ "contrasts": [
+  {
+   "title": "Exhaustive search vs self-terminating search",
+   "pages": [
+    2
+   ],
+   "score": 8,
+   "a": {
+    "term": "Exhaustive search",
+    "definition": "In an exhaustive search, the probe is compared with every item in the memory set before the answer, even after a match."
+   },
+   "b": {
+    "term": "Self-terminating search",
+    "definition": "In a self-terminating search, the comparison stops as soon as a match is found."
+   },
+   "diff": "An exhaustive search predicts the same slope for yes and no answers. A self-terminating search predicts a shallower slope for yes answers.",
+   "example": "With a set of four letters and a probe that matches the first one, an exhaustive search still checks all four, while a self-terminating search stops after one.",
+   "watch": "Sternberg (1966) found equal slopes, which supports exhaustive search.",
+   "blocks": [
+    {
+     "text": "An **exhaustive search** checks **every item** before answering.",
+     "children": []
+    },
+    {
+     "text": "A **self-terminating search** **stops at the match**.",
+     "children": [
+      "**Sternberg (1966)** found equal slopes for yes and no answers, which fits exhaustive search."
+     ]
+    }
+   ]
+  }
+ ],
+ "hard": [],
+ "page": 2
+}

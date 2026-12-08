@@ -1,0 +1,458 @@
+{
+ "page": 12,
+ "title": "Binz and Schulz (2023): Using cognitive psychology to understand GPT-3",
+ "kind": "article",
+ "original": [
+  "<strong>Binz and Schulz (2023)</strong> treated the language model <strong>GPT-3</strong> as a <strong>participant in cognitive psychology experiments</strong>, testing decision making, information search, deliberation and causal reasoning.",
+  "On <strong>classic vignettes</strong> (Linda problem, Wason card task, cognitive reflection test) it answered correctly or made <strong>human-like mistakes</strong>, but <strong>small rewordings led it astray</strong>. On new, generated tasks it made decent decisions, beat people in a bandit task and showed <strong>model-based learning</strong>.",
+  "It showed <strong>no directed exploration</strong> and <strong>failed at causal reasoning</strong>. The authors argue that a model that only <strong>passively reads text</strong> may need to <strong>interact with the world</strong> to match human cognition."
+ ],
+ "v20": [
+  {
+   "text": "**Binz and Schulz (2023)** used the tools of **cognitive psychology** to study **GPT-3**, a large language model trained only to predict the next word in text.",
+   "children": [
+    "They treated GPT-3 as a **participant in psychology experiments**, because those experiments are built to show **how** a task is solved, not only whether it is solved.",
+    "The tests covered **decision making**, **information search**, **deliberation** and **causal reasoning**."
+   ]
+  },
+  {
+   "text": "On **classic vignettes**, GPT-3 often looked human. It fell for the **conjunction fallacy** in the **Linda problem** of **Tversky and Kahneman (1983)**, solved the **Wason card selection task**, and gave the intuitive wrong answers on the **cognitive reflection test**.",
+   "children": [
+    "Its answers were either correct or mistakes people also make.",
+    "Small changes to the wording, such as reordering the cards in the Wason task, sent it **badly astray**. The classic problems may also have been in its training text, so the vignettes were hard to interpret."
+   ]
+  },
+  {
+   "text": "On **newly generated tasks** that could not be in its training text, GPT-3 made decent choices between gambles and showed some human biases, such as the **framing effect**.",
+   "children": [
+    "In a **bandit task** it earned more than people, but it showed **no directed exploration** of options it knew little about.",
+    "In a two-step task it showed **model-based learning**, but it **failed a causal reasoning task**, ignoring the causal structure it had been told about.",
+    "The authors argue that GPT-3 learns by **passively reading text**, so future models may need to **interact with the world** to reason like people."
+   ]
+  }
+ ],
+ "v21": [
+  {
+   "text": "A language model can be studied the way psychologists study people, by giving it classic experiments and looking at how it answers.",
+   "children": [
+    "Binz and Schulz gave GPT-3 tests of decision making, information search, planning and reasoning about cause and effect."
+   ]
+  },
+  {
+   "text": "On **famous textbook problems**, GPT-3 was either right or wrong in the **same way people are wrong**.",
+   "children": [
+    "Changing a few words or the order of options often broke its answers, and it may have seen these problems during training."
+   ]
+  },
+  {
+   "text": "On **new tasks built for the study**, it chose sensibly between gambles, learned which options paid off, and planned ahead using a model of the task.",
+   "children": [
+    "It did **not explore** options just to learn about them, and it **could not reason about causes**. The authors think a system that only reads text may need to act in the world to learn these skills."
+   ]
+  }
+ ],
+ "v22": [
+  {
+   "text": "**Binz and Schulz (2023)** tested **GPT-3** as if it were a **participant in cognitive psychology experiments**.",
+   "children": [
+    "The experiments probed decision making, information search, deliberation and causal reasoning, and they show **how** a problem is solved."
+   ]
+  },
+  {
+   "text": "On classic vignettes such as the **Linda problem** of **Tversky and Kahneman (1983)** and the **Wason card selection task**, GPT-3 answered correctly or made **human-like mistakes**.",
+   "children": [
+    "Small rewordings **led it astray**, and it may have seen these problems in training."
+   ]
+  },
+  {
+   "text": "On newly generated tasks it made decent decisions, beat people in a **bandit task** and showed **model-based learning**.",
+   "children": [
+    "It showed **no directed exploration** and **failed at causal reasoning**, which the authors trace to learning from text passively."
+   ]
+  }
+ ],
+ "r20": [
+  {
+   "text": "A large language model such as **GPT-3** is trained only to predict the next word, yet it can answer reasoning problems. Binz and Schulz (2023) asked how it solves them.",
+   "children": [
+    "They gave GPT-3 classic problems written as short scenarios, and also new tasks generated for the study and presented as text, one trial at a time. The tasks covered decision making, information search, deliberation and causal reasoning."
+   ]
+  },
+  {
+   "text": "On the **classic scenarios**, GPT-3 was correct or made **human-like errors**, but **small changes in wording** broke many answers.",
+   "children": [
+    "On the **new tasks**, it chose well between gambles, did well in a **bandit task**, and showed **model-based learning**."
+   ]
+  },
+  {
+   "text": "It showed **no directed exploration** and **failed at causal reasoning**.",
+   "children": [
+    "So learning passively from text gives some human-like skills but not others, and interacting with the world may be needed."
+   ]
+  }
+ ],
+ "r21": [
+  {
+   "text": "A language model can be tested like a person in a psychology experiment, and the pattern of its answers shows how it reasons.",
+   "children": [
+    "GPT-3 got classic textbook problems and new tasks made up for the study."
+   ]
+  },
+  {
+   "text": "On the **textbook problems** it was right or wrong in **human ways**, but small wording changes threw it off.",
+   "children": [
+    "On the **new tasks** it made good choices and planned ahead using a model of the task."
+   ]
+  },
+  {
+   "text": "It did **not explore unfamiliar options** and **could not reason about cause and effect**.",
+   "children": [
+    "The model learns only by reading text, and that may be why these skills are missing."
+   ]
+  }
+ ],
+ "r22": [
+  {
+   "text": "Binz and Schulz (2023) studied **GPT-3** with experiments from **cognitive psychology**, which show how a task is solved and not only whether it is solved.",
+   "children": [
+    "GPT-3 answered classic vignettes, such as the Linda problem and the Wason card selection task, and four task-based experiments that were generated fresh for each run, so they could not be in its training text. The tasks covered choices between gambles, a two-armed bandit task, a two-step planning task and a causal reasoning task."
+   ]
+  },
+  {
+   "text": "On the vignettes it was correct or made **human-like mistakes**, but **small rewordings** led it astray.",
+   "children": [
+    "On the generated tasks it made decent decisions, earned more than people in the bandit task and showed **model-based learning**."
+   ]
+  },
+  {
+   "text": "It showed **no directed exploration** and **failed at causal reasoning**.",
+   "children": [
+    "The authors suggest that learning passively from text limits these abilities."
+   ]
+  }
+ ],
+ "v23": [
+  {
+   "text": "**GPT-3** is a large language model trained only to predict the next word in a huge amount of text. **Binz and Schulz (2023)** asked how such a model solves reasoning problems, using the tools of **cognitive psychology**.",
+   "children": [
+    "They treated GPT-3 as a **participant in psychology experiments**. These experiments are designed to reveal **how** a task is solved, such as which bias or strategy produced an answer, and not only whether the answer is right.",
+    "The tests covered **decision making**, **information search**, **deliberation** and **causal reasoning**."
+   ]
+  },
+  {
+   "text": "They first gave GPT-3 **classic vignettes**, which are short written scenarios from famous studies.",
+   "children": [
+    "In the **Linda problem** of **Tversky and Kahneman (1983)**, GPT-3 fell for the **conjunction fallacy**, just as people do. On the **Wason card selection task**, it chose the correct cards, which most people do not.",
+    "On the **cognitive reflection test**, it gave the quick intuitive answers that are wrong, as many people do. Every answer was either correct or a mistake people also make.",
+    "Small changes **sent it badly astray**, such as reordering the cards in the Wason task. These problems may also have appeared in its training text, so the vignettes were hard to interpret."
+   ]
+  },
+  {
+   "text": "They then gave GPT-3 **task-based experiments** generated fresh for the study, so they could not be in its training text.",
+   "children": [
+    "Choosing between gambles, it made decent decisions and showed some human biases, such as the **framing effect** and the **certainty effect**, but not others.",
+    "In a **two-armed bandit task**, it earned more than people, but it showed **no directed exploration**, meaning it did not seek out the option it knew least about.",
+    "In a **two-step task**, it showed **model-based learning**, using what it had learned about how the task works to plan. In a test of **causal reasoning** about observing versus intervening, it **failed**, because it ignored the causal structure it had been told about."
+   ]
+  },
+  {
+   "text": "The authors conclude that GPT-3 has some impressive human-like abilities but lacks others.",
+   "children": [
+    "They argue that GPT-3 learns by **passively reading text**, while people learn by **acting in the world**, and that this may explain the missing exploration and causal reasoning."
+   ]
+  }
+ ],
+ "v24": [
+  {
+   "text": "**Binz and Schulz (2023)** studied the language model **GPT-3** as a **participant in cognitive psychology experiments**, which reveal **how** a task is solved. The tests covered decision making, information search, deliberation and causal reasoning.",
+   "children": [
+    "On **classic vignettes** such as the **Linda problem** of **Tversky and Kahneman (1983)** and the **Wason card selection task**, GPT-3 was correct or made **human-like mistakes**. It fell for the conjunction fallacy and gave the intuitive wrong answers on the cognitive reflection test, as people do. Small rewordings, such as reordering the Wason cards, sent it **badly astray**, and it may have seen these problems in training."
+   ]
+  },
+  {
+   "text": "On **task-based experiments** generated fresh for the study, it made decent choices between gambles and showed some human biases, such as the **framing effect**. It earned more than people in a **bandit task** and showed **model-based learning** in a two-step task, planning with what it had learned about the task.",
+   "children": [
+    "It showed **no directed exploration**, so it never sought out the option it knew least about. It also **failed at causal reasoning**, ignoring the causal structure it had been told about. The authors trace these gaps to learning by **passively reading text**, and they argue that models may need to **interact with the world** to reason like people."
+   ]
+  }
+ ],
+ "v30": [
+  {
+   "text": "**GPT-3** is a computer program that learned language by reading a huge amount of text. **Binz and Schulz (2023)** tested it like a person in **psychology experiments**.",
+   "children": [
+    "These experiments show how a problem gets solved, not just whether the answer is right."
+   ]
+  },
+  {
+   "text": "First, GPT-3 answered **famous textbook problems**, such as the **Linda problem** and the **Wason card task**.",
+   "children": [
+    "Its answers were either right or wrong in the **same ways people are wrong**.",
+    "Small changes in wording often confused it. It may also have read these problems during training."
+   ]
+  },
+  {
+   "text": "Next, GPT-3 did **new tasks** made just for the study, so it could not have seen them before.",
+   "children": [
+    "It chose fairly well between gambles and earned more than people in a game of picking options.",
+    "It also planned ahead using what it knew about how a task works.",
+    "But it did **not explore** options just to learn about them. It also **failed at reasoning about causes**."
+   ]
+  },
+  {
+   "text": "The authors say GPT-3 only reads text and never acts in the world. That may be why these human skills are missing.",
+   "children": []
+  }
+ ],
+ "v31": [
+  {
+   "text": "**GPT-3** is a computer program that learned language by reading a huge amount of text. **Binz and Schulz (2023)** tested GPT-3 the way psychologists test people in **experiments**.",
+   "children": [
+    "These experiments show how a person solves a problem, not just whether the answer is right."
+   ]
+  },
+  {
+   "text": "First, GPT-3 answered **famous textbook problems**, such as the **Linda problem** and the **Wason card task**.",
+   "children": [
+    "GPT-3 either answered correctly or made the **same mistakes people make**.",
+    "Small changes in wording often confused GPT-3. GPT-3 may also have read these problems during training."
+   ]
+  },
+  {
+   "text": "Next, GPT-3 did **new tasks** that the researchers made just for the study, so GPT-3 had never seen them.",
+   "children": [
+    "GPT-3 chose fairly well between gambles and earned more than people in a game of picking options.",
+    "GPT-3 also planned ahead by using what it had learned about how each task works.",
+    "But GPT-3 did **not explore** options just to learn about them. GPT-3 also **failed at reasoning about causes**."
+   ]
+  },
+  {
+   "text": "The authors point out that GPT-3 only reads text and never acts in the world. They think this gap explains why these human skills are missing.",
+   "children": []
+  }
+ ],
+ "media": {
+  "imageFile": "media/collection19/binz-schulz-2023-fig1.jpg",
+  "credit": "Binz & Schulz (2023), Fig. 1",
+  "description": "Vignette-based tasks. The Linda problem as it was given to GPT-3, and how GPT-3 answered the standard and the reworded vignettes (correct, human-like mistake, or not human-like); assigned-article results figure.",
+  "doi": "10.1073/pnas.2218523120",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963545/",
+  "license": "CC BY-NC-ND 4.0",
+  "videos": [],
+  "kind": "article"
+ },
+ "questions": [
+  {
+   "kind": "researcher",
+   "stem": "Binz and Schulz (2023) gave GPT-3 classic vignettes and newly generated tasks from cognitive psychology. Which summary matches their findings?",
+   "options": [
+    "It often answered like people, but small rewordings led it astray, and it failed at causal reasoning.",
+    "It solved every task better than people, including causal reasoning and directed exploration.",
+    "It failed every task, because a language model cannot make decisions or plan at all.",
+    "It answered like people only on new tasks and failed every classic vignette it was given."
+   ],
+   "correct": 0,
+   "why": "Binz and Schulz (2023) found human-like answers on classic vignettes that broke with small rewordings, decent decisions and model-based learning on new tasks, and no directed exploration or causal reasoning.",
+   "college": {
+    "stem": "Which statement best summarizes the results of Binz and Schulz (2023) on GPT-3?",
+    "options": [
+     "Human-like performance on many tasks, fragile to small prompt changes, with a failure in causal reasoning.",
+     "Superhuman performance on all tasks, including directed exploration and causal inference.",
+     "Uniform failure on all tasks, since next-word prediction cannot support decision making.",
+     "Success on generated tasks only, with failure on every canonical vignette presented."
+    ]
+   },
+   "simple": {
+    "stem": "What did Binz and Schulz (2023) find when they tested GPT-3?",
+    "options": [
+     "It did many tasks like a person but broke easily and could not reason about causes.",
+     "It beat people on every single task, including reasoning about causes.",
+     "It could not do any of the tasks at all.",
+     "It did well on new tasks but failed every famous textbook problem."
+    ]
+   }
+  },
+  {
+   "kind": "definition",
+   "stem": "GPT-3 showed no directed exploration in the bandit task of Binz and Schulz (2023). What is directed exploration?",
+   "options": [
+    "Choosing an option you know little about in order to gain information about it.",
+    "Choosing at random now and then, with no regard for what is already known.",
+    "Choosing whichever option has paid off best so far, every single time.",
+    "Choosing an option only after another player has tried it first."
+   ],
+   "correct": 0,
+   "why": "Directed exploration means deliberately sampling the less-known option to learn about it. GPT-3 showed some random exploration but no directed exploration.",
+   "college": {
+    "stem": "In the exploration and exploitation terms used by Binz and Schulz (2023), what is directed exploration?",
+    "options": [
+     "Sampling the option with the most uncertainty in order to gain information.",
+     "Adding random noise to choices regardless of what has been learned.",
+     "Always exploiting the option with the highest observed payoff.",
+     "Copying the choices that another decision maker has already made."
+    ]
+   },
+   "simple": {
+    "stem": "What is directed exploration?",
+    "options": [
+     "Trying the option you know least about so you can learn about it.",
+     "Picking something at random once in a while.",
+     "Always picking the option that paid the most so far.",
+     "Picking whatever someone else picked first."
+    ]
+   }
+  },
+  {
+   "kind": "design",
+   "stem": "Why did Binz and Schulz (2023) add newly generated tasks after testing GPT-3 on classic vignettes?",
+   "options": [
+    "The classic problems might be in GPT-3's training text, while generated tasks could not be.",
+    "The classic problems were too hard for GPT-3, so easier tasks were needed to get any answers.",
+    "Generated tasks let the researchers compare GPT-3 with children instead of with adults.",
+    "Generated tasks were shorter, so they cost less to run than the classic problems."
+   ],
+   "correct": 0,
+   "why": "Famous vignettes may have appeared in the text GPT-3 was trained on, and small rewordings changed its answers. Generated tasks avoid both problems because they are new on every run.",
+   "college": {
+    "stem": "What methodological concern led Binz and Schulz (2023) to use procedurally generated tasks?",
+    "options": [
+     "Canonical vignettes may be in the training data, whereas generated tasks cannot be.",
+     "Canonical vignettes were too difficult, so simpler tasks were required for any response.",
+     "Generated tasks permitted comparison with child participants rather than adults.",
+     "Generated tasks were shorter and therefore cheaper to administer than vignettes."
+    ]
+   },
+   "simple": {
+    "stem": "Why did Binz and Schulz (2023) also make brand-new tasks for GPT-3?",
+    "options": [
+     "GPT-3 might have already read the famous problems.",
+     "The famous problems were too hard for GPT-3.",
+     "New tasks let them test children instead.",
+     "New tasks were cheaper to run."
+    ]
+   }
+  },
+  {
+   "kind": "application",
+   "stem": "A chatbot solves a famous logic puzzle but gives a wrong answer when the options are listed in a different order. Which conclusion fits Binz and Schulz (2023)?",
+   "options": [
+    "A correct answer to a famous problem may not reflect real reasoning, so reworded versions are needed.",
+    "The chatbot reasons exactly like a person, because people also change answers when the order changes.",
+    "The chatbot has proven that it understands logic, because it once solved the famous version.",
+    "The order of options cannot matter to a language model, so the second answer must be a glitch."
+   ],
+   "correct": 0,
+   "why": "Binz and Schulz (2023) found that small changes, such as reordering cards in the Wason task, led GPT-3 astray. A correct answer on a familiar vignette is therefore weak evidence of reasoning.",
+   "college": {
+    "stem": "A model answers a canonical puzzle correctly but fails when the option order changes. What would Binz and Schulz (2023) conclude?",
+    "options": [
+     "Performance on familiar vignettes is fragile evidence, so perturbed versions are required.",
+     "The model reasons in a fully human way, since humans are equally sensitive to order.",
+     "The model has demonstrated genuine logical understanding by solving the original.",
+     "Option order is irrelevant to language models, so the failure is random noise."
+    ]
+   },
+   "simple": {
+    "stem": "A chatbot gets a famous puzzle right but gets it wrong when the choices are in a new order. What does this suggest?",
+    "options": [
+     "Getting the famous version right may not mean it really reasons.",
+     "It thinks exactly like a person does.",
+     "It has proven it understands logic.",
+     "The order of choices never matters to it."
+    ]
+   }
+  }
+ ],
+ "qa": [
+  {
+   "q": "What did Binz and Schulz (2023) find when they tested GPT-3 with cognitive psychology experiments?",
+   "a": "Binz and Schulz (2023) found that GPT-3 answered classic vignettes correctly or with human-like mistakes, but small rewordings led it astray. On newly generated tasks it made decent decisions, did well in a bandit task and showed model-based learning. It showed no directed exploration and failed at causal reasoning.",
+   "deep": [
+    "**Binz and Schulz (2023)** found **impressive but uneven** abilities in GPT-3.",
+    "- Classic vignettes gave **correct or human-like answers** that broke with **small rewordings**.",
+    "- New tasks showed **decent decisions** and **model-based learning**.",
+    "- It showed **no directed exploration** and **failed at causal reasoning**."
+   ],
+   "score": 8.5,
+   "who": "Binz and Schulz (2023)",
+   "note": null
+  },
+  {
+   "q": "Why do Binz and Schulz (2023) think GPT-3 lacks directed exploration and causal reasoning?",
+   "a": "GPT-3 learns by passively reading text and predicting the next word. People learn by acting in the world, asking questions and seeing what their actions cause. The authors suggest that knowledge about interventions is very hard to get from passive text, so future models may need to interact with the world.",
+   "deep": [
+    "**Passive learning from text** may explain the gaps.",
+    "- People **act in the world** and see what their actions cause.",
+    "- GPT-3 only **predicts the next word** in text it is given.",
+    "- The authors argue future models should **interact with the world**."
+   ],
+   "score": 7.5,
+   "who": "Binz and Schulz (2023)",
+   "note": null
+  }
+ ],
+ "remember": "Binz and Schulz (2023) tested GPT-3 like a psychology participant and found human-like answers that broke with small rewordings, good decisions and model-based learning, but no directed exploration and no causal reasoning.",
+ "card": {
+  "title": "Binz and Schulz · GPT-3 as a participant",
+  "researcher": "Binz and Schulz (2023)",
+  "pages": [
+   12
+  ],
+  "aim": "How does a large language model solve the reasoning and decision problems that cognitive psychologists give people?",
+  "manipulated": "The task GPT-3 received, from classic vignettes and reworded versions of them to newly generated decision, bandit, two-step and causal reasoning tasks.",
+  "measured": "Whether GPT-3 answered correctly or like a person, and which biases and strategies its choices revealed.",
+  "found": "Correct or human-like answers on classic vignettes that broke with small rewordings, decent decisions, better than human earnings in a bandit task and model-based learning, but no directed exploration and failed causal reasoning.",
+  "means": "GPT-3 shows some human-like cognition, but passive learning from text may leave out exploration and causal reasoning.",
+  "trap": "A correct answer on a famous vignette is weak evidence, because the problem may be in the training text and small rewordings broke many answers.",
+  "blocks": [
+   {
+    "text": "**Binz and Schulz (2023)** treated **GPT-3** as a **participant in psychology experiments**.",
+    "children": []
+   },
+   {
+    "text": "Classic vignettes gave **human-like answers** that broke with **small rewordings**.",
+    "children": [
+     "New tasks showed decent decisions and model-based learning."
+    ]
+   },
+   {
+    "text": "It showed **no directed exploration** and **failed at causal reasoning**.",
+    "children": []
+   }
+  ]
+ },
+ "contrasts": [
+  {
+   "title": "Vignette-based vs task-based testing",
+   "pages": [
+    12
+   ],
+   "score": 7.5,
+   "a": {
+    "term": "Vignette-based testing",
+    "definition": "Vignette-based testing gives the model short written scenarios from famous studies, such as the Linda problem."
+   },
+   "b": {
+    "term": "Task-based testing",
+    "definition": "Task-based testing gives the model full experiments generated fresh for the study and answered trial by trial."
+   },
+   "diff": "Famous vignettes may be in the training text and break with small rewordings. Generated tasks are new, so they show how the model really behaves.",
+   "example": "GPT-3 solved the standard Wason card task but failed when the cards were reordered. In the generated bandit task its choices revealed no directed exploration.",
+   "watch": "Good performance on a famous vignette does not show real reasoning.",
+   "blocks": [
+    {
+     "text": "**Vignettes** are short scenarios from famous studies, and GPT-3 may have read them.",
+     "children": []
+    },
+    {
+     "text": "**Generated tasks** are new on every run, so they cannot be memorized.",
+     "children": []
+    },
+    {
+     "text": "**Binz and Schulz (2023)** used both and trusted the generated tasks more.",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "hard": []
+}

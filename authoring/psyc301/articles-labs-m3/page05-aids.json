@@ -1,0 +1,24 @@
+{
+ "qa": [
+  {"q": "What is the conjunction fallacy, and why is it a mistake?",
+   "a": "The conjunction fallacy is judging that A and B together is more likely than A alone or B alone. It is a mistake because a combination can never be more likely than either of its parts. People make it because they judge with heuristics instead of probability rules.",
+   "deep": ["The **conjunction fallacy** is judging that **A and B together** is more likely than A alone or B alone.", "- A combination is **never more likely than** either of its parts.", "- People make the error because they judge with **heuristics**, fast shortcuts that give up some accuracy."],
+   "score": 8.5, "who": "Tversky and Kahneman (1983)", "note": null},
+  {"q": "What did Shafir, Smith and Osherson (1990) find in the typical reasoning task?",
+   "a": "People read a short description of a person and rated how likely certain professions or activities were. They sometimes rated a combination above one of its single parts. That rating shows that people rely on heuristics, not on probability rules.",
+   "deep": ["**Shafir, Smith and Osherson (1990)** had people read a short description of a person and rate how likely professions or activities were.", "- People sometimes rated the **combination above a single part**.", "- The ratings follow **heuristics**, not probability rules."],
+   "score": 8, "who": "Shafir, Smith and Osherson (1990)", "note": null}
+ ],
+ "remember": "A combination is never more likely than either part, so rating it higher is the conjunction fallacy, a sign of judging by heuristics.",
+ "card": {"title": "Typical reasoning · the conjunction fallacy", "researcher": "Shafir, Smith and Osherson (1990); Tversky and Kahneman (1983)",
+  "aim": "Do people follow probability rules when they judge how likely a description is?",
+  "manipulated": "Whether people rated a single profession or activity or a combination of two.",
+  "measured": "How likely people judged each profession, activity or combination to be.",
+  "found": "People sometimes rated the combination above a single part.",
+  "means": "People judge probability with heuristics, not probability rules, which produces the conjunction fallacy.",
+  "trap": "A combination can never be more likely than either part, however well it fits the description.",
+  "blocks": [{"text": "**Tversky and Kahneman (1983)** showed that probability judgments run on **heuristics**, which can produce wrong judgments.", "children": []},
+             {"text": "In the **conjunction fallacy**, people rate **A and B together** above A alone or B alone.", "children": ["**Shafir, Smith and Osherson (1990)** found this when people rated professions and activities after reading a short description."]}]},
+ "contrasts": [],
+ "hard": []
+}
