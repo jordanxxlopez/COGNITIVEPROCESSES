@@ -5,9 +5,10 @@
 // beside the notes (Version 22 layout), and shows each credited figure with any playable experiment video.
 // It loads after psyc301-module3.js, so it answers for this collection before the Module III controls do.
 (() => {
- const ID=18,text=window.C19_TEXT,pack=window.C19_MEDIA,LABELS=window.C19_LABELS;
+ // C19_LABELS is a list of [key, label] pairs, so the menu keeps its order (Original first).
+ const ID=18,text=window.C19_TEXT,pack=window.C19_MEDIA,ORDER=window.C19_LABELS,LABELS=ORDER&&Object.fromEntries(ORDER);
  if(!text||!pack||!LABELS||typeof versionControl!=='function'||typeof sectionHTML!=='function'||typeof sectionBullets!=='function')return;
- const KEYS=Object.keys(LABELS);
+ const KEYS=ORDER.map(([k])=>k);
  if(!LABELS[state.explanationVersions[ID]])state.explanationVersions[ID]='22';
  const beforeControl=versionControl,beforeBullets=sectionBullets,beforeSection=sectionHTML;
  const sourceId=(m,s)=>s.sourceModule??m.id;
