@@ -7,41 +7,37 @@
  const D=window.PSYC301_EXAM_STYLE,P=window.PsycModule3,F=window.PsycModule4;
  if(!D||!P||!F||typeof secondScreen!=='function'||typeof nav!=='function')return;
  const VIEW='m2examstyle',open=()=>P.scope()===4,LETTERS='ABCD';
- const BANDS=[['all','All difficulties'],['2-4','Easier · 2 to 4'],['5-6','Middle · 5 to 6'],['7-8','Hard · 7 to 8'],['9-10','Hardest · 9 to 10']];
- const band=d=>d<=4?'2-4':d<=6?'5-6':d<=8?'7-8':'9-10';
- const st=()=>{const o=state.examStyle=state.examStyle||{};o.picked=o.picked||{};for(const [k,v] of [['collection','all'],['level','all'],['order','ladder'],['show','all'],['seed',1]])if(o[k]===undefined)o[k]=v;return o};
+ // Same layout as the Test Bank page: one section per collection, one question card at a time with Previous and Next.
+ const st=()=>{const o=state.examStyle=state.examStyle||{};o.picked=o.picked||{};o.pos=o.pos||{};if(o.collection===undefined)o.collection='all';return o};
  const number=id=>moduleBy(id)?.lectureNumber||'';
  const title=id=>moduleBy(id)?.title||'';
  const all=[...D.posted,...D.problems],byId=new Map(all.map(q=>[q.id,q]));
  const collections=[...new Set(D.problems.map(q=>q.module))].sort((a,b)=>Number(number(a))-Number(number(b)));
- const rand=seed=>()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
- const filtered=()=>{
-  const o=st();let list=D.problems.filter(q=>(o.collection==='all'||String(q.module)===String(o.collection))&&(o.level==='all'||band(q.difficulty)===o.level));
-  if(o.show==='open')list=list.filter(q=>o.picked[q.id]===undefined);
-  if(o.show==='missed')list=list.filter(q=>o.picked[q.id]!==undefined&&o.picked[q.id]!==q.correct);
-  if(o.order==='ladder')list=[...list].sort((a,b)=>a.difficulty-b.difficulty||Number(number(a.module))-Number(number(b.module)));
-  if(o.order==='shuffle'){const r=rand(o.seed);list=list.map(q=>[r(),q]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
-  return list;
- };
- const pick=(key,label,choices)=>`<label>${label} <select data-es-set="${key}">${choices.map(([v,l])=>`<option value="${esc(String(v))}"${String(st()[key])===String(v)?' selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
- function card(q,n){
-  const chosen=st().picked[q.id],done=chosen!==undefined,right=chosen===q.correct;
-  const opts=q.options.map((x,i)=>{const cls=!done?'':i===q.correct?' es-right':i===chosen?' es-wrong':' es-dim';return `<button class="es-opt${cls}" data-es-pick="${esc(q.id)}" data-es-i="${i}"${done?' disabled':''}><b>${LETTERS[i]}.</b> ${esc(x)}</button>`}).join('');
+ const pool=id=>D.problems.filter(q=>q.module===id).sort((a,b)=>a.difficulty-b.difficulty);
+ function card(deck,items,label){
+  const o=st(),pos=Math.min(Math.max(0,Number(o.pos[deck])||0),items.length-1),q=items[pos];
+  const chosen=o.picked[q.id],done=Number.isInteger(chosen);
+  const opts=q.options.map((x,i)=>`<button class="tb-option${done&&i===q.correct?' tb-correct':''}${done&&i===chosen&&chosen!==q.correct?' tb-incorrect':''}" data-es-pick="${esc(q.id)}" data-es-i="${i}" ${done?'disabled':''}><span class="tb-letter">${LETTERS[i]}</span><span>${esc(x)}${done&&i===chosen?' <strong>· Your answer</strong>':''}${done&&i===q.correct?' <strong>· Correct</strong>':''}</span></button>`).join('');
   const traps=Object.entries(q.traps).sort().map(([i,t])=>`<li><b>${LETTERS[i]}.</b> ${esc(t)}</li>`).join('');
-  const key=done?`<div class="es-key"><p class="es-verdict ${right?'es-ok':'es-no'}">${right?'Correct.':`Not this one. The answer is ${LETTERS[q.correct]}.`}</p><p>${esc(q.explain)}</p><p class="es-h">Why the other answers tempt people</p><ul>${traps}</ul><p class="row"><button class="tiny" data-module="${q.module}">Open collection ${esc(number(q.module))}</button><button class="tiny" data-es-again="${esc(q.id)}">Try this one again</button></p></div>`:'';
-  return `<div class="card es-card" id="es-${esc(q.id)}"><p class="es-meta"><span class="qa-tag">${n}</span><span class="es-diff es-b${band(q.difficulty)}">Difficulty ${q.difficulty}/10</span><span class="es-col">Collection ${esc(number(q.module))} · ${esc(q.topic)}</span>${done?`<span class="es-move">${esc(D.moves[q.move]||'')}</span>`:''}</p><p class="es-stem">${esc(q.stem)}</p><div class="es-opts">${opts}</div>${key}</div>`;
+  return `<section class="tb-card" aria-label="${esc(label)}">
+   <div class="tb-card-heading"><span class="tb-eyebrow">${esc(label)}</span><span>${pos+1} / ${items.length}</span></div>
+   <p class="tb-source">Difficulty ${q.difficulty}/10 · ${esc(q.topic)}${done?' · '+esc(D.moves[q.move]||''):''}</p>
+   <h3 tabindex="-1">${esc(q.stem)}</h3>
+   <div class="tb-options">${opts}</div>
+   ${done?`<div class="tb-feedback" role="status"><strong>${chosen===q.correct?'Correct':'Not quite'}</strong><p>Correct answer: <b>${LETTERS[q.correct]}. ${esc(q.options[q.correct])}</b></p><p>${esc(q.explain)}</p><p><b>Why the other answers tempt people</b></p><ul class="es-traps">${traps}</ul></div>`:''}
+   <div class="tb-controls"><button class="tiny" data-es-move="-1" data-es-deck="${esc(deck)}" ${pos===0?'disabled':''}>← Previous</button><span>${done?'Answered':'Choose an answer'}</span><button class="tiny" data-es-move="1" data-es-deck="${esc(deck)}" data-es-max="${items.length-1}" ${pos===items.length-1?'disabled':''}>Next →</button></div>
+   ${done?`<button class="tiny tb-retry" data-es-again="${esc(q.id)}">Try this question again</button>`:''}
+  </section>`;
  }
+ const answered=items=>items.filter(q=>Number.isInteger(st().picked[q.id])).length;
+ const right=items=>items.filter(q=>st().picked[q.id]===q.correct).length;
+ const section=(head,deck,items,label)=>`<section class="tb-lecture"><header><h2>${esc(head)}</h2><p>${items.length} exam-style questions · ${answered(items)} answered · ${right(items)} correct</p></header>${card(deck,items,label)}</section>`;
  function page(){
-  const o=st(),list=filtered(),scored=D.problems.filter(q=>o.picked[q.id]!==undefined),correct=scored.filter(q=>o.picked[q.id]===q.correct).length;
-  const postedDone=D.posted.filter(q=>o.picked[q.id]!==undefined).length;
-  const how=`<details class="guide es-how"><summary>How these problems are built, and what the posted set suggests</summary><p>Each posted problem has a difficulty out of 10. The difficulty comes from how much thinking the question needs, not from rare facts.</p><ul>${D.ladder.map(([b,t])=>`<li><b>${esc(b)}.</b> ${esc(t)}</li>`).join('')}</ul><p class="es-h">What the posted set suggests for the final</p><ul>${D.suggests.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;
-  return `<span class="tag">MODULE IV · CUMULATIVE FINAL</span>${secondScope()}<p class="m4-eyebrow">PRACTICE</p><h1>Exam-style practice problems</h1><p>The five practice problems posted for the final come first. After them come ${D.problems.length} new problems built the same way, across every collection of Modules II and III. Choose an answer to see whether it is right, why, and why each other answer tempts people.</p>
-  <div class="notice">${scored.length} of ${D.problems.length} new problems answered · ${correct} correct${scored.length?` (${Math.round(100*correct/scored.length)}%)`:''} · ${postedDone} of ${D.posted.length} posted problems answered <button class="tiny" data-es-clear>Clear my answers</button></div>
-  ${how}
-  <h2 class="aid-h">The five posted practice problems <span class="qa-count">difficulty 3 to 10</span></h2>${D.posted.map((q,i)=>card(q,'Posted '+(i+1))).join('')}
-  <h2 class="aid-h">New problems built the same way <span class="qa-count">${list.length} shown</span></h2>
-  <div class="row aid-bar">${pick('collection','Collection',[['all','All collections'],...collections.map(id=>[id,title(id)])])}${pick('level','Difficulty',BANDS)}${pick('order','Order',[['ladder','Easiest first'],['collection','By collection'],['shuffle','Shuffled']])}${pick('show','Show',[['all','All problems'],['open','Not yet answered'],['missed','The ones I missed']])}${o.order==='shuffle'?'<button class="tiny" data-es-shuffle>Shuffle again</button>':''}</div>
-  ${list.map((q,i)=>card(q,i+1)).join('')||'<p class="quiet">No problems match these choices.</p>'}`;
+  const o=st(),f=collections.includes(Number(o.collection))?Number(o.collection):(o.collection==='posted'?'posted':'all');
+  const how=`<details class="tb-extra"><summary>How these questions are built, and what the posted set suggests</summary><p>Each question has a difficulty out of 10. The difficulty comes from how much thinking the question needs, not from rare facts.</p><ul class="es-traps">${D.ladder.map(([b,t])=>`<li><b>${esc(b)}.</b> ${esc(t)}</li>`).join('')}</ul><p><b>What the posted set suggests for the final</b></p><ul class="es-traps">${D.suggests.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;
+  const posted=f==='all'||f==='posted'?section('Posted practice problems','posted',D.posted,'The five posted problems'):'';
+  const rest=collections.filter(id=>f==='all'||f===id).map(id=>section(title(id),'c'+id,pool(id),'Exam-style practice')).join('');
+  return `<span class="tag">MODULE IV · EXAM-STYLE PRACTICE</span><h1>Exam-style practice</h1><p class="tb-intro">Questions built the way the five posted practice problems are built, one collection at a time, easiest first. Each answer explains why it is right and why each other answer tempts people.</p><div class="row tb-toolbar"><label>Lecture <select data-es-set="collection"><option value="all">All lectures</option><option value="posted"${f==='posted'?' selected':''}>Posted practice problems</option>${collections.map(id=>`<option value="${id}"${f===id?' selected':''}>${esc(title(id))}</option>`).join('')}</select></label><span class="quiet">${D.posted.length} posted problems · ${D.problems.length} exam-style questions · ${answered(all)} answered</span> <button class="tiny" data-es-clear>Clear my answers</button></div>${how}${posted}${rest}`;
  }
  const beforeScreen=secondScreen;
  secondScreen=function(){
@@ -52,22 +48,22 @@
  const beforeNav=nav;
  nav=function(){
   const result=beforeNav.apply(this,arguments);
-  if(open()){const side=document.querySelector('#workspaceNav'),at=v=>side?.querySelector('[data-view="'+v+'"]');const a=at('m2first');if(a&&!at(VIEW))a.insertAdjacentHTML('afterend',`<button data-view="${VIEW}" class="${view===VIEW?'active':''}">Exam-style practice problems</button>`)}
+  if(open()){const side=document.querySelector('#workspaceNav'),at=v=>side?.querySelector('[data-view="'+v+'"]');const a=at('m2first');if(a&&!at(VIEW))a.insertAdjacentHTML('afterend',`<button data-view="${VIEW}" class="${view===VIEW?'active':''}">Exam-style practice</button>`)}
   return result;
  };
  const beforeHome=F.home;
- F.home=function(){return beforeHome.apply(this,arguments).replace('<button data-view="m2review">',`<button data-view="${VIEW}">Exam-style practice problems</button><button data-view="m2review">`)};
+ F.home=function(){return beforeHome.apply(this,arguments).replace('<button data-view="m2review">',`<button data-view="${VIEW}">Exam-style practice</button><button data-view="m2review">`)};
  const keep=fn=>{const y=window.scrollY;fn();save();render();window.scrollTo(0,y)};
- document.addEventListener('change',e=>{const el=e.target;if(!el.matches?.('[data-es-set]'))return;keep(()=>{st()[el.dataset.esSet]=el.value})});
+ document.addEventListener('change',e=>{const el=e.target;if(!el.matches?.('[data-es-set]'))return;keep(()=>{st().collection=el.value})});
  document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-es-pick],[data-es-again],[data-es-clear],[data-es-shuffle]');if(!b)return;
+  const b=e.target.closest('[data-es-pick],[data-es-again],[data-es-clear],[data-es-move]');if(!b)return;
   if(b.dataset.esPick){const q=byId.get(b.dataset.esPick);if(q)keep(()=>{st().picked[q.id]=Number(b.dataset.esI)});return}
   if(b.dataset.esAgain){keep(()=>{delete st().picked[b.dataset.esAgain]});return}
-  if(b.hasAttribute('data-es-shuffle')){keep(()=>{st().seed=1+Math.floor(Math.random()*2147483000)});return}
-  if(b.hasAttribute('data-es-clear')&&confirm('Clear every answer on this page?'))keep(()=>{st().picked={}});
+  if(b.dataset.esMove){keep(()=>{const o=st(),k=b.dataset.esDeck;o.pos[k]=Math.max(0,(Number(o.pos[k])||0)+Number(b.dataset.esMove))});return}
+  if(b.hasAttribute('data-es-clear')&&confirm('Clear every answer on this page?'))keep(()=>{st().picked={};st().pos={}});
  });
  const style=document.createElement('style');
- style.textContent='.es-card{margin:14px 0}.es-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px;font-size:13px}.es-diff{font-weight:800;padding:2px 8px;border-radius:999px;border:1px solid currentColor}.es-b2-4{color:#2f7d4f}.es-b5-6{color:#8a6d00}.es-b7-8{color:#b25a00}.es-b9-10{color:#b3261e}.es-col{opacity:.75}.es-move{font-style:italic;opacity:.75}.es-stem{font-weight:600;line-height:1.5}.es-opts{display:grid;gap:8px;margin:10px 0}.es-opt{text-align:left;white-space:normal;line-height:1.4;padding:10px 12px}.es-opt b{margin-right:6px}.es-opt[disabled]{cursor:default;opacity:1}.es-right{border:2px solid #2f7d4f!important;background:rgba(47,125,79,.12)!important}.es-wrong{border:2px solid #b3261e!important;background:rgba(179,38,30,.10)!important}.es-dim{opacity:.6!important}.es-key{border-top:1px solid rgba(127,127,127,.3);margin-top:10px;padding-top:8px}.es-verdict{font-weight:800}.es-ok{color:#2f7d4f}.es-no{color:#b3261e}.es-h{font-weight:700;margin:12px 0 4px}.es-key li,.es-how li{margin:6px 0}';
+ style.textContent='.es-traps{margin:6px 0 4px 18px}.es-traps li{margin:6px 0}';
  document.head.append(style);
  window.PsycExamStyle={count:all.length};
 })();
