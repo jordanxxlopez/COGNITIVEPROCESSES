@@ -2679,6 +2679,110 @@ window.THIRD_AIDS = {
    "example": "H.M.’s mirror tracing is procedural. Completing MOT with MOTEL is priming. A racing heart around dogs after a forgotten bite is conditioning."
   },
   {
+   "module": 15,
+   "title": "K.C. vs D.B.",
+   "pages": [
+    26
+   ],
+   "a": {
+    "term": "K.C.",
+    "definition": "K.C. had lost episodic memory, and he could not imagine his own future."
+   },
+   "b": {
+    "term": "D.B.",
+    "definition": "D.B. had also lost episodic memory and could not imagine a personal future. D.B. could still imagine public events."
+   },
+   "tell": "Both patients lost episodic memory and lost the ability to imagine a personal future. D.B. shows that imagining public events can survive.",
+   "example": "Neither patient could imagine events in their own future. Only D.B. is reported to imagine public events."
+  },
+  {
+   "module": 15,
+   "title": "H.M. vs Clive Wearing",
+   "pages": [
+    15,
+    16
+   ],
+   "a": {
+    "term": "H.M.",
+    "definition": "Surgery removed H.M.’s hippocampus. He had an intact digit span and a normal recency effect, and he showed no primacy effect."
+   },
+   "b": {
+    "term": "Clive Wearing",
+    "definition": "Clive Wearing had damage to the medial temporal lobe, the part of the brain that contains the hippocampus."
+   },
+   "tell": "Both had normal short-term memory and impaired long-term memory. Each is a patient on the same side of the double dissociation, and K.F. is the patient with the reverse pattern.",
+   "example": "H.M. lost the hippocampus through surgery. Clive Wearing lost the medial temporal lobe through damage."
+  },
+  {
+   "module": 15,
+   "title": "Rundus (1971) vs Glanzer and Cunitz (1966)",
+   "pages": [
+    6,
+    7
+   ],
+   "a": {
+    "term": "Rundus (1971)",
+    "definition": "Rundus counted how many times each word in a list was rehearsed. The first words were rehearsed the most."
+   },
+   "b": {
+    "term": "Glanzer and Cunitz (1966)",
+    "definition": "Glanzer and Cunitz had people count for 30 seconds before recall. The delay wiped out the recency effect and left the primacy effect."
+   },
+   "tell": "Rundus explains the primacy effect, and Glanzer and Cunitz explain the recency effect.",
+   "example": "More rehearsal moves the first words into long-term memory. Counting blocks rehearsal of the last words, so they are lost from short-term memory."
+  },
+  {
+   "module": 15,
+   "title": "Physiological vs mental approach to coding",
+   "pages": [
+    8
+   ],
+   "a": {
+    "term": "Physiological approach",
+    "definition": "The physiological approach to coding asks how a stimulus is represented by the firing of neurons."
+   },
+   "b": {
+    "term": "Mental approach",
+    "definition": "The mental approach to coding asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning."
+   },
+   "tell": "One looks at neurons and the other looks at the mind.",
+   "example": "Visual, auditory and semantic coding are answers from the mental approach."
+  },
+  {
+   "module": 15,
+   "title": "Amnesic patients vs Parkinson’s patients (Knowlton and colleagues, 1996)",
+   "pages": [
+    30
+   ],
+   "a": {
+    "term": "Amnesic patients",
+    "definition": "Amnesic patients learned the weather-prediction task but could not answer questions about it."
+   },
+   "b": {
+    "term": "Parkinson’s patients",
+    "definition": "Patients with Parkinson’s disease could answer questions about the task but did not learn it."
+   },
+   "tell": "The two groups show the reverse patterns, so learning a task and remembering facts about it can be separated.",
+   "example": "An amnesic patient gets better at predicting the weather and cannot say anything about the training."
+  },
+  {
+   "module": 15,
+   "title": "Real vs altered vs new diary entries (Barclay and Wellman, 1986)",
+   "pages": [
+    18
+   ],
+   "a": {
+    "term": "Real entries",
+    "definition": "People recognized 94 percent of the real entries from their own diaries."
+   },
+   "b": {
+    "term": "Altered and new entries",
+    "definition": "People also accepted 50 percent of altered entries and 23 percent of new entries as their own."
+   },
+   "tell": "Reliving an event does not guarantee that the memory is accurate.",
+   "example": "Half of the altered entries were accepted, and the errors grew as more time passed."
+  },
+  {
    "module": 16,
    "title": "Maintenance rehearsal vs elaborative rehearsal",
    "pages": [
@@ -2998,6 +3102,41 @@ window.THIRD_AIDS = {
    },
    "tell": "Both found the highest scores when the test condition matched the study condition. They differ in what was matched.",
    "example": "Noise at study and noise at test gave 6.2, against 5.4 for a quiet test. Sad at study and sad at test gave 27, against 17 for a happy test."
+  },
+  {
+   "module": 16,
+   "title": "Roediger and Karpicke (2006) vs Karpicke and Roediger (2008)",
+   "pages": [
+    12,
+    13
+   ],
+   "a": {
+    "term": "Roediger and Karpicke (2006)",
+    "definition": "After a delay, people who practiced retrieving the material remembered more than people who reread it."
+   },
+   "b": {
+    "term": "Karpicke and Roediger (2008)",
+    "definition": "Dropping pairs from studying did not hurt memory after one week, and dropping pairs from testing did. Group 2 scored 81 percent and Group 3 scored 36 percent."
+   },
+   "tell": "Both show the testing effect. The 2006 study compares retrieval practice with rereading, and the 2008 study drops either studying or testing.",
+   "example": "A student who practices retrieval beats one who rereads, and cutting tests hurts more than cutting study."
+  },
+  {
+   "module": 16,
+   "title": "Reminder group vs no-reminder group (Hupbach and colleagues, 2007)",
+   "pages": [
+    42
+   ],
+   "a": {
+    "term": "Reminder group",
+    "definition": "The reminder group recalled 36 percent of List 1 and mixed in 24 percent of the List 2 objects."
+   },
+   "b": {
+    "term": "No-reminder group",
+    "definition": "The group with no reminder recalled 45 percent of List 1 and mixed in 5 percent of the List 2 objects."
+   },
+   "tell": "The reminder brought the List 1 memory back to mind before List 2, so new information became part of it.",
+   "example": "The reminder group mixed far more List 2 objects into List 1, 24 percent against 5 percent."
   },
   {
    "module": 17,
@@ -3571,6 +3710,134 @@ window.THIRD_AIDS = {
    "basis": "named study, stated result and must-know slides"
   },
   {
+   "module": 15,
+   "title": "K.C. vs D.B.",
+   "pages": [
+    26
+   ],
+   "a": {
+    "term": "K.C.",
+    "definition": "K.C. had lost episodic memory, and he could not imagine his own future."
+   },
+   "b": {
+    "term": "D.B.",
+    "definition": "D.B. had also lost episodic memory and could not imagine a personal future. D.B. could still imagine public events."
+   },
+   "diff": "Both patients lost episodic memory and lost the ability to imagine a personal future. D.B. shows that imagining public events can survive.",
+   "example": "Neither patient could imagine events in their own future. Only D.B. is reported to imagine public events.",
+   "watch": "This is not a double dissociation. The two patients share the same loss, and together they link episodic memory to imagining the future.",
+   "score": 8.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "H.M. vs Clive Wearing",
+   "pages": [
+    15,
+    16
+   ],
+   "a": {
+    "term": "H.M.",
+    "definition": "Surgery removed H.M.’s hippocampus. He had an intact digit span and a normal recency effect, and he showed no primacy effect."
+   },
+   "b": {
+    "term": "Clive Wearing",
+    "definition": "Clive Wearing had damage to the medial temporal lobe, the part of the brain that contains the hippocampus."
+   },
+   "diff": "Both had normal short-term memory and impaired long-term memory. Each is a patient on the same side of the double dissociation, and K.F. is the patient with the reverse pattern.",
+   "example": "H.M. lost the hippocampus through surgery. Clive Wearing lost the medial temporal lobe through damage.",
+   "watch": "Neither patient forms the double dissociation alone. It needs K.F., who shows the reverse pattern.",
+   "score": 7.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Rundus (1971) vs Glanzer and Cunitz (1966)",
+   "pages": [
+    6,
+    7
+   ],
+   "a": {
+    "term": "Rundus (1971)",
+    "definition": "Rundus counted how many times each word in a list was rehearsed. The first words were rehearsed the most."
+   },
+   "b": {
+    "term": "Glanzer and Cunitz (1966)",
+    "definition": "Glanzer and Cunitz had people count for 30 seconds before recall. The delay wiped out the recency effect and left the primacy effect."
+   },
+   "diff": "Rundus explains the primacy effect, and Glanzer and Cunitz explain the recency effect.",
+   "example": "More rehearsal moves the first words into long-term memory. Counting blocks rehearsal of the last words, so they are lost from short-term memory.",
+   "watch": "The 30-second delay belongs to Glanzer and Cunitz, and the rehearsal counts belong to Rundus.",
+   "score": 9,
+   "tier": "high",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Physiological vs mental approach to coding",
+   "pages": [
+    8
+   ],
+   "a": {
+    "term": "Physiological approach",
+    "definition": "The physiological approach to coding asks how a stimulus is represented by the firing of neurons."
+   },
+   "b": {
+    "term": "Mental approach",
+    "definition": "The mental approach to coding asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning."
+   },
+   "diff": "One looks at neurons and the other looks at the mind.",
+   "example": "Visual, auditory and semantic coding are answers from the mental approach.",
+   "watch": "Semantic coding is a mental approach answer, even though it concerns meaning stored in the brain.",
+   "score": 6.5,
+   "tier": "low",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Amnesic patients vs Parkinson’s patients (Knowlton and colleagues, 1996)",
+   "pages": [
+    30
+   ],
+   "a": {
+    "term": "Amnesic patients",
+    "definition": "Amnesic patients learned the weather-prediction task but could not answer questions about it."
+   },
+   "b": {
+    "term": "Parkinson’s patients",
+    "definition": "Patients with Parkinson’s disease could answer questions about the task but did not learn it."
+   },
+   "diff": "The two groups show the reverse patterns, so learning a task and remembering facts about it can be separated.",
+   "example": "An amnesic patient gets better at predicting the weather and cannot say anything about the training.",
+   "watch": "The task is learned by practice, so learning it is implicit. Answering questions about it is explicit.",
+   "score": 8,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Real vs altered vs new diary entries (Barclay and Wellman, 1986)",
+   "pages": [
+    18
+   ],
+   "a": {
+    "term": "Real entries",
+    "definition": "People recognized 94 percent of the real entries from their own diaries."
+   },
+   "b": {
+    "term": "Altered and new entries",
+    "definition": "People also accepted 50 percent of altered entries and 23 percent of new entries as their own."
+   },
+   "diff": "Reliving an event does not guarantee that the memory is accurate.",
+   "example": "Half of the altered entries were accepted, and the errors grew as more time passed.",
+   "watch": "High recognition of real entries does not mean episodic memory is accurate.",
+   "score": 7,
+   "tier": "low",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
    "module": 16,
    "title": "Maintenance rehearsal vs elaborative rehearsal",
    "pages": [
@@ -3960,6 +4227,49 @@ window.THIRD_AIDS = {
    "example": "Noise at study and noise at test gave 6.2, against 5.4 for a quiet test. Sad at study and sad at test gave 27, against 17 for a happy test.",
    "watch": "The mood experiment is also an example of state-dependent learning.",
    "score": 8.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 16,
+   "title": "Roediger and Karpicke (2006) vs Karpicke and Roediger (2008)",
+   "pages": [
+    12,
+    13
+   ],
+   "a": {
+    "term": "Roediger and Karpicke (2006)",
+    "definition": "After a delay, people who practiced retrieving the material remembered more than people who reread it."
+   },
+   "b": {
+    "term": "Karpicke and Roediger (2008)",
+    "definition": "Dropping pairs from studying did not hurt memory after one week, and dropping pairs from testing did. Group 2 scored 81 percent and Group 3 scored 36 percent."
+   },
+   "diff": "Both show the testing effect. The 2006 study compares retrieval practice with rereading, and the 2008 study drops either studying or testing.",
+   "example": "A student who practices retrieval beats one who rereads, and cutting tests hurts more than cutting study.",
+   "watch": "The 81 and 36 percent scores belong to Karpicke and Roediger (2008).",
+   "score": 8,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 16,
+   "title": "Reminder group vs no-reminder group (Hupbach and colleagues, 2007)",
+   "pages": [
+    42
+   ],
+   "a": {
+    "term": "Reminder group",
+    "definition": "The reminder group recalled 36 percent of List 1 and mixed in 24 percent of the List 2 objects."
+   },
+   "b": {
+    "term": "No-reminder group",
+    "definition": "The group with no reminder recalled 45 percent of List 1 and mixed in 5 percent of the List 2 objects."
+   },
+   "diff": "The reminder brought the List 1 memory back to mind before List 2, so new information became part of it.",
+   "example": "The reminder group mixed far more List 2 objects into List 1, 24 percent against 5 percent.",
+   "watch": "The reminder made List 1 recall worse, not better.",
+   "score": 8,
    "tier": "mid",
    "basis": "named study, stated result and must-know slides"
   },
@@ -4702,6 +5012,188 @@ window.THIRD_AIDS = {
    "basis": "named study, stated result and must-know slides"
   },
   {
+   "module": 15,
+   "title": "K.C. vs D.B.",
+   "pages": [
+    26
+   ],
+   "a": {
+    "term": "K.C.",
+    "definition": "K.C. had lost episodic memory, and he could not imagine his own future."
+   },
+   "b": {
+    "term": "D.B.",
+    "definition": "D.B. had also lost episodic memory and could not imagine a personal future. D.B. could still imagine public events."
+   },
+   "blocks": [
+    {
+     "text": "**K.C.** and **D.B.** both had lost **episodic memory**, and both **could not imagine their own future**.",
+     "children": []
+    },
+    {
+     "text": "**D.B.** could still imagine **public events**, which do not depend on personal episodic memory.",
+     "children": [
+      "So imagining a personal future depends on episodic memory."
+     ]
+    }
+   ],
+   "score": 8.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "H.M. vs Clive Wearing",
+   "pages": [
+    15,
+    16
+   ],
+   "a": {
+    "term": "H.M.",
+    "definition": "Surgery removed H.M.’s hippocampus. He had an intact digit span and a normal recency effect, and he showed no primacy effect."
+   },
+   "b": {
+    "term": "Clive Wearing",
+    "definition": "Clive Wearing had damage to the medial temporal lobe, the part of the brain that contains the hippocampus."
+   },
+   "blocks": [
+    {
+     "text": "**H.M.** and **Clive Wearing** both had **normal short-term memory** and **impaired long-term memory**.",
+     "children": []
+    },
+    {
+     "text": "H.M. lost the **hippocampus** through surgery, and Clive Wearing had damage to the **medial temporal lobe** around it.",
+     "children": [
+      "**K.F.** shows the reverse pattern, which completes the double dissociation."
+     ]
+    }
+   ],
+   "score": 7.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Rundus (1971) vs Glanzer and Cunitz (1966)",
+   "pages": [
+    6,
+    7
+   ],
+   "a": {
+    "term": "Rundus (1971)",
+    "definition": "Rundus counted how many times each word in a list was rehearsed. The first words were rehearsed the most."
+   },
+   "b": {
+    "term": "Glanzer and Cunitz (1966)",
+    "definition": "Glanzer and Cunitz had people count for 30 seconds before recall. The delay wiped out the recency effect and left the primacy effect."
+   },
+   "blocks": [
+    {
+     "text": "**Rundus (1971)** counted rehearsals and found the **first words were rehearsed the most**, which explains the **primacy effect**.",
+     "children": []
+    },
+    {
+     "text": "**Glanzer and Cunitz (1966)** added a **30-second counting delay**, which wiped out the **recency effect** and left the primacy effect.",
+     "children": [
+      "So the primacy effect comes from long-term memory and the recency effect from short-term memory."
+     ]
+    }
+   ],
+   "score": 9,
+   "tier": "high",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Physiological vs mental approach to coding",
+   "pages": [
+    8
+   ],
+   "a": {
+    "term": "Physiological approach",
+    "definition": "The physiological approach to coding asks how a stimulus is represented by the firing of neurons."
+   },
+   "b": {
+    "term": "Mental approach",
+    "definition": "The mental approach to coding asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning."
+   },
+   "blocks": [
+    {
+     "text": "The **physiological approach to coding** asks how a stimulus is represented by the **firing of neurons**.",
+     "children": []
+    },
+    {
+     "text": "The **mental approach to coding** asks how a stimulus is represented **in the mind**.",
+     "children": [
+      "Visual, auditory and semantic coding belong to the mental approach."
+     ]
+    }
+   ],
+   "score": 6.5,
+   "tier": "low",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Amnesic patients vs Parkinson’s patients (Knowlton and colleagues, 1996)",
+   "pages": [
+    30
+   ],
+   "a": {
+    "term": "Amnesic patients",
+    "definition": "Amnesic patients learned the weather-prediction task but could not answer questions about it."
+   },
+   "b": {
+    "term": "Parkinson’s patients",
+    "definition": "Patients with Parkinson’s disease could answer questions about the task but did not learn it."
+   },
+   "blocks": [
+    {
+     "text": "In **Knowlton and colleagues (1996)**, **amnesic patients** learned the **weather-prediction task** but could not answer questions about it.",
+     "children": []
+    },
+    {
+     "text": "**Parkinson’s patients** showed the **reverse**.",
+     "children": [
+      "This is a double dissociation between learning a task by practice and explicit memory for the task."
+     ]
+    }
+   ],
+   "score": 8,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Real vs altered vs new diary entries (Barclay and Wellman, 1986)",
+   "pages": [
+    18
+   ],
+   "a": {
+    "term": "Real entries",
+    "definition": "People recognized 94 percent of the real entries from their own diaries."
+   },
+   "b": {
+    "term": "Altered and new entries",
+    "definition": "People also accepted 50 percent of altered entries and 23 percent of new entries as their own."
+   },
+   "blocks": [
+    {
+     "text": "In **Barclay and Wellman (1986)**, people recognized **94 percent** of their **real** diary entries.",
+     "children": []
+    },
+    {
+     "text": "They also accepted **50 percent** of **altered** entries and **23 percent** of **new** entries.",
+     "children": [
+      "The errors grew with time, so episodic memory is not guaranteed to be accurate."
+     ]
+    }
+   ],
+   "score": 7,
+   "tier": "low",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
    "module": 16,
    "title": "Maintenance rehearsal vs elaborative rehearsal",
    "pages": [
@@ -5213,6 +5705,67 @@ window.THIRD_AIDS = {
     }
    ],
    "score": 8.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 16,
+   "title": "Roediger and Karpicke (2006) vs Karpicke and Roediger (2008)",
+   "pages": [
+    12,
+    13
+   ],
+   "a": {
+    "term": "Roediger and Karpicke (2006)",
+    "definition": "After a delay, people who practiced retrieving the material remembered more than people who reread it."
+   },
+   "b": {
+    "term": "Karpicke and Roediger (2008)",
+    "definition": "Dropping pairs from studying did not hurt memory after one week, and dropping pairs from testing did. Group 2 scored 81 percent and Group 3 scored 36 percent."
+   },
+   "blocks": [
+    {
+     "text": "**Roediger and Karpicke (2006)** found that **retrieval practice** beat **rereading** after a delay.",
+     "children": []
+    },
+    {
+     "text": "**Karpicke and Roediger (2008)** found that **less testing** hurt memory and **less studying** did not.",
+     "children": [
+      "Both show that testing memory retrieval improves memory."
+     ]
+    }
+   ],
+   "score": 8,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 16,
+   "title": "Reminder group vs no-reminder group (Hupbach and colleagues, 2007)",
+   "pages": [
+    42
+   ],
+   "a": {
+    "term": "Reminder group",
+    "definition": "The reminder group recalled 36 percent of List 1 and mixed in 24 percent of the List 2 objects."
+   },
+   "b": {
+    "term": "No-reminder group",
+    "definition": "The group with no reminder recalled 45 percent of List 1 and mixed in 5 percent of the List 2 objects."
+   },
+   "blocks": [
+    {
+     "text": "In **Hupbach and colleagues (2007)**, the **reminder group** recalled **36 percent** of List 1 and the **no-reminder group** recalled **45 percent**.",
+     "children": []
+    },
+    {
+     "text": "The reminder group mixed in **24 percent** of the List 2 objects, against **5 percent**.",
+     "children": [
+      "So reactivating a memory lets new information become part of it."
+     ]
+    }
+   ],
+   "score": 8,
    "tier": "mid",
    "basis": "named study, stated result and must-know slides"
   },
@@ -6048,6 +6601,188 @@ window.THIRD_AIDS = {
    "basis": "named study, stated result and must-know slides"
   },
   {
+   "module": 15,
+   "title": "K.C. vs D.B.",
+   "pages": [
+    26
+   ],
+   "a": {
+    "term": "K.C.",
+    "definition": "K.C. had lost episodic memory, and he could not imagine his own future."
+   },
+   "b": {
+    "term": "D.B.",
+    "definition": "D.B. had also lost episodic memory and could not imagine a personal future. D.B. could still imagine public events."
+   },
+   "blocks": [
+    {
+     "text": "**K.C.** and **D.B.** both had lost **episodic memory**, and both **could not imagine their own future**.",
+     "children": []
+    },
+    {
+     "text": "**D.B.** could still imagine **public events**, which do not depend on personal episodic memory.",
+     "children": [
+      "So imagining a personal future depends on episodic memory."
+     ]
+    }
+   ],
+   "score": 8.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "H.M. vs Clive Wearing",
+   "pages": [
+    15,
+    16
+   ],
+   "a": {
+    "term": "H.M.",
+    "definition": "Surgery removed H.M.’s hippocampus. He had an intact digit span and a normal recency effect, and he showed no primacy effect."
+   },
+   "b": {
+    "term": "Clive Wearing",
+    "definition": "Clive Wearing had damage to the medial temporal lobe, the part of the brain that contains the hippocampus."
+   },
+   "blocks": [
+    {
+     "text": "**H.M.** and **Clive Wearing** both had **normal short-term memory** and **impaired long-term memory**.",
+     "children": []
+    },
+    {
+     "text": "H.M. lost the **hippocampus** through surgery, and Clive Wearing had damage to the **medial temporal lobe** around it.",
+     "children": [
+      "**K.F.** shows the reverse pattern, which completes the double dissociation."
+     ]
+    }
+   ],
+   "score": 7.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Rundus (1971) vs Glanzer and Cunitz (1966)",
+   "pages": [
+    6,
+    7
+   ],
+   "a": {
+    "term": "Rundus (1971)",
+    "definition": "Rundus counted how many times each word in a list was rehearsed. The first words were rehearsed the most."
+   },
+   "b": {
+    "term": "Glanzer and Cunitz (1966)",
+    "definition": "Glanzer and Cunitz had people count for 30 seconds before recall. The delay wiped out the recency effect and left the primacy effect."
+   },
+   "blocks": [
+    {
+     "text": "**Rundus (1971)** counted rehearsals and found the **first words were rehearsed the most**, which explains the **primacy effect**.",
+     "children": []
+    },
+    {
+     "text": "**Glanzer and Cunitz (1966)** added a **30-second counting delay**, which wiped out the **recency effect** and left the primacy effect.",
+     "children": [
+      "So the primacy effect comes from long-term memory and the recency effect from short-term memory."
+     ]
+    }
+   ],
+   "score": 9,
+   "tier": "high",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Physiological vs mental approach to coding",
+   "pages": [
+    8
+   ],
+   "a": {
+    "term": "Physiological approach",
+    "definition": "The physiological approach to coding asks how a stimulus is represented by the firing of neurons."
+   },
+   "b": {
+    "term": "Mental approach",
+    "definition": "The mental approach to coding asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning."
+   },
+   "blocks": [
+    {
+     "text": "The **physiological approach to coding** asks how a stimulus is represented by the **firing of neurons**.",
+     "children": []
+    },
+    {
+     "text": "The **mental approach to coding** asks how a stimulus is represented **in the mind**.",
+     "children": [
+      "Visual, auditory and semantic coding belong to the mental approach."
+     ]
+    }
+   ],
+   "score": 6.5,
+   "tier": "low",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Amnesic patients vs Parkinson’s patients (Knowlton and colleagues, 1996)",
+   "pages": [
+    30
+   ],
+   "a": {
+    "term": "Amnesic patients",
+    "definition": "Amnesic patients learned the weather-prediction task but could not answer questions about it."
+   },
+   "b": {
+    "term": "Parkinson’s patients",
+    "definition": "Patients with Parkinson’s disease could answer questions about the task but did not learn it."
+   },
+   "blocks": [
+    {
+     "text": "In **Knowlton and colleagues (1996)**, **amnesic patients** learned the **weather-prediction task** but could not answer questions about it.",
+     "children": []
+    },
+    {
+     "text": "**Parkinson’s patients** showed the **reverse**.",
+     "children": [
+      "This is a double dissociation between learning a task by practice and explicit memory for the task."
+     ]
+    }
+   ],
+   "score": 8,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 15,
+   "title": "Real vs altered vs new diary entries (Barclay and Wellman, 1986)",
+   "pages": [
+    18
+   ],
+   "a": {
+    "term": "Real entries",
+    "definition": "People recognized 94 percent of the real entries from their own diaries."
+   },
+   "b": {
+    "term": "Altered and new entries",
+    "definition": "People also accepted 50 percent of altered entries and 23 percent of new entries as their own."
+   },
+   "blocks": [
+    {
+     "text": "In **Barclay and Wellman (1986)**, people recognized **94 percent** of their **real** diary entries.",
+     "children": []
+    },
+    {
+     "text": "They also accepted **50 percent** of **altered** entries and **23 percent** of **new** entries.",
+     "children": [
+      "The errors grew with time, so episodic memory is not guaranteed to be accurate."
+     ]
+    }
+   ],
+   "score": 7,
+   "tier": "low",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
    "module": 16,
    "title": "Maintenance rehearsal vs elaborative rehearsal",
    "pages": [
@@ -6559,6 +7294,67 @@ window.THIRD_AIDS = {
     }
    ],
    "score": 8.5,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 16,
+   "title": "Roediger and Karpicke (2006) vs Karpicke and Roediger (2008)",
+   "pages": [
+    12,
+    13
+   ],
+   "a": {
+    "term": "Roediger and Karpicke (2006)",
+    "definition": "After a delay, people who practiced retrieving the material remembered more than people who reread it."
+   },
+   "b": {
+    "term": "Karpicke and Roediger (2008)",
+    "definition": "Dropping pairs from studying did not hurt memory after one week, and dropping pairs from testing did. Group 2 scored 81 percent and Group 3 scored 36 percent."
+   },
+   "blocks": [
+    {
+     "text": "**Roediger and Karpicke (2006)** found that **retrieval practice** beat **rereading** after a delay.",
+     "children": []
+    },
+    {
+     "text": "**Karpicke and Roediger (2008)** found that **less testing** hurt memory and **less studying** did not.",
+     "children": [
+      "Both show that testing memory retrieval improves memory."
+     ]
+    }
+   ],
+   "score": 8,
+   "tier": "mid",
+   "basis": "named study, stated result and must-know slides"
+  },
+  {
+   "module": 16,
+   "title": "Reminder group vs no-reminder group (Hupbach and colleagues, 2007)",
+   "pages": [
+    42
+   ],
+   "a": {
+    "term": "Reminder group",
+    "definition": "The reminder group recalled 36 percent of List 1 and mixed in 24 percent of the List 2 objects."
+   },
+   "b": {
+    "term": "No-reminder group",
+    "definition": "The group with no reminder recalled 45 percent of List 1 and mixed in 5 percent of the List 2 objects."
+   },
+   "blocks": [
+    {
+     "text": "In **Hupbach and colleagues (2007)**, the **reminder group** recalled **36 percent** of List 1 and the **no-reminder group** recalled **45 percent**.",
+     "children": []
+    },
+    {
+     "text": "The reminder group mixed in **24 percent** of the List 2 objects, against **5 percent**.",
+     "children": [
+      "So reactivating a memory lets new information become part of it."
+     ]
+    }
+   ],
+   "score": 8,
    "tier": "mid",
    "basis": "named study, stated result and must-know slides"
   },

@@ -533,3 +533,84 @@ qa('enc', [42], 14, 8.5, 'What were the numbers in Hupbach and colleagues (2007)
     '- The reminder group mixed in **24 percent** of the List 2 objects. The group with no reminder mixed in **5 percent**.',
     '- So reactivating a memory lets new information become part of it.'],
    who='Hupbach and colleagues (2007)')
+
+
+# ───────────────── Side-by-side contrasts for the study guide items (added 2026-12-08) ─────────────────
+# Each pair uses only what the notes above already state.
+
+def contrast(c, title, pages, score, a, b, diff, example, watch, blocks):
+    SETS[c][1].contrast(title, pages, score, a, b, diff, example, watch, blocks)
+
+
+contrast('ltm', 'K.C. vs D.B.', [26], 8.5,
+         ('K.C.', 'K.C. had lost episodic memory, and he could not imagine his own future.'),
+         ('D.B.', 'D.B. had also lost episodic memory and could not imagine a personal future. D.B. could still imagine public events.'),
+         'Both patients lost episodic memory and lost the ability to imagine a personal future. D.B. shows that imagining public events can survive.',
+         'Neither patient could imagine events in their own future. Only D.B. is reported to imagine public events.',
+         'This is not a double dissociation. The two patients share the same loss, and together they link episodic memory to imagining the future.',
+         [('**K.C.** and **D.B.** both had lost **episodic memory**, and both **could not imagine their own future**.', []),
+          ('**D.B.** could still imagine **public events**, which do not depend on personal episodic memory.',
+           ['So imagining a personal future depends on episodic memory.'])])
+contrast('ltm', 'H.M. vs Clive Wearing', [15, 16], 7.5,
+         ('H.M.', 'Surgery removed H.M.’s hippocampus. He had an intact digit span and a normal recency effect, and he showed no primacy effect.'),
+         ('Clive Wearing', 'Clive Wearing had damage to the medial temporal lobe, the part of the brain that contains the hippocampus.'),
+         'Both had normal short-term memory and impaired long-term memory. Each is a patient on the same side of the double dissociation, and K.F. is the patient with the reverse pattern.',
+         'H.M. lost the hippocampus through surgery. Clive Wearing lost the medial temporal lobe through damage.',
+         'Neither patient forms the double dissociation alone. It needs K.F., who shows the reverse pattern.',
+         [('**H.M.** and **Clive Wearing** both had **normal short-term memory** and **impaired long-term memory**.', []),
+          ('H.M. lost the **hippocampus** through surgery, and Clive Wearing had damage to the **medial temporal lobe** around it.',
+           ['**K.F.** shows the reverse pattern, which completes the double dissociation.'])])
+contrast('ltm', 'Rundus (1971) vs Glanzer and Cunitz (1966)', [6, 7], 9,
+         ('Rundus (1971)', 'Rundus counted how many times each word in a list was rehearsed. The first words were rehearsed the most.'),
+         ('Glanzer and Cunitz (1966)', 'Glanzer and Cunitz had people count for 30 seconds before recall. The delay wiped out the recency effect and left the primacy effect.'),
+         'Rundus explains the primacy effect, and Glanzer and Cunitz explain the recency effect.',
+         'More rehearsal moves the first words into long-term memory. Counting blocks rehearsal of the last words, so they are lost from short-term memory.',
+         'The 30-second delay belongs to Glanzer and Cunitz, and the rehearsal counts belong to Rundus.',
+         [('**Rundus (1971)** counted rehearsals and found the **first words were rehearsed the most**, which explains the **primacy effect**.', []),
+          ('**Glanzer and Cunitz (1966)** added a **30-second counting delay**, which wiped out the **recency effect** and left the primacy effect.',
+           ['So the primacy effect comes from long-term memory and the recency effect from short-term memory.'])])
+contrast('ltm', 'Physiological vs mental approach to coding', [8], 6.5,
+         ('Physiological approach', 'The physiological approach to coding asks how a stimulus is represented by the firing of neurons.'),
+         ('Mental approach', 'The mental approach to coding asks how a stimulus is represented in the mind, such as by its appearance, its sound or its meaning.'),
+         'One looks at neurons and the other looks at the mind.',
+         'Visual, auditory and semantic coding are answers from the mental approach.',
+         'Semantic coding is a mental approach answer, even though it concerns meaning stored in the brain.',
+         [('The **physiological approach to coding** asks how a stimulus is represented by the **firing of neurons**.', []),
+          ('The **mental approach to coding** asks how a stimulus is represented **in the mind**.',
+           ['Visual, auditory and semantic coding belong to the mental approach.'])])
+contrast('ltm', 'Amnesic patients vs Parkinson’s patients (Knowlton and colleagues, 1996)', [30], 8,
+         ('Amnesic patients', 'Amnesic patients learned the weather-prediction task but could not answer questions about it.'),
+         ('Parkinson’s patients', 'Patients with Parkinson’s disease could answer questions about the task but did not learn it.'),
+         'The two groups show the reverse patterns, so learning a task and remembering facts about it can be separated.',
+         'An amnesic patient gets better at predicting the weather and cannot say anything about the training.',
+         'The task is learned by practice, so learning it is implicit. Answering questions about it is explicit.',
+         [('In **Knowlton and colleagues (1996)**, **amnesic patients** learned the **weather-prediction task** but could not answer questions about it.', []),
+          ('**Parkinson’s patients** showed the **reverse**.',
+           ['This is a double dissociation between learning a task by practice and explicit memory for the task.'])])
+contrast('ltm', 'Real vs altered vs new diary entries (Barclay and Wellman, 1986)', [18], 7,
+         ('Real entries', 'People recognized 94 percent of the real entries from their own diaries.'),
+         ('Altered and new entries', 'People also accepted 50 percent of altered entries and 23 percent of new entries as their own.'),
+         'Reliving an event does not guarantee that the memory is accurate.',
+         'Half of the altered entries were accepted, and the errors grew as more time passed.',
+         'High recognition of real entries does not mean episodic memory is accurate.',
+         [('In **Barclay and Wellman (1986)**, people recognized **94 percent** of their **real** diary entries.', []),
+          ('They also accepted **50 percent** of **altered** entries and **23 percent** of **new** entries.',
+           ['The errors grew with time, so episodic memory is not guaranteed to be accurate.'])])
+contrast('enc', 'Roediger and Karpicke (2006) vs Karpicke and Roediger (2008)', [12, 13], 8,
+         ('Roediger and Karpicke (2006)', 'After a delay, people who practiced retrieving the material remembered more than people who reread it.'),
+         ('Karpicke and Roediger (2008)', 'Dropping pairs from studying did not hurt memory after one week, and dropping pairs from testing did. Group 2 scored 81 percent and Group 3 scored 36 percent.'),
+         'Both show the testing effect. The 2006 study compares retrieval practice with rereading, and the 2008 study drops either studying or testing.',
+         'A student who practices retrieval beats one who rereads, and cutting tests hurts more than cutting study.',
+         'The 81 and 36 percent scores belong to Karpicke and Roediger (2008).',
+         [('**Roediger and Karpicke (2006)** found that **retrieval practice** beat **rereading** after a delay.', []),
+          ('**Karpicke and Roediger (2008)** found that **less testing** hurt memory and **less studying** did not.',
+           ['Both show that testing memory retrieval improves memory.'])])
+contrast('enc', 'Reminder group vs no-reminder group (Hupbach and colleagues, 2007)', [42], 8,
+         ('Reminder group', 'The reminder group recalled 36 percent of List 1 and mixed in 24 percent of the List 2 objects.'),
+         ('No-reminder group', 'The group with no reminder recalled 45 percent of List 1 and mixed in 5 percent of the List 2 objects.'),
+         'The reminder brought the List 1 memory back to mind before List 2, so new information became part of it.',
+         'The reminder group mixed far more List 2 objects into List 1, 24 percent against 5 percent.',
+         'The reminder made List 1 recall worse, not better.',
+         [('In **Hupbach and colleagues (2007)**, the **reminder group** recalled **36 percent** of List 1 and the **no-reminder group** recalled **45 percent**.', []),
+          ('The reminder group mixed in **24 percent** of the List 2 objects, against **5 percent**.',
+           ['So reactivating a memory lets new information become part of it.'])])
