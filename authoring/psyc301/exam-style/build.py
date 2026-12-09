@@ -4,7 +4,7 @@ Run from the repo root: python3 authoring/psyc301/exam-style/build.py"""
 import json, pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parents[2]
-REVISION = 'exam-style-1'
+REVISION = 'exam-style-2'
 MODULE = lambda n: 6 if n == '09' else int(n) - 1   # collection number -> module id used by the site
 
 MOVES = {

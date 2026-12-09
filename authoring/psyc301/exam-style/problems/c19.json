@@ -6,12 +6,7 @@
     "move": "predict-result",
     "topic": "Photo-taking-impairment effect",
     "stem": "Henkel (2014) led students through an art museum, where they looked at some objects and photographed others. What happened to memory for objects they photographed whole?",
-    "options": [
-      "It was better, because the photo gave a second look",
-      "It was worse, for the objects and their details",
-      "It was the same as for objects only observed",
-      "It was better only for where the objects were"
-    ],
+    "options": ["It was better, because the photo gave a second look", "It was worse, for the objects and their details", "It was the same as for objects only observed", "It was better only for where the objects were"],
     "correct": 1,
     "explain": "Photographing a whole object led people to remember fewer objects and fewer details about them and their locations. This is the photo-taking-impairment effect.",
     "traps": {
@@ -27,12 +22,7 @@
     "move": "apply-principle",
     "topic": "ChatGPT and retention",
     "stem": "Barcaui (2025) randomly assigned students to study a topic with ChatGPT or with traditional methods, then gave a surprise test weeks later. The ChatGPT group remembered less. How does Barcaui explain this?",
-    "options": [
-      "The ChatGPT group simply studied for less time",
-      "Students with AI experience were confused by the tool",
-      "The tool gave students wrong information",
-      "The tool removed the effortful work that builds lasting memory"
-    ],
+    "options": ["The ChatGPT group simply studied for less time", "Students with AI experience were confused by the tool", "The tool gave students wrong information", "The tool removed the effortful work that builds lasting memory"],
     "correct": 3,
     "explain": "Barcaui explains the result with cognitive offloading. The tool takes away desirable difficulties such as effortful retrieval, generating answers and elaboration, which are what build durable memory.",
     "traps": {
@@ -48,12 +38,7 @@
     "move": "name-the-principle",
     "topic": "Production effect",
     "stem": "MacLeod and colleagues (2010) found that words read aloud are remembered better than words read silently, but only when aloud and silent words are mixed in one list. What explanation did they give?",
-    "options": [
-      "Producing a word makes its memory distinctive",
-      "Reading aloud makes processing deeper",
-      "Reading aloud matches the test conditions",
-      "Reading aloud adds more study time"
-    ],
+    "options": ["Producing a word makes its memory distinctive", "Reading aloud makes processing deeper", "Reading aloud matches the test conditions", "Reading aloud adds more study time"],
     "correct": 0,
     "explain": "Saying a word adds unique information to its memory, so it is more distinctive. At test that extra information helps a person tell the produced words apart from the other items.",
     "traps": {
@@ -69,12 +54,7 @@
     "move": "model-vs-finding",
     "topic": "Prototype abstraction",
     "stem": "Posner and Keele (1968) taught people to sort distortions of dot patterns without ever showing the prototype patterns. Which test result supports the idea that people abstracted the prototype?",
-    "options": [
-      "The unseen prototype was classified worse than studied patterns",
-      "The unseen prototype was classified about like new distortions",
-      "The unseen prototype was classified about as well as studied patterns",
-      "The studied patterns were classified worse than new distortions"
-    ],
+    "options": ["The unseen prototype was classified worse than studied patterns", "The unseen prototype was classified about like new distortions", "The unseen prototype was classified about as well as studied patterns", "The studied patterns were classified worse than new distortions"],
     "correct": 2,
     "explain": "A pattern never seen should be hard to classify unless its central tendency was stored. The unseen prototype did about as well as the studied patterns and better than new distortions, so the prototype was abstracted during learning.",
     "traps": {
@@ -90,12 +70,7 @@
     "move": "predict-result",
     "topic": "Familiarity misattribution",
     "stem": "In İnan and Tekman (2022), a verb was flashed before each childhood event, either too briefly to see or long enough to see. When did a matching verb raise people's confidence that the event had happened to them?",
-    "options": [
-      "Only when the verb was seen",
-      "Only when the verb was unseen",
-      "When the verb was seen or unseen",
-      "Never, because memory of one's past is fixed"
-    ],
+    "options": ["Only when the verb was seen", "Only when the verb was unseen", "When the verb was seen or unseen", "Never, because memory of one's past is fixed"],
     "correct": 1,
     "explain": "An unseen matching verb made the event feel familiar, and people credited that feeling to their own past. When they could see the verb, they knew where the familiarity came from, so it had no effect.",
     "traps": {
@@ -111,12 +86,7 @@
     "move": "close-concepts",
     "topic": "Memory search",
     "stem": "In Sternberg (1966), reaction time rose in a straight line as the memory set grew, and the slope was the same for yes and no answers. What kind of search does this show?",
-    "options": [
-      "Parallel, comparing all items at once",
-      "Serial and self-terminating, stopping at a match",
-      "Serial and exhaustive, checking every item",
-      "Direct access, with no comparison needed"
-    ],
+    "options": ["Parallel, comparing all items at once", "Serial and self-terminating, stopping at a match", "Serial and exhaustive, checking every item", "Direct access, with no comparison needed"],
     "correct": 2,
     "explain": "Each added item costs the same extra time, so items are compared one at a time. Since yes answers took just as long per item as no answers, people kept checking every item even after finding a match.",
     "traps": {
@@ -132,12 +102,7 @@
     "move": "exception-to-rule",
     "topic": "Prior knowledge in memory aging",
     "stem": "Chen and colleagues (2022) had adults judge whether an object was likely or unlikely in a scene, then gave a surprise recognition test with exact images and similar lures. What happened for pairs judged congruent with prior knowledge?",
-    "options": [
-      "More correct recognition and more false memories",
-      "More correct recognition and fewer false memories",
-      "Less correct recognition and fewer false memories",
-      "No change, because prior knowledge fades with age"
-    ],
+    "options": ["More correct recognition and more false memories", "More correct recognition and fewer false memories", "Less correct recognition and fewer false memories", "No change, because prior knowledge fades with age"],
     "correct": 0,
     "explain": "Congruent pairs were recognized more, but they also drew more false memories, especially in middle-aged and older adults. Prior knowledge is a double-edged sword, and older adults rely on it more.",
     "traps": {
@@ -153,18 +118,525 @@
     "move": "predict-result",
     "topic": "Reversing rich false memories",
     "stem": "Oeberst and colleagues (2021) planted rich false memories of childhood events and then used source sensitization and false memory sensitization. What happened to false memories and true memories?",
-    "options": [
-      "Both false and true memories dropped sharply",
-      "False memories dropped but true memories rose",
-      "Neither changed, because planted memories feel as real as true ones",
-      "False memories returned to early levels and true memories barely changed"
-    ],
+    "options": ["Both false and true memories dropped sharply", "False memories dropped but true memories rose", "Neither changed, because planted memories feel as real as true ones", "False memories returned to early levels and true memories barely changed"],
     "correct": 3,
     "explain": "The two techniques reversed the build-up of false memories back to the level of the first interview, while true memories were barely affected. False memories depend on the context of remembering and can be undone without harming true ones.",
     "traps": {
       "0": "Teaching people to doubt their memories sounds like it should make them doubt everything. But true memories held up.",
       "1": "It gets the false memories right and adds an extra benefit. The finding was that true memories were barely affected, not that they grew.",
       "2": "Rich false memories can feel vivid, so they might seem permanent. The study showed they could be reversed, and a year later most people rejected the false events."
+    }
+  },
+  {
+    "id": "c19-09",
+    "collection": "19",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Levels of processing",
+    "stem": "A student has a list of new vocabulary words to learn. According to levels of processing theory, which way of studying should give the best memory on a surprise test?",
+    "options": ["Thinking about what each word means", "Counting the letters in each word", "Noting the typeface of each word", "Reading each word over many times"],
+    "correct": 0,
+    "explain": "Craik and Lockhart (1972) said memory depends on depth of processing, from shallow physical features to deep meaning. Thinking about meaning is the deepest of these, so it gives the best memory.",
+    "traps": {
+      "1": "Counting letters keeps attention on the word, so it can feel like careful study. But it is about physical features, which is shallow processing.",
+      "2": "Typeface was one of the questions Craik and Tulving (1975) used. It is the shallowest kind of question and gave the worst memory.",
+      "3": "Repetition feels like hard work. But the theory says depth matters, not simply how long a word is studied."
+    }
+  },
+  {
+    "id": "c19-10",
+    "collection": "19",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Depth versus study time",
+    "stem": "In further levels of processing experiments, one task was shallow but hard and took a long time, and another was deep but easy and quick. Which gave better memory?",
+    "options": ["The hard shallow task", "The easy deep task", "Both equally, since the effort was similar", "Neither, since a surprise test removes the difference"],
+    "correct": 1,
+    "explain": "The hard shallow task took longer and still gave worse memory than the easy deep task. So study time was not the cause, and depth of processing was.",
+    "traps": {
+      "0": "More time and effort usually seem to help memory. Here the extra time went to physical features, so it did not help.",
+      "2": "Similar effort sounds like it should even things out. But the kind of processing mattered, not the amount of effort.",
+      "3": "Craik and Tulving (1975) used surprise memory tests, and deeper questions still gave better memory."
+    }
+  },
+  {
+    "id": "c19-11",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Yes answers and elaboration",
+    "stem": "In Craik and Tulving (1975), words that got a yes answer to the question about them were remembered better than words that got a no answer. Which idea fits this best?",
+    "options": ["More time spent on the word", "Encoding specificity", "Elaboration of meaning", "The production effect"],
+    "correct": 2,
+    "explain": "A yes answer ties the word into the meaning of the question, so the word is elaborated more. This fits the idea that elaboration of meaning helps memory.",
+    "traps": {
+      "0": "Time is the obvious alternative. But study time was ruled out as the cause in these experiments.",
+      "1": "Encoding specificity is also about encoding, so the shared word tempts. It concerns whether retrieval cues match the encoding, not yes versus no answers.",
+      "3": "The production effect comes from saying words aloud. Answering a question about a word is not the same as producing it."
+    }
+  },
+  {
+    "id": "c19-12",
+    "collection": "19",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Encoding specificity",
+    "stem": "A woman cannot recall the name of a song she learned at summer camp until a friend hums the tune that always went with it at camp. Which principle explains why the tune works as a cue?",
+    "options": ["Levels of processing", "The production effect", "Prototype abstraction", "Encoding specificity"],
+    "correct": 3,
+    "explain": "Tulving and Thomson (1973) said what is stored depends on how an item is encoded, and that decides which cues will work. The tune was part of how the name was encoded, so it brings the name back.",
+    "traps": {
+      "0": "Levels of processing is also about encoding, so the shared word tempts. But it is about how deeply something was processed, not whether a cue matches the encoding.",
+      "1": "Humming makes a sound, which suggests the production effect. But that effect is about saying a word aloud at study, not about a cue at recall.",
+      "2": "Prototype abstraction is about forming the central tendency of a category. It does not explain why one cue brings back one memory."
+    }
+  },
+  {
+    "id": "c19-13",
+    "collection": "19",
+    "difficulty": 9,
+    "move": "exception-to-rule",
+    "topic": "Recognition failure of recallable words",
+    "stem": "In Tulving and Thomson (1973), people studied target words with weakly related cue words. Later, some failed to recognize a target they had produced themselves as an associate of another word. What happened when they were given the original weak cue?",
+    "options": ["They often recalled the target they had not recognized", "They still could not retrieve the target, since it was not recognized", "They recalled it only if the weak cue was also strongly related", "They recognized the target but could not recall it"],
+    "correct": 0,
+    "explain": "People often recalled the very words they had failed to recognize, once the weak study cue was given. This recognition failure of recallable words shows a cue works when it was part of the original encoding.",
+    "traps": {
+      "1": "It seems that a word you cannot recognize cannot be in memory at all. But the weak study cue still brought it back.",
+      "2": "A strong general relation seems like what makes a cue work. The finding was that the weak cue worked because it was present at encoding.",
+      "3": "This flips the pattern. Recognition is what failed, and recall with the study cue is what worked."
+    }
+  },
+  {
+    "id": "c19-14",
+    "collection": "19",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Cue strength and encoding",
+    "stem": "After studying a target word with a weakly related cue, people are tested with either that weak cue or a strongly related word that was not present at study. Which cue helps recall more, and why?",
+    "options": ["The strong word, because it is more closely related in general", "The weak cue, because it was part of the original encoding", "Both equally, because both are related to the target", "The strong word, because deeper meaning helps retrieval"],
+    "correct": 1,
+    "explain": "Tulving and Thomson (1973) found the strongly related word helped recall less than the weak cue that had been present at study. A cue works when it was part of the original encoding.",
+    "traps": {
+      "0": "Strong associates seem like better reminders, which is the everyday intuition. But that general strength did not help as much as the cue present at study.",
+      "2": "Being related in some way is not enough. What mattered was whether the cue was there when the item was encoded.",
+      "3": "This borrows the levels of processing idea that meaning helps. But encoding specificity is about matching the encoding, not about depth."
+    }
+  },
+  {
+    "id": "c19-15",
+    "collection": "19",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Conjunction fallacy",
+    "stem": "A friend says it is more likely that the new neighbor is a chef who grows his own herbs than that he is a chef. What error is the friend making?",
+    "options": ["Encoding specificity", "Familiarity misattribution", "The conjunction fallacy", "A framing effect"],
+    "correct": 2,
+    "explain": "Judging A and B together as more likely than A alone is the conjunction fallacy. A combination can never be more likely than either of its parts.",
+    "traps": {
+      "0": "Encoding specificity is about retrieval cues matching encoding. It says nothing about judging probability.",
+      "1": "Familiarity misattribution is crediting fluent processing to a past experience. No memory of the past is being judged here.",
+      "3": "Framing is about how an equivalent choice is worded. Here the friend compares two different statements, one inside the other."
+    }
+  },
+  {
+    "id": "c19-16",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Heuristics",
+    "stem": "Shafir, Smith, and Osherson (1990) found that people sometimes rated a combination of professions or activities as more likely than one part of it. What does this point to about how people judge probability?",
+    "options": ["They follow probability rules but misread the question", "They combine the parts by the rules of probability", "They avoid risk when outcomes are gains", "They use heuristics that trade accuracy for speed"],
+    "correct": 3,
+    "explain": "A combination is never more likely than one of its parts, so following probability rules would not produce this error. The pattern points to heuristics, which are usually good enough but sometimes wrong.",
+    "traps": {
+      "0": "Misreading is a tempting excuse that keeps people rational. But the finding is taken as evidence for heuristics, not for correct rules applied to a misread question.",
+      "1": "Combining the parts by the rules would always make the combination less likely. That is the opposite of the error people made.",
+      "2": "Avoiding risk with gains is a framing result about decisions. It is not about judging how likely a combination is."
+    }
+  },
+  {
+    "id": "c19-17",
+    "collection": "19",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Probability of combinations",
+    "stem": "A weather report says rain tomorrow is unlikely. A listener feels that rain together with thunder is fairly likely, because thunder is common this time of year. Which statement must be true by the rules of probability?",
+    "options": ["Rain with thunder is no more likely than rain", "Rain with thunder can beat rain if thunder is common", "Rain with thunder is exactly as likely as thunder", "Thunder must be less likely than rain"],
+    "correct": 0,
+    "explain": "Every case of rain with thunder is also a case of rain, so the combination is never more likely than rain alone. Rating it higher is the conjunction fallacy, however common thunder is.",
+    "traps": {
+      "1": "A common second part feels like it should raise the chance. But adding any second condition can only keep the chance the same or lower it.",
+      "2": "The combination is limited by both parts, but it need not equal either one. It can be less likely than thunder.",
+      "3": "Nothing in the rules ranks thunder alone against rain alone. Only the combination is limited by its parts."
+    }
+  },
+  {
+    "id": "c19-18",
+    "collection": "19",
+    "difficulty": 4,
+    "move": "predict-result",
+    "topic": "Sleep spikes and memory",
+    "stem": "Lambert and colleagues (2020) counted epileptic spikes in the hippocampus of patients during NREM sleep. Patients with more spikes during sleep tended to show what over the following week?",
+    "options": ["Better verbal memory", "Poorer verbal memory", "Poorer visual memory only", "No change in any memory"],
+    "correct": 1,
+    "explain": "More hippocampal spikes during sleep went with poorer verbal memory over the week. Visual memory showed no clear effect.",
+    "traps": {
+      "0": "Extra brain activity during sleep can sound like extra memory work. But these epileptic spikes went with worse memory, not better.",
+      "2": "Memory for images is a natural guess for a hippocampus study. But visual memory showed no clear effect, and verbal memory was the one affected.",
+      "3": "A null result is tempting when patients are tested a week later. But the link with verbal memory was found."
+    }
+  },
+  {
+    "id": "c19-19",
+    "collection": "19",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Timing of spikes",
+    "stem": "In Lambert and colleagues (2020), which result shows that the timing of hippocampal spikes matters, not just how many a patient has?",
+    "options": ["Seizures were the strongest factor in memory", "Visual memory showed no clear effect", "Spikes in sleep went with poorer memory, spikes while awake did not", "Spikes were counted with electrodes inside the brain"],
+    "correct": 2,
+    "explain": "Only spikes during NREM sleep went with poorer verbal memory, while spikes while awake did not. So when the spikes happen matters, which fits sleep being when memories are thought to move to the neocortex.",
+    "traps": {
+      "0": "Seizures being the strongest factor is a real result. But it compares seizures with spikes, not sleep with waking.",
+      "1": "This is also a real result, but it is about the kind of memory, not the timing of the spikes.",
+      "3": "Electrodes are how the spikes were measured. A method cannot show that timing matters."
+    }
+  },
+  {
+    "id": "c19-20",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Interrupted transfer",
+    "stem": "According to Lambert and colleagues (2020), why might hippocampal spikes during NREM sleep harm long-term memory?",
+    "options": ["They block rehearsal of words during the day", "They make memories less distinctive at study", "They cause familiarity to be credited to the past", "They may interrupt transfer from hippocampus to neocortex"],
+    "correct": 3,
+    "explain": "NREM sleep is when memories are thought to move from the hippocampus to the neocortex. Spikes at that time may interrupt the transfer, so consolidation suffers.",
+    "traps": {
+      "0": "Rehearsal is an everyday idea of how memories are kept. But the spikes in question happen during sleep, not while people are studying.",
+      "1": "Distinctiveness explains the production effect at study. The spikes act after study, during consolidation.",
+      "2": "Misattributed familiarity is about judging one's past from fluent processing. It is not about storing new memories during sleep."
+    }
+  },
+  {
+    "id": "c19-21",
+    "collection": "19",
+    "difficulty": 5,
+    "move": "predict-result",
+    "topic": "Reworded vignettes",
+    "stem": "Binz and Schulz (2023) gave GPT-3 classic vignettes such as the Linda problem and the Wason card task. What happened when these vignettes were changed in small ways?",
+    "options": ["Small rewordings led it astray", "It answered better than before", "It answered exactly the same", "It refused to answer"],
+    "correct": 0,
+    "explain": "On the classic versions GPT-3 answered correctly or made human-like mistakes. Small rewordings led it astray, so its success on the familiar versions did not carry over.",
+    "traps": {
+      "1": "Clearer wording might seem like it should help. But the changes made GPT-3 worse, not better.",
+      "2": "A rule-following system might be expected to ignore small wording changes. GPT-3 did not, and small changes led it astray.",
+      "3": "Nothing suggests GPT-3 stopped answering. It answered but went wrong."
+    }
+  },
+  {
+    "id": "c19-22",
+    "collection": "19",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Limits of GPT-3",
+    "stem": "GPT-3 made decent decisions on new tasks, beat people in a bandit task and showed model-based learning, but it showed no directed exploration and failed at causal reasoning. What did Binz and Schulz (2023) conclude from this mix?",
+    "options": ["GPT-3 already matches human cognition in every area", "A model that only reads text may need to interact with the world", "GPT-3 only copies answers from its training text", "Language models cannot make decisions at all"],
+    "correct": 1,
+    "explain": "GPT-3 did well on some tasks but lacked directed exploration and causal reasoning. The authors argue that a model that only passively reads text may need to interact with the world to match human cognition.",
+    "traps": {
+      "0": "Beating people in a bandit task is impressive, which makes this tempting. But the failures at exploration and causal reasoning rule it out.",
+      "2": "The rewording problem makes copying seem likely. But on newly generated tasks that could not be in its text it still made decent decisions.",
+      "3": "This ignores the decent decisions GPT-3 made on new tasks. It went wrong in specific areas, not in all decision making."
+    }
+  },
+  {
+    "id": "c19-23",
+    "collection": "19",
+    "difficulty": 9,
+    "move": "model-vs-finding",
+    "topic": "Newly generated tasks",
+    "stem": "A critic says GPT-3 only looked human on the Linda problem because that problem appears in its training text. Which part of Binz and Schulz (2023) best answers this worry?",
+    "options": ["Its human-like mistake on the Linda problem", "Its correct answer on the Wason card task", "Tests on newly generated tasks that could not be in its text", "Its intuitive wrong answers on the cognitive reflection test"],
+    "correct": 2,
+    "explain": "Classic vignettes may be in the training text, so success on them could come from the text. On newly generated tasks GPT-3 still made decent choices and showed human biases such as the framing effect, which copying could not explain.",
+    "traps": {
+      "0": "The Linda mistake is the very result being questioned. It cannot answer a worry about itself.",
+      "1": "The Wason task is also a classic vignette, so it has the same problem. It could appear in the training text too.",
+      "3": "The cognitive reflection test is another classic item. Results on it face the same doubt."
+    }
+  },
+  {
+    "id": "c19-24",
+    "collection": "19",
+    "difficulty": 3,
+    "move": "predict-result",
+    "topic": "Animals and color",
+    "stem": "In Kelemen and Bloom (1994), adults grouped simple colored circles. When the circles were described as microscopic animals, which match did people choose more often?",
+    "options": ["The size match", "Neither, they grouped at random", "The match closest on the page", "The color match"],
+    "correct": 3,
+    "explain": "People chose the color match more often when the circles were animals and the size match more often when they were machines. What the circles were said to be decided which feature counted.",
+    "traps": {
+      "0": "Size was the favored match for machines. Applying it to animals mixes up the two conditions.",
+      "1": "Simple shapes might seem to give nothing to go on. But choices followed the description, not chance.",
+      "2": "Closeness on the page is a purely perceptual cue. The study showed that knowledge, not only perception, guided grouping."
+    }
+  },
+  {
+    "id": "c19-25",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Domain-specific knowledge",
+    "stem": "In Kelemen and Bloom (1994), the same circles were grouped differently when called animals than when called machines. What does this show about categorization?",
+    "options": ["Domain knowledge guides even simple categorization", "Categorization rests only on perceptual similarity", "People abstract a prototype from every set of examples", "Fluent processing is credited to past experience"],
+    "correct": 0,
+    "explain": "The circles looked the same in both cases, so perceptual similarity cannot explain the difference. Background knowledge about animals and machines decided which dimension counted.",
+    "traps": {
+      "1": "Simple circles seem to leave only looks to go on. But the same looks led to different groupings.",
+      "2": "Prototype abstraction is about forming the central tendency of a category, as in Posner and Keele (1968). It does not explain why the description changed the choice.",
+      "3": "This is the familiarity misattribution hypothesis from İnan and Tekman (2022). It is about memory for the past, not about grouping objects."
+    }
+  },
+  {
+    "id": "c19-26",
+    "collection": "19",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Children's categorization",
+    "stem": "Children often group objects differently from adults. Which interpretation do Kelemen and Bloom (1994) suggest for this?",
+    "options": ["Children pay weaker attention to objects", "Children may have less domain knowledge", "Children rely more on prior knowledge than adults", "Children cannot see differences in color and size"],
+    "correct": 1,
+    "explain": "Even simple categorization is guided by domain-specific knowledge. So children's different choices may reflect less knowledge rather than weaker attention.",
+    "traps": {
+      "0": "Weaker attention is the usual explanation for children's different choices. The study points to knowledge as the better explanation.",
+      "2": "Heavier reliance on prior knowledge belongs to older adults in Chen and colleagues (2022). Children have less knowledge to rely on.",
+      "3": "Nothing suggests children cannot see the features. The question is which feature they treat as important."
+    }
+  },
+  {
+    "id": "c19-27",
+    "collection": "19",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Production effect between groups",
+    "stem": "One group reads a whole word list aloud, and another group reads the same list silently. Based on MacLeod and colleagues (2010), how should the groups compare on a recognition test?",
+    "options": ["A clear advantage for the aloud group", "A clear advantage for the silent group", "No clear advantage for the aloud group", "An advantage for the aloud group on later words only"],
+    "correct": 2,
+    "explain": "MacLeod and colleagues (2010) found the advantage when aloud and silent words were mixed in one list, but not when whole lists were read one way. Distinctiveness helps when produced words can be told apart from other items.",
+    "traps": {
+      "0": "If saying words aloud helps, it seems a whole aloud list should be best. But the advantage did not appear between groups.",
+      "1": "Silent reading did not win either. The advantage disappeared rather than reversed.",
+      "3": "Nothing in the production effect depends on where a word falls in the list. It depends on whether produced and silent words are mixed."
+    }
+  },
+  {
+    "id": "c19-28",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "What counts as production",
+    "stem": "MacLeod and colleagues (2010) compared different ways of responding to some words in a mixed list. Which response gave a memory advantage like reading aloud?",
+    "options": ["Making the same repeated response to each word", "Reading the words silently", "Looking at the words for longer", "Mouthing the words"],
+    "correct": 3,
+    "explain": "Mouthing the words helped, but making the same repeated response did not. A response helps when it adds unique information about each word, which makes its memory distinctive.",
+    "traps": {
+      "0": "Any action at study might seem to help. But a repeated identical response adds nothing unique to each word.",
+      "1": "Silent reading is the comparison condition that produced words beat.",
+      "2": "Extra time is not what the production effect is about. Producing the word is what adds unique information."
+    }
+  },
+  {
+    "id": "c19-29",
+    "collection": "19",
+    "difficulty": 3,
+    "move": "predict-result",
+    "topic": "Memory search",
+    "stem": "In the task of Sternberg (1966), a person holds a memory set and decides whether a probe was in it. What happens to reaction time as the memory set gets bigger?",
+    "options": ["It rises in a straight line", "It stays the same", "It rises at first and then levels off", "It falls as practice builds"],
+    "correct": 0,
+    "explain": "Each extra item adds the same amount of time, so reaction time rises in a straight line with set size.",
+    "traps": {
+      "1": "If all items could be checked at once, set size would not matter. But each added item cost extra time.",
+      "2": "A rise that levels off would mean later items cost less. The cost per item stayed the same.",
+      "3": "Practice is not what changes with set size. Larger sets took longer, not shorter."
+    }
+  },
+  {
+    "id": "c19-30",
+    "collection": "19",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Exhaustive search",
+    "stem": "Suppose people searched short-term memory one item at a time but stopped as soon as they found a match. How would yes and no answers compare as the set grows, and what did Sternberg (1966) find?",
+    "options": ["Both would rise equally, which is what was found", "Yes answers would rise more slowly, but the slopes were the same", "No answers would rise more slowly, which is what was found", "Neither would rise, but both rose"],
+    "correct": 1,
+    "explain": "A search that stops at a match finds a present probe partway through the set, so yes answers would grow more slowly than no answers, which must check every item. Sternberg (1966) found the same slope for both, so the search is exhaustive.",
+    "traps": {
+      "0": "Equal slopes were indeed found. But a search that stops at a match predicts unequal slopes, so equal slopes count against stopping.",
+      "2": "This reverses the logic. A no answer always needs every item checked, so it cannot rise more slowly than a yes answer.",
+      "3": "A rise was found, and both kinds of serial search predict one. The real test is whether yes and no answers rise at the same rate."
+    }
+  },
+  {
+    "id": "c19-31",
+    "collection": "19",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Prototype abstraction",
+    "stem": "A child sees many different drawings of fish, never the same one twice. Later she quickly sorts a new, very typical fish drawing as a fish. Which idea from Posner and Keele (1968) fits this?",
+    "options": ["Encoding specificity", "Domain-specific knowledge", "Prototype abstraction", "The production effect"],
+    "correct": 2,
+    "explain": "Posner and Keele (1968) found that people abstract the prototype, the central tendency of the examples, while learning them. A very typical new example is close to that prototype, so it is sorted easily.",
+    "traps": {
+      "0": "Encoding specificity is about a cue matching the original encoding. The typical fish was never seen, so it could not match any one encoding.",
+      "1": "Knowledge does guide categorization in Kelemen and Bloom (1994). But here the point is that a central tendency was formed from the examples.",
+      "3": "The production effect is about saying words aloud. Nothing was produced here."
+    }
+  },
+  {
+    "id": "c19-32",
+    "collection": "19",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Testing prototype abstraction",
+    "stem": "Which test result would have gone against the claim of Posner and Keele (1968) that people abstract the prototype during learning?",
+    "options": ["The unseen prototype classified as well as studied patterns", "Studied patterns classified well", "New distortions classified worse than studied patterns", "The unseen prototype classified no better than new distortions"],
+    "correct": 3,
+    "explain": "If a prototype had been abstracted, the unseen prototype should be easier to classify than new distortions. Doing no better than new distortions would mean nothing central was stored.",
+    "traps": {
+      "0": "This is the actual finding, and it supports abstraction.",
+      "1": "Good memory for studied patterns is expected under any account, so it cannot decide the question.",
+      "2": "New distortions doing worse than studied ones is expected too. It does not count against abstraction."
+    }
+  },
+  {
+    "id": "c19-33",
+    "collection": "19",
+    "difficulty": 5,
+    "move": "predict-result",
+    "topic": "Suggestion and false memories",
+    "stem": "Oeberst and colleagues (2021) interviewed people three times about childhood events that never happened, with either minimal or massive suggestion. What happened to false memories across the interviews?",
+    "options": ["They grew, most under massive suggestion", "They faded, because the events never happened", "They grew equally under both kinds of suggestion", "They appeared only under massive suggestion"],
+    "correct": 0,
+    "explain": "False memories grew across the three interviews, and massive suggestion produced more of them. So repeated suggestive interviews build up rich false memories.",
+    "traps": {
+      "1": "It seems events that never happened should not take hold in memory. But false memories grew across the interviews.",
+      "2": "This gets the growth right but misses the effect of suggestion strength. Massive suggestion produced more.",
+      "3": "Massive suggestion produced the most false memories, but not all of them. They grew with minimal suggestion too."
+    }
+  },
+  {
+    "id": "c19-34",
+    "collection": "19",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "False memories can be undone",
+    "stem": "About a year after the study by Oeberst and colleagues (2021), and after a full debriefing, most people rejected the false events. Which conclusion fits the whole study best?",
+    "options": ["False memories once formed are permanent", "False memories depend on the context of remembering and can be undone", "Reversal methods erase true memories along with false ones", "Only people given minimal suggestion could reject the false events"],
+    "correct": 1,
+    "explain": "The false memories built up with suggestive interviews, were reversed by sensitization and were mostly rejected a year later. So false memories depend on the context of remembering and can be undone without harming true memories.",
+    "traps": {
+      "0": "Rich false memories can feel as real as true ones, so they seem permanent. But they were reversed and later rejected.",
+      "2": "It seems any method that undoes false memories would hit true ones too. But true memories were barely affected.",
+      "3": "Nothing limited rejection to the minimal suggestion group. Most people rejected the false events."
+    }
+  },
+  {
+    "id": "c19-35",
+    "collection": "19",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Zooming in",
+    "stem": "In Henkel (2014), some people photographed only one part of an object by zooming in. How was their memory for parts of the object outside the frame?",
+    "options": ["Impaired, because those parts were never photographed", "Impaired for details but not for the object", "Not impaired, since zooming removed the cost even there", "Better than for the photographed part"],
+    "correct": 2,
+    "explain": "Zooming in on one part removed the photo-taking-impairment effect, even for parts outside the frame. The extra attention and processing of focused photographing cancelled the cost.",
+    "traps": {
+      "0": "If memory worked like the camera, unframed parts would be lost, which is why this tempts. But memory for those parts was not impaired.",
+      "1": "Photographing a whole object did impair memory for details. Zooming in removed that impairment.",
+      "3": "Nothing put the unframed parts above the photographed part. The impairment was removed, not reversed."
+    }
+  },
+  {
+    "id": "c19-36",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "apply-principle",
+    "topic": "Photos on a visit",
+    "stem": "A tourist wants to remember a statue she sees in a museum. Based on Henkel (2014), which way of taking a photo is least likely to hurt her memory of it?",
+    "options": ["Snapping the whole statue in one shot", "Taking several shots of the whole statue", "Photographing the whole statue from far away", "Zooming in to photograph one detail"],
+    "correct": 3,
+    "explain": "Photographing a whole object impaired memory for it. Zooming in on a part adds attention and processing, which cancels the cost.",
+    "traps": {
+      "0": "One quick shot feels harmless. But photographing the whole object is what produced the impairment.",
+      "1": "More photos seem like a better record. But each shot is still of the whole object, the kind of photo that impaired memory.",
+      "2": "Distance does not change the point. It is still a photo of the whole object."
+    }
+  },
+  {
+    "id": "c19-37",
+    "collection": "19",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Ambiguous pairs",
+    "stem": "In Chen and colleagues (2022), some object and scene pairs were more ambiguous, neither clearly likely nor clearly unlikely. What did these pairs do to memory?",
+    "options": ["Raised both true and false memory at every age", "Raised true memory only", "Raised false memory only in older adults", "Lowered both true and false memory"],
+    "correct": 0,
+    "explain": "More ambiguous pairs raised both true and false memory at every age. The age difference in false memories belonged to pairs judged congruent.",
+    "traps": {
+      "1": "Better recognition is one side of the result. False memories went up too.",
+      "2": "Older adults showed more false memories for congruent pairs, which is the familiar age result. For ambiguous pairs the rise happened at every age.",
+      "3": "This is the reverse. Both kinds of memory went up."
+    }
+  },
+  {
+    "id": "c19-38",
+    "collection": "19",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Double-edged sword",
+    "stem": "An older man visits a friend's kitchen. Later he correctly remembers a toaster on the counter, but he also says he saw a kettle that was not there. Which idea from Chen and colleagues (2022) explains both?",
+    "options": ["Taking photos impairs memory for objects", "Prior knowledge helps recognition but invites errors", "Suggestion plants rich false memories", "Unseen primes raise confidence about the past"],
+    "correct": 1,
+    "explain": "Knowledge of what belongs in a kitchen supports correct memory and also produces knowledge-consistent errors. Older adults rely on prior knowledge more, so both effects are stronger for them.",
+    "traps": {
+      "0": "The photo-taking-impairment effect is about memory after photographing objects. No photos were taken here.",
+      "2": "Rich false memories in Oeberst and colleagues (2021) were built through suggestive interviews. No one suggested the kettle.",
+      "3": "Unseen primes raised confidence in İnan and Tekman (2022), but nothing was flashed before this memory."
+    }
+  },
+  {
+    "id": "c19-39",
+    "collection": "19",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Seen primes",
+    "stem": "In İnan and Tekman (2022), why does the familiarity misattribution hypothesis expect a seen matching verb to have no effect on confidence about a childhood event?",
+    "options": ["Seen verbs are processed less fluently than unseen ones", "Seen verbs plant a rich false memory instead", "People know where the fluency came from, so they do not credit it to the past", "Seen verbs are forgotten before the event appears"],
+    "correct": 2,
+    "explain": "The hypothesis says fluency is credited to past experience only when its real source is unknown. When the verb is seen, people know the source, so the fluency is not taken as a sign that the event happened.",
+    "traps": {
+      "0": "Seeing a word clearly might seem to change how fluent it feels. But the account turns on awareness of the source, not on the amount of fluency.",
+      "1": "False memories planted by suggestion come from Oeberst and colleagues (2021). A briefly shown verb is not a suggestive interview.",
+      "3": "Forgetting is not what the account relies on. The point is that a known source explains the fluency away."
+    }
+  },
+  {
+    "id": "c19-40",
+    "collection": "19",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Study time and ChatGPT",
+    "stem": "The ChatGPT group in Barcaui (2025) also studied for less time. A critic says that alone is why they remembered less. Which finding goes against the critic?",
+    "options": ["The ChatGPT group studied for less time", "Prior AI experience did not protect students", "The test was a surprise given weeks later", "The gap remained when study time was taken into account"],
+    "correct": 3,
+    "explain": "If less study time explained everything, the gap would vanish once study time was taken into account. It remained, so studying with ChatGPT itself went with lower retention.",
+    "traps": {
+      "0": "This is the fact the critic relies on. It supports the worry rather than answering it.",
+      "1": "This is a real finding, but it is about experience with AI, not about study time.",
+      "2": "A delayed surprise test is part of the method. It does not separate study time from the tool."
     }
   }
 ]

@@ -158,5 +158,485 @@
       "1": "Students who spot the trap in the first option may flip the order and think it is safe. The rule works the same way in either order, so a combination cannot beat birdwatcher alone.",
       "3": "It sounds careful and avoids saying more likely. But the two are equal only if every accountant birdwatches, so it does not have to be true."
     }
+  },
+  {
+    "id": "c13-11",
+    "collection": "13",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Decisions and reasoning",
+    "stem": "Ana sees dark clouds and concludes that it will probably rain. So she chooses to take the bus instead of riding her bike. Which part is the decision?",
+    "options": ["Choosing the bus over the bike", "Concluding that it will rain", "Seeing the dark clouds", "Both steps, since they are one process"],
+    "correct": 0,
+    "explain": "A decision is a choice between alternatives. Ana's conclusion about rain is reasoning, and it feeds the decision to take the bus.",
+    "traps": {
+      "1": "This step comes first and shapes the choice, so it feels like the decision. But drawing a conclusion is reasoning, while a decision is a choice between alternatives.",
+      "2": "The clouds start everything, which makes them seem important. Seeing them is an observation that supplies evidence, not a choice.",
+      "3": "The two steps happen together, so they can blur into one. They can work together without being the same process."
+    }
+  },
+  {
+    "id": "c13-12",
+    "collection": "13",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Inductive reasoning",
+    "stem": "A scientist measures sleep in 200 people, sees that those who slept less remembered less, and concludes that sleep helps memory. What kind of reasoning is this, and how certain is the conclusion?",
+    "options": ["Inductive, so it is definitely true", "Inductive, so probably but not definitely true", "A heuristic, so it is probably wrong", "Representativeness, so it ignores the evidence"],
+    "correct": 1,
+    "explain": "Inductive reasoning draws conclusions from observations and is the basis of scientific investigations. The conclusions are probably, but not definitely, true, because the evidence supports the inference without guaranteeing it.",
+    "traps": {
+      "0": "Careful data feel like proof. But inductive conclusions go beyond the cases observed, so they are only probably true.",
+      "2": "Heuristics can lead to errors, which makes this tempting. But the scientist drew a conclusion from collected data, and heuristics are usually right anyway.",
+      "3": "Representativeness is a familiar term from judgment. It is about judging category membership by resemblance, and this scientist reasoned from evidence."
+    }
+  },
+  {
+    "id": "c13-13",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Quality of observations",
+    "stem": "A biologist has seen thousands of white swans and concludes that all swans are white. Then she clearly observes a single black swan. What happens to her conclusion?",
+    "options": ["It stays mostly true, since thousands outweigh one", "It needs many more black swans before it changes", "One clear observation shows it is false", "It becomes stronger because it was tested"],
+    "correct": 2,
+    "explain": "The strength of an inductive argument depends on the representativeness, number and quality of observations. One high-quality observation can carry great weight, so a single black swan defeats the claim that all swans are white.",
+    "traps": {
+      "0": "More observations usually mean more support, so the count seems decisive. But quality matters too, and one clear black swan contradicts the claim that every swan is white.",
+      "1": "Waiting for more data sounds careful. The claim is about every swan, so a single clear exception already settles it.",
+      "3": "Testing a claim feels like it adds support. This test failed, so it weakens the claim instead."
+    }
+  },
+  {
+    "id": "c13-14",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "Representative observations",
+    "stem": "A student surveys 500 people at one gym and concludes that most adults in the city exercise every day. What is the main weakness of this inductive argument?",
+    "options": ["500 people is too few to conclude anything", "Inductive conclusions are never useful", "The student relied on a heuristic instead of data", "The people observed do not reflect the whole city"],
+    "correct": 3,
+    "explain": "Representativeness concerns how well the observed cases reflect the group being described. People at a gym leave out much of the variation among city adults, so the conclusion is less secure.",
+    "traps": {
+      "0": "Number of observations is a real factor, so it is the easy target. But 500 is a lot, and the main problem is who was observed.",
+      "1": "Induction never gives certainty, which can sound like it is useless. Science is built on it, so this goes too far.",
+      "2": "Heuristics are shortcuts that skip evidence, which sounds like a flaw. This student collected data, so the flaw is in the sample, not a shortcut."
+    }
+  },
+  {
+    "id": "c13-15",
+    "collection": "13",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Heuristics",
+    "stem": "Ravi always picks the restaurant with the longest line, figuring a crowd means good food. Usually this works, but one night the food is bad. What best describes his rule?",
+    "options": ["A heuristic that is often right but not foolproof", "Expected utility theory applied with full information", "An illusory correlation that is never true", "The conjunction rule"],
+    "correct": 0,
+    "explain": "Heuristics are rules of thumb that help people reach conclusions rapidly using past experience. They are likely to give a correct answer but are not foolproof, so one bad meal is expected now and then.",
+    "traps": {
+      "1": "Picking the best option sounds like utility theory. But Ravi uses one quick cue instead of weighing every outcome and its chance.",
+      "2": "A crowd and good food might seem unrelated. But his rule usually works, so the link is real, even if imperfect.",
+      "3": "This is a probability rule, so it sounds formal enough to fit. It concerns two events happening together, not a shortcut for choosing."
+    }
+  },
+  {
+    "id": "c13-16",
+    "collection": "13",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Availability versus representativeness",
+    "stem": "A friend meets a quiet man who carries a notebook and loves poetry. She says he must be a poet, because he is so much like her idea of a poet. Which heuristic is she using?",
+    "options": ["The availability heuristic", "The representativeness heuristic", "The law of large numbers", "Myside bias"],
+    "correct": 1,
+    "explain": "The representativeness heuristic judges whether A belongs to class B by how well A resembles what is typical of B. Her judgment rests on resemblance to a poet.",
+    "traps": {
+      "0": "Both heuristics are quick judgments, so they are easy to mix up. Availability uses how easily examples come to mind, while she used how much he resembles a category.",
+      "2": "This is about how sample size affects representativeness, and the word overlap can mislead. She judged one person, with no sample involved.",
+      "3": "Bias words fit any quick judgment. Myside bias is about evaluating evidence in favor of one's own opinions, not about matching a person to a category."
+    }
+  },
+  {
+    "id": "c13-17",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Words beginning with r",
+    "stem": "Asked whether English has more words that begin with r or more with r as the third letter, about 70% say \"begin with r.\" Words with r third are actually three times more common. Which explanation fits the availability heuristic?",
+    "options": ["People see words starting with r more often", "Words starting with r resemble typical words", "Searching memory by first letter is easier", "People ignore the base rate of each letter"],
+    "correct": 2,
+    "explain": "Words beginning with r come to mind easily because memory is easily searched by first letter. Searching for r in the third position is harder, so that set feels smaller even though it is larger.",
+    "traps": {
+      "0": "This sounds like a sensible cause. But words with r third are actually more common, so exposure cannot explain it.",
+      "1": "Resemblance is how representativeness works, which makes this tempting. The judgment here is about counting examples, not about resemblance.",
+      "3": "Base rates come up in many judgment errors. But no base rate was given here, and the error comes from how memory is searched."
+    }
+  },
+  {
+    "id": "c13-18",
+    "collection": "13",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Memorable causes of death",
+    "stem": "People are asked which of two causes is more likely to kill a randomly chosen person in the United States next year. Based on the availability heuristic, which error is most expected?",
+    "options": ["Picking asthma over a tornado", "Judging asthma and a tornado as equally likely", "Picking the cause with more deaths each year", "Picking a tornado over asthma"],
+    "correct": 3,
+    "explain": "Dramatic events get wide coverage, so examples of them come to mind easily. Asthma is more likely than a tornado to kill someone, but asthma deaths go mostly unnoticed, so many people pick the tornado.",
+    "traps": {
+      "0": "Asthma is the common choice in other comparisons, so this can feel like the error. But asthma really is more likely, so picking it is correct.",
+      "1": "A middle answer feels safe when unsure. The heuristic pushes toward the dramatic cause, not toward a tie.",
+      "2": "That is how the question should be answered. The availability error is choosing the cause that is easier to remember instead."
+    }
+  },
+  {
+    "id": "c13-19",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "What makes events available",
+    "stem": "Three kinds of events are all easy to remember. One is unusual and stands out, one carries strong emotion, and one has been heard about over and over. Which statement is true?",
+    "options": ["All three can feel more likely without being more common", "Only the frequently heard one feels more likely", "Only the emotional one affects judgments", "Easy to remember means more common"],
+    "correct": 0,
+    "explain": "Distinctiveness, emotional salience and frequent encoding or retrieval all make events easier to remember. Under the availability heuristic, ease of remembering then makes an event seem more probable than it is.",
+    "traps": {
+      "1": "Repeated exposure seems like the honest route to memory. But distinctiveness and emotional salience also raise availability.",
+      "2": "Emotional events do feel vivid, which makes this tempting. Unusual and repeated events also become easy to recall.",
+      "3": "Memory often tracks frequency, which is why availability usually works. But each of these properties raises availability without making the event more common."
+    }
+  },
+  {
+    "id": "c13-20",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Base rates used then dropped",
+    "stem": "People told only that a group has 70 lawyers and 30 engineers correctly say a randomly chosen person is more likely a lawyer. What changes when they also read that Jack is careful, ambitious and enjoys mathematical puzzles and home carpentry?",
+    "options": ["They keep the base rate and call him a lawyer", "They drop the base rate and call him an engineer", "They ignore the description, since the group is unchanged", "They become unsure and pick at random"],
+    "correct": 1,
+    "explain": "People use base rates when they are all that is available, then disregard them when a description is given. Jack resembles their idea of an engineer, so that fit outweighs the larger number of lawyers.",
+    "traps": {
+      "0": "They clearly know how to use the numbers, so it seems they will keep doing so. Knowing how to use a base rate does not ensure it keeps guiding the judgment once a description appears.",
+      "2": "The group really is still 70 lawyers and 30 engineers. But people do not ignore the description, it ends up dominating.",
+      "3": "A mix of numbers and description might seem confusing. Instead people confidently follow how much Jack resembles an engineer."
+    }
+  },
+  {
+    "id": "c13-21",
+    "collection": "13",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Robert and base rates",
+    "stem": "Robert wears glasses, speaks quietly and reads a lot. In America there are about 2.2 million farms and about 120,000 libraries. Using all of this information, which answer is best?",
+    "options": ["Librarian, because he fits the description", "Equally likely, since the description and numbers cancel", "Farmer is likely, since farms vastly outnumber libraries", "Librarian, since base rates only matter with no description"],
+    "correct": 2,
+    "explain": "Robert resembles a librarian, but there are far more farms than libraries. Letting resemblance displace that background prevalence is base-rate neglect, so using all the information points toward farmer.",
+    "traps": {
+      "0": "This is the classic answer, because Robert closely resembles the idea of a librarian. It neglects the base rate, which strongly favors farmer.",
+      "1": "Splitting the difference feels balanced. But the gap in base rates is huge, and a fitting description does not erase it.",
+      "3": "People do act this way, using base rates only when nothing else is given. But that pattern is the error, not a rule of good judgment."
+    }
+  },
+  {
+    "id": "c13-22",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Linda and nested sets",
+    "stem": "About 82% judge \"Linda is a bank teller and active in the feminist movement\" as more probable than \"Linda is a bank teller.\" Which fact shows why that judgment is an error?",
+    "options": ["Feminists are rarely bank tellers", "Her description fits a feminist better than a teller", "Most bank tellers are feminists", "Every feminist bank teller is also a bank teller"],
+    "correct": 3,
+    "explain": "The set of feminist bank tellers lies inside the set of bank tellers. Being in the smaller set puts Linda in the larger one, so the conjunction can never be more probable than bank teller alone.",
+    "traps": {
+      "0": "This seems to explain why the conjunction is unlikely. But the error does not depend on how common feminist bank tellers are.",
+      "1": "This is exactly why people choose the conjunction. Resemblance explains the choice, but it does not make the conjunction more probable.",
+      "2": "This would make the conjunction common, which seems to rescue it. Even then it could never be more probable than bank teller alone."
+    }
+  },
+  {
+    "id": "c13-23",
+    "collection": "13",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Two wrong answers to the hospital question",
+    "stem": "A large hospital has about 45 births a day and a small one about 15. Which hospital has more days when over 60% of babies are boys? One wrong answer confuses a total count with how often an extreme proportion occurs. Which answer is that?",
+    "options": ["The larger hospital", "The smaller hospital", "About the same", "Neither, since both have half boys"],
+    "correct": 0,
+    "explain": "The larger hospital does produce more boys in total. Choosing it confuses that total count with the frequency of extreme daily proportions, which is higher in the smaller hospital.",
+    "traps": {
+      "1": "This is the right answer to the hospital question, so it is not an error at all. Smaller daily samples vary more, so extreme days happen more often there.",
+      "2": "This is the most popular wrong answer, at 56%. Its mistake is ignoring sample size, not confusing totals with proportions.",
+      "3": "Both hospitals do draw from a population that is about half boys. But that is the reasoning behind \"about the same,\" not a confusion of totals."
+    }
+  },
+  {
+    "id": "c13-24",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Law of large numbers",
+    "stem": "A coach checks 8 players and finds that 6 are left-handed. He concludes that left-handers must be common in his whole league of 800 players. Which idea warns against his reasoning?",
+    "options": ["The conjunction rule", "The law of large numbers", "The availability heuristic", "Analogical encoding of the two groups"],
+    "correct": 1,
+    "explain": "The law of large numbers says larger random samples are more representative of the population. A sample of 8 can depart greatly from the league, so treating it as a small copy of the population is an error.",
+    "traps": {
+      "0": "Probability rules seem fitting for any statistics error. The conjunction rule is about two events together, not about sample size.",
+      "2": "The coach may remember striking cases, which sounds like availability. But his error is trusting a tiny sample, not ease of recall.",
+      "3": "Comparing groups is involved, which makes this sound plausible. But the issue is how well a small sample reflects a population."
+    }
+  },
+  {
+    "id": "c13-25",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Illusory correlation and availability",
+    "stem": "Mara expects members of a certain club to be loud. Loud moments by club members grab her attention, and she remembers them easily. Asked how often club members are loud, she gives a high estimate. Which heuristic links her easy memories to her high estimate?",
+    "options": ["The representativeness heuristic", "The law of large numbers", "The availability heuristic", "The conjunction rule"],
+    "correct": 2,
+    "explain": "Stereotype-consistent behaviors received special attention, so they are easier to bring to mind. Under the availability heuristic that ease is mistaken for frequency, which feeds an illusory correlation.",
+    "traps": {
+      "0": "Stereotypes are about what a group is supposedly like, which sounds like resemblance. But her estimate comes from how easily examples come to mind.",
+      "1": "Her impression comes from a limited set of moments, which hints at sample size. The link between memory and estimate is ease of recall, not sample size.",
+      "3": "Two things, club and loudness, seem to go together. The conjunction rule is about probabilities of combined events and does not explain recall."
+    }
+  },
+  {
+    "id": "c13-26",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Confirmation bias",
+    "stem": "Priya thinks a supplement makes her run faster. She logs her times only on days she takes it, and she never runs on days without it. Which tendency does this show?",
+    "options": ["The availability heuristic", "Base-rate neglect", "The law of large numbers", "Confirmation bias"],
+    "correct": 3,
+    "explain": "Confirmation bias is the tendency to seek information that fits a hypothesis and overlook information against it. Never running without the supplement removes the test that could contradict her belief.",
+    "traps": {
+      "0": "Her log makes good runs easy to recall, so this seems to fit. But the main problem is that she only seeks information that fits her idea.",
+      "1": "She ignores some information, which sounds like neglect. Base-rate neglect is about ignoring background prevalence, and none is given here.",
+      "2": "Her data set is limited, so sample size comes to mind. The issue is which information she collects, not how much."
+    }
+  },
+  {
+    "id": "c13-27",
+    "collection": "13",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Confirming tests in the number-rule task",
+    "stem": "A participant is told that 2, 4, 6 fits a hidden rule. She tests 8, 10, 12, then 20, 22, 24, then 100, 102, 104, and hears \"yes\" each time. What can she justifiably conclude?",
+    "options": ["Her rule fits, but a broader rule could too", "Her rule of adding two is proven", "Her rule is wrong", "She needs more triples that go up by two"],
+    "correct": 0,
+    "explain": "Tests that fit her hypothesis also fit the real rule of three numbers in increasing order. Confirmation alone does not separate a narrow rule from a broader one, so she should try triples that could contradict her rule.",
+    "traps": {
+      "1": "Three yes answers in a row feel like proof. But every one of those triples also fits a broader rule, so confirmation cannot tell them apart.",
+      "2": "The real rule is any three increasing numbers, so this is true in fact. But nothing in her feedback shows that, so she cannot justifiably conclude it yet.",
+      "3": "More evidence sounds like the careful choice. More confirming triples would leave the same question open, because she needs tests that could fail."
+    }
+  },
+  {
+    "id": "c13-28",
+    "collection": "13",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Utility",
+    "stem": "A student weighs a summer job with higher pay against an internship she enjoys that helps her career. The idea that outcomes have value because they serve her interests is called what?",
+    "options": ["A base rate", "Utility", "A sacred value", "Representativeness"],
+    "correct": 1,
+    "explain": "Utility refers to outcomes that are desirable because they serve the person's interests. It expresses how beneficial an outcome is to the decision maker.",
+    "traps": {
+      "0": "Base rates are background numbers that matter in judgment. They describe how common categories are, not how desirable an outcome is.",
+      "2": "Her career may matter deeply to her, which makes this tempting. A sacred value is one that cannot be traded for benefits, and she is weighing benefits.",
+      "3": "This is a familiar judgment term. It concerns resemblance to a category, not the value of an outcome."
+    }
+  },
+  {
+    "id": "c13-29",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Limits of expected utility",
+    "stem": "A friend argues that people always pick whatever pays off best on average once they know the odds. Which everyday behavior is the biggest problem for her view, which matches expected utility theory?",
+    "options": ["Taking the higher-paying of two equal jobs", "Buying the cheaper of two identical items", "Gambling at a casino while knowing the odds are bad", "Choosing a 10% chance over a 7% chance of the same prize"],
+    "correct": 2,
+    "explain": "People keep gambling at casinos while knowing the odds are strongly against them. Knowing the unfavorable odds does not remove the choice, so behavior goes beyond maximizing expected monetary payoff.",
+    "traps": {
+      "0": "This is a real choice about money, so it seems relevant. It fits the theory, since the person picks the larger benefit.",
+      "1": "Saving money is a classic rational move. It matches the theory rather than challenging it.",
+      "3": "Probability choices are the theory's home ground. Picking the better chance is exactly what the theory predicts."
+    }
+  },
+  {
+    "id": "c13-30",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Avoiding air travel after September 11",
+    "stem": "After a frightening and widely covered plane disaster, many people drive long distances instead of flying. Based on what happened after September 11, what is the likely result?",
+    "options": ["Fewer deaths, since people avoided the feared risk", "No change, since the same trips are taken", "Fewer deaths, since driving feels more in control", "More deaths, since driving is riskier than flying"],
+    "correct": 3,
+    "explain": "The probability of dying in a car accident is much greater than while flying. After September 11, the number of Americans who died on the road while avoiding flying exceeded the passengers killed on the four hijacked flights.",
+    "traps": {
+      "0": "Avoiding the danger that scared them feels like the safe choice. But it shifts people to a more likely danger on the road.",
+      "1": "The trips are the same, so the risk might seem unchanged. The method of travel changed, and the risk of dying differs a lot between them.",
+      "2": "Feeling in control is a common reason people give. Feeling safer is not the same as being safer."
+    }
+  },
+  {
+    "id": "c13-31",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "The convoy dilemma",
+    "stem": "In Ritov and Baron (1999), rerouting a food convoy saves 1,000 refugees but lets 100 in the first camp die. 63% would not reroute, and some would still refuse if only one person in the first camp would die. What does the refusal show?",
+    "options": ["Reluctance to cause a loss can outweigh more lives saved", "People miscount the net lives saved", "People pick the option with the larger net benefit", "People doubt the trucks can reach the second camp"],
+    "correct": 0,
+    "explain": "Rerouting has a net of 900 lives saved, yet most people refused it. Reluctance to cause the loss in the first camp outweighed the larger number saved, so the choice is not just about the bigger numerical benefit.",
+    "traps": {
+      "1": "The numbers are easy to mix up, so this seems possible. But the refusal held even when only one person would die, which is not a counting error.",
+      "2": "This is what expected benefit predicts. Rerouting has the larger net benefit, yet most people refused it.",
+      "3": "Doubt about the plan could explain a refusal. Nothing suggests that, and the reluctance centers on causing deaths in the first camp."
+    }
+  },
+  {
+    "id": "c13-32",
+    "collection": "13",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Taboo tradeoffs",
+    "stem": "A town council debates selling an old cemetery so a parking garage can be built, which would raise money for the town. Many residents are outraged that the idea was even raised. Under the Sacred Value Protection Model, what kind of tradeoff is this?",
+    "options": ["A tragic tradeoff", "A taboo tradeoff", "A secular exchange", "A symbolic offer"],
+    "correct": 1,
+    "explain": "A taboo tradeoff mixes a sacred value with a secular one, such as money. Treating something sacred as exchangeable for material benefit feels threatening and provokes moral outrage, even when the benefit is large.",
+    "traps": {
+      "0": "Losing a cemetery feels tragic, so the word fits. But a tragic tradeoff sets two sacred values against each other, and here the other side is money.",
+      "2": "Money and parking are secular, which makes this half right. But the cemetery is treated as sacred, and mixing the two is what defines a taboo tradeoff.",
+      "3": "Symbolic terms appear in sacred value research. A symbolic offer gives recognition or respect, while this deal offers money."
+    }
+  },
+  {
+    "id": "c13-33",
+    "collection": "13",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Moral outrage and Johnny",
+    "stem": "Robert can spend one million dollars to save Johnny, a child who needs a liver transplant, or use the money for equipment and salaries. In a second version, two children need one liver. According to Tetlock and colleagues (2000), where is outrage highest?",
+    "options": ["Taboo version, Johnny saved", "Tragic version, Johnny not saved", "Taboo version, Johnny not saved", "Tragic version, Johnny saved"],
+    "correct": 2,
+    "explain": "Not saving Johnny in the taboo version trades a child's life for money. That choice drew the strongest outrage, far above saving him in the same version.",
+    "traps": {
+      "0": "Spending a million dollars on one child might bother some people. But saving the child instead of making the monetary exchange produced much less outrage.",
+      "1": "Losing a child is the saddest outcome, so it seems most outrageous. In the tragic version another child is saved instead, and outrage was similar either way.",
+      "3": "Choosing one child over another can feel unfair. Outrage in the tragic version stayed similar for both outcomes and below the taboo peak."
+    }
+  },
+  {
+    "id": "c13-34",
+    "collection": "13",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Tragic tradeoff outcomes",
+    "stem": "In the tragic version of the Johnny scenario, outrage was about the same whether or not Johnny was saved. Why?",
+    "options": ["People care less about outcomes in tragic cases", "Money was at stake in both outcomes", "The tragic version mixes sacred and secular values", "Either choice protects one sacred value at another's cost"],
+    "correct": 3,
+    "explain": "A tragic tradeoff compares two sacred values. With one liver for two children, any choice saves one life and loses another, so Johnny's outcome does not produce the separation seen in the taboo version.",
+    "traps": {
+      "0": "Similar ratings can look like indifference. People still judged the decision as painful, they just saw neither choice as trading a life for money.",
+      "1": "Money is central in the taboo version, which makes this easy to carry over. The tragic version sets one child against another, with no money involved.",
+      "2": "Mixing the two domains is the key idea of the model. But that defines a taboo tradeoff, while a tragic one compares two sacred values."
+    }
+  },
+  {
+    "id": "c13-35",
+    "collection": "13",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "Moral absolutists",
+    "stem": "Two people strongly oppose giving up part of a disputed territory. Person A says no deal is acceptable no matter how great the benefit. Person B is firmly against it, but enough benefits could change her mind. Who is a moral absolutist?",
+    "options": ["Only Person A", "Both, since both strongly oppose the deal", "Only Person B", "Neither, since both are weighing the issue"],
+    "correct": 0,
+    "explain": "Moral absolutists treat the disputed issue as sacred, so a compromise is unacceptable regardless of benefit. Person A fits that, while Person B has a strong preference that a big enough benefit could outweigh.",
+    "traps": {
+      "1": "Both care a great deal, so they seem alike. Non-absolutists can also strongly oppose compromise, and the test is whether benefits can count at all.",
+      "2": "Person B is firm, which sounds absolute. But she lets benefits into the decision, so she is not treating the territory as sacred.",
+      "3": "Any stance involves thinking about the issue. Person A refuses to let benefits matter, which is the defining sign of a sacred value."
+    }
+  },
+  {
+    "id": "c13-36",
+    "collection": "13",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Symbolic recognition",
+    "stem": "A taboo peace deal asks a group to compromise on an issue many of them hold sacred. Based on Ginges and colleagues (2007), which addition is most likely to lower anger, disgust and support for violence among moral absolutists?",
+    "options": ["A large yearly cash payment", "An apology and recognition of the group's claim", "A smaller compromise with no other changes", "Nothing, since absolutists reject every version"],
+    "correct": 1,
+    "explain": "Symbolic recognition and an apology address the status of a group's claim rather than offering money. The comparison of taboo and symbolic offers linked symbolic recognition with lower anger or disgust and lower support for violence.",
+    "traps": {
+      "0": "Bigger benefits seem like a better deal. For moral absolutists, adding money increased anger, disgust and support for violence.",
+      "2": "Asking for less sounds like it should reduce anger. That change was not tested, and the finding concerns what kind of thing is added.",
+      "3": "Absolutists do refuse benefit-based tradeoffs. But symbolic recognition engages a different value, and it was linked to lower anger and support for violence."
+    }
+  },
+  {
+    "id": "c13-37",
+    "collection": "13",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Expected utility and the jellybean bowls",
+    "stem": "Bowl A has 1 red jellybean out of 10. Bowl B has 7 red out of 100. Each red bean drawn pays one dollar. What does expected utility theory predict, and what do most people actually choose?",
+    "options": ["Theory picks B, most people pick B", "Theory picks A, most people pick A", "Theory picks B, most people pick A", "Theory picks A, most people pick B"],
+    "correct": 3,
+    "explain": "Expected utility theory favors the higher chance of winning, which is 10% in Bowl A. Most people choose Bowl B because seven red beans draw attention away from the total of 100.",
+    "traps": {
+      "0": "Seven winners look like more chances to win. But B gives a 7% chance and A gives 10%, so the theory favors A.",
+      "1": "This assumes people follow the better odds. Most people choose B, drawn by the larger count of red beans.",
+      "2": "This reverses both parts. The theory follows the higher chance, which is A, and people follow the bigger count, which is B."
+    }
+  },
+  {
+    "id": "c13-38",
+    "collection": "13",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Measuring a sacred value",
+    "stem": "In the Iranian study, the sacred value measure was based on Baron and Spranca (1997). People were asked about Iran giving up its nuclear program. Which answer classifies a participant as holding a sacred value?",
+    "options": ["It should be done only if the benefits are great enough", "It should not be done, no matter the consequences", "It definitely should be done", "I do not object to it"],
+    "correct": 1,
+    "explain": "The sacred value response is that giving up the program should not be done no matter how great the consequences. About 14% for nuclear energy and 13% for nuclear weapons chose it.",
+    "traps": {
+      "0": "This person still has conditions, which can look like a firm stance. But letting benefits decide is exactly what a sacred value rules out.",
+      "2": "A strong view sounds like a sacred commitment. But it supports giving up the program, which is the opposite of protecting it.",
+      "3": "This is one of the actual answer choices. It shows no protection of the program, so it cannot mark it as sacred."
+    }
+  },
+  {
+    "id": "c13-39",
+    "collection": "13",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Approval, anger and misleading",
+    "stem": "In the Iranian study, participants rated whether they approved of a deal, whether people would be angry if the Iranian government approved it, and whether it seemed misleading. What does the anger rating measure?",
+    "options": ["The participant's own approval of the deal", "Whether the deal seems misleading", "The public reaction expected if the government accepts", "Whether the participant holds a sacred value"],
+    "correct": 2,
+    "explain": "The anger question asks whether people would be angry if the Iranian government approved the deal. So it measures anticipated public reaction, which is different from the participant's own approval.",
+    "traps": {
+      "0": "Anger and disapproval often go together, so they seem like one measure. Approval was asked separately, and the anger question is about other people.",
+      "1": "A misleading deal could cause anger, which links the two. But misleading was its own rating.",
+      "3": "Sacred values and anger are closely linked in this research. But sacred values were classified with a separate measure."
+    }
+  },
+  {
+    "id": "c13-40",
+    "collection": "13",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Energy program results",
+    "stem": "In the Iranian study, deals were offered as Taboo, Taboo+ with 40 billion dollars in funds, or Taboo− with threatened sanctions. Among participants who treat nuclear energy as a sacred value, which deal gets the highest approval?",
+    "options": ["Taboo+ with 40 billion dollars", "Taboo− with threatened sanctions", "All three about equal", "The basic Taboo deal"],
+    "correct": 3,
+    "explain": "For sacred value holders, both the incentive and the sanctions lowered approval compared with the basic deal. The highest approval and lowest anger in this group belonged to the unmodified offer.",
+    "traps": {
+      "0": "More money for the same deal seems like an easy win. For sacred value holders, the financial incentive lowered approval and raised expected anger.",
+      "1": "Pressure might seem to force agreement. Sanctions also lowered approval compared with the basic deal.",
+      "2": "Little change across deals did happen, but in the participants without a sacred value. Sacred value holders reacted against both additions."
+    }
   }
 ]

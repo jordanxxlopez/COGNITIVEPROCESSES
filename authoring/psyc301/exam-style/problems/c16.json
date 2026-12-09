@@ -1,194 +1,842 @@
 [
-  {
-    "id": "c16-01",
-    "collection": "16",
-    "difficulty": 3,
-    "move": "apply-principle",
-    "topic": "Serial position curve",
-    "stem": "A friend reads you a list of 20 errands out loud. As soon as she stops, you write down every errand you can remember, in any order. Based on the serial position curve of Murdoch (1962), which errands are you most likely to recall?",
-    "options": ["The first few errands", "The errands in the middle", "The last few errands", "All errands about equally"],
-    "correct": 2,
-    "explain": "Recall is tested right away, so the last few errands are still in short-term memory and can be written down first. This is the recency effect, and in the serial position curve the end of the list is recalled best of all.",
-    "traps": {
-      "0": "The primacy effect is real, so the first errands are recalled well. But with no delay the end of the list is recalled even better than the start.",
-      "1": "The middle is where recall is worst, because those items get little rehearsal and are no longer in short-term memory.",
-      "3": "This ignores the whole point of the curve. Recall changes with position, so the list is not recalled evenly."
-    }
-  },
-  {
-    "id": "c16-02",
-    "collection": "16",
-    "difficulty": 4,
-    "move": "predict-result",
-    "topic": "Graf and colleagues (1985) implicit memory test",
-    "stem": "Amnesic patients and healthy controls read a list of common words and rate how much they like each one. Later they see three letter stems and are told to finish each stem with the first word that comes to mind. The list is never mentioned. How do the amnesic patients do compared with the controls?",
-    "options": ["Far worse, because they cannot remember the list", "About the same as the controls", "Better, because they are not trying to remember", "At zero, because the words never reached memory"],
-    "correct": 1,
-    "explain": "Graf and colleagues (1985) found that amnesic patients completed the stems with studied words at the same raised rate as controls. Stem completion is an implicit test, and priming does not depend on conscious remembering.",
-    "traps": {
-      "0": "This is what happened on the cued recall test, where people were asked to remember the list. It is the classic mix up between the explicit and the implicit test.",
-      "2": "No group beat the controls. The amnesic patients matched them, so nothing here shows an advantage for amnesia.",
-      "3": "The studied words were primed in the amnesic patients just as in the controls, so the earlier reading did change their responses."
-    }
-  },
-  {
-    "id": "c16-03",
-    "collection": "16",
-    "difficulty": 5,
-    "move": "predict-result",
-    "topic": "Glanzer and Cunitz (1966) delay",
-    "stem": "In a serial position study, one group writes the list right away. A second group counts backward for 30 seconds before writing. How does the curve for the delayed group differ from the immediate group?",
-    "options": ["The primacy effect disappears", "Both the primacy and recency effects disappear", "The middle words rise to match the ends", "The recency effect disappears"],
-    "correct": 3,
-    "explain": "Glanzer and Cunitz (1966) found that a 30 second counting delay wiped out the recency effect and left the primacy effect. The last words had been held in short-term memory, and the delay pushed them out. The first words were already in long-term memory, so they survived.",
-    "traps": {
-      "0": "This flips the two ends. The early words were rehearsed into long-term memory, so a short delay does not remove them.",
-      "1": "A delay sounds like it should hurt everything. But only the end of the list depended on short-term memory, so only recency was lost.",
-      "2": "The middle words do not improve. After the delay the last words simply fall to the level of the middle words."
-    }
-  },
-  {
-    "id": "c16-04",
-    "collection": "16",
-    "difficulty": 5,
-    "move": "predict-result",
-    "topic": "Sachs (1967) gist versus verbatim memory",
-    "stem": "You listen to a short story that contains the sentence \"The nurse warned the doctor about the storm.\" About 160 syllables later you get a surprise test sentence. Based on Sachs (1967), which kind of change are you most likely to notice?",
-    "options": ["A change in who warned whom", "A change from active to passive voice", "A change in word order that keeps the meaning", "Any change at all, since the story was so short"],
-    "correct": 0,
-    "explain": "After a delay, people in Sachs (1967) kept the meaning of the sentence at about 80 percent but lost the exact wording and grammar. Swapping who warned whom changes the meaning, so it is the change people still catch.",
-    "traps": {
-      "1": "Voice changes were spotted on the immediate test. After 80 or 160 syllables, people could no longer tell active from passive.",
-      "2": "Word order changes keep the meaning, and the surface wording is lost within seconds. So this change usually goes unnoticed after the delay.",
-      "3": "This is the result for a 0 syllable delay, when the sentence was still in working memory. After a delay only meaning changes stand out."
-    }
-  },
-  {
-    "id": "c16-05",
-    "collection": "16",
-    "difficulty": 6,
-    "move": "model-vs-finding",
-    "topic": "Wickens and colleagues (1976) release from proactive interference",
-    "stem": "On each of four trials, people hear three words and recall them after a short delay. Trials 1 to 3 use names of sports, and recall drops each time. On Trial 4 the words switch to vegetables, and recall jumps back up. What does the jump show about short-term memory?",
-    "options": ["Short-term memory codes words by their meaning", "Short-term memory codes words only by their sound", "The vegetable words were rehearsed into long-term memory", "Proactive interference builds up across trials"],
-    "correct": 0,
-    "explain": "The jump is release from proactive interference. It happened only because vegetables belong to a different meaning category from sports. Wickens and colleagues (1976) concluded that short-term memory registers what words mean, which is semantic coding.",
-    "traps": {
-      "1": "Short-term memory is often described as sound based, so this feels safe. But a sound based memory would not care that the category of meaning changed.",
-      "2": "Nothing in the task gives extra rehearsal to the last trial. The recovery comes from the change in category, not from more practice.",
-      "3": "This is true of Trials 1 to 3, which is what makes it tempting. But it explains the drop, not the jump on Trial 4."
-    }
-  },
-  {
-    "id": "c16-06",
-    "collection": "16",
-    "difficulty": 6,
-    "move": "predict-result",
-    "topic": "Constructive episodic simulation hypothesis",
-    "stem": "A patient has lost his episodic memory but still knows many facts. He is asked to describe what he might do next weekend. What does the constructive episodic simulation hypothesis of Addis and colleagues (2007) predict?",
-    "options": ["He describes next weekend normally, because his facts are intact", "He struggles to imagine his own future", "He imagines the future more vividly, because the past does not distract him", "He cannot imagine any future event, even public ones"],
-    "correct": 1,
-    "explain": "The hypothesis says future events are built by pulling details out of episodic memories and recombining them. Without episodic memory there is nothing to recombine, so imagining his own future fails. K.C. and D.B. both showed this.",
-    "traps": {
-      "0": "Semantic memory is intact, so this seems reasonable. But the hypothesis says imagining your own future draws on episodic details, not general facts.",
-      "2": "Nothing suggests losing the past frees up the future. The two depend on the same episodic material, so they fail together.",
-      "3": "This goes one step too far. D.B. lost episodic memory but could still imagine public events, so only his personal future was lost."
-    }
-  },
-  {
-    "id": "c16-07",
-    "collection": "16",
-    "difficulty": 7,
-    "move": "close-concepts",
-    "topic": "Double dissociation for STM and LTM",
-    "stem": "Which pair of patients forms a double dissociation between short-term memory and long-term memory?",
-    "options": ["H.M. and Clive Wearing", "K.C. and L.P.", "H.M. and K.F.", "H.M. by himself"],
-    "correct": 2,
-    "explain": "H.M. had working short-term memory but could not form new long-term memories. K.F. had impaired short-term memory, shown by a reduced digit span, but working long-term memory. Each has the reverse pattern of the other, which is a double dissociation.",
-    "traps": {
-      "0": "Both are famous amnesia cases, which is why the pair feels right. But they show the same pattern, short-term memory OK and long-term memory impaired, so there is no reversal.",
-      "1": "These two do form a double dissociation, but it is between episodic and semantic memory. Neither of them separates short-term from long-term memory.",
-      "3": "H.M. alone shows one function lost and one spared. That is only half of the pattern, because a second patient with the reverse is needed."
-    }
-  },
-  {
-    "id": "c16-08",
-    "collection": "16",
-    "difficulty": 7,
-    "move": "predict-result",
-    "topic": "H.M. and the serial position curve",
-    "stem": "H.M. hears a list of words and recalls them right away. Given that his hippocampus was removed, what serial position curve does he show?",
-    "options": ["A normal primacy effect and no recency effect", "Neither a primacy effect nor a recency effect", "A normal curve, because he kept short-term memory", "A normal recency effect and no primacy effect"],
-    "correct": 3,
-    "explain": "H.M. kept short-term memory, so the last words were still available and he showed a normal recency effect. He could not transfer words into long-term memory, and the primacy effect depends on long-term memory, so he showed no primacy effect.",
-    "traps": {
-      "0": "This reverses which end of the curve comes from which memory system. The start of the list depends on long-term memory, which is the part H.M. lost.",
-      "1": "His amnesia makes it feel like everything should drop. But his short-term memory and digit span were intact, so recency was spared.",
-      "2": "Keeping short-term memory saves only the end of the list. The start needs long-term memory, so the curve cannot be fully normal."
-    }
-  },
-  {
-    "id": "c16-09",
-    "collection": "16",
-    "difficulty": 8,
-    "move": "predict-result",
-    "topic": "Semanticization of remote memories",
-    "stem": "People use the remember/know procedure for events from 10 years or less ago and for events from 40 to 50 years ago. Which pattern is expected for the older events?",
-    "options": ["Fewer \"remember\" responses, with \"know\" responses about the same", "Fewer \"know\" responses, with \"remember\" responses about the same", "Fewer \"remember\" and fewer \"know\" responses by the same amount", "More \"remember\" responses, because old events have been rehearsed"],
-    "correct": 0,
-    "explain": "Episodic details fade with time, so \"remember\" responses drop for the older events. The semantic knowledge of those events largely stays, so \"know\" responses hold steady. This is the semanticization of remote memories.",
-    "traps": {
-      "1": "This swaps the two systems. The reliving part is what fades, while the knowing part lasts.",
-      "2": "This treats forgetting as all or nothing. Part of a memory can be lost while another part remains, and here only the episodic part shrinks.",
-      "3": "It sounds plausible that old stories get retold. But the data show far fewer \"remember\" responses for the oldest events, not more."
-    }
-  },
-  {
-    "id": "c16-10",
-    "collection": "16",
-    "difficulty": 8,
-    "move": "model-vs-finding",
-    "topic": "Levine and colleagues (2004) imaging of episodic and semantic memory",
-    "stem": "K.C. and L.P. show that episodic and semantic memory can be damaged separately. Which statement best fits both those patients and the fMRI results of Levine and colleagues (2004)?",
-    "options": ["The two kinds of retrieval use completely separate brain regions", "The two kinds of retrieval use regions that are partly distinct and partly shared", "The two kinds of retrieval use the same regions at different strengths", "The patients show a separation, but imaging shows none"],
-    "correct": 1,
-    "explain": "In the imaging data, episodic and semantic retrieval activated different areas, which matches the patient results. Some areas were active for both, so the regions are partly distinct and partly overlapping.",
-    "traps": {
-      "0": "A double dissociation makes total separation feel like the natural conclusion. But the imaging also showed shared areas, so completely separate goes too far.",
-      "2": "This misses the main finding. The yellow and blue areas fell in different places, so it is not just the same regions working harder or less hard.",
-      "3": "The imaging shows the same kind of separation as the patients, so the two lines of evidence agree rather than clash."
-    }
-  },
-  {
-    "id": "c16-11",
-    "collection": "16",
-    "difficulty": 9,
-    "move": "logic-trap",
-    "topic": "Perfect and Askew (1994) propaganda effect",
-    "stem": "A company places ads in a magazine. Readers flip through to read the articles and are never told about the ads. Later they recognize only about 11 percent of the ads. The marketing team concludes the ads had no effect on these readers. Based on Perfect and Askew (1994), what is wrong with that conclusion?",
-    "options": ["Nothing, because 11 percent is barely above guessing", "The readers did consciously remember the ads but chose not to say so", "The ads affected only readers who were told to pay attention to them", "Recognition tests explicit memory, but the ads can still raise liking through implicit memory"],
-    "correct": 3,
-    "explain": "In Perfect and Askew (1994), incidental readers barely recognized the ads, yet they rated the ads they had seen as more appealing than new ones. A recognition test only measures conscious memory, so it misses the change in liking, which is the propaganda effect working through implicit memory.",
-    "traps": {
-      "0": "This is the intuitive answer, because poor recognition looks like no memory. But the liking ratings showed the exposure still changed how people judged the ads.",
-      "1": "The effect does not need any hidden conscious memory. Implicit memory changes behavior without awareness of the earlier exposure.",
-      "2": "Attention sounds like it should be required. But the readers who were told only to read the articles still liked the seen ads more, so attention to the ads was not needed."
-    }
-  },
-  {
-    "id": "c16-12",
-    "collection": "16",
-    "difficulty": 9,
-    "move": "logic-trap",
-    "topic": "Logic of a double dissociation",
-    "stem": "A researcher finds a patient who does badly on a face memory task but normally on a word memory task. She concludes that faces and words are stored by different brain mechanisms. What is the strongest objection, and what evidence would answer it?",
-    "options": ["Her sample is too small, so she needs a second patient with the same pattern", "The patient may have a general memory problem, so she needs a digit span test", "The face task may simply be harder, so she needs a patient with the reverse pattern", "She needs fMRI showing that the hippocampus is active during the face task"],
-    "correct": 2,
-    "explain": "One patient with one task impaired can be explained by task difficulty, because damage would hurt the harder task first. A second patient with the word task impaired and the face task intact rules that out. That is a double dissociation.",
-    "traps": {
-      "0": "More patients sound more convincing. But a second patient with the same pattern still fits the idea that the face task is just harder.",
-      "1": "Digit span measures short-term memory, which is a different question. It does nothing to separate faces from words.",
-      "3": "Imaging is real evidence for separation in other cases. But activity during one task alone cannot show that the two tasks rely on different mechanisms."
-    }
+ {
+  "id": "c16-01",
+  "collection": "16",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Serial position curve",
+  "stem": "A friend reads you a list of 20 errands out loud. As soon as she stops, you write down every errand you can remember, in any order. Based on the serial position curve of Murdoch (1962), which errands are you most likely to recall?",
+  "options": [
+   "The first few errands",
+   "The errands in the middle",
+   "The last few errands",
+   "All errands about equally"
+  ],
+  "correct": 2,
+  "explain": "Recall is tested right away, so the last few errands are still in short-term memory and can be written down first. This is the recency effect, and in the serial position curve the end of the list is recalled best of all.",
+  "traps": {
+   "0": "The primacy effect is real, so the first errands are recalled well. But with no delay the end of the list is recalled even better than the start.",
+   "1": "The middle is where recall is worst, because those items get little rehearsal and are no longer in short-term memory.",
+   "3": "This ignores the whole point of the curve. Recall changes with position, so the list is not recalled evenly."
   }
+ },
+ {
+  "id": "c16-02",
+  "collection": "16",
+  "difficulty": 4,
+  "move": "predict-result",
+  "topic": "Graf and colleagues (1985) implicit memory test",
+  "stem": "Amnesic patients and healthy controls read a list of common words and rate how much they like each one. Later they see three letter stems and are told to finish each stem with the first word that comes to mind. The list is never mentioned. How do the amnesic patients do compared with the controls?",
+  "options": [
+   "Far worse, because they cannot remember the list",
+   "About the same as the controls",
+   "Better, because they are not trying to remember",
+   "At zero, because the words never reached memory"
+  ],
+  "correct": 1,
+  "explain": "Graf and colleagues (1985) found that amnesic patients completed the stems with studied words at the same raised rate as controls. Stem completion is an implicit test, and priming does not depend on conscious remembering.",
+  "traps": {
+   "0": "This is what happened on the cued recall test, where people were asked to remember the list. It is the classic mix up between the explicit and the implicit test.",
+   "2": "No group beat the controls. The amnesic patients matched them, so nothing here shows an advantage for amnesia.",
+   "3": "The studied words were primed in the amnesic patients just as in the controls, so the earlier reading did change their responses."
+  }
+ },
+ {
+  "id": "c16-03",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Glanzer and Cunitz (1966) delay",
+  "stem": "In a serial position study, one group writes the list right away. A second group counts backward for 30 seconds before writing. How does the curve for the delayed group differ from the immediate group?",
+  "options": [
+   "The primacy effect disappears",
+   "Both the primacy and recency effects disappear",
+   "The middle words rise to match the ends",
+   "The recency effect disappears"
+  ],
+  "correct": 3,
+  "explain": "Glanzer and Cunitz (1966) found that a 30 second counting delay wiped out the recency effect and left the primacy effect. The last words had been held in short-term memory, and the delay pushed them out. The first words were already in long-term memory, so they survived.",
+  "traps": {
+   "0": "This flips the two ends. The early words were rehearsed into long-term memory, so a short delay does not remove them.",
+   "1": "A delay sounds like it should hurt everything. But only the end of the list depended on short-term memory, so only recency was lost.",
+   "2": "The middle words do not improve. After the delay the last words simply fall to the level of the middle words."
+  }
+ },
+ {
+  "id": "c16-04",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Sachs (1967) gist versus verbatim memory",
+  "stem": "You listen to a short story that contains the sentence \"The nurse warned the doctor about the storm.\" About 160 syllables later you get a surprise test sentence. Based on Sachs (1967), which kind of change are you most likely to notice?",
+  "options": [
+   "A change in who warned whom",
+   "A change from active to passive voice",
+   "A change in word order that keeps the meaning",
+   "Any change at all, since the story was so short"
+  ],
+  "correct": 0,
+  "explain": "After a delay, people in Sachs (1967) kept the meaning of the sentence at about 80 percent but lost the exact wording and grammar. Swapping who warned whom changes the meaning, so it is the change people still catch.",
+  "traps": {
+   "1": "Voice changes were spotted on the immediate test. After 80 or 160 syllables, people could no longer tell active from passive.",
+   "2": "Word order changes keep the meaning, and the surface wording is lost within seconds. So this change usually goes unnoticed after the delay.",
+   "3": "This is the result for a 0 syllable delay, when the sentence was still in working memory. After a delay only meaning changes stand out."
+  }
+ },
+ {
+  "id": "c16-05",
+  "collection": "16",
+  "difficulty": 6,
+  "move": "model-vs-finding",
+  "topic": "Wickens and colleagues (1976) release from proactive interference",
+  "stem": "On each of four trials, people hear three words and recall them after a short delay. Trials 1 to 3 use names of sports, and recall drops each time. On Trial 4 the words switch to vegetables, and recall jumps back up. What does the jump show about short-term memory?",
+  "options": [
+   "Short-term memory codes words by their meaning",
+   "Short-term memory codes words only by their sound",
+   "The vegetable words were rehearsed into long-term memory",
+   "Proactive interference builds up across trials"
+  ],
+  "correct": 0,
+  "explain": "The jump is release from proactive interference. It happened only because vegetables belong to a different meaning category from sports. Wickens and colleagues (1976) concluded that short-term memory registers what words mean, which is semantic coding.",
+  "traps": {
+   "1": "Short-term memory is often described as sound based, so this feels safe. But a sound based memory would not care that the category of meaning changed.",
+   "2": "Nothing in the task gives extra rehearsal to the last trial. The recovery comes from the change in category, not from more practice.",
+   "3": "This is true of Trials 1 to 3, which is what makes it tempting. But it explains the drop, not the jump on Trial 4."
+  }
+ },
+ {
+  "id": "c16-06",
+  "collection": "16",
+  "difficulty": 6,
+  "move": "predict-result",
+  "topic": "Constructive episodic simulation hypothesis",
+  "stem": "A patient has lost his episodic memory but still knows many facts. He is asked to describe what he might do next weekend. What does the constructive episodic simulation hypothesis of Addis and colleagues (2007) predict?",
+  "options": [
+   "He describes next weekend normally, because his facts are intact",
+   "He struggles to imagine his own future",
+   "He imagines the future more vividly, because the past does not distract him",
+   "He cannot imagine any future event, even public ones"
+  ],
+  "correct": 1,
+  "explain": "The hypothesis says future events are built by pulling details out of episodic memories and recombining them. Without episodic memory there is nothing to recombine, so imagining his own future fails. K.C. and D.B. both showed this.",
+  "traps": {
+   "0": "Semantic memory is intact, so this seems reasonable. But the hypothesis says imagining your own future draws on episodic details, not general facts.",
+   "2": "Nothing suggests losing the past frees up the future. The two depend on the same episodic material, so they fail together.",
+   "3": "This goes one step too far. D.B. lost episodic memory but could still imagine public events, so only his personal future was lost."
+  }
+ },
+ {
+  "id": "c16-07",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "close-concepts",
+  "topic": "Double dissociation for STM and LTM",
+  "stem": "Which pair of patients forms a double dissociation between short-term memory and long-term memory?",
+  "options": [
+   "H.M. and Clive Wearing",
+   "K.C. and L.P.",
+   "H.M. and K.F.",
+   "H.M. by himself"
+  ],
+  "correct": 2,
+  "explain": "H.M. had working short-term memory but could not form new long-term memories. K.F. had impaired short-term memory, shown by a reduced digit span, but working long-term memory. Each has the reverse pattern of the other, which is a double dissociation.",
+  "traps": {
+   "0": "Both are famous amnesia cases, which is why the pair feels right. But they show the same pattern, short-term memory OK and long-term memory impaired, so there is no reversal.",
+   "1": "These two do form a double dissociation, but it is between episodic and semantic memory. Neither of them separates short-term from long-term memory.",
+   "3": "H.M. alone shows one function lost and one spared. That is only half of the pattern, because a second patient with the reverse is needed."
+  }
+ },
+ {
+  "id": "c16-08",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "predict-result",
+  "topic": "H.M. and the serial position curve",
+  "stem": "H.M. hears a list of words and recalls them right away. Given that his hippocampus was removed, what serial position curve does he show?",
+  "options": [
+   "A normal primacy effect and no recency effect",
+   "Neither a primacy effect nor a recency effect",
+   "A normal curve, because he kept short-term memory",
+   "A normal recency effect and no primacy effect"
+  ],
+  "correct": 3,
+  "explain": "H.M. kept short-term memory, so the last words were still available and he showed a normal recency effect. He could not transfer words into long-term memory, and the primacy effect depends on long-term memory, so he showed no primacy effect.",
+  "traps": {
+   "0": "This reverses which end of the curve comes from which memory system. The start of the list depends on long-term memory, which is the part H.M. lost.",
+   "1": "His amnesia makes it feel like everything should drop. But his short-term memory and digit span were intact, so recency was spared.",
+   "2": "Keeping short-term memory saves only the end of the list. The start needs long-term memory, so the curve cannot be fully normal."
+  }
+ },
+ {
+  "id": "c16-09",
+  "collection": "16",
+  "difficulty": 8,
+  "move": "predict-result",
+  "topic": "Semanticization of remote memories",
+  "stem": "People use the remember/know procedure for events from 10 years or less ago and for events from 40 to 50 years ago. Which pattern is expected for the older events?",
+  "options": [
+   "Fewer \"remember\" responses, with \"know\" responses about the same",
+   "Fewer \"know\" responses, with \"remember\" responses about the same",
+   "Fewer \"remember\" and fewer \"know\" responses by the same amount",
+   "More \"remember\" responses, because old events have been rehearsed"
+  ],
+  "correct": 0,
+  "explain": "Episodic details fade with time, so \"remember\" responses drop for the older events. The semantic knowledge of those events largely stays, so \"know\" responses hold steady. This is the semanticization of remote memories.",
+  "traps": {
+   "1": "This swaps the two systems. The reliving part is what fades, while the knowing part lasts.",
+   "2": "This treats forgetting as all or nothing. Part of a memory can be lost while another part remains, and here only the episodic part shrinks.",
+   "3": "It sounds plausible that old stories get retold. But the data show far fewer \"remember\" responses for the oldest events, not more."
+  }
+ },
+ {
+  "id": "c16-10",
+  "collection": "16",
+  "difficulty": 8,
+  "move": "model-vs-finding",
+  "topic": "Levine and colleagues (2004) imaging of episodic and semantic memory",
+  "stem": "K.C. and L.P. show that episodic and semantic memory can be damaged separately. Which statement best fits both those patients and the fMRI results of Levine and colleagues (2004)?",
+  "options": [
+   "The two kinds of retrieval use completely separate brain regions",
+   "The two kinds of retrieval use regions that are partly distinct and partly shared",
+   "The two kinds of retrieval use the same regions at different strengths",
+   "The patients show a separation, but imaging shows none"
+  ],
+  "correct": 1,
+  "explain": "In the imaging data, episodic and semantic retrieval activated different areas, which matches the patient results. Some areas were active for both, so the regions are partly distinct and partly overlapping.",
+  "traps": {
+   "0": "A double dissociation makes total separation feel like the natural conclusion. But the imaging also showed shared areas, so completely separate goes too far.",
+   "2": "This misses the main finding. The yellow and blue areas fell in different places, so it is not just the same regions working harder or less hard.",
+   "3": "The imaging shows the same kind of separation as the patients, so the two lines of evidence agree rather than clash."
+  }
+ },
+ {
+  "id": "c16-11",
+  "collection": "16",
+  "difficulty": 9,
+  "move": "logic-trap",
+  "topic": "Perfect and Askew (1994) propaganda effect",
+  "stem": "A company places ads in a magazine. Readers flip through to read the articles and are never told about the ads. Later they recognize only about 11 percent of the ads. The marketing team concludes the ads had no effect on these readers. Based on Perfect and Askew (1994), what is wrong with that conclusion?",
+  "options": [
+   "Nothing, because 11 percent is barely above guessing",
+   "The readers did consciously remember the ads but chose not to say so",
+   "The ads affected only readers who were told to pay attention to them",
+   "Recognition tests explicit memory, but the ads can still raise liking through implicit memory"
+  ],
+  "correct": 3,
+  "explain": "In Perfect and Askew (1994), incidental readers barely recognized the ads, yet they rated the ads they had seen as more appealing than new ones. A recognition test only measures conscious memory, so it misses the change in liking, which is the propaganda effect working through implicit memory.",
+  "traps": {
+   "0": "This is the intuitive answer, because poor recognition looks like no memory. But the liking ratings showed the exposure still changed how people judged the ads.",
+   "1": "The effect does not need any hidden conscious memory. Implicit memory changes behavior without awareness of the earlier exposure.",
+   "2": "Attention sounds like it should be required. But the readers who were told only to read the articles still liked the seen ads more, so attention to the ads was not needed."
+  }
+ },
+ {
+  "id": "c16-12",
+  "collection": "16",
+  "difficulty": 9,
+  "move": "logic-trap",
+  "topic": "Logic of a double dissociation",
+  "stem": "A researcher finds a patient who does badly on a face memory task but normally on a word memory task. She concludes that faces and words are stored by different brain mechanisms. What is the strongest objection, and what evidence would answer it?",
+  "options": [
+   "Her sample is too small, so she needs a second patient with the same pattern",
+   "The patient may have a general memory problem, so she needs a digit span test",
+   "The face task may simply be harder, so she needs a patient with the reverse pattern",
+   "She needs fMRI showing that the hippocampus is active during the face task"
+  ],
+  "correct": 2,
+  "explain": "One patient with one task impaired can be explained by task difficulty, because damage would hurt the harder task first. A second patient with the word task impaired and the face task intact rules that out. That is a double dissociation.",
+  "traps": {
+   "0": "More patients sound more convincing. But a second patient with the same pattern still fits the idea that the face task is just harder.",
+   "1": "Digit span measures short-term memory, which is a different question. It does nothing to separate faces from words.",
+   "3": "Imaging is real evidence for separation in other cases. But activity during one task alone cannot show that the two tasks rely on different mechanisms."
+  }
+ },
+ {
+  "id": "c16-13",
+  "collection": "16",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Short-term and long-term memory in time",
+  "stem": "You walk into a party, chat with a friend at the door, and get a drink. Which of these memories is still held in short-term memory rather than long-term memory?",
+  "options": [
+   "Parking the car about 5 minutes ago",
+   "Noticing a song start about 30 seconds ago",
+   "Choosing your outfit an hour ago",
+   "Being invited to the party last week"
+  ],
+  "correct": 1,
+  "explain": "Short-term memory holds what happened in roughly the last 30 seconds. Everything before that point already belongs to long-term memory, so only the song from half a minute ago is still in short-term memory.",
+  "traps": {
+   "0": "Five minutes feels very recent, so it seems short-term. But anything older than about 30 seconds is a long-term memory, even one from only minutes ago.",
+   "2": "An hour ago is recent and detailed, which can make it feel short-term. Recent long-term memories are simply more detailed than old ones.",
+   "3": "This one is clearly old, so few people pick it. It is a long-term memory with fewer details than the recent ones."
+  }
+ },
+ {
+  "id": "c16-14",
+  "collection": "16",
+  "difficulty": 2,
+  "move": "apply-principle",
+  "topic": "Procedural memory",
+  "stem": "Which of these is an example of procedural memory?",
+  "options": [
+   "Typing a message without looking at the keys",
+   "Knowing which city is the capital of your state",
+   "Reliving your first day at a new school",
+   "Liking a brand whose ad you do not recall seeing"
+  ],
+  "correct": 0,
+  "explain": "Procedural memory is skill memory, memory for actions. Typing is a skill that a person carries out without thinking about the individual steps.",
+  "traps": {
+   "1": "This is a fact, so it belongs to semantic memory, which is explicit.",
+   "2": "Reliving a personal event is mental time travel, which is episodic memory.",
+   "3": "This is implicit memory, so it shares the no awareness feature with skills. But a change in liking from an earlier exposure is priming, not a skill."
+  }
+ },
+ {
+  "id": "c16-15",
+  "collection": "16",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Episodic memory and mental time travel",
+  "stem": "Which statement describes an episodic memory, in the sense of Tulving (1985)?",
+  "options": [
+   "I know there is a bakery two blocks from my apartment",
+   "I know how to ride a bicycle",
+   "I can see the kitchen and hear my mom laughing on the morning I left for college",
+   "I feel anxious near large dogs but cannot say why"
+  ],
+  "correct": 2,
+  "explain": "Episodic memory involves mental time travel back to a specific personal event. Seeing the kitchen and hearing the laugh on one morning is reliving that event, which Tulving (1985) called self-knowing.",
+  "traps": {
+   "0": "This is about a person's own life, which makes it feel personal. But it is a fact that needs no reliving, so it is semantic memory, the knowing experience.",
+   "1": "Riding a bicycle is a skill, which is procedural memory and implicit.",
+   "3": "A feeling with no memory of its cause is classical conditioning, which is implicit memory."
+  }
+ },
+ {
+  "id": "c16-16",
+  "collection": "16",
+  "difficulty": 4,
+  "move": "apply-principle",
+  "topic": "Coding in short-term and long-term memory",
+  "stem": "Which example shows semantic coding in long-term memory?",
+  "options": [
+   "Visualizing a monument you saw last summer",
+   "Playing a song you know well over in your mind",
+   "Sorting words in a short-term memory task by their meaning",
+   "Recalling the general plot of a novel read last week"
+  ],
+  "correct": 3,
+  "explain": "Semantic coding represents information by its meaning. Keeping the plot of a novel a week later is meaning held in long-term memory, the same gist memory that Sachs (1967) found.",
+  "traps": {
+   "0": "This is long-term memory, but the code is visual. It keeps what the monument looked like.",
+   "1": "This is long-term memory, but the code is auditory, because it keeps the sound of the song.",
+   "2": "This is semantic coding, which is why it tempts. But it happens in short-term memory, as in Wickens and colleagues (1976)."
+  }
+ },
+ {
+  "id": "c16-17",
+  "collection": "16",
+  "difficulty": 4,
+  "move": "apply-principle",
+  "topic": "Knowledge shapes what is remembered",
+  "stem": "Two friends watch the same curling match. One knows the rules of curling well, and the other has never seen the sport. The next day, who remembers more of the match?",
+  "options": [
+   "Both the same, because they watched the same match",
+   "The friend new to the sport, because everything was fresh",
+   "The friend who knows the rules, because knowledge shapes what is noticed",
+   "The friend new to the sport, because he had to watch harder"
+  ],
+  "correct": 2,
+  "explain": "Knowledge shapes what a person notices and remembers. The friend who knows the rules can link each play to what she already knows, so she keeps more of the match.",
+  "traps": {
+   "0": "Seeing the same events sounds like a fair test. But memory depends on what each person brings to the event, not only on what was shown.",
+   "1": "Newness can feel memorable. Without the rules, though, the beginner cannot tell which plays matter, so less is kept.",
+   "3": "Effort sounds helpful, but it does not replace knowledge. The expert notices more because her knowledge tells her where to look."
+  }
+ },
+ {
+  "id": "c16-18",
+  "collection": "16",
+  "difficulty": 4,
+  "move": "apply-principle",
+  "topic": "Watson and Rayner (1920) Little Albert",
+  "stem": "In the Little Albert study of Watson and Rayner (1920), a loud noise was paired with every presentation of a rat, and the child became frightened of the rat. Which item was the neutral stimulus before the pairing?",
+  "options": [
+   "The rat",
+   "The loud noise",
+   "The child's fear",
+   "The child's crying at the noise"
+  ],
+  "correct": 0,
+  "explain": "In classical conditioning a neutral stimulus is paired with something that already causes a reflexive response. The rat started out neutral, and after the pairing the rat alone produced fear.",
+  "traps": {
+   "1": "The noise is the part that caused fear from the start, so it was never neutral.",
+   "2": "Fear is the response, not a stimulus. It is what the rat came to produce.",
+   "3": "Crying at the noise is the reflexive response to the noise. It is a response, not the neutral stimulus."
+  }
+ },
+ {
+  "id": "c16-19",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Classical conditioning and implicit memory",
+  "stem": "A woman feels uneasy whenever she smells a certain hospital soap, but she cannot say why. As a small child she had a painful stay in a hospital that used it, and she has no memory of that stay. What kind of memory is at work?",
+  "options": [
+   "Classical conditioning",
+   "Repetition priming",
+   "Procedural memory",
+   "Episodic memory"
+  ],
+  "correct": 0,
+  "explain": "Classical conditioning pairs a neutral stimulus with a response. It counts as implicit memory when the person has forgotten the original pairing, as she has, yet the feeling still appears.",
+  "traps": {
+   "1": "Priming also changes a response without awareness, so it is the closest trap. But priming is a changed response to the same or a similar test stimulus, not an emotion tied to a past pairing.",
+   "2": "Procedural memory is implicit too, but it is memory for skills and actions. Feeling uneasy is not a skill.",
+   "3": "Episodic memory would mean reliving the hospital stay. She cannot recall it at all."
+  }
+ },
+ {
+  "id": "c16-20",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Rundus (1971) rehearsal and the primacy effect",
+  "stem": "Participants say the words aloud as a list is read. Rundus (1971) counted how often each word was rehearsed. The first words got the most rehearsals, and they were also recalled well. Which effect do these counts explain?",
+  "options": [
+   "The recency effect",
+   "Release from proactive interference",
+   "Repetition priming",
+   "The primacy effect"
+  ],
+  "correct": 3,
+  "explain": "The first words can be rehearsed alone, so they get more rehearsal and are more likely to enter long-term memory. That is the explanation of the primacy effect, better recall for the start of the list.",
+  "traps": {
+   "0": "Recency is the other end of the list. The last words are recalled well because they are still in short-term memory, not because of rehearsal counts.",
+   "1": "Release from proactive interference is about a change in word category across trials, which this study does not involve.",
+   "2": "Repetition sounds like rehearsal, which makes this tempting. But repetition priming is a changed response to a repeated test stimulus without awareness, not saying words aloud during study."
+  }
+ },
+ {
+  "id": "c16-21",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "K.F. and the parietal lobe",
+  "stem": "After an accident damages his parietal lobe, a man has a reduced digit span, yet he forms and keeps new long-term memories normally. Which patient shows the same pattern?",
+  "options": [
+   "H.M.",
+   "Clive Wearing",
+   "K.F.",
+   "K.C."
+  ],
+  "correct": 2,
+  "explain": "K.F. had parietal lobe damage, impaired short-term memory shown by a reduced digit span, and working long-term memory. That is the same pattern as this man.",
+  "traps": {
+   "0": "H.M. is the best known memory patient, so the name comes to mind first. He shows the reverse pattern, intact short-term memory and no new long-term memories.",
+   "1": "Clive Wearing had medial temporal lobe damage and lost long-term memory, which is H.M.'s pattern rather than this one.",
+   "3": "K.C. had hippocampal damage and lost episodic memory. His problem was not short-term memory."
+  }
+ },
+ {
+  "id": "c16-22",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Source amnesia",
+  "stem": "You know a fact about a famous painter, but you cannot remember when or where you learned it. What is this called?",
+  "options": [
+   "Anterograde amnesia",
+   "Proactive interference",
+   "Repetition priming",
+   "Source amnesia"
+  ],
+  "correct": 3,
+  "explain": "Source amnesia is keeping a fact but losing the memory of when and where it was learned. It shows knowledge that started as an episode fading into semantic memory.",
+  "traps": {
+   "0": "Anterograde amnesia is losing the ability to form new explicit memories. You formed the memory of the fact just fine.",
+   "1": "Proactive interference is old learning making new learning harder. Nothing here is being blocked by earlier learning.",
+   "2": "Priming works without awareness of the earlier exposure. Here you consciously know the fact, which is explicit memory."
+  }
+ },
+ {
+  "id": "c16-23",
+  "collection": "16",
+  "difficulty": 6,
+  "move": "close-concepts",
+  "topic": "Autobiographical memory and personal semantic memory",
+  "stem": "A man says, \"Last Friday I had lunch with my sister at the diner, and I know she always orders the soup there.\" Which part of this is a personal semantic memory?",
+  "options": [
+   "Knowing she always orders the soup there",
+   "Having lunch with her last Friday",
+   "Both parts, since both are about his own life",
+   "Neither part, since autobiographical memory is only episodic"
+  ],
+  "correct": 0,
+  "explain": "Autobiographical memory has episodic parts, which are relived events, and semantic parts, which are facts tied to those events. Knowing his sister's usual order is a fact with personal significance, which is personal semantic memory.",
+  "traps": {
+   "1": "This is the relived event, one lunch on one day, so it is the episodic part.",
+   "2": "Being about one's own life makes both parts feel episodic. But a fact about his sister's habit needs no reliving, so it is semantic.",
+   "3": "Autobiographical memory includes both episodic and semantic parts, so this rule is false."
+  }
+ },
+ {
+  "id": "c16-24",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "close-concepts",
+  "topic": "Physiological and mental approaches to coding",
+  "stem": "One researcher records how neurons fire when a person reads a word. A second researcher asks whether the person holds that word by its look, its sound or its meaning. Which approaches to coding are they using?",
+  "options": [
+   "Mental first, physiological second",
+   "Physiological first, mental second",
+   "Both are using the mental approach",
+   "Both are using the physiological approach"
+  ],
+  "correct": 1,
+  "explain": "The physiological approach asks how a stimulus is represented by the firing of neurons. The mental approach asks how it is represented in the mind, such as by appearance, sound or meaning.",
+  "traps": {
+   "0": "This swaps the two. Neuron firing is the physiological approach.",
+   "2": "Both are about how the word is represented, which can make them seem alike. But the first is measured in neurons, not in the mind.",
+   "3": "The second researcher never looks at neurons. Asking about look, sound and meaning is the mental approach."
+  }
+ },
+ {
+  "id": "c16-25",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Brenda Milner (1962) mirror tracing",
+  "stem": "Each day for three days, H.M. practices tracing a star while seeing his hand only in a mirror. Each morning he is asked about the task. What is expected?",
+  "options": [
+   "He says he has never seen it, yet his errors drop like a healthy person's",
+   "He remembers practicing, and his errors drop",
+   "He says he has never seen it, and his errors stay high",
+   "He remembers practicing, but his errors stay high"
+  ],
+  "correct": 0,
+  "explain": "In the mirror-tracing task of Brenda Milner (1962), H.M.'s errors fell to almost zero at the same rate as healthy participants. Yet each day he said he had never seen the task, because procedural memory is implicit and he could no longer form explicit memories.",
+  "traps": {
+   "1": "Improvement can seem to require remembering the practice. But skill learning is procedural and does not need conscious memory of practicing.",
+   "2": "It seems logical that no memory means no learning. H.M. could not form new explicit memories, but his procedural memory learned normally.",
+   "3": "This flips H.M.'s pattern on both counts. He lacked the memory of practicing but kept the skill."
+  }
+ },
+ {
+  "id": "c16-26",
+  "collection": "16",
+  "difficulty": 6,
+  "move": "predict-result",
+  "topic": "Addis and colleagues (2007) and public events",
+  "stem": "D.B. lost his episodic memory. Which task should he still be able to do?",
+  "options": [
+   "Imagine what he will do on his next birthday",
+   "Relive a dinner from last month",
+   "Recall the details of his own wedding day",
+   "Imagine public events that might happen in the future"
+  ],
+  "correct": 3,
+  "explain": "D.B. could not imagine his own future, because episodic memories supply the details for simulating personal future events. He could still imagine public events.",
+  "traps": {
+   "0": "A personal future event is built from personal past details, as the constructive episodic simulation hypothesis of Addis and colleagues (2007) states. Without episodic memory, D.B. could not do this.",
+   "1": "Reliving a specific past event is exactly what episodic memory does, and he lost it.",
+   "2": "Recalling wedding details is reliving a personal event, which needs episodic memory."
+  }
+ },
+ {
+  "id": "c16-27",
+  "collection": "16",
+  "difficulty": 6,
+  "move": "predict-result",
+  "topic": "Remember/know responses and semanticization",
+  "stem": "A woman in her seventies sees a photo from a cousin's wedding about 45 years ago. She is sure she went, but she cannot recall anything about the day itself. In the remember/know procedure, which response fits, and what kind of memory is left?",
+  "options": [
+   "Know, with semantic memory left",
+   "Remember, with episodic memory left",
+   "Know, with episodic memory left",
+   "Don't know, with no memory left"
+  ],
+  "correct": 0,
+  "explain": "She knows the event happened but cannot recall the circumstances, which is a know response. Know goes with familiarity and semantic memory, and losing the episodic details of a long-ago event is the semanticization of remote memories.",
+  "traps": {
+   "1": "Being sure she attended can feel like remembering. A remember response needs recall of the details of the experience, which she lacks.",
+   "2": "The response is right, but know goes with semantic memory, not episodic memory.",
+   "3": "Don't know is for a stimulus that is not remembered at all. She does remember that she went."
+  }
+ },
+ {
+  "id": "c16-28",
+  "collection": "16",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Propaganda effect with statements",
+  "stem": "A claim is repeated in several news segments. Weeks later, a viewer cannot remember hearing it, but she rates it as more likely to be true than a claim she has never heard. What is this?",
+  "options": [
+   "Source amnesia",
+   "Classical conditioning",
+   "The propaganda effect",
+   "Semanticization of remote memories"
+  ],
+  "correct": 2,
+  "explain": "Perfect and Askew (1994) described the propaganda effect. Statements met before are rated as more likely true, even when the person is not aware of having met them, which makes it a form of implicit memory.",
+  "traps": {
+   "0": "Source amnesia also involves forgetting where something came from. But in source amnesia the person consciously knows the fact, while here the viewer does not remember the claim at all.",
+   "1": "Conditioning needs a stimulus paired with a reflexive response. Here the earlier exposure alone changed the judgment, which is priming.",
+   "3": "Semanticization is the loss of episodic details for events from long ago. It is not about rating claims as true."
+  }
+ },
+ {
+  "id": "c16-29",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "exception-to-rule",
+  "topic": "Ranganath and D'Esposito (2001)",
+  "stem": "The hippocampus is usually linked to long-term memory. Ranganath and D'Esposito (2001) scanned people holding faces over a short delay in a working memory task. What did the hippocampus do, and what does it mean?",
+  "options": [
+   "It stayed silent during the delay, so it works only for long-term memory",
+   "It was active only at retrieval, so it only finds stored memories",
+   "It was most active during the delay, so it also helps hold new information briefly",
+   "It was most active during the delay, so short-term and long-term memory are one system"
+  ],
+  "correct": 2,
+  "explain": "The hippocampus was most active during the delay of the working memory task. So it takes part in holding new information over a short delay as well as in long-term memory.",
+  "traps": {
+   "0": "This follows the usual rule, which is why it tempts. The scan showed the opposite.",
+   "1": "Activity at retrieval was reported for the parahippocampal gyrus in the long-term task, not for the hippocampus in the delay.",
+   "3": "The result is right, but the conclusion goes too far. Patients like H.M. and K.F. still show that the two kinds of memory can be damaged separately."
+  }
+ },
+ {
+  "id": "c16-30",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "exception-to-rule",
+  "topic": "Sachs (1967) immediate test",
+  "stem": "In Sachs (1967), some participants were tested at 0 syllables, right after the target sentence. Which changes could they detect?",
+  "options": [
+   "Only changes in meaning",
+   "Only changes in wording and grammar",
+   "No changes, because the test was a surprise",
+   "Changes in wording and grammar as well as changes in meaning"
+  ],
+  "correct": 3,
+  "explain": "At 0 syllables the sentence was still active in working memory, so participants spotted both kinds of change. The loss of wording appeared only after 80 or 160 syllables.",
+  "traps": {
+   "0": "This is the famous gist result, so it gets applied everywhere. It holds only after a delay, not on the immediate test.",
+   "1": "Wording was detected right away, but meaning was detected at every delay, so it was not lost here.",
+   "2": "A surprise test sounds harmful. But the sentence had just been heard, so participants did well on both kinds of change."
+  }
+ },
+ {
+  "id": "c16-31",
+  "collection": "16",
+  "difficulty": 8,
+  "move": "close-concepts",
+  "topic": "Primacy effect and long-term memory",
+  "stem": "Which result is the best evidence that the first words of a list are recalled from long-term memory?",
+  "options": [
+   "The recency effect disappears after a 30 second counting delay",
+   "The primacy effect remains after a 30 second counting delay",
+   "Words in the middle of the list are recalled the least",
+   "H.M. shows a normal recency effect"
+  ],
+  "correct": 1,
+  "explain": "Glanzer and Cunitz (1966) showed that a 30 second delay leaves the primacy effect in place. A delay that clears short-term memory does not touch the first words, so they must be held in long-term memory.",
+  "traps": {
+   "0": "This is a true result from the same study, which is why it tempts. But it is evidence about the end of the list being in short-term memory, not the start.",
+   "2": "Poor recall of the middle is part of the curve, but by itself it says nothing about which memory system holds the first words.",
+   "3": "H.M.'s recency effect shows his short-term memory works. It is about the end of the list, not the beginning."
+  }
+ },
+ {
+  "id": "c16-32",
+  "collection": "16",
+  "difficulty": 8,
+  "move": "logic-trap",
+  "topic": "Graf and colleagues (1985) control groups",
+  "stem": "Suppose Graf and colleagues (1985) had compared only the amnesic patients with the medical inpatients and found far lower recall in the amnesic group. Many of the amnesic patients had Korsakoff's syndrome. Which alternative explanation would then stay open?",
+  "options": [
+   "The amnesic patients did not like the words, so they did not read them",
+   "The stems were too hard for the amnesic group",
+   "The inpatients had seen the words before the study",
+   "The low recall came from a history of heavy alcohol use, not from amnesia"
+  ],
+  "correct": 3,
+  "explain": "Korsakoff's syndrome comes with chronic alcohol use. The alcoholic control group, with alcohol use but no amnesia, was included to show the recall deficit was not simply caused by alcoholism.",
+  "traps": {
+   "0": "Rating the words is how the study made everyone read them, so liking does not decide whether a word was read.",
+   "1": "Harder stems would also hurt word-stem completion. Yet the amnesic group completed stems as well as everyone else, so difficulty cannot explain the recall gap.",
+   "2": "Nothing suggests the inpatients had seen the list. They were included as a healthy memory baseline."
+  }
+ },
+ {
+  "id": "c16-33",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "predict-result",
+  "topic": "Wickens and colleagues (1976) fruits group",
+  "stem": "In Wickens and colleagues (1976), one group heard fruit names on all four trials. What happened to their recall on Trial 4?",
+  "options": [
+   "It stayed low, below 30 percent",
+   "It rose back to about 70 percent",
+   "It returned to more than 80 percent",
+   "It matched Trial 1, because the words were new fruits"
+  ],
+  "correct": 0,
+  "explain": "In the fruits group the earlier fruit names kept interfering with the later ones. Recall fell from more than 80 percent on Trial 1 to below 30 percent on Trial 4, which is proactive interference.",
+  "traps": {
+   "1": "About 70 percent is the result for the group that switched from professions to fruits. Only a change in category gives release from proactive interference.",
+   "2": "More than 80 percent was Trial 1, before any interference built up.",
+   "3": "New words can seem to start fresh. But they came from the same category, so the interference kept building."
+  }
+ },
+ {
+  "id": "c16-34",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "close-concepts",
+  "topic": "When conditioning is implicit memory",
+  "stem": "Classical conditioning is listed as a kind of implicit memory. When does a conditioned response actually count as implicit memory?",
+  "options": [
+   "Whenever the response is a reflex",
+   "Only when the conditioning happened in childhood",
+   "When the person has forgotten the original pairing",
+   "Whenever the person can explain why they react"
+  ],
+  "correct": 2,
+  "explain": "Conditioning involves implicit memory when the person has forgotten about the original pairing of the stimulus and the response. The response still occurs without conscious memory of how it was learned.",
+  "traps": {
+   "0": "Reflexes are part of how conditioning starts, which makes this sound right. But being a reflex does not make the memory unconscious.",
+   "1": "The childhood dog bite example makes age seem to matter. What matters is losing the memory of the pairing, which can happen at any age.",
+   "3": "Being able to explain the reaction means the person consciously remembers the pairing. That is the opposite of implicit."
+  }
+ },
+ {
+  "id": "c16-35",
+  "collection": "16",
+  "difficulty": 7,
+  "move": "close-concepts",
+  "topic": "Repetition priming and implicit memory",
+  "stem": "Why is repetition priming classed as implicit memory?",
+  "options": [
+   "The test item is the same as or similar to the earlier item",
+   "The earlier item can change the response even when it is not consciously remembered",
+   "Only amnesic patients show it",
+   "It is a kind of skill learned by practice"
+  ],
+  "correct": 1,
+  "explain": "Repetition priming is implicit because the person may or may not remember the original presentation. The earlier exposure can change the response even with no conscious memory of it.",
+  "traps": {
+   "0": "This is true, but it is what makes priming repetition priming. It does not say why the memory is implicit.",
+   "2": "Amnesic patients show it at normal levels, but so do healthy controls in Graf and colleagues (1985).",
+   "3": "Skill learning is procedural memory, a different kind of implicit memory."
+  }
+ },
+ {
+  "id": "c16-36",
+  "collection": "16",
+  "difficulty": 8,
+  "move": "logic-trap",
+  "topic": "Barclay and Wellman (1986) diary study",
+  "stem": "A friend says, \"I can relive that day so clearly that it must have happened exactly the way I remember it.\" Based on Barclay and Wellman (1986), what is the best reply?",
+  "options": [
+   "You are right, since people recognized 94 percent of their real diary entries",
+   "Reliving does not guarantee accuracy, since people accepted many altered diary entries as their own",
+   "Only memories for facts can be wrong, not memories of events",
+   "Errors happen mostly for recent events, so old ones are safe"
+  ],
+  "correct": 1,
+  "explain": "In the diary study people recognized 94 percent of their real entries, but they also accepted 50 percent of altered entries and 23 percent of new ones. So the feeling of reliving an event does not make the memory accurate.",
+  "traps": {
+   "0": "The 94 percent figure is real and impressive, so it seems to settle the question. But the same people accepted half of the altered entries, so a strong feeling did not protect them.",
+   "2": "The diary entries were about events, and those were the memories that were wrong.",
+   "3": "This reverses the result. The errors grew with time, so older memories were less safe."
+  }
+ },
+ {
+  "id": "c16-37",
+  "collection": "16",
+  "difficulty": 9,
+  "move": "logic-trap",
+  "topic": "Knowlton and colleagues (1996) weather prediction",
+  "stem": "Knowlton and colleagues (1996) found that amnesic patients learned a weather prediction task by practice but could not answer questions about it. Patients with Parkinson's disease showed the reverse. Which conclusion is best supported?",
+  "options": [
+   "The weather task is simply harder than the questions",
+   "Skill learning and explicit memory rely on different mechanisms",
+   "Parkinson's disease destroys the hippocampus",
+   "The amnesic patients did not really learn the task"
+  ],
+  "correct": 1,
+  "explain": "One group has skill learning intact and explicit memory impaired, and the other group shows the reverse. That is a double dissociation, so the two kinds of memory rely on different mechanisms.",
+  "traps": {
+   "0": "Task difficulty is the usual objection to one patient group. But if the task were just harder, no group would show the reverse pattern, and the Parkinson's patients do.",
+   "2": "This borrows the amnesia story and puts it on the wrong group. Nothing here says where the Parkinson's damage is, only that their pattern is the reverse.",
+   "3": "Failing to answer questions can look like failing to learn. Their performance improved with practice, which is procedural learning without explicit memory."
+  }
+ },
+ {
+  "id": "c16-38",
+  "collection": "16",
+  "difficulty": 9,
+  "move": "predict-result",
+  "topic": "Medial temporal lobe damage and implicit memory",
+  "stem": "A patient has medial temporal lobe damage like H.M. He practices mirror tracing over three days, and he also reads a word list and later completes three letter stems with the first word that comes to mind. What pattern is expected?",
+  "options": [
+   "His tracing improves, but his stem completions do not favor the list words",
+   "Neither improves, because he cannot form new long-term memories",
+   "He recalls the list, but his tracing does not improve",
+   "His tracing improves and his stem completions favor the list words, yet he cannot recall practicing or the list"
+  ],
+  "correct": 3,
+  "explain": "Damage to the medial temporal lobe stops new explicit memories. Procedural memory and priming are implicit, so skill learning and stem completion stay normal, as in H.M. and Graf and colleagues (1985).",
+  "traps": {
+   "0": "This gets the skill right but treats priming as if it needs conscious memory of the list. Amnesic patients completed stems with list words as often as controls.",
+   "1": "No new long-term memories sounds total, but the loss is only for explicit memories. Implicit learning still happens.",
+   "2": "This reverses the pattern. Recalling the list is explicit and impaired, while the skill is implicit and spared."
+  }
+ },
+ {
+  "id": "c16-39",
+  "collection": "16",
+  "difficulty": 10,
+  "move": "predict-result",
+  "topic": "K.F. and the serial position curve",
+  "stem": "K.F. has a reduced digit span but normal long-term memory. Using what explains each part of the serial position curve, which curve would you predict for K.F.?",
+  "options": [
+   "A weak primacy effect with a normal recency effect",
+   "Both effects weak, because his memory is damaged",
+   "A weak recency effect with a normal primacy effect",
+   "A normal curve, because his long-term memory works"
+  ],
+  "correct": 2,
+  "explain": "The recency effect comes from words still in short-term memory, and the primacy effect comes from early words rehearsed into long-term memory. K.F.'s short-term memory is impaired and his long-term memory works, so recency should suffer while primacy stays.",
+  "traps": {
+   "0": "This is H.M.'s pattern, normal recency with no primacy. It belongs to the patient with the opposite damage.",
+   "1": "Damage can seem to hurt everything. But the two ends of the curve depend on different systems, and only one system is damaged.",
+   "3": "Working long-term memory protects only the start of the list. The end depends on short-term memory, which is what K.F. lost."
+  }
+ },
+ {
+  "id": "c16-40",
+  "collection": "16",
+  "difficulty": 10,
+  "move": "logic-trap",
+  "topic": "Coding in both memory systems",
+  "stem": "A classmate claims that short-term memory codes only by sound and long-term memory codes only by meaning. Which pair of findings shows the claim is wrong on both sides?",
+  "options": [
+   "Sound-based letter coding of Conrad (1964), and gist memory in Sachs (1967)",
+   "Release from proactive interference by category, and replaying a familiar song in your mind",
+   "Accurate wording at 0 syllables, and meaning kept at 160 syllables in Sachs (1967)",
+   "Release from proactive interference by category, and gist memory in Sachs (1967)"
+  ],
+  "correct": 1,
+  "explain": "Release from proactive interference by category, from Wickens and colleagues (1976), shows meaning coded in short-term memory. Replaying a familiar song shows sound coded in long-term memory. Each finding breaks one half of the claim.",
+  "traps": {
+   "0": "Both findings agree with the classmate. Conrad (1964) shows sound in short-term memory, and Sachs (1967) shows meaning in long-term memory.",
+   "2": "These two results look like a contrast, but each one fits the claim, wording held briefly and meaning held long.",
+   "3": "This is half right. Wickens and colleagues (1976) breaks the first half, but gist memory supports the second half instead of breaking it."
+  }
+ }
 ]

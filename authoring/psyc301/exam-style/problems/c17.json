@@ -1,254 +1,842 @@
 [
-  {
-    "id": "c17-01",
-    "collection": "17",
-    "difficulty": 3,
-    "move": "apply-principle",
-    "topic": "Levels of processing",
-    "stem": "You are learning a list of new vocabulary words. For each word you do one quick task. Which task should lead to the best memory for the words later?",
-    "options": [
-      "Count how many letters the word has",
-      "Check whether the word is printed in bold",
-      "Think of another word that sounds like it",
-      "Decide whether the word names something found in a kitchen"
-    ],
-    "correct": 3,
-    "explain": "Deciding whether a word names something in a kitchen makes you think about what the word means. That is deep processing, and levels of processing theory says deep processing leads to better memory.",
-    "traps": {
-      "0": "Counting letters keeps you busy with the word, so it can feel like effort. But it only uses how the word looks, which is shallow processing.",
-      "1": "Bold print is a physical feature, like the capital letters question in Craik and Tulving (1975). That kind of question gave the worst memory.",
-      "2": "Sound is a step deeper than appearance, so this beats the first two. It still ignores meaning, so it falls short of the kitchen question."
-    }
-  },
-  {
-    "id": "c17-02",
-    "collection": "17",
-    "difficulty": 4,
-    "move": "apply-principle",
-    "topic": "Graded retrograde amnesia",
-    "stem": "After a fall from a bike, a man cannot remember the week before the accident. He can still describe his wedding and his childhood home in detail, and he forms new memories normally. Which term fits his memory loss best?",
-    "options": [
-      "Anterograde amnesia",
-      "Graded retrograde amnesia",
-      "Reconsolidation",
-      "Synaptic consolidation"
-    ],
-    "correct": 1,
-    "explain": "He has lost memory for events before the injury, which is retrograde amnesia. The loss is worst for the most recent events and spares remote ones, so it is graded. Recent memories have had less time to be consolidated.",
-    "traps": {
-      "0": "Anterograde amnesia is also amnesia from an injury, which makes it tempting. But it affects new memories after the injury, and he forms those normally.",
-      "2": "Reconsolidation is about a retrieved memory becoming fragile again. Nothing here involves recalling a memory and then losing it.",
-      "3": "Synaptic consolidation is the fast change at the synapse. It is part of why recent memories are fragile, but it is not the name of this pattern of loss."
-    }
-  },
-  {
-    "id": "c17-03",
-    "collection": "17",
-    "difficulty": 6,
-    "move": "name-the-principle",
-    "topic": "State-dependent learning",
-    "stem": "An actor memorizes his lines while feeling nervous before auditions. Later he finds he remembers the lines best when he is nervous again and worst when he is relaxed. Which principle names this pattern most precisely?",
-    "options": [
-      "State-dependent learning",
-      "Transfer-appropriate processing",
-      "The self-reference effect",
-      "Levels of processing"
-    ],
-    "correct": 0,
-    "explain": "State-dependent learning is better memory when a person's internal state, such as a mood, matches at encoding and retrieval. Being nervous is an internal state, which is the same kind of match as the mood experiment of Eich and Metcalfe (1989).",
-    "traps": {
-      "1": "This also says memory is best with a match, so the word match pulls people in. But it is about matching the type of processing, such as rhyme or meaning, not matching a feeling.",
-      "2": "The lines are about the actor's role, so the word self can mislead. The self-reference effect is about relating material to yourself, not about your mood.",
-      "3": "Nothing about depth changed here. The lines were learned the same way, and only the internal state at test differed."
-    }
-  },
-  {
-    "id": "c17-04",
-    "collection": "17",
-    "difficulty": 5,
-    "move": "name-the-principle",
-    "topic": "Perseveration-consolidation hypothesis",
-    "stem": "Two students learn the same set of foreign words. One starts a second set of words right away. The other rests quietly for six minutes first. The resting student remembers more of the first set. Which idea explains why the rest helps?",
-    "options": [
-      "The perseveration-consolidation hypothesis",
-      "Encoding specificity",
-      "Transfer-appropriate processing",
-      "The levels of processing theory"
-    ],
-    "correct": 0,
-    "explain": "Müller and Pilzecker (1900) proposed that neural activity continues for a short time after learning, and the trace hardens during that window. Starting new learning right away disrupts the window, so the first set is not consolidated as well.",
-    "traps": {
-      "1": "Encoding specificity is about matching context at study and test. Both students were tested the same way, so context does not explain the gap.",
-      "2": "Both students processed the words the same way, so no match or mismatch in processing exists here.",
-      "3": "Depth of processing was the same for both students. The only difference was the timing of the second set."
-    }
-  },
-  {
-    "id": "c17-05",
-    "collection": "17",
-    "difficulty": 5,
-    "move": "predict-result",
-    "topic": "Bransford and Johnson (1972) organization",
-    "stem": "People read a passage that is hard to understand on its own. One group sees a drawing that explains the passage before reading, one group sees the drawing after reading, and one group never sees it. Which group remembers the passage best, and why?",
-    "options": [
-      "The after group, because the drawing was the last thing they saw",
-      "All three equally, because they read the same passage",
-      "The before group, because the drawing gave a framework for the sentences",
-      "The after group, because the drawing confirmed what they read"
-    ],
-    "correct": 2,
-    "explain": "Bransford and Johnson (1972) found that seeing the drawing first gave a mental framework, so each sentence could be fitted into one scene while reading. Seeing it afterward came too late to organize the sentences at encoding.",
-    "traps": {
-      "0": "Seeing something last feels like it should help, much like a recency effect. But the drawing helped only when it could organize the sentences during reading.",
-      "1": "The passage was the same, but the comprehension was not. The framework changed how well the passage was encoded.",
-      "3": "Seeing the drawing afterward lets a reader check the passage against it, which is why this tempts. It still did not help memory, because the sentences had already been encoded without a framework."
-    }
-  },
-  {
-    "id": "c17-06",
-    "collection": "17",
-    "difficulty": 6,
-    "move": "predict-result",
-    "topic": "Karpicke and Roediger (2008) retrieval practice",
-    "stem": "Three groups learn word pairs. Group A keeps studying and testing on all pairs. Group B stops restudying pairs it already recalled but keeps being tested on all pairs. Group C keeps studying all pairs but stops being tested on pairs it already recalled. One week later, which result is expected?",
-    "options": [
-      "Group B scores lowest, because it studied less",
-      "Group C scores far lower than A and B",
-      "All three groups score about the same",
-      "Group C scores highest, because it studied the most"
-    ],
-    "correct": 1,
-    "explain": "In Karpicke and Roediger (2008), the less testing group scored 36 percent while the other two scored 81 percent. Cutting back on studying did not hurt, but cutting back on testing did. This is the retrieval practice effect.",
-    "traps": {
-      "0": "Most people believe more studying is the key, which is the illusion of learning. Group B scored as well as Group A because it kept being tested.",
-      "2": "The groups did differ sharply. Testing, not total time, decided who kept the pairs.",
-      "3": "Group C did the most restudying, which makes it seem safest. But restudying without testing gave the worst memory."
-    }
-  },
-  {
-    "id": "c17-07",
-    "collection": "17",
-    "difficulty": 7,
-    "move": "close-concepts",
-    "topic": "Encoding specificity versus transfer-appropriate processing",
-    "stem": "In each study below, memory was best when something at study matched something at test. In which study was the match about the type of processing done, rather than the setting or the person's state?",
-    "options": [
-      "Godden and Baddeley (1975), land versus underwater",
-      "Grant and colleagues (1998), noise versus quiet",
-      "Eich and Metcalfe (1989), sad versus happy",
-      "Morris and colleagues (1977), rhyme versus meaning"
-    ],
-    "correct": 3,
-    "explain": "Morris and colleagues (1977) matched the kind of thinking, rhyme or meaning, at encoding and at retrieval. That is transfer-appropriate processing. The other three matched an outside context or an internal state, which is encoding specificity.",
-    "traps": {
-      "0": "This is the best known matching study, so it comes to mind first. But it matched the place, which is context.",
-      "1": "Noise and quiet can feel like a way of studying. They are still features of the setting, not a type of mental processing.",
-      "2": "Mood can seem like a style of thinking. It is an internal state, which makes this state-dependent learning."
-    }
-  },
-  {
-    "id": "c17-08",
-    "collection": "17",
-    "difficulty": 8,
-    "move": "exception-to-rule",
-    "topic": "Transfer-appropriate processing",
-    "stem": "A language test will show you new words, and you must pick the ones that rhyme with words from a study list. Which way of studying the list should give the best score on this test?",
-    "options": [
-      "Think about what each word means",
-      "Think about what each word sounds like",
-      "Note whether each word is in capital letters",
-      "It makes no difference, since the test is recognition"
-    ],
-    "correct": 1,
-    "explain": "Morris and colleagues (1977) found that rhyme encoding beat meaning encoding on a rhyming test, 49 percent to 33 percent. Memory is best when the processing at study matches the processing the test needs.",
-    "traps": {
-      "0": "Meaning is deeper, and deep processing usually wins. On a rhyming test, though, that rule breaks, because the test needs sound.",
-      "2": "Capital letters are shallow and about appearance. They match neither the sound needed by the test nor the meaning.",
-      "3": "Both tests in Morris and colleagues (1977) were recognition tests, and the type of encoding still changed the scores."
-    }
-  },
-  {
-    "id": "c17-09",
-    "collection": "17",
-    "difficulty": 8,
-    "move": "model-vs-finding",
-    "topic": "Standard model versus multiple trace model",
-    "stem": "Which finding is a problem for the standard model of consolidation?",
-    "options": [
-      "Amnesia after injury is worst for events just before the injury",
-      "The hippocampus is active when recent memories are retrieved",
-      "Connections among cortical areas grow stronger over time",
-      "The hippocampus is active when remote memories are retrieved"
-    ],
-    "correct": 3,
-    "explain": "The standard model says the hippocampus is not needed for remote memories. Gilboa and colleagues (2004) found it active for both recent and remote memories, which supports the multiple trace model instead.",
-    "traps": {
-      "0": "Graded amnesia is part of the evidence the standard model was built on, so it supports the model rather than threatening it.",
-      "1": "Both models agree the hippocampus is needed for recent memories. This option tempts because it mentions the hippocampus, but it fits the model.",
-      "2": "Both models say cortical connections strengthen over time. The models differ only on whether the hippocampus stays involved."
-    }
-  },
-  {
-    "id": "c17-10",
-    "collection": "17",
-    "difficulty": 8,
-    "move": "predict-result",
-    "topic": "Hupbach and colleagues (2007) reconsolidation",
-    "stem": "People learn List 1 of objects. Two days later, one group returns to the same room and is reminded of the first session before learning List 2. Another group learns List 2 without the reminder. Two days after that, both try to recall List 1. What is expected?",
-    "options": [
-      "The reminder group recalls more of List 1, because the memory was strengthened",
-      "Both groups recall List 1 the same, because it was already consolidated",
-      "The reminder group mixes more List 2 objects into List 1",
-      "The no reminder group mixes more List 2 objects into List 1"
-    ],
-    "correct": 2,
-    "explain": "In Hupbach and colleagues (2007), the reminder reactivated the List 1 memory and made it fragile. New List 2 objects were folded into it, so the reminder group mixed in 24 percent of List 2 objects compared with 5 percent. Reconsolidation can update a memory.",
-    "traps": {
-      "0": "Recalling a memory often helps, so this feels right. Here the reminder group actually recalled less of List 1, 36 percent against 45 percent.",
-      "1": "This assumes a consolidated memory is fixed. A retrieved memory becomes fragile again, so it can change.",
-      "3": "This reverses the result. The group without the reminder kept the two lists more separate."
-    }
-  },
-  {
-    "id": "c17-11",
-    "collection": "17",
-    "difficulty": 9,
-    "move": "logic-trap",
-    "topic": "Circularity critique of levels of processing",
-    "stem": "A researcher finds that one study task gives great memory. She says the task must involve deep processing, because memory was so good. She then says deep processing is why memory was good. What is the main flaw in her reasoning?",
-    "options": [
-      "Deep processing is not always best, as rhyming tests show",
-      "She should have tested memory in the same room as study",
-      "Depth is defined only by the memory result it is meant to explain",
-      "Maintenance rehearsal, not depth, causes good memory"
-    ],
-    "correct": 2,
-    "explain": "This is the circularity critique of Craik and Lockhart (1972). Depth is not measured on its own, so good memory is used to call the task deep, and then depth is used to explain the good memory. The argument goes in a circle.",
-    "traps": {
-      "0": "This is a true and important limit of the theory, which is why it tempts. But it is a different criticism and does not touch the circle in her reasoning.",
-      "1": "Matching the room is encoding specificity. It could change scores, but it is not a flaw in how she defines depth.",
-      "3": "Maintenance rehearsal keeps information available but does not move it into long-term memory, so it cannot explain great memory."
-    }
-  },
-  {
-    "id": "c17-12",
-    "collection": "17",
-    "difficulty": 9,
-    "move": "predict-result",
-    "topic": "Brunet and colleagues (2008) reconsolidation and PTSD",
-    "stem": "People with chronic PTSD write a detailed account of their trauma. Right afterward, half take propranolol and half take a placebo. One week later they listen to their account while heart rate and skin conductance are measured. What is expected for the propranolol group?",
-    "options": [
-      "They still remember the event but show weaker stress responses",
-      "They forget the details of the event",
-      "They show stronger stress responses, because recall re-exposed them",
-      "No change, because an old trauma memory is already consolidated"
-    ],
-    "correct": 0,
-    "explain": "Writing the account reactivated the memory and made it fragile. Propranolol blocked stress hormones during reconsolidation, so Brunet and colleagues (2008) found lower physiological fear responses, while factual memory stayed intact.",
-    "traps": {
-      "1": "Blocking reconsolidation sounds like it should erase the memory. In this study only the emotional charge was blunted, and the facts stayed.",
-      "2": "Recalling trauma can be upsetting, so this feels likely. But the drug was given right after recall, and the propranolol group responded less, not more.",
-      "3": "This is the intuitive view that old memories are fixed. Retrieval makes even an established memory fragile, so it can be changed."
-    }
+ {
+  "id": "c17-01",
+  "collection": "17",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Levels of processing",
+  "stem": "You are learning a list of new vocabulary words. For each word you do one quick task. Which task should lead to the best memory for the words later?",
+  "options": [
+   "Count how many letters the word has",
+   "Check whether the word is printed in bold",
+   "Think of another word that sounds like it",
+   "Decide whether the word names something found in a kitchen"
+  ],
+  "correct": 3,
+  "explain": "Deciding whether a word names something in a kitchen makes you think about what the word means. That is deep processing, and levels of processing theory says deep processing leads to better memory.",
+  "traps": {
+   "0": "Counting letters keeps you busy with the word, so it can feel like effort. But it only uses how the word looks, which is shallow processing.",
+   "1": "Bold print is a physical feature, like the capital letters question in Craik and Tulving (1975). That kind of question gave the worst memory.",
+   "2": "Sound is a step deeper than appearance, so this beats the first two. It still ignores meaning, so it falls short of the kitchen question."
   }
+ },
+ {
+  "id": "c17-02",
+  "collection": "17",
+  "difficulty": 4,
+  "move": "apply-principle",
+  "topic": "Graded retrograde amnesia",
+  "stem": "After a fall from a bike, a man cannot remember the week before the accident. He can still describe his wedding and his childhood home in detail, and he forms new memories normally. Which term fits his memory loss best?",
+  "options": [
+   "Anterograde amnesia",
+   "Graded retrograde amnesia",
+   "Reconsolidation",
+   "Synaptic consolidation"
+  ],
+  "correct": 1,
+  "explain": "He has lost memory for events before the injury, which is retrograde amnesia. The loss is worst for the most recent events and spares remote ones, so it is graded. Recent memories have had less time to be consolidated.",
+  "traps": {
+   "0": "Anterograde amnesia is also amnesia from an injury, which makes it tempting. But it affects new memories after the injury, and he forms those normally.",
+   "2": "Reconsolidation is about a retrieved memory becoming fragile again. Nothing here involves recalling a memory and then losing it.",
+   "3": "Synaptic consolidation is the fast change at the synapse. It is part of why recent memories are fragile, but it is not the name of this pattern of loss."
+  }
+ },
+ {
+  "id": "c17-03",
+  "collection": "17",
+  "difficulty": 6,
+  "move": "name-the-principle",
+  "topic": "State-dependent learning",
+  "stem": "An actor memorizes his lines while feeling nervous before auditions. Later he finds he remembers the lines best when he is nervous again and worst when he is relaxed. Which principle names this pattern most precisely?",
+  "options": [
+   "State-dependent learning",
+   "Transfer-appropriate processing",
+   "The self-reference effect",
+   "Levels of processing"
+  ],
+  "correct": 0,
+  "explain": "State-dependent learning is better memory when a person's internal state, such as a mood, matches at encoding and retrieval. Being nervous is an internal state, which is the same kind of match as the mood experiment of Eich and Metcalfe (1989).",
+  "traps": {
+   "1": "This also says memory is best with a match, so the word match pulls people in. But it is about matching the type of processing, such as rhyme or meaning, not matching a feeling.",
+   "2": "The lines are about the actor's role, so the word self can mislead. The self-reference effect is about relating material to yourself, not about your mood.",
+   "3": "Nothing about depth changed here. The lines were learned the same way, and only the internal state at test differed."
+  }
+ },
+ {
+  "id": "c17-04",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Perseveration-consolidation hypothesis",
+  "stem": "Two students learn the same set of foreign words. One starts a second set of words right away. The other rests quietly for six minutes first. The resting student remembers more of the first set. Which idea explains why the rest helps?",
+  "options": [
+   "The perseveration-consolidation hypothesis",
+   "Encoding specificity",
+   "Transfer-appropriate processing",
+   "The levels of processing theory"
+  ],
+  "correct": 0,
+  "explain": "Müller and Pilzecker (1900) proposed that neural activity continues for a short time after learning, and the trace hardens during that window. Starting new learning right away disrupts the window, so the first set is not consolidated as well.",
+  "traps": {
+   "1": "Encoding specificity is about matching context at study and test. Both students were tested the same way, so context does not explain the gap.",
+   "2": "Both students processed the words the same way, so no match or mismatch in processing exists here.",
+   "3": "Depth of processing was the same for both students. The only difference was the timing of the second set."
+  }
+ },
+ {
+  "id": "c17-05",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Bransford and Johnson (1972) organization",
+  "stem": "People read a passage that is hard to understand on its own. One group sees a drawing that explains the passage before reading, one group sees the drawing after reading, and one group never sees it. Which group remembers the passage best, and why?",
+  "options": [
+   "The after group, because the drawing was the last thing they saw",
+   "All three equally, because they read the same passage",
+   "The before group, because the drawing gave a framework for the sentences",
+   "The after group, because the drawing confirmed what they read"
+  ],
+  "correct": 2,
+  "explain": "Bransford and Johnson (1972) found that seeing the drawing first gave a mental framework, so each sentence could be fitted into one scene while reading. Seeing it afterward came too late to organize the sentences at encoding.",
+  "traps": {
+   "0": "Seeing something last feels like it should help, much like a recency effect. But the drawing helped only when it could organize the sentences during reading.",
+   "1": "The passage was the same, but the comprehension was not. The framework changed how well the passage was encoded.",
+   "3": "Seeing the drawing afterward lets a reader check the passage against it, which is why this tempts. It still did not help memory, because the sentences had already been encoded without a framework."
+  }
+ },
+ {
+  "id": "c17-06",
+  "collection": "17",
+  "difficulty": 6,
+  "move": "predict-result",
+  "topic": "Karpicke and Roediger (2008) retrieval practice",
+  "stem": "Three groups learn word pairs. Group A keeps studying and testing on all pairs. Group B stops restudying pairs it already recalled but keeps being tested on all pairs. Group C keeps studying all pairs but stops being tested on pairs it already recalled. One week later, which result is expected?",
+  "options": [
+   "Group B scores lowest, because it studied less",
+   "Group C scores far lower than A and B",
+   "All three groups score about the same",
+   "Group C scores highest, because it studied the most"
+  ],
+  "correct": 1,
+  "explain": "In Karpicke and Roediger (2008), the less testing group scored 36 percent while the other two scored 81 percent. Cutting back on studying did not hurt, but cutting back on testing did. This is the retrieval practice effect.",
+  "traps": {
+   "0": "Most people believe more studying is the key, which is the illusion of learning. Group B scored as well as Group A because it kept being tested.",
+   "2": "The groups did differ sharply. Testing, not total time, decided who kept the pairs.",
+   "3": "Group C did the most restudying, which makes it seem safest. But restudying without testing gave the worst memory."
+  }
+ },
+ {
+  "id": "c17-07",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "close-concepts",
+  "topic": "Encoding specificity versus transfer-appropriate processing",
+  "stem": "In each study below, memory was best when something at study matched something at test. In which study was the match about the type of processing done, rather than the setting or the person's state?",
+  "options": [
+   "Godden and Baddeley (1975), land versus underwater",
+   "Grant and colleagues (1998), noise versus quiet",
+   "Eich and Metcalfe (1989), sad versus happy",
+   "Morris and colleagues (1977), rhyme versus meaning"
+  ],
+  "correct": 3,
+  "explain": "Morris and colleagues (1977) matched the kind of thinking, rhyme or meaning, at encoding and at retrieval. That is transfer-appropriate processing. The other three matched an outside context or an internal state, which is encoding specificity.",
+  "traps": {
+   "0": "This is the best known matching study, so it comes to mind first. But it matched the place, which is context.",
+   "1": "Noise and quiet can feel like a way of studying. They are still features of the setting, not a type of mental processing.",
+   "2": "Mood can seem like a style of thinking. It is an internal state, which makes this state-dependent learning."
+  }
+ },
+ {
+  "id": "c17-08",
+  "collection": "17",
+  "difficulty": 8,
+  "move": "exception-to-rule",
+  "topic": "Transfer-appropriate processing",
+  "stem": "A language test will show you new words, and you must pick the ones that rhyme with words from a study list. Which way of studying the list should give the best score on this test?",
+  "options": [
+   "Think about what each word means",
+   "Think about what each word sounds like",
+   "Note whether each word is in capital letters",
+   "It makes no difference, since the test is recognition"
+  ],
+  "correct": 1,
+  "explain": "Morris and colleagues (1977) found that rhyme encoding beat meaning encoding on a rhyming test, 49 percent to 33 percent. Memory is best when the processing at study matches the processing the test needs.",
+  "traps": {
+   "0": "Meaning is deeper, and deep processing usually wins. On a rhyming test, though, that rule breaks, because the test needs sound.",
+   "2": "Capital letters are shallow and about appearance. They match neither the sound needed by the test nor the meaning.",
+   "3": "Both tests in Morris and colleagues (1977) were recognition tests, and the type of encoding still changed the scores."
+  }
+ },
+ {
+  "id": "c17-09",
+  "collection": "17",
+  "difficulty": 8,
+  "move": "model-vs-finding",
+  "topic": "Standard model versus multiple trace model",
+  "stem": "Which finding is a problem for the standard model of consolidation?",
+  "options": [
+   "Amnesia after injury is worst for events just before the injury",
+   "The hippocampus is active when recent memories are retrieved",
+   "Connections among cortical areas grow stronger over time",
+   "The hippocampus is active when remote memories are retrieved"
+  ],
+  "correct": 3,
+  "explain": "The standard model says the hippocampus is not needed for remote memories. Gilboa and colleagues (2004) found it active for both recent and remote memories, which supports the multiple trace model instead.",
+  "traps": {
+   "0": "Graded amnesia is part of the evidence the standard model was built on, so it supports the model rather than threatening it.",
+   "1": "Both models agree the hippocampus is needed for recent memories. This option tempts because it mentions the hippocampus, but it fits the model.",
+   "2": "Both models say cortical connections strengthen over time. The models differ only on whether the hippocampus stays involved."
+  }
+ },
+ {
+  "id": "c17-10",
+  "collection": "17",
+  "difficulty": 8,
+  "move": "predict-result",
+  "topic": "Hupbach and colleagues (2007) reconsolidation",
+  "stem": "People learn List 1 of objects. Two days later, one group returns to the same room and is reminded of the first session before learning List 2. Another group learns List 2 without the reminder. Two days after that, both try to recall List 1. What is expected?",
+  "options": [
+   "The reminder group recalls more of List 1, because the memory was strengthened",
+   "Both groups recall List 1 the same, because it was already consolidated",
+   "The reminder group mixes more List 2 objects into List 1",
+   "The no reminder group mixes more List 2 objects into List 1"
+  ],
+  "correct": 2,
+  "explain": "In Hupbach and colleagues (2007), the reminder reactivated the List 1 memory and made it fragile. New List 2 objects were folded into it, so the reminder group mixed in 24 percent of List 2 objects compared with 5 percent. Reconsolidation can update a memory.",
+  "traps": {
+   "0": "Recalling a memory often helps, so this feels right. Here the reminder group actually recalled less of List 1, 36 percent against 45 percent.",
+   "1": "This assumes a consolidated memory is fixed. A retrieved memory becomes fragile again, so it can change.",
+   "3": "This reverses the result. The group without the reminder kept the two lists more separate."
+  }
+ },
+ {
+  "id": "c17-11",
+  "collection": "17",
+  "difficulty": 9,
+  "move": "logic-trap",
+  "topic": "Circularity critique of levels of processing",
+  "stem": "A researcher finds that one study task gives great memory. She says the task must involve deep processing, because memory was so good. She then says deep processing is why memory was good. What is the main flaw in her reasoning?",
+  "options": [
+   "Deep processing is not always best, as rhyming tests show",
+   "She should have tested memory in the same room as study",
+   "Depth is defined only by the memory result it is meant to explain",
+   "Maintenance rehearsal, not depth, causes good memory"
+  ],
+  "correct": 2,
+  "explain": "This is the circularity critique of Craik and Lockhart (1972). Depth is not measured on its own, so good memory is used to call the task deep, and then depth is used to explain the good memory. The argument goes in a circle.",
+  "traps": {
+   "0": "This is a true and important limit of the theory, which is why it tempts. But it is a different criticism and does not touch the circle in her reasoning.",
+   "1": "Matching the room is encoding specificity. It could change scores, but it is not a flaw in how she defines depth.",
+   "3": "Maintenance rehearsal keeps information available but does not move it into long-term memory, so it cannot explain great memory."
+  }
+ },
+ {
+  "id": "c17-12",
+  "collection": "17",
+  "difficulty": 9,
+  "move": "predict-result",
+  "topic": "Brunet and colleagues (2008) reconsolidation and PTSD",
+  "stem": "People with chronic PTSD write a detailed account of their trauma. Right afterward, half take propranolol and half take a placebo. One week later they listen to their account while heart rate and skin conductance are measured. What is expected for the propranolol group?",
+  "options": [
+   "They still remember the event but show weaker stress responses",
+   "They forget the details of the event",
+   "They show stronger stress responses, because recall re-exposed them",
+   "No change, because an old trauma memory is already consolidated"
+  ],
+  "correct": 0,
+  "explain": "Writing the account reactivated the memory and made it fragile. Propranolol blocked stress hormones during reconsolidation, so Brunet and colleagues (2008) found lower physiological fear responses, while factual memory stayed intact.",
+  "traps": {
+   "1": "Blocking reconsolidation sounds like it should erase the memory. In this study only the emotional charge was blunted, and the facts stayed.",
+   "2": "Recalling trauma can be upsetting, so this feels likely. But the drug was given right after recall, and the propranolol group responded less, not more.",
+   "3": "This is the intuitive view that old memories are fixed. Retrieval makes even an established memory fragile, so it can be changed."
+  }
+ },
+ {
+  "id": "c17-13",
+  "collection": "17",
+  "difficulty": 2,
+  "move": "apply-principle",
+  "topic": "Maintenance rehearsal",
+  "stem": "On the way to the gym, you repeat your new locker combination over and over. You open the locker fine, but the next day the combination is gone. Which kind of rehearsal did you use?",
+  "options": [
+   "Elaborative rehearsal",
+   "Retrieval practice",
+   "Maintenance rehearsal",
+   "Deep processing"
+  ],
+  "correct": 2,
+  "explain": "Maintenance rehearsal is repeating something to keep it available. It holds the information for the moment but does not transfer it to long-term memory, so it is lost once the repeating stops.",
+  "traps": {
+   "0": "Elaborative rehearsal uses meaning and connections, which is what would have moved the combination into long-term memory.",
+   "1": "Retrieval practice means testing yourself after studying. Repeating while the item is still in mind is not a test.",
+   "3": "Deep processing means attending to meaning. Repeating numbers involves no meaning."
+  }
+ },
+ {
+  "id": "c17-14",
+  "collection": "17",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Self-reference effect",
+  "stem": "To learn a list of personality words such as generous and stubborn, you ask yourself whether each word describes you. Which effect should help your memory for the words?",
+  "options": [
+   "The generation effect",
+   "The Von Restorff effect",
+   "The spacing effect",
+   "The self-reference effect"
+  ],
+  "correct": 3,
+  "explain": "The self-reference effect is better memory for information related to oneself. Asking whether each word describes you ties it to yourself.",
+  "traps": {
+   "0": "The generation effect is better memory for material you produce yourself. Here the words are given, and you only judge them.",
+   "1": "The Von Restorff effect is better memory for one distinctive item that stands out from the others. No item stands out here.",
+   "2": "The spacing effect is about spreading study over several short sessions, not about how each word is processed."
+  }
+ },
+ {
+  "id": "c17-15",
+  "collection": "17",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Von Restorff effect",
+  "stem": "A grocery list has fourteen ordinary foods and one item that is a brand of motor oil. Later, the motor oil is the item people remember best. Which effect is this?",
+  "options": [
+   "The self-reference effect",
+   "The generation effect",
+   "Encoding specificity",
+   "The isolation effect"
+  ],
+  "correct": 3,
+  "explain": "The Von Restorff effect, also called the isolation effect, is better memory for an item that is distinctive. The motor oil stands out from the foods, so it is remembered better.",
+  "traps": {
+   "0": "Nothing here is linked to the person's own life, so the self-reference effect does not apply.",
+   "1": "Nobody produced the item themselves. It was simply read on the list.",
+   "2": "Encoding specificity is about the context at learning matching the context at test, not about one item standing out."
+  }
+ },
+ {
+  "id": "c17-16",
+  "collection": "17",
+  "difficulty": 4,
+  "move": "apply-principle",
+  "topic": "Generation effect",
+  "stem": "In a review session, one group reads a list of answers. A second group is shown the questions and comes up with the answers themselves. If both groups end with the same correct answers in front of them, which group should remember them better?",
+  "options": [
+   "The group that read the answers",
+   "The group that came up with the answers",
+   "Both the same, since they saw the same answers",
+   "The reading group, since they made no mistakes"
+  ],
+  "correct": 1,
+  "explain": "The generation effect is better memory for material a person generates than for material the person only reads. Producing the answers adds meaning and connections at encoding.",
+  "traps": {
+   "0": "Reading is smooth and feels effective. But only reading gives weaker memory than generating.",
+   "2": "Seeing the same final answers sounds like equal learning. How the answers got into memory is what differs.",
+   "3": "Avoiding errors sounds helpful, but the effect depends on the act of generating, not on a clean record."
+  }
+ },
+ {
+  "id": "c17-17",
+  "collection": "17",
+  "difficulty": 4,
+  "move": "apply-principle",
+  "topic": "Spacing effect",
+  "stem": "Two students each have three hours to study for an exam. One studies for three hours the night before. The other studies one hour on each of three days. Which principle predicts who remembers more?",
+  "options": [
+   "The spacing effect, favoring the three short sessions",
+   "The spacing effect, favoring the one long session",
+   "Levels of processing, so the schedule makes no difference",
+   "The testing effect, favoring the long session"
+  ],
+  "correct": 0,
+  "explain": "The spacing effect is that memory is better for multiple short study sessions than for one long session. Total time is equal, so the spread out schedule should win.",
+  "traps": {
+   "1": "The right principle, but backwards. One long session is what spacing says to avoid.",
+   "2": "Depth does matter, but the spacing effect shows that the schedule matters too.",
+   "3": "The testing effect is about retrieving material, and neither student is described as testing. It does not favor long sessions."
+  }
+ },
+ {
+  "id": "c17-18",
+  "collection": "17",
+  "difficulty": 3,
+  "move": "apply-principle",
+  "topic": "Anterograde and retrograde amnesia",
+  "stem": "After brain surgery, a woman remembers her life before the operation well, but she cannot form new memories of anything since. Which kind of amnesia is this?",
+  "options": [
+   "Retrograde amnesia",
+   "Graded amnesia",
+   "Anterograde amnesia",
+   "Source amnesia"
+  ],
+  "correct": 2,
+  "explain": "Amnesia is named by its direction in time. Anterograde amnesia concerns the period after the injury, which is where her loss lies.",
+  "traps": {
+   "0": "Retrograde amnesia is loss for events before the injury, which she still remembers.",
+   "1": "Graded amnesia describes a retrograde loss that is worst just before the injury. Her past is intact.",
+   "3": "Source amnesia is knowing a fact without knowing where it was learned. It is not the inability to form new memories."
+  }
+ },
+ {
+  "id": "c17-19",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Visual imagery",
+  "stem": "Two groups learn word pairs such as piano and cloud. One group repeats each pair. The other forms a mental image that combines the two items, such as a piano floating on a cloud. What result is expected?",
+  "options": [
+   "The repetition group recalls more, because it rehearsed more",
+   "Both recall about the same, since time was equal",
+   "The imagery group recalls more than twice as many",
+   "The imagery group recalls slightly more"
+  ],
+  "correct": 2,
+  "explain": "Visual imagery connects the items to be remembered, which adds connections at encoding. In the comparison of imagery and repetition groups, recall was more than twice as high for the imagery group.",
+  "traps": {
+   "0": "Repeating feels like hard work, but repetition alone does not store information well.",
+   "1": "Equal time is not the deciding factor, because what is done with the time matters.",
+   "3": "The direction is right, but the size is wrong. The gain was large, more than double."
+  }
+ },
+ {
+  "id": "c17-20",
+  "collection": "17",
+  "difficulty": 6,
+  "move": "predict-result",
+  "topic": "Mantyla (1986) self-generated cues",
+  "stem": "You write your own cue word for each of many nouns. Later, three people try to recall the nouns from the cues. You use your own cues. A friend who also studied the nouns uses your cues. A stranger who never saw the nouns uses your cues. What pattern is expected?",
+  "options": [
+   "You recall the most, your friend far fewer, and the stranger very few",
+   "You and your friend recall about the same, and the stranger very few",
+   "All three recall about the same, because the cues are the same",
+   "Your friend recalls the most, because fresh cues work better"
+  ],
+  "correct": 0,
+  "explain": "Mantyla (1986) found 91 percent recall with self-generated cues and 55 percent with cues made by someone else. People who never saw the nouns got 17 percent from the cues alone. Cues work best for the person who made them.",
+  "traps": {
+   "1": "The friend studied the nouns too, so it seems the cues should work as well. But cues made by someone else gave far lower recall.",
+   "2": "The cues are identical, which makes this sound fair. Their power comes from the connections in the mind of the person who made them.",
+   "3": "Fresh cues can sound useful. But cues are most effective when created by the person who uses them."
+  }
+ },
+ {
+  "id": "c17-21",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Illusion of learning",
+  "stem": "A student rereads her class handouts five times. The material feels very familiar, so she is sure she is ready. On the exam she cannot explain the main ideas. Which problem does this show?",
+  "options": [
+   "Proactive interference",
+   "Graded amnesia",
+   "The illusion of learning",
+   "The isolation effect"
+  ],
+  "correct": 2,
+  "explain": "The illusion of learning is mistaking familiarity for comprehension. Rereading makes material feel familiar, and that feeling can be taken for understanding.",
+  "traps": {
+   "0": "Proactive interference is older learning disrupting newer learning. Nothing here says earlier material got in the way.",
+   "1": "Graded amnesia follows an injury and affects memories from just before it. This student had no injury.",
+   "3": "The isolation effect is better memory for a distinctive item, which has nothing to do with rereading."
+  }
+ },
+ {
+  "id": "c17-22",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Grant and colleagues (1998) noise and quiet",
+  "stem": "A student will take her exam in a silent hall. She can study in a noisy cafe or a quiet library. Based on Grant and colleagues (1998), which choice should give the better exam score?",
+  "options": [
+   "The noisy cafe, because noise keeps her alert",
+   "Either one, because only the depth of studying matters",
+   "The noisy cafe, because the change at test acts as a fresh cue",
+   "The quiet library, because study and test conditions would match"
+  ],
+  "correct": 3,
+  "explain": "In Grant and colleagues (1998), memory was best when the noise level at study matched the noise level at test. The exam is silent, so studying in quiet gives the match.",
+  "traps": {
+   "0": "Being alert sounds helpful, but the result depended on matching conditions, not on noise itself.",
+   "1": "Depth matters for memory, but this study shows that the study setting matters too.",
+   "2": "A change between study and test lowered scores. The context works as a cue only when it is the same at both times."
+  }
+ },
+ {
+  "id": "c17-23",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "predict-result",
+  "topic": "Craik and Tulving (1975) results",
+  "stem": "In Craik and Tulving (1975), each word got one question about its letters, its sound or its meaning. Which set of percent correct matches the three questions in that order?",
+  "options": [
+   "About 80, 48 and 15",
+   "About 48, 15 and 80",
+   "About 15, 48 and 80",
+   "About 15, 80 and 48"
+  ],
+  "correct": 2,
+  "explain": "Recall was lowest for the capital letters question at about 15 percent, higher for the rhyme question at about 48 percent and highest for the meaning question at about 80 percent. Deeper processing gave better memory.",
+  "traps": {
+   "0": "These are the right numbers in reverse. The letters question is the shallowest, so it gave the worst memory.",
+   "1": "This puts the sound question below the letters question. Sound is intermediate processing, so it falls between them.",
+   "3": "This puts sound above meaning. Meaning is the deepest level and gave the best recall."
+  }
+ },
+ {
+  "id": "c17-24",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "close-concepts",
+  "topic": "Synaptic and systems consolidation",
+  "stem": "Which description fits systems consolidation?",
+  "options": [
+   "Gradual reorganization of neural circuits across brain areas",
+   "A rapid structural change at the synapse",
+   "Making a retrieved memory stable again",
+   "Stronger firing after repeated stimulation"
+  ],
+  "correct": 0,
+  "explain": "Systems consolidation is gradual and involves the reorganization of neural circuits. It concerns how groups of neurons in different areas come to be connected over a long period.",
+  "traps": {
+   "1": "This is synaptic consolidation, the fast process at the connection between two neurons.",
+   "2": "This is reconsolidation, which happens after a memory is retrieved.",
+   "3": "This is long-term potentiation, which belongs to synaptic consolidation."
+  }
+ },
+ {
+  "id": "c17-25",
+  "collection": "17",
+  "difficulty": 6,
+  "move": "name-the-principle",
+  "topic": "Long-term potentiation and Hebb (1948)",
+  "stem": "A synapse is stimulated again and again. Later, the same stimulus makes the receiving neuron fire more than it did at first. What is this, and whose idea does it support?",
+  "options": [
+   "Long-term potentiation, supporting Hebb (1948)",
+   "Reconsolidation, supporting Nader and colleagues (2000)",
+   "Systems consolidation, supporting the standard model",
+   "Perseveration, supporting Müller and Pilzecker (1900)"
+  ],
+  "correct": 0,
+  "explain": "Long-term potentiation is enhanced firing after repeated stimulation, with structural changes at the synapse. Hebb (1948) proposed that memory is represented by such physiological changes at the synapse.",
+  "traps": {
+   "1": "Reconsolidation is about retrieved memories becoming fragile again. Nothing is retrieved here.",
+   "2": "Systems consolidation is about circuits across brain areas over a long time, not one synapse.",
+   "3": "Perseveration is activity that continues briefly after learning. It does not describe a stronger response to a later stimulus."
+  }
+ },
+ {
+  "id": "c17-26",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "name-the-principle",
+  "topic": "Gais and colleagues (2006) sleep",
+  "stem": "Memory consolidation appears to be enhanced during sleep, as Gais and colleagues (2006) found. What reason is given for this?",
+  "options": [
+   "Sleep moves memories back into short-term memory",
+   "Sleep makes retrieved memories fragile",
+   "Sleep adds a context that matches the test",
+   "Sleep stops interference from new environmental stimuli"
+  ],
+  "correct": 3,
+  "explain": "During sleep no new experiences arrive to disrupt the memories being consolidated. Sleep stops interference from environmental stimuli.",
+  "traps": {
+   "0": "Consolidation makes memories more permanent. It does not move them back into short-term memory.",
+   "1": "Making a retrieved memory fragile is reconsolidation, and it is not the reason sleep helps.",
+   "2": "Matching context is encoding specificity. Sleep helps by blocking interference, not by matching the test setting."
+  }
+ },
+ {
+  "id": "c17-27",
+  "collection": "17",
+  "difficulty": 6,
+  "move": "predict-result",
+  "topic": "Wilhelm and colleagues (2011) expected tests",
+  "stem": "Two groups learn a task in the evening and then sleep. One group is told there will be a test after they wake up. The other is not told. Based on Wilhelm and colleagues (2011), which result is expected?",
+  "options": [
+   "Memory is the same, because both groups slept",
+   "Memory is stronger in the group not told, because it slept without worry",
+   "Memory is weaker in the group expecting a test, because of stress",
+   "Memory is stronger in the group expecting a test"
+  ],
+  "correct": 3,
+  "explain": "Wilhelm and colleagues (2011) found that memory for a task was stronger when people expected to be tested after waking. Memories a person expects to need are more likely to be strengthened during sleep.",
+  "traps": {
+   "0": "Sleep helps both groups, so this sounds fair. But some memories are consolidated more than others.",
+   "1": "Calm sleep sounds better, but the finding was that the expectation of a test helped.",
+   "2": "Stress is a common idea about tests, but the result went the other way."
+  }
+ },
+ {
+  "id": "c17-28",
+  "collection": "17",
+  "difficulty": 5,
+  "move": "apply-principle",
+  "topic": "Retrieval failure and cued recall",
+  "stem": "You cannot think of an old classmate's name. A friend says it starts with the letter M, and the full name comes to you at once. What does this show?",
+  "options": [
+   "The name was never encoded",
+   "The name was stored, and the failure was a failure to retrieve",
+   "The name was never consolidated",
+   "Proactive interference erased the name"
+  ],
+  "correct": 1,
+  "explain": "Most memory failures are failures to retrieve. The name was still in long-term memory, and a cue brought it back, as cued recall beats free recall.",
+  "traps": {
+   "0": "If the name had never been encoded, a one letter cue could not bring it back.",
+   "2": "A memory that failed to consolidate would be lost, so a cue would not recover it.",
+   "3": "Interference can make recall harder, but here the cue restored the name, so it was not erased."
+  }
+ },
+ {
+  "id": "c17-29",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "exception-to-rule",
+  "topic": "Morris and colleagues (1977) standard test",
+  "stem": "In Morris and colleagues (1977), some participants took a standard recognition test, picking the studied words out from new words. On this test, which encoding gave better memory?",
+  "options": [
+   "Rhyme encoding, about 49 versus 33 percent",
+   "Meaning encoding, about 84 versus 63 percent",
+   "Both the same, because the test matched neither",
+   "Rhyme encoding, because recognition favors sound"
+  ],
+  "correct": 1,
+  "explain": "On the standard recognition test, semantic processing beat rhyme processing, 84 versus 63 percent. This replicated Craik and Tulving, so deeper encoding wins when the test is about the words themselves.",
+  "traps": {
+   "0": "These are the rhyming test numbers. Applying transfer-appropriate processing to the wrong test flips the result.",
+   "2": "The standard test does match a kind of processing, the meaning based kind.",
+   "3": "Recognition does not favor sound. The standard test favors meaning, and rhyme recognition favors sound."
+  }
+ },
+ {
+  "id": "c17-30",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "predict-result",
+  "topic": "Roediger and Karpicke (2006) testing effect",
+  "stem": "One group reads a passage four times. Another group reads it once and then takes three practice tests on it. Based on Roediger and Karpicke (2006), which group remembers more after a delay?",
+  "options": [
+   "The practice test group",
+   "The four readings group, because it saw the passage more",
+   "Both the same, because total time was equal",
+   "The four readings group, because it never made errors"
+  ],
+  "correct": 0,
+  "explain": "Roediger and Karpicke (2006) showed the testing effect. After a delay, people who had practiced retrieving the material remembered more than people who had reread it.",
+  "traps": {
+   "1": "More exposure feels like more learning. But retrieving the material is what strengthens memory, not seeing it again.",
+   "2": "Equal time does not mean equal learning, because testing and rereading do different things.",
+   "3": "A clean record can feel like mastery, which is the illusion of learning. It does not predict later memory."
+  }
+ },
+ {
+  "id": "c17-31",
+  "collection": "17",
+  "difficulty": 8,
+  "move": "model-vs-finding",
+  "topic": "Viskontas and colleagues (2009) and the multiple trace model",
+  "stem": "Viskontas and colleagues (2009) found that the hippocampus's response can change over time, using remember and know responses. Why does this fit the multiple trace model better than the standard model?",
+  "options": [
+   "It shows the hippocampus keeps taking part as a memory ages",
+   "It shows the hippocampus fades out as a memory ages",
+   "It shows memories move from the cortex into the hippocampus",
+   "It shows remember responses need no brain activity"
+  ],
+  "correct": 0,
+  "explain": "The multiple trace model gives the hippocampus a longer-lasting role. A hippocampal response that remains and changes over time means the hippocampus has not dropped out, which the standard model says it should.",
+  "traps": {
+   "1": "This is the standard model's claim, so it cannot be why the finding fits the other model.",
+   "2": "Both models have the cortical areas link up over time. Neither says memories move into the hippocampus.",
+   "3": "Remember and know responses were the measure, not the result. Nothing suggests they need no brain activity."
+  }
+ },
+ {
+  "id": "c17-32",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "predict-result",
+  "topic": "Nader and colleagues (2000) anisomycin",
+  "stem": "Rats learn that a tone predicts a shock, and the fear memory is allowed to consolidate. Later the tone is played again, and some rats then get anisomycin in the amygdala. What happens when they are tested later?",
+  "options": [
+   "They freeze as much as before, because the memory was already consolidated",
+   "They freeze much less, because the memory needed protein synthesis to become stable again",
+   "They freeze more, because hearing the tone made the fear stronger",
+   "They freeze much less, because the drug kept them from hearing the tone"
+  ],
+  "correct": 1,
+  "explain": "Retrieving the memory made it fragile again. Anisomycin blocks protein synthesis, so the memory could not be stabilized again, and freezing dropped. Even established memories may need protein synthesis after retrieval.",
+  "traps": {
+   "0": "This follows the older idea that a consolidated memory is fixed. Reconsolidation shows a retrieved memory becomes fragile again.",
+   "2": "Retrieval can strengthen memories, but the drug blocked the restabilizing step.",
+   "3": "The result is right, but the reason is made up. The drug was given after the tone and acts on protein synthesis."
+  }
+ },
+ {
+  "id": "c17-33",
+  "collection": "17",
+  "difficulty": 8,
+  "move": "model-vs-finding",
+  "topic": "Müller and Pilzecker (1900) logic",
+  "stem": "Which result would be a problem for the perseveration-consolidation hypothesis?",
+  "options": [
+   "Learning List B right away hurts List A more than learning it after a rest",
+   "A quiet rest after List A improves later recall of List A",
+   "Learning List B right away hurts List A no more than learning it after a 6 minute rest",
+   "Recall of List A is 28 percent for the immediate group and 48 percent for the delay group"
+  ],
+  "correct": 2,
+  "explain": "The hypothesis says neural activity continues briefly after learning and that a new task in that window disrupts consolidation. If an immediate second list did no more harm than a delayed one, there would be no fragile window, which breaks the hypothesis.",
+  "traps": {
+   "0": "This is the actual result, and the hypothesis predicts it.",
+   "1": "A protective rest is what the hypothesis predicts, because the window passes without interruption.",
+   "3": "These are the real numbers from Müller and Pilzecker (1900), and they support the hypothesis."
+  }
+ },
+ {
+  "id": "c17-34",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "model-vs-finding",
+  "topic": "Graded amnesia and the standard model",
+  "stem": "Why does graded retrograde amnesia support the standard model of consolidation?",
+  "options": [
+   "Recent memories have had less time to be consolidated, so they still depend on the hippocampus",
+   "Remote memories are stored in the hippocampus, so they are protected",
+   "Injury blocks new memories, so only old ones remain",
+   "The hippocampus stays connected to remote memories, so they survive"
+  ],
+  "correct": 0,
+  "explain": "Graded amnesia is worst for events just before the injury and milder for older events. In the standard model recent memories still depend on the hippocampus, while remote ones have become independent of it, so recent ones are more fragile.",
+  "traps": {
+   "1": "This reverses the model. Remote memories no longer need the hippocampus.",
+   "2": "Blocking new memories is anterograde amnesia. Graded amnesia is about memories from before the injury.",
+   "3": "The hippocampus staying connected is the multiple trace model, not the standard model."
+  }
+ },
+ {
+  "id": "c17-35",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "close-concepts",
+  "topic": "Levels of processing versus time spent",
+  "stem": "Two students each spend ten minutes on the same list. One repeats the words over and over. The other thinks about what each word means and links it to things she knows. The second student remembers far more. Which theory says time alone does not decide memory?",
+  "options": [
+   "The spacing effect",
+   "Encoding specificity",
+   "The retrieval practice effect",
+   "Levels of processing theory"
+  ],
+  "correct": 3,
+  "explain": "Levels of processing theory, proposed by Craik and Lockhart (1972), says memory depends on the depth of processing and not simply on how long information is studied. Thinking about meaning is deep processing.",
+  "traps": {
+   "0": "The spacing effect is about time, which makes it tempting. But it concerns how study is spread out, and both students studied in one block.",
+   "1": "Encoding specificity is about matching the context at study and test. The test context is the same for both.",
+   "2": "Retrieval practice needs testing, and neither student tested herself."
+  }
+ },
+ {
+  "id": "c17-36",
+  "collection": "17",
+  "difficulty": 7,
+  "move": "predict-result",
+  "topic": "Synaptic consolidation as the fast process",
+  "stem": "Suppose a drug given right after learning blocks structural change at synapses but nothing else. Which consolidation process is blocked first?",
+  "options": [
+   "Systems consolidation, because it is the rapid process",
+   "Synaptic consolidation, because it is the rapid process",
+   "Reconsolidation, because the memory has just been formed",
+   "Neither, because consolidation happens only during sleep"
+  ],
+  "correct": 1,
+  "explain": "Synaptic consolidation is a structural change at the synapse, and it is the fast process. A drug that blocks synaptic change right after learning hits it first.",
+  "traps": {
+   "0": "Systems consolidation is the slow, gradual reorganization of circuits, so this gets its speed wrong.",
+   "2": "Reconsolidation applies to a memory that has been retrieved after it was consolidated, not to a memory that was just formed.",
+   "3": "Sleep enhances consolidation, but it is not the only time consolidation happens."
+  }
+ },
+ {
+  "id": "c17-37",
+  "collection": "17",
+  "difficulty": 9,
+  "move": "model-vs-finding",
+  "topic": "Standard model versus multiple trace model predictions",
+  "stem": "A patient's hippocampus is damaged. What do the standard model and the multiple trace model each predict about his memories from many years ago?",
+  "options": [
+   "Both models spare them",
+   "Standard spares them, while multiple trace says they can also suffer",
+   "Standard says they suffer, while multiple trace spares them",
+   "Both models say they suffer equally"
+  ],
+  "correct": 1,
+  "explain": "In the standard model the cortical areas end up linked directly, so the hippocampus is no longer needed for remote memories. In the multiple trace model the hippocampus stays connected and is active during remote retrieval, as Gilboa and colleagues (2004) found, so damage can reach old memories too.",
+  "traps": {
+   "0": "Both models agree that early on the hippocampus links the cortex, which makes them seem the same. They differ on whether it stays involved for old memories.",
+   "2": "This swaps the models. The standard model is the one where the hippocampus drops out.",
+   "3": "Remote memory loss is not predicted by the standard model, so the two cannot agree here."
+  }
+ },
+ {
+  "id": "c17-38",
+  "collection": "17",
+  "difficulty": 9,
+  "move": "apply-principle",
+  "topic": "Combining retrieval practice and spacing",
+  "stem": "A student has two hours to prepare for an exam next week. Which plan should give the best memory on the exam?",
+  "options": [
+   "Reread everything in one session until it feels familiar",
+   "Reread everything in short sessions over several days",
+   "Test herself once in a single two hour session",
+   "Test herself in short sessions spread over several days"
+  ],
+  "correct": 3,
+  "explain": "This plan uses two principles at once. Self-testing is retrieval practice, which improves later memory, and short sessions spread out use the spacing effect.",
+  "traps": {
+   "0": "Feeling familiar is the illusion of learning, and one long session ignores spacing. This plan uses neither principle.",
+   "1": "Spacing is right here, so the plan is half good. Rereading still gives less retrieval practice than testing.",
+   "2": "Testing is right here, so this is also half good. One long session gives up the spacing effect."
+  }
+ },
+ {
+  "id": "c17-39",
+  "collection": "17",
+  "difficulty": 10,
+  "move": "logic-trap",
+  "topic": "Mantyla (1986) baseline condition",
+  "stem": "In Mantyla (1986), some people who never saw the nouns were given cues written by other people and still produced 17 percent of the words. Why does this condition matter for reading the 55 percent result?",
+  "options": [
+   "It shows that cues written by others work better for strangers",
+   "It shows how much can be guessed from the cues alone, so the true memory gain is smaller than 55 percent",
+   "It shows that 17 percent of the nouns were never encoded",
+   "It proves that self-generated cues work only by guessing"
+  ],
+  "correct": 1,
+  "explain": "People who never studied the nouns could guess 17 percent from the cues alone. So part of the 55 percent with cues made by others may be guessing, and only the rest reflects memory.",
+  "traps": {
+   "0": "Strangers did worst of all groups, so the cues did not work better for them.",
+   "2": "Those people never saw the nouns, so they cannot say anything about which nouns were encoded.",
+   "3": "Self-generated cues gave 91 percent, far above the guessing level, so guessing cannot explain them."
+  }
+ },
+ {
+  "id": "c17-40",
+  "collection": "17",
+  "difficulty": 10,
+  "move": "logic-trap",
+  "topic": "Eich and Metcalfe (1989) mood",
+  "stem": "In Eich and Metcalfe (1989), people studied while sad or happy and were tested while sad or happy. Scores were 27 for sad both times, 32 for happy both times and 17 for each mismatch. A student concludes that being happy is the key to good memory. What does the full result show instead?",
+  "options": [
+   "Happy both times scored highest, so a happy mood is what helps",
+   "Sad both times scored lowest, so sadness harms memory",
+   "Even sad both times beat both mismatches, so matching mood matters most",
+   "Mood had no effect, since the mismatches tied"
+  ],
+  "correct": 2,
+  "explain": "Sad both times scored 27, far above the 17 of either mismatch. So the main effect is the match between mood at study and mood at test, which is state-dependent learning.",
+  "traps": {
+   "0": "The 32 is the highest number, so it draws the eye. But a happy study mood scored only 17 when the test mood was sad.",
+   "1": "Sad both times was not the lowest. The two mismatch conditions were lower.",
+   "3": "The mismatches tied with each other, but both fell well below the matching conditions."
+  }
+ }
 ]

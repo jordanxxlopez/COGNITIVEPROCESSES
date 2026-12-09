@@ -158,5 +158,485 @@
       "2": "Dividing 62 by two feels like solid math, and it is the classic wrong answer. But 31 marriages are impossible with 30 men, so this mapping carries over a false conclusion.",
       "3": "The two leftover women are real, which makes the match feel right. But they are the result of the imbalance, and they match the extra squares of one color, while the removed corners match the removed bachelors."
     }
+  },
+  {
+    "id": "c12-11",
+    "collection": "12",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Analogical transfer",
+    "stem": "Nina reads how a general split his army into small groups that met at a fortress at the same moment. A week later she uses that same idea to plan how several weak beams can meet at one spot. What is this use of an earlier solution on a new problem called?",
+    "options": ["Analogical transfer", "Analogical encoding", "Divergent thinking", "In vivo problem solving"],
+    "correct": 0,
+    "explain": "Analogical transfer is the transfer from a source problem to a target problem. Nina used the fortress solution as the source to solve the beam problem, which is the target.",
+    "traps": {
+      "1": "Encoding also involves two problems and an analogy, so the names blur together. But encoding means comparing problems to find what they share, while Nina carried a solution from a source to a new target.",
+      "2": "Coming up with a plan feels creative. Divergent thinking means producing many possible solutions, and Nina reused one known solution.",
+      "3": "This term also shows up with analogies. It names a research method that observes people in real settings, not the act of carrying a solution over."
+    }
+  },
+  {
+    "id": "c12-12",
+    "collection": "12",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Surface features",
+    "stem": "One problem is about a fortress and an army. Another is about a tumor and a ray. The fortress, the army, the tumor and the ray are all examples of what?",
+    "options": ["Structural features", "Surface features", "Source problems", "Chunks"],
+    "correct": 1,
+    "explain": "Surface features are the specific elements of a problem. They describe the situation, while two problems with very different objects can still share the same structure.",
+    "traps": {
+      "0": "These objects sit at the center of each story, so they feel like the core. But structure is the principle that governs the solution, and these are only the specific elements.",
+      "2": "The fortress story is often a source, which makes this tempting. But the objects inside a story are parts of a problem, not problems themselves.",
+      "3": "Chunks are grouped units in an expert's memory, such as familiar chess patterns. They are not the objects that describe a problem."
+    }
+  },
+  {
+    "id": "c12-13",
+    "collection": "12",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Russian marriage problem",
+    "stem": "A matchmaker starts with 32 bachelors and 32 unmarried women. Two bachelors die, so 30 men and 32 women are left. Each marriage needs one man and one woman. What is the most marriages that can be formed?",
+    "options": ["31, because 62 people make 31 pairs", "32, because no women were lost", "30, because the men run out first", "31, if the couples are rearranged"],
+    "correct": 2,
+    "explain": "Every marriage uses one man and one woman, and only 30 men remain. So at most 30 marriages form, and two women are left without a partner.",
+    "traps": {
+      "0": "Dividing 62 by two is correct arithmetic, so it feels solid. But each pair needs one person from each group, and there are only 30 men.",
+      "1": "The women are all still there, so their count seems to set the limit. But each marriage also needs a man, and only 30 remain.",
+      "3": "Rearranging sounds like it could squeeze out one more match. No rearrangement creates another man, so the limit stays at 30."
+    }
+  },
+  {
+    "id": "c12-14",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Reorganization and insight",
+    "stem": "Jun stares at a puzzle for twenty minutes and gets nowhere. Then he suddenly sees how the pieces relate in a new way, and the answer is obvious. Which idea describes what happened?",
+    "options": ["Searching through the possible states one by one", "Analogical transfer from a source problem", "Divergent thinking that lists many solutions", "Reorganizing his representation, bringing insight"],
+    "correct": 3,
+    "explain": "Reorganization concerns how a problem is represented in the mind. Seeing the elements in a new way can reveal a hidden relationship, sometimes with the sudden realization called insight.",
+    "traps": {
+      "0": "Search is also a way of solving problems, so it fits the twenty minutes of effort. But the answer came from a sudden change in how he saw the problem, not from stepping through states.",
+      "1": "Transfer can also make an answer suddenly clear. But Jun did not use any earlier problem, so there was no source.",
+      "2": "Creativity words fit a puzzle. But Jun did not produce a large set of options, he saw one relationship he had missed."
+    }
+  },
+  {
+    "id": "c12-15",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "Problem solving as search",
+    "stem": "A puzzle book shows the starting arrangement of the pieces and the goal arrangement. A reader says, \"Now that I know where I start and where I end, the hard part is done.\" Why is the reader wrong?",
+    "options": ["The start and goal do not give the steps between", "The goal can never be known in advance", "Search happens only after a moment of insight", "Only experts can find the route"],
+    "correct": 0,
+    "explain": "Problem solving as search is the activity between posing a problem and reaching its solution. The solver has to find a route through possible states, because stating the start and the goal does not identify that sequence.",
+    "traps": {
+      "1": "Goals are often vague in real life, so this sounds wise. Here the goal is given, and the real gap is the route to it.",
+      "2": "Insight and search both belong to problem solving, which invites mixing them. Search is the activity between posing a problem and solving it, and it does not wait for insight.",
+      "3": "Experts do solve faster in their field. But anyone can search, and the point is that the route still has to be found."
+    }
+  },
+  {
+    "id": "c12-16",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "apply-principle",
+    "topic": "How a problem is stated",
+    "stem": "A student tries to cover a checkerboard missing two opposite corners using 31 dominoes. She counts 62 squares, sees that 31 dominoes cover 62 squares, and keeps trying new layouts. Which change in how she thinks about the board would help most?",
+    "options": ["Recount the total area more carefully", "Look at which colors each domino must cover", "Try every layout in a fixed order", "Start from the middle instead of the edges"],
+    "correct": 1,
+    "explain": "Each domino covers one square of each color, and the two removed corners are the same color. The color relationship supplies a constraint that the area count does not, so stating the board in terms of color makes the answer available.",
+    "traps": {
+      "0": "Careful counting feels like good method. But the area already matches 31 dominoes, so the area alone can never reveal the problem.",
+      "2": "A full search sounds thorough. But no layout changes the imbalance, so searching layouts would never end in success.",
+      "3": "Changing where she starts feels like a new strategy. It is still the same search through layouts, so it does not supply the missing constraint."
+    }
+  },
+  {
+    "id": "c12-17",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Fortress problem constraints",
+    "stem": "In the fortress problem, the mined roads and the fortress itself each set a limit on the general's plan. Which pairing is correct?",
+    "options": ["The fortress limits what can pass, the roads set the force needed", "The roads limit timing, the fortress limits the army's size", "Roads limit what can pass, the fortress sets the force needed", "Both limit only how many soldiers the general has"],
+    "correct": 2,
+    "explain": "The mines let only small groups pass each road. The fortress requires a large total force at once. Coordinating several small groups that arrive together meets both limits.",
+    "traps": {
+      "0": "Both limits are in the story, so swapping them is easy. But the mines are on the roads, and the force requirement comes from capturing the fortress.",
+      "1": "Timing does matter for the groups to meet. But the roads limit how large a group can travel, not when it travels.",
+      "3": "The army size seems like the obvious constraint. The general already has enough soldiers, so the problem is getting them there safely."
+    }
+  },
+  {
+    "id": "c12-18",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Duncker's radiation problem",
+    "stem": "In Duncker's radiation problem, a ray strong enough to destroy a tumor also destroys healthy tissue on the way, and a weak ray spares the tissue but leaves the tumor. Only about 10% of people solve it without a helpful analogy. Which plan meets both requirements?",
+    "options": ["One strong ray aimed more precisely", "Several weak rays sent one after another", "One strong ray from a different direction", "Several weak rays meet at the tumor at once"],
+    "correct": 3,
+    "explain": "Each weak ray passes safely through healthy tissue. Where the rays meet at the tumor, their combined intensity is strong enough, so the strong effect is concentrated at the target.",
+    "traps": {
+      "0": "Precision sounds like the medical answer. But a single strong ray still passes through healthy tissue at high intensity and destroys it.",
+      "1": "This keeps each ray weak, so it seems safe. But the rays must combine at the same time, because one weak ray at a time never destroys the tumor.",
+      "2": "A new angle seems to avoid the problem. Any single path still carries the full strong ray through healthy tissue."
+    }
+  },
+  {
+    "id": "c12-19",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Mapping correspondences",
+    "stem": "When the fortress story is mapped onto the radiation problem, which part of the radiation problem plays the role of the mines on the roads?",
+    "options": ["Healthy tissue that a strong ray destroys", "The tumor", "The weak rays", "The combined intensity at the tumor"],
+    "correct": 0,
+    "explain": "The mines limit what can safely travel each road. In the radiation problem, healthy tissue limits the intensity that can safely pass along each path, so it fills the same role.",
+    "traps": {
+      "1": "The tumor is the most important object in the radiation problem. It maps onto the fortress, which is the target, not onto the dangers along the way.",
+      "2": "Weak rays are clearly part of the mapping. They correspond to the small groups of soldiers, not to what limits them.",
+      "3": "This is part of the solution, so it feels central. It maps onto the full army arriving at the fortress."
+    }
+  },
+  {
+    "id": "c12-20",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Convergence and timing",
+    "stem": "A student says the fortress solution is simply \"split the army into small groups.\" She plans to send one small group down each road on a different day. Why does her plan fail?",
+    "options": ["Small groups would set off the mines", "The groups must arrive together to combine their force", "Splitting the army is the wrong idea, so one large attack is needed", "The combined army is too weak to take the fortress"],
+    "correct": 1,
+    "explain": "The solution keeps each approach weak while making the effect strong at the target. Timing is part of it, because the separate groups must combine at the fortress. Spread over different days, no moment has enough force.",
+    "traps": {
+      "0": "Mines are the danger in the story, so any plan seems at risk. But the mines let small groups pass, which is why splitting helps.",
+      "2": "Her plan fails, so it is tempting to reject splitting. But one large force on one road detonates the mines.",
+      "3": "Weakness is the problem for each small group. The whole army is strong enough, so the issue is that it never acts as a whole."
+    }
+  },
+  {
+    "id": "c12-21",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Applying the mapping",
+    "stem": "Lena has realized that the fortress story fits the tumor problem. She has matched the fortress to the tumor and the soldiers to the rays. Now she writes a plan for several weak rays to meet at the tumor. Which step is she doing now?",
+    "options": ["Noticing the analogy", "Mapping the correspondences", "Applying the mapping", "Analogical encoding"],
+    "correct": 2,
+    "explain": "Gick and Holyoak separated noticing, mapping and applying. Applying uses the correspondences to generate a parallel solution for the target, which is what Lena is doing when she writes the plan.",
+    "traps": {
+      "0": "Noticing is the step people most often fail, so it comes to mind first. Lena already did it when she realized the story fits.",
+      "1": "Mapping is closely tied to what she is doing. But matching fortress to tumor was the mapping, and it is already done.",
+      "3": "This sounds like a step of using an analogy. It means comparing two problems to find their shared structure, which is a different process."
+    }
+  },
+  {
+    "id": "c12-22",
+    "collection": "12",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Lightbulb problem",
+    "stem": "In the fragile-glass lightbulb problem, Ruth must fuse a broken filament inside a sealed bulb without breaking the glass. Which part of the lightbulb problem plays the role of the healthy tissue in Duncker's radiation problem?",
+    "options": ["The broken filament", "The laser beams", "The precisely controlled light", "The fragile glass around the filament"],
+    "correct": 3,
+    "explain": "Healthy tissue is what a strong ray damages on the way to the tumor. The fragile glass is what a strong laser breaks on the way to the filament, so the glass fills that role.",
+    "traps": {
+      "0": "The filament is what gets fixed, just as the tumor is what gets destroyed. That makes it the tumor's match, not the tissue's.",
+      "1": "The lasers pass through the glass, just as the rays pass through tissue. They match the rays, not the tissue.",
+      "2": "This is a real detail of the bulb. It describes what the bulb does, not what a strong beam would damage."
+    }
+  },
+  {
+    "id": "c12-23",
+    "collection": "12",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "In vivo problem solving",
+    "stem": "A researcher wants to study how engineers use analogies. She sits in on their weekly design meetings for months and records what they say. What is a main cost of this method?",
+    "options": ["She cannot isolate and control variables", "She loses the real setting of the work", "Analogies almost never come up in real meetings", "She must assign each engineer a source and a target"],
+    "correct": 0,
+    "explain": "In vivo research observes problem solving in real settings, which keeps the ordinary context. It is time consuming, and researchers cannot isolate and control variables as they can in a constrained experiment.",
+    "traps": {
+      "1": "Methods often trade away realism, so this sounds standard. In vivo research is the method that keeps the real setting, so this is backwards.",
+      "2": "Lab studies show people often miss analogies, which makes this seem likely. In real work, scientists use about 3 to 15 analogies in a one hour lab meeting.",
+      "3": "That is how lab studies of analogy work. Observing real meetings means she does not assign the problems."
+    }
+  },
+  {
+    "id": "c12-24",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Analogical encoding",
+    "stem": "Group 1 reads one source story. Group 2 reads two source stories with different objects and writes down what the two stories have in common. Both groups then get a target problem whose objects look unlike either story. Which result fits analogical encoding?",
+    "options": ["Group 1 does better, because one story is easier to recall", "Group 2 does better, because comparing points to shared structure", "Both do the same, because the target looks unlike both stories", "Group 2 does worse, because mixed objects confuse them"],
+    "correct": 1,
+    "explain": "Analogical encoding is comparing two problems and finding their similarities. Comparison directs reasoning toward the structural features that govern the solution, so a later target can be approached through that shared relationship.",
+    "traps": {
+      "0": "Less to remember sounds like an advantage. But recalling a source did not guarantee using it, and Group 1 never compared anything.",
+      "2": "Surface differences do make noticing harder, so this seems safe. Comparison directs attention to structure, which does not depend on how the target looks.",
+      "3": "Two different stories might seem like more surface clutter. Comparing them is exactly what draws attention away from the objects and toward the relationship."
+    }
+  },
+  {
+    "id": "c12-25",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Analogical paradox",
+    "stem": "A researcher claims, \"People are just bad at using analogies.\" Which finding is the strongest problem for that claim?",
+    "options": ["Only about 30% solve the radiation problem after the fortress story", "Only about 10% solve the radiation problem with no analogy", "Scientists use about 3 to 15 analogies an hour in meetings", "About 33% solve the radiation problem after the weak-laser story"],
+    "correct": 2,
+    "explain": "The claim rests on lab studies where people miss supplied analogies. Scientists use about 3 to 15 analogies in a one hour lab meeting, which shows analogies are routine in real work. This contrast is the analogical paradox.",
+    "traps": {
+      "0": "This is a famous analogy result, so it feels relevant. But it supports the claim, since most people failed to use the story.",
+      "1": "This number is about how hard the problem is with no source. It says nothing about whether people use analogies well.",
+      "3": "Another low rate makes this look like evidence. It is low because that source lacks the right structure, and it fits the claim rather than challenging it."
+    }
+  },
+  {
+    "id": "c12-26",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Chunks in chess memory",
+    "stem": "A chess master looks at a board from a real game for five seconds and then puts nearly every piece back in its place. Which explanation from Chase and Simon (1973) fits best?",
+    "options": ["The master has better memory for any arrangement of pieces", "The master spent longer analyzing before acting", "The master grouped pieces by how they look", "Long-term memory supplies meaningful chunks"],
+    "correct": 3,
+    "explain": "Long-term memory makes familiar arrangements available as chunks, which group related pieces into useful units. So the master recalls a meaningful position as a few chunks instead of many separate locations.",
+    "traps": {
+      "0": "Experts do remember boards well, so this sounds like a fair summary. But the large advantage depends on real game positions with familiar relationships, not on any arrangement.",
+      "1": "Experts do analyze more before solving. But here everyone saw the board for the same five seconds.",
+      "2": "Grouping is part of chunking, so this half fits. But chunks come from meaningful chess relationships, while grouping by looks is how novices sort physics problems."
+    }
+  },
+  {
+    "id": "c12-27",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Chase and Simon random positions",
+    "stem": "In Chase and Simon (1973), a chess master and a beginner with under 100 hours of chess each saw pieces for five seconds. What happened when the pieces were placed at random instead of taken from real games?",
+    "options": ["The master's large advantage was no longer seen", "The master kept the same large advantage", "The master did even better, because odd boards stand out", "The beginner now did much better than the master"],
+    "correct": 0,
+    "explain": "The master's recall came from chunks built from real game relationships. Randomizing the pieces removes those relationships, so the master no longer shows the large advantage seen with actual game positions.",
+    "traps": {
+      "1": "It is natural to assume experts simply have better memory. But random boards remove the familiar relationships that the master's chunks depend on.",
+      "2": "Unusual things can be memorable, which makes this tempting. But a random board offers no familiar chunks, so it gives the master nothing extra.",
+      "3": "Reversing the result feels like a strong exception. The point is that the master's edge depends on meaningful positions, not that random boards favor beginners."
+    }
+  },
+  {
+    "id": "c12-28",
+    "collection": "12",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "What makes an expert",
+    "stem": "Which person best fits the definition of an expert in chess?",
+    "options": ["A beginner who feels very sure about each move", "A player with 10,000 to 20,000 hours of study and play", "A player with under 100 hours who knows all the rules", "A top physicist who just learned how chess pieces move"],
+    "correct": 1,
+    "explain": "An expert is recognized as extremely knowledgeable or skilled in a particular field after a large amount of time learning, practicing and applying that learning. A chess expert can have spent about 10,000 to 20,000 hours on chess.",
+    "traps": {
+      "0": "Confidence can look like skill. But expertise is defined by a large amount of time learning, practicing and applying knowledge, not by confidence.",
+      "2": "Knowing the rules is a start. Under 100 hours is the beginner level in Chase and Simon (1973), far below the hours experts put in.",
+      "3": "This person is an expert, which makes the option tempting. But expertise belongs to a particular field, and this person's field is physics."
+    }
+  },
+  {
+    "id": "c12-29",
+    "collection": "12",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Experts sort by principle",
+    "stem": "In Chi and colleagues (1982), physics experts sorted 24 problems. Problem 21 shows a block and a spring on a flat surface. Problem 24 shows blocks on an incline. Why did the experts put these two in one group?",
+    "options": ["Both show blocks, a shared object", "Both include an inclined plane", "Both are solved with conservation of energy", "Both looked equally hard to solve"],
+    "correct": 2,
+    "explain": "Experts grouped problems by structural features, the principles that govern the solution. Problems 21 and 24 look different but both use conservation of energy, so they belong together.",
+    "traps": {
+      "0": "Both problems really do contain blocks, so this looks like a fair reason. But a shared object is a surface feature, and the experts grouped by the principle behind the solution.",
+      "1": "Inclined planes were the basis for a novice grouping, which makes this familiar. Problem 21 is on a flat surface, so it has no incline.",
+      "3": "Difficulty seems like a natural way to sort problems. The experts sorted by the physics principle, not by how hard a problem seemed."
+    }
+  },
+  {
+    "id": "c12-30",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Expertise outside the field",
+    "stem": "Experts solve problems in their field faster and more often than beginners. A chess master and a chess beginner both get a physics problem that neither has studied. What is the best prediction?",
+    "options": ["The master does better, because experts reason better in general", "The master does worse, because expertise makes people rigid", "The master does better, because chunks help with any problem", "The master does about as well as the beginner"],
+    "correct": 3,
+    "explain": "Experts are no better than novices on problems outside their field. The knowledge and organization built through chess practice do not supply the relationships a physics problem needs.",
+    "traps": {
+      "0": "Expertise looks like general brain power, so this feels right. But the advantage is specific to the field where the knowledge was built.",
+      "1": "Experts can be less open to new approaches, which makes this tempting. That rigidity comes from familiar procedures in their own field, and here neither person has any.",
+      "2": "Chunks are the master's big advantage in chess. They hold chess relationships, so they supply nothing for a physics problem."
+    }
+  },
+  {
+    "id": "c12-31",
+    "collection": "12",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Structural features change transfer",
+    "stem": "In the weak-laser version of the lightbulb problem, the laser can only make low-intensity beams, so Ruth aims several at the filament. Which part of the radiation problem has NO counterpart in this source?",
+    "options": ["A target that needs a strong effect", "Several weak beams that meet at one spot", "Healthy tissue that a strong ray would damage", "Beams aimed at something inside an object"],
+    "correct": 2,
+    "explain": "In the weak-laser version, nothing stops a single strong beam except that the laser cannot make one. The radiation problem needs convergence because healthy tissue would be damaged, so that surrounding-damage constraint is the missing structural piece.",
+    "traps": {
+      "0": "The tumor is the most obvious piece to check. The broken filament also needs a strong combined effect, so this part does have a counterpart.",
+      "1": "This seems like the special part of the radiation solution. The weak-laser story uses the same converging procedure, so it is present.",
+      "3": "Surface details are easy to compare, and this one matches. Both stories aim beams at an internal target, so this is shared."
+    }
+  },
+  {
+    "id": "c12-32",
+    "collection": "12",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Divergent thinking",
+    "stem": "A design team is asked to list as many uses for an empty shoebox as they can in ten minutes, without judging any idea yet. Which kind of thinking is this?",
+    "options": ["Analogical transfer", "Solution implementation", "Evaluation and planning", "Divergent thinking"],
+    "correct": 3,
+    "explain": "Divergent thinking is open ended and allows a large number of potential solutions. Listing many uses without judging them is exactly that.",
+    "traps": {
+      "0": "Some uses might come from other situations. But the task is to produce many possibilities, not to carry one known solution to a new problem.",
+      "1": "Creative work ends in implementation, so the word fits the topic. Implementation means taking action, and the team is only listing ideas.",
+      "2": "These belong to creative problem solving too. But the team was told not to judge any idea yet, so no evaluating is happening."
+    }
+  },
+  {
+    "id": "c12-33",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Stages of creative problem solving",
+    "stem": "A city team walks a neighborhood to learn what residents complain about and gathers traffic counts before deciding what the problem is. Which part of creative problem solving is this?",
+    "options": ["Problem generation", "Problem formulation", "Problem solving", "Solution implementation"],
+    "correct": 0,
+    "explain": "Problem generation includes problem finding and fact finding. Walking the area to find complaints and gathering traffic counts are those two activities.",
+    "traps": {
+      "1": "Formulation sounds like the early stage of working out a problem. It means defining the problem and finding ideas, while this team is still finding the problem and the facts.",
+      "2": "Everything here is part of solving a problem in a loose sense. In creative problem solving, the problem solving part means evaluation and planning.",
+      "3": "Walking the streets is action, so this looks like implementation. But implementation means acting on a solution, and they have not chosen one."
+    }
+  },
+  {
+    "id": "c12-34",
+    "collection": "12",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Ideas are not the whole process",
+    "stem": "A club brainstorms fifty ideas for a fundraiser and then stops, saying the creative work is finished. Which parts of creative problem solving have they skipped?",
+    "options": ["Generating more ideas, since fifty is not enough", "Evaluating, planning and taking action", "Nothing, because ideas complete the process", "Divergent thinking about the fundraiser"],
+    "correct": 1,
+    "explain": "Without ideas the creative process stops, but ideas alone do not finish it. Problem solving includes evaluation and planning, and solution implementation means taking action.",
+    "traps": {
+      "0": "Creativity is often equated with lots of ideas. But ideas are only one part, and more of them would still leave nothing evaluated or carried out.",
+      "2": "This matches the common view that creativity means having ideas. Producing ideas does not complete the evaluation, planning and action that follow.",
+      "3": "Divergent thinking is a central creative term. The brainstorm was divergent thinking, so that part was done."
+    }
+  },
+  {
+    "id": "c12-35",
+    "collection": "12",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Knowledge can hinder creativity",
+    "stem": "More knowledge usually helps people solve problems in their field. In which case can knowledge make creative problem solving harder?",
+    "options": ["When the problem is from a field the person never studied", "When the person analyzes the problem before starting", "When a familiar procedure crowds out a needed new one", "When the person has chunks for familiar patterns"],
+    "correct": 2,
+    "explain": "Too much knowledge can hinder creative problem solving when familiar approaches limit which possibilities are considered. Thinking flexibly means being willing to reject an accepted procedure that does not fit the problem.",
+    "traps": {
+      "0": "Outside their field, experts lose their edge, so this feels like a case where knowledge hurts. But there they are no better than novices, not held back by their knowledge.",
+      "1": "Taking time can feel like overthinking. But experts spending more time analyzing tends to pay off in solving the problem.",
+      "3": "Chunks are a product of knowledge, so they seem like the culprit. They help recall in the field and are not what blocks a new approach."
+    }
+  },
+  {
+    "id": "c12-36",
+    "collection": "12",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Color argument on the checkerboard",
+    "stem": "On a checkerboard, suppose two squares of DIFFERENT colors are removed instead of two opposite corners. What does the color argument now tell you about covering the board with dominoes?",
+    "options": ["It still proves a covering is impossible", "It proves a covering must be possible", "It proves impossibility, since two squares are missing", "It no longer proves a covering is impossible"],
+    "correct": 3,
+    "explain": "The color argument works because each domino covers one square of each color, so unequal colors make a covering impossible. With one of each color removed, the colors stay equal, so the argument rules nothing out. It also does not prove a covering exists.",
+    "traps": {
+      "0": "The original argument felt airtight, so it is tempting to reuse it. But it worked only because one color had more squares, and now the colors are equal.",
+      "1": "Equal colors remove the obstacle, so it feels like success is guaranteed. Equal counts only remove this one reason for failure, they do not show that a layout exists.",
+      "2": "Missing squares caused the problem before, so they seem to cause it again. The problem was never the missing squares, it was the color imbalance they created."
+    }
+  },
+  {
+    "id": "c12-37",
+    "collection": "12",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Expertise and noticing an analogy",
+    "stem": "A physics expert and a physics novice each solve a problem about a block and a spring on a flat floor. Later each gets a problem about a block on an incline that uses the same principle. Based on how experts and novices sort problems, who is more likely to see that the first problem is relevant?",
+    "options": ["The novice, because the novice attends closely to objects", "Both equally, because both just solved the first problem", "The novice, because surface similarity helps noticing", "The expert, because they group problems by principle"],
+    "correct": 3,
+    "explain": "Experts group problems by structural features, so the shared principle links the two problems in their memory. Novices group by surface features, and these two problems look different, so the relevant source is less likely to come to mind.",
+    "traps": {
+      "0": "Close attention to details sounds helpful. But the objects here differ, so attending to them hides the shared principle.",
+      "1": "Having the source fresh in memory seems enough. But a source being in memory did not guarantee its use, as the fortress results showed.",
+      "2": "Surface similarity does help people notice. Here the surfaces differ, a flat floor and an incline, so that help is missing."
+    }
+  },
+  {
+    "id": "c12-38",
+    "collection": "12",
+    "difficulty": 9,
+    "move": "apply-principle",
+    "topic": "Transferring the pairing relationship",
+    "stem": "A teacher pairs students as lab partners, and every pair must have one student from Section A and one from Section B. Section A has 14 students and Section B has 16. Someone says that with enough reshuffling, all 30 students can be paired. What is the best answer?",
+    "options": ["Yes, because 30 is even, so 15 pairs fit", "Yes, if every possible reshuffle is tried", "No, Section A runs out first, like one color on the board", "No, Section B runs out first, like the lost bachelors"],
+    "correct": 2,
+    "explain": "Each pair needs one member of each group, just as each marriage needs one of each and each domino covers one of each color. Section A has only 14, so at most 14 pairs form and two Section B students are left over.",
+    "traps": {
+      "0": "An even total feels like it settles the matter. But each pair needs one of each kind, so the smaller section sets the limit.",
+      "1": "Searching harder sounds like the cure. No reshuffle adds a student to Section A, so the limit stays at 14 pairs.",
+      "3": "The answer is no, which makes this half right. But Section B is the larger group, so it is Section A that runs out."
+    }
+  },
+  {
+    "id": "c12-39",
+    "collection": "12",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Opposite corners on a smaller board",
+    "stem": "A 6 by 6 checkerboard has two opposite corners removed, leaving 34 squares. Can 17 dominoes, each covering two neighboring squares, cover the rest?",
+    "options": ["Yes, because 17 dominoes cover exactly 34 squares", "No, the removed corners share a color, so colors are unequal", "Yes, the impossibility only holds for a full-size board", "No, because 34 squares cannot be split into pairs"],
+    "correct": 1,
+    "explain": "Each domino covers one square of each color. Opposite corners are the same color, so removing them leaves one color with two extra squares. Those extra squares can never be paired, whatever the board size.",
+    "traps": {
+      "0": "The area matches perfectly, which is the classic wrong reason. Area gives the number of dominoes needed, but not whether the color pairs can exist.",
+      "2": "The famous version uses a standard board, so it seems special. The argument depends only on opposite corners sharing a color, not on the board size.",
+      "3": "The answer is right but the reason is false. 34 splits into 17 pairs, and the real obstacle is the color imbalance."
+    }
+  },
+  {
+    "id": "c12-40",
+    "collection": "12",
+    "difficulty": 9,
+    "move": "close-concepts",
+    "topic": "Noticing versus structure",
+    "stem": "Change 1 makes a source story use objects that look like the target's objects. Change 2 has people compare two source stories with different objects. What does each change mainly do?",
+    "options": ["Change 1 helps noticing, Change 2 highlights shared structure", "Change 1 highlights structure, Change 2 helps noticing", "Both mainly help people remember the source", "Change 1 helps mapping, Change 2 helps implementation"],
+    "correct": 0,
+    "explain": "Making surface features more similar makes an analogous relationship easier to notice. Analogical encoding, comparing two problems, directs attention to the structural features that govern the solution.",
+    "traps": {
+      "1": "Both changes help transfer, so swapping them is easy. Similar objects make a connection easier to spot, while comparing different stories draws out the shared principle.",
+      "2": "Better memory sounds like a fair summary. But a stored source often goes unused, and both changes act on finding or understanding the link.",
+      "3": "These are real step names, which makes the pairing plausible. Implementation belongs to creative problem solving, not to analogical transfer."
+    }
   }
 ]

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check exam-style problem files. Usage: check.py cNN | all"""
-import json, re, sys, pathlib, collections
+import json, re, sys, pathlib, collections, difflib, os
+TARGET = int(os.environ.get('TARGET', '40'))
 HERE = pathlib.Path(__file__).parent
 PROSE = ('stem', 'explain', 'topic')
 BANNED = [(r'\bet al\b', 'et al.'), (r'coworker', 'coworkers'), (r'&', '&'), (r'\bslides?\b', 'slide'),
@@ -59,7 +60,13 @@ def check(name):
                 issues.append(f'{w}: {nm} ({yr}) not found in notes')
             elif not re.search(re.escape(nm), notes_flat):
                 issues.append(f'{w}: {nm} not found in notes')
+    stems = [(q.get('id'), re.sub(r'\W+', ' ', q.get('stem', '').lower())) for q in data]
+    for a in range(len(stems)):
+        for b in range(a + 1, len(stems)):
+            if difflib.SequenceMatcher(None, stems[a][1], stems[b][1]).ratio() > 0.75:
+                issues.append(f'{stems[b][0]}: stem too close to {stems[a][0]}')
     n = len(data)
+    if n != TARGET: issues.append(f'need exactly {TARGET} problems, have {n}')
     if n:
         if max(pos.values()) > 0.4 * n + 1: issues.append(f'answer positions unbalanced {dict(pos)}')
         if longest > 0.35 * n: issues.append(f'correct option is clearly longest in {longest}/{n}')

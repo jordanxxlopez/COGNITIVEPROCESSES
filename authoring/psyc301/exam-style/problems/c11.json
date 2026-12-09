@@ -158,5 +158,485 @@
       "1": "Trial and error feels like the careful choice. But the color imbalance gives a reason that applies to every possible arrangement, so no placement attempts are needed.",
       "3": "This gets the right yes or no but for a made up reason. Squares next to a missing corner can still be covered, the real obstacle is the color count."
     }
+  },
+  {
+    "id": "c11-11",
+    "collection": "11",
+    "difficulty": 3,
+    "move": "name-the-principle",
+    "topic": "Think-aloud protocol",
+    "stem": "A researcher asks people to say out loud every new thought they have while working on a puzzle, rather than just describing what their hands are doing. What is this method called?",
+    "options": ["Think-aloud protocol", "Warmth judgments", "Means-end analysis", "Search tree"],
+    "correct": 0,
+    "explain": "A think-aloud protocol asks people to voice their thoughts while solving. The record shows which information is getting attention during the attempt.",
+    "traps": {
+      "1": "Warmth judgments are also reports made during solving, so they are easy to confuse. But they are ratings of how close one feels to the answer, not a running account of thoughts.",
+      "2": "This is a well known term from problem solving research. But it is a way of solving by reducing the difference from the goal, not a way of recording thoughts.",
+      "3": "A search tree also lays out the steps of solving, which tempts. But it is a diagram of possible states and moves, not a report from the solver."
+    }
+  },
+  {
+    "id": "c11-12",
+    "collection": "11",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "What counts as a problem",
+    "stem": "Lena knows exactly what her budget should look like at the end of the month, but she cannot see which spending changes will get her there. Does she have a problem in the psychological sense?",
+    "options": ["No, because her goal is clearly stated", "No, because it needs no sudden insight", "Yes, the route to her goal is blocked", "Yes, but only because of a mental set"],
+    "correct": 2,
+    "explain": "A problem is an obstacle between a present state and a goal, with a solution that is not immediately obvious. Knowing the goal exactly does not supply the route to it.",
+    "traps": {
+      "0": "A clear goal feels like most of the work is done. But a person can know exactly what counts as a solution and still have a problem, because the route is unclear.",
+      "1": "Insight is the most famous kind of solving, which tempts. But many problems are solved step by step, and they are still problems.",
+      "3": "A mental set can create trouble, so this is half right. But nothing here shows a habit from past problems, and the obstacle alone makes it a problem."
+    }
+  },
+  {
+    "id": "c11-13",
+    "collection": "11",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Insight",
+    "stem": "Jo stares at a riddle for several minutes with no progress at all. Then, all at once, she sees the answer and says \"Aha!\" What kind of solving does this show?",
+    "options": ["Means-end analysis", "Insight", "Mental set", "Functional fixedness"],
+    "correct": 1,
+    "explain": "Insight is the sudden realization of a problem's solution, often with an Aha experience. The answer comes all at once rather than through a series of steps.",
+    "traps": {
+      "0": "Means-end analysis does reach solutions, so it tempts. But it moves closer to the goal step by step, which is not what Jo felt.",
+      "2": "She was stuck at first, which might suggest a habit holding her back. But the question asks about how the solution arrived, and a mental set is an obstacle, not a way of solving.",
+      "3": "Being stuck can come from fixedness, which makes this tempting. But fixedness blocks a solution, while the Aha moment is the solution arriving."
+    }
+  },
+  {
+    "id": "c11-14",
+    "collection": "11",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Two-string problem",
+    "stem": "Two strings hang from the ceiling, too far apart to hold one and reach the other. A pair of pliers is on the table. Which use of the pliers solves the problem?",
+    "options": ["Use them to grip and pull the far string", "Use them to cut one string shorter", "Hold them up to make the arm longer", "Tie them to one string and swing it"],
+    "correct": 3,
+    "explain": "Tied to one string, the pliers act as a weight and turn the string into a pendulum. The person holds the other string and catches the swinging one when it comes close.",
+    "traps": {
+      "0": "Gripping is what pliers are made for, which is exactly why this comes to mind. But the far string is still out of reach, so gripping does not help.",
+      "1": "Changing the strings sounds active and clever. But a shorter string is even harder to bring across, so it makes the gap worse.",
+      "2": "Extending reach sounds like the obvious fix for a reach problem. But the strings are too far apart for a small tool to close the gap."
+    }
+  },
+  {
+    "id": "c11-15",
+    "collection": "11",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Water-jug procedure",
+    "stem": "Jug A holds 21 quarts, jug B holds 127 and jug C holds 3. The goal is exactly 100 quarts. Which procedure works?",
+    "options": ["Fill B, pour off A once, then pour off C twice", "Fill B, then pour off A twice", "Fill A, then add C three times", "Fill B, then pour off A and C once each"],
+    "correct": 0,
+    "explain": "Filling B gives 127, removing one A amount leaves 106, and removing two C amounts leaves 100. This is the B − A − 2C procedure.",
+    "traps": {
+      "1": "Taking away A twice looks tidy. But 127 minus 42 is 85, which misses the goal.",
+      "2": "Adding up from the small jugs is a natural first try. But 21 plus 9 is only 30, far short of 100.",
+      "3": "This uses all three jugs, which looks like the full procedure. But 127 minus 21 minus 3 is 103, so C has to be poured off twice."
+    }
+  },
+  {
+    "id": "c11-16",
+    "collection": "11",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Initial state",
+    "stem": "In the numbered tile puzzle, the board starts with the rows 8, blank, 6, then 5, 4, 7, then 2, 3, 1. In problem space terms, what is this starting board?",
+    "options": ["The goal state", "The initial state", "An intermediate state", "An operator"],
+    "correct": 1,
+    "explain": "The initial state is the complete starting arrangement. The goal state is the arrangement the solver is trying to reach, and boards along the way are intermediate states.",
+    "traps": {
+      "0": "The goal is the most important board, so it may come to mind first. But the goal is the finished arrangement, not the starting one.",
+      "2": "Any board in the middle of solving is intermediate. But nothing has been moved yet, so this is the start.",
+      "3": "Operators are a key part of the problem space too. But they are the rules for moves, not a board arrangement."
+    }
+  },
+  {
+    "id": "c11-17",
+    "collection": "11",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Swinging-string hint",
+    "stem": "In the two-string problem, an experimenter \"accidentally\" brushes one string so it swings, and most people then solve the problem. In Gestalt terms, what did the hint do?",
+    "options": ["It created a mental set", "It gave them a new operator", "It helped them restructure it", "It caused functional fixedness"],
+    "correct": 2,
+    "explain": "The moving string changed how people represented it, from something to reach where it hangs to something that can be made to swing within reach. That change in representation is restructuring.",
+    "traps": {
+      "0": "The hint did shape how people approached the task, which sounds like a set. But a mental set comes from past success with a method and gets in the way, while the hint opened a new solution.",
+      "1": "Operators are rules for allowed moves, so a new move sounds like one. But the rules of the task did not change, only how people saw the string.",
+      "3": "Fixedness is the obstacle in this problem, so it comes to mind. But the hint helped people get past that obstacle rather than causing it."
+    }
+  },
+  {
+    "id": "c11-18",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "A simpler water-jug solution",
+    "stem": "In water-jug problem 7, A holds 15 quarts, B holds 39 and C holds 3, with a goal of 18. B − A − 2C works, but which simpler procedure also gives 18?",
+    "options": ["A − C", "B − A", "B − 2C", "A + C"],
+    "correct": 3,
+    "explain": "Filling A gives 15 and adding C gives 18. This direct route is the simpler solution that a mental set can hide.",
+    "traps": {
+      "0": "Taking C away from A is the simple trick that works in problem 8. Here it gives only 12.",
+      "1": "This is the start of the familiar procedure, so it feels close. But 39 minus 15 is 24, not 18.",
+      "2": "This reuses part of the familiar procedure. But 39 minus 6 is 33, not 18."
+    }
+  },
+  {
+    "id": "c11-19",
+    "collection": "11",
+    "difficulty": 6,
+    "move": "apply-principle",
+    "topic": "Chain problem",
+    "stem": "Four short sections of chain must become one closed loop. Opening a link costs 2 cents, closing it costs 3 cents, and the budget is 15 cents. One section has three links. Which plan works within the budget?",
+    "options": ["Open one end link in each of the four sections", "Open one end link in three of the sections", "Open two links and close them, saving 5 cents", "Open all three links of one section and use them to join the rest"],
+    "correct": 3,
+    "explain": "Opening and closing a link costs 5 cents, so the budget allows three such links. The three opened links join the other three sections into a closed loop, using the full 15 cents.",
+    "traps": {
+      "0": "Joining every section at its end is the obvious plan. But that needs four links at 5 cents each, which is 20 cents.",
+      "1": "This fits the budget at 15 cents, which tempts. But it joins the four sections into a line and leaves no link to close the loop.",
+      "2": "Spending less sounds smart. But two links cannot join four separate sections into a loop."
+    }
+  },
+  {
+    "id": "c11-20",
+    "collection": "11",
+    "difficulty": 6,
+    "move": "apply-principle",
+    "topic": "Triangle problem",
+    "stem": "Ten dots form a triangle pointing up, in rows of one, two, three and four. You must move exactly three dots so the triangle points down. Which moves work?",
+    "options": ["Move the whole bottom row of four to the top", "Top dot below the bottom row, outer bottom dots beside the two dot row", "Turn the whole triangle upside down", "Move the three dots along the left edge to the right"],
+    "correct": 1,
+    "explain": "The top dot becomes the new bottom point, and the two outer dots of the old bottom row go to the ends of the old two dot row. That row now has four dots, with three, two and one below it.",
+    "traps": {
+      "0": "Flipping rows is the obvious way to turn a triangle over. But it moves four dots, and the rule allows exactly three.",
+      "2": "This gives the right shape at once, which tempts. But it moves all ten dots, while seven must stay in place.",
+      "3": "Moving one side keeps the count at three, which fits the rule. But the result is a lopsided shape, not a triangle pointing down."
+    }
+  },
+  {
+    "id": "c11-21",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "Warmth judgments",
+    "stem": "In Metcalfe and Wiebe (1987), what exactly did warmth judgments measure?",
+    "options": ["How close people felt to the answer, rated every 15 seconds", "How hard people found each problem, rated at the end", "How sudden the answer felt, rated after solving", "Every new thought, spoken aloud while solving"],
+    "correct": 0,
+    "explain": "Warmth judgments were repeated ratings, every 15 seconds, of how close people felt to the solution. Hot meant feeling close, and colder meant feeling farther away.",
+    "traps": {
+      "1": "Difficulty ratings are common in studies, so this sounds plausible. But warmth tracked the feeling of closeness during solving, not overall difficulty.",
+      "2": "Suddenness is the main issue in the study, which tempts. But the ratings were made during solving, again and again.",
+      "3": "This is a think-aloud protocol, another way of tracking the solving process. Warmth judgments were single ratings, not a spoken record."
+    }
+  },
+  {
+    "id": "c11-22",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Means-end analysis",
+    "stem": "Kai must get from his home to a meeting in another city. He first notes the difference between where he is and where he needs to be, then sets the smaller goal of reaching the airport, then the goal of getting to the airport station. Which approach is he using?",
+    "options": ["Restructuring", "Insight", "Means-end analysis", "Mental set"],
+    "correct": 2,
+    "explain": "Means-end analysis organizes search around reducing the difference between the current situation and the goal. Subgoals like reaching the airport are intermediate states that make the larger task possible.",
+    "traps": {
+      "0": "Planning a trip can involve seeing it a new way, which tempts. But Kai keeps the same view of the task and breaks it into steps.",
+      "1": "Finding a good plan can feel like a realization. But insight is a sudden all at once solution, while Kai works step by step.",
+      "3": "Kai may use routes he has used before, which sounds like a habit. But nothing shows a habit blocking a better route, and he is clearly reducing a difference."
+    }
+  },
+  {
+    "id": "c11-23",
+    "collection": "11",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Parts of a problem space",
+    "stem": "In Newell and Simon (1956), a problem space is made up of which states?",
+    "options": ["Present state, obstacle and goal", "Initial, intermediate and goal states", "Initial state, insight and goal state", "Operators, subgoals and goal state"],
+    "correct": 1,
+    "explain": "A problem space includes the starting conditions, the situations reached along the way and the state that meets the conditions for a solution. Search is finding a route through these states.",
+    "traps": {
+      "0": "These are the parts of a problem, so they sound almost identical. But an obstacle is not a state, and the problem space adds the intermediate states between start and goal.",
+      "2": "Insight is a famous step in solving, which tempts. But it belongs to the Gestalt account and is not a state.",
+      "3": "Operators and subgoals are both used in search. But operators are rules for moves, not states, and the problem space is the set of states."
+    }
+  },
+  {
+    "id": "c11-24",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "States and moves in a search tree",
+    "stem": "In a search tree for the tile puzzle, each small board shows a tile arrangement, and lines connect one board to the next. What do the boards and the lines stand for?",
+    "options": ["Boards are operators, and lines are states", "Boards are subgoals, and lines are insights", "Boards are goal states, and lines are obstacles", "Boards are states, and lines are legal moves between them"],
+    "correct": 3,
+    "explain": "Each board is a state, meaning one arrangement of the tiles. Each line is a move allowed by the operators, which changes one state into another.",
+    "traps": {
+      "0": "This swaps the two terms. The operators are the rules for moving, and the arrangements are the states.",
+      "1": "Some boards may be useful subgoals, which makes this half right. But every board is a state whether or not it helps, and no insight is involved.",
+      "2": "The goal is one board in the tree, so this sounds close. But only one arrangement is the goal, and the rest are other states."
+    }
+  },
+  {
+    "id": "c11-25",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Problem solving as search",
+    "stem": "A chess computer considers each possible move, then each possible reply, and so on, until it finds a sequence that reaches checkmate. Which account of problem solving does this match?",
+    "options": ["Restructuring, as in the Gestalt approach", "Search through a problem space", "Insight, as in a sudden Aha", "Functional fixedness, as in the candle problem"],
+    "correct": 1,
+    "explain": "Newell and Simon (1956) described solving as search for a route from the initial state through intermediate states to the goal. Trying sequences of legal moves is exactly that kind of search.",
+    "traps": {
+      "0": "The Gestalt approach is the other big account, so it comes up. But it is about changing the representation, not stepping through moves.",
+      "2": "Finding checkmate can feel like a breakthrough. But the program reaches it by trying sequences, not by a sudden realization.",
+      "3": "Fixedness is a key term in problem solving. But it is an obstacle to solving, not an account of how solving works."
+    }
+  },
+  {
+    "id": "c11-26",
+    "collection": "11",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Gestalt approach to problem solving",
+    "stem": "Two students look at the same geometry diagram. One sees a rectangle hidden in it and solves the problem at once, while the other sees only lines and stays stuck. Which approach stresses that how a problem is represented decides which solution becomes available?",
+    "options": ["The Gestalt approach, as in Koffka (1935)", "The search approach of Newell and Simon (1956)", "Means-end analysis", "Mental set"],
+    "correct": 0,
+    "explain": "Gestalt psychologists took a perceptual approach to problem solving. The organization a person gives the problem in the mind affects which solution becomes available.",
+    "traps": {
+      "1": "This is the other major account, which tempts. But it focuses on routes through states and operators rather than on how the problem is organized in the mind.",
+      "2": "This is a well known strategy, so it sounds right. But it is a way of searching by reducing differences, not a claim about representation.",
+      "3": "One student is stuck, which might suggest a habit. But a mental set comes from past success with a method, and nothing here shows that."
+    }
+  },
+  {
+    "id": "c11-27",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Large disk on the goal peg",
+    "stem": "In a three disk Tower of Hanoi, the solver has just moved the largest disk onto the third peg, and the two smaller disks sit on the middle peg. What is this state?",
+    "options": ["The goal state, since the hardest move is done", "An illegal state, since the disks are split", "An intermediate state on the route", "A new initial state for a separate problem"],
+    "correct": 2,
+    "explain": "Moving the largest disk to the goal peg is a subgoal, not the end. The smaller disks must still be moved onto it in the right order, so this is an intermediate state on the route.",
+    "traps": {
+      "0": "The largest disk is the main obstacle, so placing it feels like finishing. But the goal state needs the whole stack on the third peg.",
+      "1": "Disks spread over pegs can look wrong. But no larger disk sits on a smaller one, so the state is legal.",
+      "3": "What is left does look like a smaller puzzle, which tempts. But it is still part of the same route to the same goal."
+    }
+  },
+  {
+    "id": "c11-28",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Restructuring and insight",
+    "stem": "Which statement links restructuring and insight correctly?",
+    "options": ["Restructuring is the change, insight the sudden realization", "Insight changes the representation, and restructuring is the Aha feeling", "Both are names for means-end analysis", "Restructuring is slow and steady, so it cannot produce insight"],
+    "correct": 0,
+    "explain": "Restructuring means reorganizing how the problem is represented. When that change reveals a crucial element, the solution can arrive all at once, which is insight.",
+    "traps": {
+      "1": "This swaps the two terms, which is easy to do since they go together. Restructuring is the change, and insight is the realization.",
+      "2": "All three are ways of solving, so they can blur together. But means-end analysis reduces a difference step by step, which is a different account.",
+      "3": "Restructuring can sound like careful reworking. But in the Gestalt account it is exactly what makes a sudden solution possible."
+    }
+  },
+  {
+    "id": "c11-29",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "64 disk Tower of Hanoi",
+    "stem": "A friend says the Tower of Hanoi rules are so simple that a 64 disk version could be finished in a day by someone moving very fast. Why is the friend wrong?",
+    "options": ["Moving fast causes illegal moves", "The rules forbid more than three pegs", "A large disk can never be moved once covered", "The moves needed take about a trillion years"],
+    "correct": 3,
+    "explain": "Adding disks creates a huge number of required moves, because smaller stacks must be moved again and again. Even at one correct move per second, 64 disks take roughly a trillion years.",
+    "traps": {
+      "0": "Speed and mistakes do go together in real life. But even perfect, legal moves at one per second would take far too long.",
+      "1": "The pegs are a key part of the puzzle, so this sounds relevant. But the problem is the number of moves, not the number of pegs.",
+      "2": "Covered disks really are stuck until freed. But they can be freed by moving the disks above, so the puzzle can be solved, just very slowly."
+    }
+  },
+  {
+    "id": "c11-30",
+    "collection": "11",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Functional fixedness and restructuring together",
+    "stem": "In the two-string problem, which statement correctly links functional fixedness and restructuring?",
+    "options": ["Seeing the pliers as a weight is fixedness, and seeing them as a grip tool is restructuring", "Pliers seen only as a grip tool is fixedness, and seeing them as a weight is restructuring", "The pliers show a mental set, and the swing shows means-end analysis", "The swinging hint creates fixedness, and the pliers end it"],
+    "correct": 1,
+    "explain": "Functional fixedness restricts the pliers to their familiar use. Restructuring reorganizes their role so their weight can swing a string, which removes the obstacle.",
+    "traps": {
+      "0": "This swaps the two terms. Fixedness is being stuck on the familiar use, not finding the new one.",
+      "2": "Mental set is a close cousin of fixedness. But a set is a habit of method from past problems, while this obstacle is about one object's use.",
+      "3": "The hint and the pliers both matter, which makes this tempting. But the hint helps people restructure, it does not cause fixedness."
+    }
+  },
+  {
+    "id": "c11-31",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Evidence for insight in warmth ratings",
+    "stem": "Metcalfe and Wiebe (1987) predicted that people would not be good at sensing how close they were to solving an insight problem. Which result SUPPORTED that prediction?",
+    "options": ["Algebra warmth rose gradually toward the answer", "Insight warmth rose steadily long before the answer", "Insight warmth stayed low, then jumped near the answer", "Algebra warmth jumped suddenly at the end"],
+    "correct": 2,
+    "explain": "Warmth stayed low and then jumped from about 3 to 7 close to the solution. A low rating just before solving means people did not feel close even though the answer was coming, and the sudden jump fits a change in representation rather than steady progress.",
+    "traps": {
+      "0": "This is a real result, so it feels like support. But it is about noninsight problems, and it shows that people could track progress there.",
+      "1": "Steady progress is how most tasks feel. But it would show people could sense their closeness, which goes against the prediction.",
+      "3": "A sudden jump is the insight pattern, which makes it look relevant. But algebra did not show it, and it would not support a claim about insight problems."
+    }
+  },
+  {
+    "id": "c11-32",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Think-aloud in the checkerboard problem",
+    "stem": "People solving the bread-and-butter version of the mutilated-checkerboard problem think aloud as they work. What change in their reports comes just before the solution?",
+    "options": ["From the pairing of squares to counting total area", "From trying placements to giving up on dominoes", "From a few placements to many faster placements", "From squares as positions to the pairing of two kinds of square"],
+    "correct": 3,
+    "explain": "Their thinking shifts to the relationship between the two kinds of square, since each domino needs one of each. That representational shift is related to the Gestalt idea of restructuring.",
+    "traps": {
+      "0": "Counting squares is how many people start, which tempts. But area alone does not settle the problem, and the shift goes the other way.",
+      "1": "Giving up can come before an Aha in many stories. But the reports show a new relationship entering their reasoning, not quitting.",
+      "2": "Faster trying sounds like progress. But no number of placements can show the covering is impossible."
+    }
+  },
+  {
+    "id": "c11-33",
+    "collection": "11",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Methodical solving",
+    "stem": "A friend claims that every problem is solved through a sudden Aha moment. Which result best counts against this claim?",
+    "options": ["Warmth on algebra problems rose gradually toward the answer", "Warmth on insight problems jumped from about 3 to 7", "Empty matchboxes doubled the solution rate", "Bread-and-butter labels halved the solving time"],
+    "correct": 0,
+    "explain": "For algebra, ratings of closeness rose step by step as the answer approached. That fits methodical solving, so sudden realization does not describe every way a problem is solved.",
+    "traps": {
+      "1": "This is the most famous result in the study. But it supports sudden solving, so it backs the friend rather than counting against the claim.",
+      "2": "This is a striking finding about problem solving. But it is about what blocks a solution, not about how the solution arrives.",
+      "3": "This also shows that solving can change. But it is about how stating a problem helps, not whether solving is sudden or gradual."
+    }
+  },
+  {
+    "id": "c11-34",
+    "collection": "11",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Search versus restructuring",
+    "stem": "Which problem is best described by stepwise search through states using operators, rather than by a sudden change in representation?",
+    "options": ["The Köhler circle problem", "The Tower of Hanoi", "The triangle of dots problem", "The candle problem"],
+    "correct": 1,
+    "explain": "The Tower of Hanoi has clear legal moves, and solving it means finding a route through intermediate states with subgoals. That is the search account of Newell and Simon (1956).",
+    "traps": {
+      "0": "It has a definite answer that can be worked out, which tempts. But the key step is seeing a rectangle with equal diagonals, a change in representation.",
+      "2": "It needs exactly three moves, which sounds like a short search. But it is studied as an insight problem, solved by seeing the dots in a new way.",
+      "3": "It has a goal and a set of materials, like any problem. But the obstacle is seeing the box only as a container, which is fixedness, not a search through moves."
+    }
+  },
+  {
+    "id": "c11-35",
+    "collection": "11",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Same obstacle in two problems",
+    "stem": "Which pair of cases shows the same obstacle to problem solving?",
+    "options": ["A matchbox seen only as a container, and B − A − 2C used on problem 8", "Pliers seen only as a grip tool, and the Aha in the triangle problem", "A matchbox seen only as a container, and pliers seen only as a grip tool", "B − A − 2C used on problem 8, and the bread-and-butter labels"],
+    "correct": 2,
+    "explain": "Both cases restrict an object to its familiar function, so its other use goes unseen. That shared obstacle is functional fixedness.",
+    "traps": {
+      "0": "Both are obstacles, so they look like a match. But the jug case is a mental set, a habit of method, not a fixed view of an object.",
+      "1": "The two-string problem and the triangle problem are both Gestalt examples. But the Aha is the solution arriving, not an obstacle.",
+      "3": "Both involve how a problem is approached. But the labels help solving, while the habit gets in the way."
+    }
+  },
+  {
+    "id": "c11-36",
+    "collection": "11",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Subgoals that move away from the goal",
+    "stem": "In a three disk Tower of Hanoi, the smallest disk sits on the third peg, which is the goal peg, and the middle disk sits on the second peg. The solver moves the smallest disk off the goal peg onto the middle disk. A student says this breaks means-end analysis because it moves a disk away from the goal. Which reply is best?",
+    "options": ["Yes, since each move must bring a disk onto the goal peg", "Yes, so the solver should wait for insight instead", "No, since any legal move counts as means-end analysis", "No, it frees the third peg, a subgoal for moving the large disk"],
+    "correct": 3,
+    "explain": "A smaller disk on the third peg would block the large disk, since a larger disk cannot go on a smaller one. Clearing that peg is a subgoal, and reaching subgoals is how means-end analysis reduces the main obstacle.",
+    "traps": {
+      "0": "This reads means-end analysis too literally. Reducing the difference can require intermediate moves that look like backing away.",
+      "1": "Being stuck can make insight sound like the answer. But this move is correct, and the puzzle is solved by search with subgoals.",
+      "2": "The move is legal, which makes this half right. But means-end analysis chooses moves that reduce an obstacle, not just any legal move."
+    }
+  },
+  {
+    "id": "c11-37",
+    "collection": "11",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Methodical problems are still problems",
+    "stem": "An algebra student says that her equation was not really a problem, because she knew the goal and her closeness ratings rose steadily as she worked. Which reply is best?",
+    "options": ["It was a problem, solved step by step rather than by insight", "She is right, since a real problem needs an Aha", "She is right, since knowing the goal removes the obstacle", "She is wrong, since algebra is really an insight problem"],
+    "correct": 0,
+    "explain": "A problem is an obstacle between a present state and a goal, with a solution that is not immediately obvious. Steady progress shows methodical solving, which is a different route to a solution, not the absence of a problem.",
+    "traps": {
+      "1": "Insight problems are the famous examples, which tempts. But problem solving also includes solutions reached without an Aha.",
+      "2": "A clear goal can feel like most of the work. But knowing the goal does not supply the route, which is the obstacle.",
+      "3": "Calling it insight would make it a problem, which tempts. But algebra was the noninsight comparison in Metcalfe and Wiebe (1987)."
+    }
+  },
+  {
+    "id": "c11-38",
+    "collection": "11",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Branches in a search tree",
+    "stem": "A tile puzzle starts with rows 2, 8, 3, then 1, 6, 4, then 7, blank, 5. An adjacent tile can move into the blank space. Not counting any move that simply undoes the move before it, how many different boards can be reached in exactly two moves?",
+    "options": ["9", "6", "3", "5"],
+    "correct": 3,
+    "explain": "The blank can go left, up or right, giving 3 boards. From the bottom left corner only one new move is possible, from the center three, and from the bottom right corner one, so 1 plus 3 plus 1 makes 5.",
+    "traps": {
+      "0": "Three boards each with three moves seems to give 9. But a blank in a corner has fewer neighbors, and one of each board's moves just undoes the first move.",
+      "1": "Giving each board two new moves looks balanced. But the center position allows three new moves and the corners allow only one.",
+      "2": "One new move per board seems simple. But the center position leaves three new choices, so the tree branches more there."
+    }
+  },
+  {
+    "id": "c11-39",
+    "collection": "11",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Proving the checkerboard impossible",
+    "stem": "Working on a blank mutilated checkerboard, Nina tries domino placements for an hour, fails every time, and concludes that 31 dominoes cannot cover the board. Is her conclusion justified by her method?",
+    "options": ["Yes, an hour of failures proves it is impossible", "Her answer is right, but failed tries cannot prove it", "No, because the board can in fact be covered", "No, because only the bread-and-butter board can be solved"],
+    "correct": 1,
+    "explain": "Failed placements only show that those attempts did not work. The color argument covers every possible arrangement, because each domino needs one square of each color and the board has unequal colors.",
+    "traps": {
+      "0": "Many failures feel convincing, which is the common instinct. But another untried placement could always exist, so trial and error cannot settle the question.",
+      "2": "Doubting her conclusion is reasonable when her method is weak. But the conclusion itself is correct, since the colors are unequal.",
+      "3": "The labels did make solving faster, which tempts. But the task is the same on every board, so the labels do not change the answer."
+    }
+  },
+  {
+    "id": "c11-40",
+    "collection": "11",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Köhler circle problem",
+    "stem": "A circle has a radius of 5 cm. A rectangle sits inside it with one corner at the circle's center and the opposite corner on the circle. Line x is the rectangle's other diagonal. How long is x?",
+    "options": ["It cannot be found without the side lengths", "Less than 5 cm, since it lies inside the circle", "Exactly 5 cm", "More than 5 cm, since a diagonal is the longest line in a rectangle"],
+    "correct": 2,
+    "explain": "The diagonal from the center to the corner on the circle is a radius, so it is 5 cm. The two diagonals of a rectangle are equal, so x is also 5 cm.",
+    "traps": {
+      "0": "Many people try to compute x from the sides, which is the usual first approach. But seeing the rectangle's equal diagonals gives the answer without any sides.",
+      "1": "A line inside the circle seems shorter than the radius. But x is a diagonal equal to a radius, not a short chord.",
+      "3": "Diagonals are longer than sides, so this feels safe. But that compares x with the sides, and x is equal to the other diagonal, which is a radius."
+    }
   }
 ]

@@ -158,5 +158,485 @@
       "2": "People who know red alone is a mistake may still keep it just in case. But red can only confirm the rule, so it is an extra card, not a needed one.",
       "3": "It checks the obvious case and stops. It misses the blue card, the only other card that could show a circle without red."
     }
+  },
+  {
+    "id": "c14-11",
+    "collection": "14",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Flattened emotions",
+    "stem": "After damage to part of the prefrontal cortex, a patient feels much less emotion than before. What happens to the patient's decision making?",
+    "options": ["It gets worse", "It gets better, since emotion no longer interferes", "It stays the same, since emotion plays no part", "It becomes risk avoidant, like an anxious person"],
+    "correct": 0,
+    "explain": "Emotions take part in decision making rather than only getting in its way. When emotion is weakened by this kind of damage, decisions get worse rather than better.",
+    "traps": {
+      "1": "Many people think emotion only gets in the way of good choices. But people with flattened emotions have impaired decision making.",
+      "2": "Decisions can seem like pure calculation. Emotions take part in decision making, so losing them changes it.",
+      "3": "Risk avoidance is a known emotional pattern in decisions. It belongs to anxious people, who feel strong worry, not to people whose emotions are flattened."
+    }
+  },
+  {
+    "id": "c14-12",
+    "collection": "14",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Anxiety and risk avoidance",
+    "stem": "Dana is an anxious person. She is offered a new job that could pay much more but could also fail badly and leave her worse off. What is she most likely to do?",
+    "options": ["Take it, focusing on the higher pay", "Turn it down to avoid a large loss", "Take it, since anxiety pushes toward risk", "Take it, because the expected gain is larger"],
+    "correct": 1,
+    "explain": "Anxious people tend to avoid decisions that could lead to large negative consequences. This is risk avoidance, so Dana passes up the job even though it might turn out well.",
+    "traps": {
+      "0": "Focusing on the good side is how optimistic people decide. Anxious people do the opposite and avoid choices with large possible losses.",
+      "2": "Strong emotion can feel like it leads to rash choices. But anxiety leads toward risk avoidance.",
+      "3": "Weighing the expected gain sounds rational. But an anxious person finds the chance of a large loss too threatening and passes it up."
+    }
+  },
+  {
+    "id": "c14-13",
+    "collection": "14",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Optimism and decisions",
+    "stem": "Theo is very optimistic. Before buying a used car, he reads three glowing reviews and skips two reports of engine trouble. Why might this hurt his decision?",
+    "options": ["He is avoiding risk too much", "His mood comes from the weather", "He sets the negative information aside", "He expects a loss to hurt more than a gain"],
+    "correct": 2,
+    "explain": "Optimistic people are more likely to ignore negative information and focus on positive information. Too much optimism means deciding without all the relevant information, so a poor choice becomes more likely.",
+    "traps": {
+      "0": "Being careful with money sounds like the issue. But Theo is ignoring warning signs, which is the opposite of avoiding risk.",
+      "1": "Incidental emotions like weather can affect choices. Nothing here involves the weather, and his problem is what he pays attention to.",
+      "3": "This belief does shape many choices. It would make him more cautious, while Theo is downplaying the risks."
+    }
+  },
+  {
+    "id": "c14-14",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Expected emotions and risk aversion",
+    "stem": "Many people turn down a fair bet where they could win or lose the same amount. Which explanation fits the research on expected emotions?",
+    "options": ["Losses really do hurt far more than gains when they happen", "The bet is framed as a gain, so they prefer a sure thing", "A bad mood from earlier in the day pushes them away", "They expect a loss to hurt more than an equal gain helps"],
+    "correct": 3,
+    "explain": "Expected emotions are the feelings people predict about an outcome. People believe a loss will have a greater impact than a gain of the same size, and that belief increases risk aversion.",
+    "traps": {
+      "0": "This sounds like the same idea, so it is easy to accept. But when the outcome actually happens, losses hurt much less than people predicted.",
+      "1": "Framing does change risk taking. But nothing here was framed as gains or losses, and the explanation lies in predicted feelings.",
+      "2": "Incidental emotions can affect choices. But the point here is a prediction about how the outcome will feel, which is an expected emotion."
+    }
+  },
+  {
+    "id": "c14-15",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Predicted versus actual feelings",
+    "stem": "In Kermer and colleagues (2006), people predicted that losing $3 would drop their happiness about 4 points. After actually losing, it dropped only about 1 point. What best explains the gap?",
+    "options": ["They did not account for their coping mechanisms", "They lost less money than they had expected", "Losses truly have a bigger impact than gains", "Their baseline was measured after the coin flip"],
+    "correct": 0,
+    "explain": "People usually have coping mechanisms that soften the feeling after a loss. They do not consider those mechanisms when predicting emotions, so they overestimate how bad a loss will feel.",
+    "traps": {
+      "1": "A smaller loss would explain a smaller drop. But the loss was exactly the $3 they were told about.",
+      "2": "This is the belief people held, so it feels like a fact. The actual feelings showed losses hurt far less than predicted.",
+      "3": "A late baseline could distort the numbers. But baseline happiness was rated before the experiment started."
+    }
+  },
+  {
+    "id": "c14-16",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "Incidental emotions",
+    "stem": "Which of these is an example of an incidental emotion affecting a decision?",
+    "options": ["Expecting regret if a stock you buy drops", "Irritation from a traffic jam while choosing a job offer", "Imagining the joy of winning the bet you are deciding on", "Fearing the large loss a risky choice could bring"],
+    "correct": 1,
+    "explain": "Incidental emotions are not specifically related to the decision. They can come from personality, a recent experience or the surroundings, like irritation left over from a traffic jam.",
+    "traps": {
+      "0": "Regret is a feeling tied to a choice, so it sounds right. But it is a predicted feeling about the outcome, which makes it an expected emotion.",
+      "2": "This involves emotion during a decision. But it is about the outcome of that decision, so it is an expected emotion.",
+      "3": "Fear does shape choices, as with anxious people. But this fear is about the decision's own outcome, not something unrelated."
+    }
+  },
+  {
+    "id": "c14-17",
+    "collection": "14",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Weather and enrollment",
+    "stem": "Prospective students tour an academically highly rated university. Based on Simonsohn (2009), which visitors are more likely to enroll?",
+    "options": ["Those who visited on a sunny day, since a good mood makes campus appealing", "Neither, since weather is unrelated to the school", "Those who visited on a cloudy day", "Those who visited on a sunny day, since quality is easier to see"],
+    "correct": 2,
+    "explain": "Simonsohn (2009) found that visitors to an academically highly rated university were more likely to enroll if they visited on a cloudy day. Weather is unrelated to the school, so this is an incidental influence on a major decision.",
+    "traps": {
+      "0": "A sunny visit feels like it would sell the school. But the finding went the other way, with cloudy day visitors more likely to enroll.",
+      "1": "Weather really has nothing to do with school quality, so it should not matter. It still mattered, which is what makes it an incidental influence.",
+      "3": "Bright days might seem to show a campus well. The result favored cloudy days, not sunny ones."
+    }
+  },
+  {
+    "id": "c14-18",
+    "collection": "14",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Disgust and prices",
+    "stem": "A clip of someone using a dirty toilet leaves viewers feeling disgusted. Right after, they name a price to sell a set of highlighters and a price to buy them. Based on Lerner and colleagues (2004), how do their prices differ from those of viewers who saw a neutral reef clip?",
+    "options": ["Lowered the selling price and raised the buying price", "Raised both the selling and the buying price", "Left both prices unchanged, since the clip was unrelated", "Lowered both the selling and the buying price"],
+    "correct": 3,
+    "explain": "The disgust group asked about $2.70 to sell versus $4.50 for neutral, and offered about $3.00 to buy versus $3.50 for neutral. So disgust lowered both prices.",
+    "traps": {
+      "0": "This is a real result from the study, which makes it familiar. But it belongs to the sad group, not the disgust group.",
+      "1": "Strong emotion might seem to inflate value. Disgust pushed both prices down.",
+      "2": "The clip had nothing to do with highlighters, so no effect seems logical. Incidental emotions still changed how much the same object seemed worth."
+    }
+  },
+  {
+    "id": "c14-19",
+    "collection": "14",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Context of a decision",
+    "stem": "Physicians all judge the same test case of a possible cesarean section. Some read it first, some read it after four cases with serious complications, and some read it after four fairly routine cases. Which group recommends cesarean significantly more often?",
+    "options": ["Those who first read four routine cases", "Those who first read four serious cases", "Those who read the test case first", "All three groups equally, since the case is the same"],
+    "correct": 0,
+    "explain": "The test case never changed, so the difference came from the context. Significantly more doctors recommended cesarean after reading the non-serious cases first.",
+    "traps": {
+      "1": "Serious cases seem like they would make doctors more cautious and quicker to operate. But the increase came after the routine cases.",
+      "2": "With no earlier cases, the judgment might seem most direct. This was the control condition, not the one with more cesarean recommendations.",
+      "3": "An identical case should get an identical judgment in theory. The cases read just before it changed how the same patient was judged."
+    }
+  },
+  {
+    "id": "c14-20",
+    "collection": "14",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Opt-in and opt-out",
+    "stem": "Country A asks people to take an active step to become organ donors. Country B makes everyone a donor unless they ask not to be. Which consent rates fit what is found?",
+    "options": ["A over 99%, B under 28%", "A under 28%, B over 99%", "Both about the same, since attitudes are similar", "Both over 90%, since most people support donation"],
+    "correct": 1,
+    "explain": "Opt-in countries have under a 28% consent rate and opt-out countries over 99%. Because of the status quo bias, many people do nothing, so the default decides their status.",
+    "traps": {
+      "0": "People who sign up seem more committed, so A might look higher. But doing nothing leaves people as non-donors in A, and many people do nothing.",
+      "2": "If people feel the same about donation, rates might seem equal. The procedure changed what doing nothing means, so the rates are far apart.",
+      "3": "Support for donation sounds like it would drive the rates. Rates depend on the default, and opt-in countries stay under 28%."
+    }
+  },
+  {
+    "id": "c14-21",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "The International Community",
+    "stem": "In the short story The International Community, birds are called to the summit and asked what sauce they would like to be eaten with. When one says it does not want to be eaten at all, the chef says that is out of the question. Which idea does the story show?",
+    "options": ["Risk aversion in a gain frame", "Belief bias in judging arguments", "How choices are presented limits what people choose", "An incidental emotion carried into a choice"],
+    "correct": 2,
+    "explain": "Decisions depend on how choices are presented. Like opt-in and opt-out procedures, the story sets up the options so that the real question, whether to be eaten, never appears as a choice.",
+    "traps": {
+      "0": "The birds face a grim choice, which hints at gains and losses. But no sure option or gamble is offered, and the point is how the options were set up.",
+      "1": "Belief bias also involves accepting what seems reasonable. It concerns judging whether a syllogism is valid, not how choices are offered.",
+      "3": "The birds surely feel strong emotions. But the story's point is that the only options offered are sauces, not what the birds feel."
+    }
+  },
+  {
+    "id": "c14-22",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Loss frame and risk taking",
+    "stem": "A flood threatens 300 homes. Plan C means 200 homes are destroyed for certain. Plan D gives a 1/3 chance that no homes are destroyed and a 2/3 chance that all 300 are destroyed. Based on Tversky and Kahneman (1981), which plan will most people choose?",
+    "options": ["Plan C, because people prefer the sure option", "Plan C, because it has the better average outcome", "An even split, since the plans are equal on average", "Plan D, because a loss frame pushes toward risk"],
+    "correct": 3,
+    "explain": "The outcomes are stated as homes destroyed, which is a loss frame. In a loss frame people tend toward risk taking, choosing the gamble in the hope of avoiding a certain loss.",
+    "traps": {
+      "0": "People did prefer the sure option in the gain frame, so this rule seems general. When outcomes are stated as losses, most people switch to the gamble.",
+      "1": "Sure things often look safer on average. Here both plans average 200 homes destroyed, so neither is better on average.",
+      "2": "Equal averages might seem to leave people indifferent. The loss wording pushes most people toward the gamble."
+    }
+  },
+  {
+    "id": "c14-23",
+    "collection": "14",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Neuroeconomics",
+    "stem": "A team scans people's brains while they decide whether to accept sums of money, and it analyzes the choices with ideas from economics and psychology. Which field is this?",
+    "options": ["Neuroeconomics", "Expected utility theory", "The mental model approach", "A permission schema"],
+    "correct": 0,
+    "explain": "Neuroeconomics combines research from psychology, neuroscience and economics. One of its findings is that decisions are influenced by emotions linked to activity in specific brain areas.",
+    "traps": {
+      "1": "This theory is about money and choice, so it fits part of the work. But it is a theory of rational choice, not a field that combines brain research with economics.",
+      "2": "This also studies thinking. It is about how people judge the validity of syllogisms, not brain activity during money choices.",
+      "3": "Schemas are about how people think. A permission schema is a pattern of rules, not a field of research."
+    }
+  },
+  {
+    "id": "c14-24",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Utility theory in the ultimatum game",
+    "stem": "In the ultimatum game, a proposer with $10 offers the responder $1 and keeps $9. If the responder rejects, neither player gets anything. What does utility theory say the responder should do?",
+    "options": ["Reject, to punish the unfair offer", "Accept, since $1 is more than nothing", "Reject, since rejecting keeps the $10 in play", "Accept only if the proposer is a computer"],
+    "correct": 1,
+    "explain": "Utility theory judges a choice by the value of its outcome. Any offer, even $1, is worth more than the nothing that comes from rejecting, so the rational choice is to accept.",
+    "traps": {
+      "0": "This is what many real responders do, so it feels natural. But utility theory judges only the outcome, and rejecting leaves them with nothing.",
+      "2": "It might seem that refusing leads to a better offer. But a rejection ends the game with neither player getting anything.",
+      "3": "People did accept low computer offers more often. Utility theory makes no such distinction, because the money is the same."
+    }
+  },
+  {
+    "id": "c14-25",
+    "collection": "14",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Fair and unfair offers",
+    "stem": "In Sanfey and colleagues (2003), each participant played 10 games with human partners and 10 with computer partners. Which split of the $10 was accepted about equally often from both kinds of partner?",
+    "options": ["$8 for the proposer, $2 for the responder", "$9 for the proposer, $1 for the responder", "$7 for the proposer, $3 for the responder", "None, human offers were always accepted less"],
+    "correct": 2,
+    "explain": "Offers of $5 and $5 and $7 and $3 were accepted almost every time, about 100% and 95%, from both kinds of partner. Only lower offers separated human from computer partners.",
+    "traps": {
+      "0": "This offer is only a little lower. It was accepted about 53% of the time from a human and about 85% from a computer, so the partner mattered.",
+      "1": "Very low offers might seem rejected equally by everyone. It was accepted about 37% from a human and about 68% from a computer.",
+      "3": "Humans did get lower acceptance on unfair offers, so this rule seems general. The $7 and $3 offer was accepted about 95% from both."
+    }
+  },
+  {
+    "id": "c14-26",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "The anterior insula",
+    "stem": "Which finding from Sanfey and colleagues (2003) best shows that emotion, and not just money, drives rejections in the ultimatum game?",
+    "options": ["Fair $5 and $5 offers were accepted about 100% of the time", "Each participant played 20 separate games", "The proposer started each game with $10", "More right anterior insula activity came with more rejections"],
+    "correct": 3,
+    "explain": "The right anterior insula is connected with emotional states. People with more activation there rejected more offers, giving up money, which ties the rejections to emotion.",
+    "traps": {
+      "0": "This is a striking number. But accepting fair offers is exactly what a money-only view predicts.",
+      "1": "The design is part of the study. It describes how the study was run, not why people rejected offers.",
+      "2": "This is a basic rule of the game. It sets up the choice but says nothing about why offers were rejected."
+    }
+  },
+  {
+    "id": "c14-27",
+    "collection": "14",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Categorical syllogisms",
+    "stem": "The syllogism, introduced by Aristotle, is the basic form of deductive reasoning. Which statement could serve as a premise in a categorical syllogism?",
+    "options": ["Some dogs are pets", "If it rains, the game is canceled", "Rain is likely tomorrow", "The cue ball is left of the line of sight"],
+    "correct": 0,
+    "explain": "A categorical syllogism describes the relation between two categories using all, no or some. \"Some dogs are pets\" relates dogs and pets with some.",
+    "traps": {
+      "1": "This is a premise too, so it fits the word. But it has the if p, then q form of a conditional syllogism.",
+      "2": "This is a reasonable conclusion. It is a prediction from evidence, not a statement relating two categories with all, no or some.",
+      "3": "This comes from a reasoning problem. It describes a spatial layout, not a relation between categories."
+    }
+  },
+  {
+    "id": "c14-28",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Belief bias",
+    "stem": "A reader judges an argument whose conclusion is \"Some cats are pets.\" The conclusion sounds true, so she calls the argument valid, even though it does not follow from the premises. About 71% of people make this mistake with invalid syllogisms that have believable conclusions. What is it called?",
+    "options": ["The framing effect", "Belief bias", "The status quo bias", "A permission schema"],
+    "correct": 1,
+    "explain": "Belief bias is the tendency to think a syllogism is valid if its conclusion is believable. A believable conclusion led most people to accept reasoning that did not hold.",
+    "traps": {
+      "0": "Both involve being swayed by something other than the logic. Framing is about how a choice is worded, not about judging validity.",
+      "2": "Accepting what seems normal sounds like doing nothing. The status quo bias is about inaction in hard decisions, not about syllogisms.",
+      "3": "Schemas help people reason about rules. A permission schema improves reasoning about concrete rules, while this is an error in judging validity."
+    }
+  },
+  {
+    "id": "c14-29",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Validity versus truth",
+    "stem": "Argument 1 has a valid form but one false premise. Argument 2 has premises and a conclusion that all sound true, but the conclusion does not follow. Which statement is correct?",
+    "options": ["Argument 1's conclusion must be true, because it is valid", "Argument 2 is valid, because all its statements are true", "Argument 1 can reach a false conclusion, and Argument 2 is invalid", "Both arguments must have false conclusions"],
+    "correct": 2,
+    "explain": "Validity concerns whether the conclusion follows from the premises. A valid form with a false premise can give a false conclusion, and an argument made of reasonable statements can still be invalid.",
+    "traps": {
+      "0": "Valid sounds like correct. A valid form guarantees a true conclusion only when the premises are true.",
+      "1": "True statements feel like good reasoning. Validity depends on whether the conclusion follows, not on whether the statements sound true.",
+      "3": "Both have a flaw, so both conclusions seem doomed. A flawed argument can still land on a true conclusion by chance."
+    }
+  },
+  {
+    "id": "c14-30",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Mental models",
+    "stem": "In the pool table problem, most people work out where the cue ball sits by imagining how the balls are arranged on the table. This idea is the basis for which proposal?",
+    "options": ["The falsification principle", "Permission schemas", "Belief bias", "Johnson-Laird's mental model approach"],
+    "correct": 3,
+    "explain": "People can imagine the situation that statements describe. This is the basis of the proposal of Johnson-Laird (1999) that people use mental models to solve deductive reasoning problems.",
+    "traps": {
+      "0": "Mental models do involve looking for exceptions. But the falsification principle is about testing rules, not about imagining situations.",
+      "1": "Schemas are also familiar patterns used in reasoning. A permission schema is about rules that grant permission, not imagined layouts.",
+      "2": "Belief bias is a named idea about syllogisms. It is an error from believable conclusions, not a method of imagining situations."
+    }
+  },
+  {
+    "id": "c14-31",
+    "collection": "14",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Steps in the mental model approach",
+    "stem": "Mia uses the mental model approach. She builds a model of the premises and gets a tentative conclusion that holds in it. What should she do next to judge validity?",
+    "options": ["Search for a model where the premises hold but the conclusion fails", "Accept the conclusion, since her model fits it", "Check whether the conclusion sounds believable", "Look for more models where the conclusion holds"],
+    "correct": 0,
+    "explain": "After building a model and generating tentative conclusions, the person looks for exceptions that would falsify the model. Validity is then decided by whether any exception was found.",
+    "traps": {
+      "1": "One working model feels like proof. But a tentative conclusion might hold in one model and fail in another.",
+      "2": "Believability is a natural check. Relying on it is belief bias, which leads people to accept invalid syllogisms.",
+      "3": "More support sounds careful. Models that agree cannot prove validity, while one exception can disprove it."
+    }
+  },
+  {
+    "id": "c14-32",
+    "collection": "14",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Refuting a conclusion",
+    "stem": "Mia finds five models where the premises and the conclusion are all true. She also finds one model where the premises are true but the conclusion is false. What follows about the syllogism?",
+    "options": ["It is valid, since most models agree", "It is invalid", "It is valid, if the conclusion is believable", "It cannot be judged until more models are built"],
+    "correct": 1,
+    "explain": "A conclusion is valid only if it cannot be refuted by any model of the premises. One model where the premises hold and the conclusion fails shows the conclusion does not follow.",
+    "traps": {
+      "0": "Five against one looks like a strong majority. But validity is not a vote, and one model that refutes the conclusion is enough.",
+      "2": "A believable conclusion makes an argument feel sound. That reasoning is belief bias, and it does not change the refuting model.",
+      "3": "More data usually help. But the refuting model already settles it, since no later model can undo it."
+    }
+  },
+  {
+    "id": "c14-33",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Modus ponens",
+    "stem": "If the light is green, the cars go. The light is green. Therefore, the cars go. What is this form, and how well do people judge it?",
+    "options": ["Modus tollens, judged correctly by about 60%", "Modus ponens, judged correctly by about 40%", "Modus ponens, judged correctly by about 97%", "Not valid, judged correctly by about 40%"],
+    "correct": 2,
+    "explain": "The premises are if p, then q and p, and the conclusion is q. This is modus ponens, which is valid, and 97% of participants judged it correctly.",
+    "traps": {
+      "0": "The Latin names are easy to swap. Modus tollens goes from not q to not p, while this goes from p to q.",
+      "1": "The form is named right, but the number is wrong. About 40% is the rate for the two invalid forms.",
+      "3": "Any conditional might seem tricky. This one is valid and is the easiest of the four types."
+    }
+  },
+  {
+    "id": "c14-34",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "apply-principle",
+    "topic": "Conditional syllogism 3",
+    "stem": "If a fruit is a lemon, it is sour. This fruit is sour. Therefore, it is a lemon. How should this argument be judged?",
+    "options": ["Valid, because lemons really are sour", "Valid, because it uses the if p, then q form", "Invalid, because not every lemon is sour", "Invalid, because other fruits can be sour"],
+    "correct": 3,
+    "explain": "This is conditional syllogism 3, from q to therefore p. The rule says what happens if a fruit is a lemon, not that only lemons are sour, so the conclusion does not follow.",
+    "traps": {
+      "0": "The first premise is true, so the argument feels solid. Truth of a premise does not make the conclusion follow.",
+      "1": "It does start with if p, then q, which all conditional syllogisms share. What matters is the second premise, and going from q to p is not valid.",
+      "2": "The verdict is right, but the reason is wrong. Even if every lemon is sour, the conclusion still does not follow."
+    }
+  },
+  {
+    "id": "c14-35",
+    "collection": "14",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Conditional syllogism 4",
+    "stem": "If it snows, school closes. It did not snow. Therefore, school did not close. How should this argument be judged?",
+    "options": ["Invalid, since school could close for another reason", "Valid, because it is modus tollens", "Valid, because snow is the usual cause of closing", "Invalid, because snow does not always close school"],
+    "correct": 0,
+    "explain": "This is conditional syllogism 4, from not p to therefore not q. The first premise says nothing about what happens when it does not snow, so school could still close for another reason. Only 40% judge this form correctly.",
+    "traps": {
+      "1": "It has a \"not\" in the second premise, like modus tollens. But modus tollens starts from not q, while this starts from not p.",
+      "2": "Snow is a common reason, so the conclusion seems likely. The rule says nothing about what happens without snow.",
+      "3": "The verdict is right, but it questions the premise. Even if snow always closes school, the conclusion still does not follow."
+    }
+  },
+  {
+    "id": "c14-36",
+    "collection": "14",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Validity and difficulty",
+    "stem": "A student says, \"People judge valid conditional syllogisms well and invalid ones poorly, so being valid is what makes a form easy.\" Which result is the strongest problem for that claim?",
+    "options": ["Modus ponens is valid and 97% judge it correctly", "Both invalid forms are judged correctly by only 40%", "Modus tollens is valid, yet only 60% judge it correctly", "Both valid forms beat both invalid forms"],
+    "correct": 2,
+    "explain": "Modus tollens is just as valid as modus ponens, but people judge it correctly far less often, 60% versus 97%. So validity alone does not make a form easy.",
+    "traps": {
+      "0": "This is a striking number about a valid form. But it fits the claim, since a valid form is judged well.",
+      "1": "Low scores are notable. But invalid forms scoring low fits the claim.",
+      "3": "This is true and sounds like a full summary. It supports the claim instead of challenging it."
+    }
+  },
+  {
+    "id": "c14-37",
+    "collection": "14",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Falsification principle",
+    "stem": "On the four-card problem with E, K, 4 and 7, the rule is \"If there is a vowel on one side, there is an even number on the other.\" Why is turning over the 4 not a real test of the rule?",
+    "options": ["Nothing on its back could break the rule", "It could show an odd number on the back", "Only vowels need to be turned over", "It would confirm the rule if a vowel is on the back"],
+    "correct": 0,
+    "explain": "The falsification principle says to test a rule by looking for situations that could falsify it. A vowel behind the 4 fits the rule and a consonant is allowed, so the 4 can never show the rule is false.",
+    "traps": {
+      "1": "The 4 seems to belong with the rule, so checking it feels necessary. Its back has a letter, and neither a vowel nor a consonant there would break the rule.",
+      "2": "The E does need turning, so this feels half right. The 7 also needs turning, because a vowel behind it would break the rule.",
+      "3": "Confirming feels like testing, which is why 46% pick the 4. But confirming does not test a rule, only a possible falsifying case does."
+    }
+  },
+  {
+    "id": "c14-38",
+    "collection": "14",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "The beer version",
+    "stem": "The rule is \"If drinking beer, then 21 years old.\" The cards read Beer, Soda, 16 years old and 21 years old. Which cards must be turned over?",
+    "options": ["Beer and 21 years old", "Beer only", "Beer and 16 years old", "16 years old and 21 years old"],
+    "correct": 2,
+    "explain": "Someone drinking beer while under 21 is the only case that breaks the rule. So check the beer drinker's age and what the 16 year old is drinking. About 73% get this right.",
+    "traps": {
+      "0": "This matches the common pattern of checking the card named in the rule. A 21 year old can drink anything, so that card cannot break the rule.",
+      "1": "Beer is the obvious card to check. But a 16 year old might be drinking beer, which would break the rule.",
+      "3": "Checking ages seems like the point of a drinking rule. But the beer card also needs checking, in case the drinker is under 21."
+    }
+  },
+  {
+    "id": "c14-39",
+    "collection": "14",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Permission schemas",
+    "stem": "About 73% solve the beer version of the four-card problem, compared with 7% who pick the 7 card in the vowel and number version. Which explanation fits best?",
+    "options": ["The beer rule has a different logical form", "The rule calls up a permission schema", "Familiarity alone explains the difference", "Belief bias helps people find the answer"],
+    "correct": 1,
+    "explain": "A permission schema is the idea that if A is satisfied, B can be carried out. A drinking age rule calls up that schema, so the same logic becomes easier in this context.",
+    "traps": {
+      "0": "The two versions feel very different. But both rules have the same if p, then q form.",
+      "2": "Beer and ages are familiar, so familiarity seems enough. Familiarity is not always important, so it does not account for the improvement alone.",
+      "3": "The beer answer does feel believable. Belief bias is an error about syllogisms, not a source of correct answers here."
+    }
+  },
+  {
+    "id": "c14-40",
+    "collection": "14",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Applying the falsification principle",
+    "stem": "A club rule says, \"If a member uses the pool, the member must have paid the pool fee.\" Four cards each show what a member did on one side and whether they paid on the other. The cards show Used pool, Used gym, Paid and Did not pay. Which cards must you turn over?",
+    "options": ["Used pool and Paid", "Used pool, Paid and Did not pay", "Only Did not pay", "Used pool and Did not pay"],
+    "correct": 3,
+    "explain": "Only a member who used the pool without paying breaks the rule. So check whether the pool user paid and whether the nonpayer used the pool. A permission rule like this one is easier to reason about than letters and numbers.",
+    "traps": {
+      "0": "This checks cases that would confirm the rule. A member who paid may use the pool or not, so that card cannot break the rule.",
+      "1": "Adding cards feels safer. But the Paid card can never break the rule, so turning it over is not needed.",
+      "2": "Nonpayers are the likely rule breakers, so this feels enough. A pool user might also turn out not to have paid, so that card is needed too."
+    }
   }
 ]

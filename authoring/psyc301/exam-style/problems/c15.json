@@ -126,5 +126,517 @@
       "1": "A random first pick sounds fair, but that is why it stays a weak pick. Opening a door does not improve the chance of the door you already chose.",
       "2": "Doubting the host feels street smart. But the problem states that the host always plays fair this way, so trickery is not part of it."
     }
+  },
+  {
+    "id": "c15-09",
+    "collection": "15",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Phonological similarity effect",
+    "stem": "People read lists of letters silently and then recall them. Their mistakes mostly swap letters that sound alike, not letters that look alike such as E and F. What does this pattern show?",
+    "options": ["Seen letters are recoded into a speech-based form", "Memory for the letters is held as a visual image", "Long-term knowledge of letters helps short-term recall", "Heard lists give an advantage for the last items"],
+    "correct": 0,
+    "explain": "If memory kept only a visual code, people would confuse look-alikes such as E and F. Sound-alike confusions after silent reading mean the letters were turned into a speech code, which is the basis of the phonological loop.",
+    "traps": {
+      "1": "The letters were seen, so a visual code feels natural. But a visual code predicts look-alike errors, and the errors followed sound instead.",
+      "2": "This is the neighborhood size effect, where long-term word knowledge helps recall. It says nothing about which items get confused with each other.",
+      "3": "Sound is involved, so the modality effect comes to mind. But that effect is about hearing a list, and here the list was read silently."
+    }
+  },
+  {
+    "id": "c15-10",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Parts of the phonological loop",
+    "stem": "The phonological loop has two parts. Articulatory suppression, saying a word over and over, removes the cost of sound-alike items for lists that are seen. Which part does suppression keep busy?",
+    "options": ["The phonological store", "The articulatory control process", "The iconic store", "Long-term memory for words"],
+    "correct": 1,
+    "explain": "The articulatory control process turns seen items into speech and refreshes the traces. Suppression occupies it, so seen letters never get a speech code and the similarity cost disappears.",
+    "traps": {
+      "0": "It shares the word phonological with the effect, so it sounds like the right target. But the store only holds speech traces, and the conversion step is what suppression blocks.",
+      "2": "The iconic store holds a brief visual copy of a display, as in partial report. It is not part of the phonological loop.",
+      "3": "Word knowledge from long-term memory matters for the neighborhood size effect. Repeating a word aloud does not tie up that knowledge."
+    }
+  },
+  {
+    "id": "c15-11",
+    "collection": "15",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Neighborhood size effect",
+    "stem": "Two lists are tested in a short-term memory task. One has words like cat that differ by one letter from many other words. The other has words like hippopotamus with few such neighbors. Which list is recalled better?",
+    "options": ["The list of small neighborhood words", "Both equally, since span measures capacity", "The list of large neighborhood words", "Whichever list is heard rather than read"],
+    "correct": 2,
+    "explain": "Roodenrys and colleagues (2002) found that large neighborhood words are recalled better in short-term memory tasks. Knowing many related words in long-term memory helps short-term recall.",
+    "traps": {
+      "0": "Fewer neighbors could seem to mean less confusion between words. But the finding went the other way, so having many neighbors helped.",
+      "1": "This assumes span is a pure measure of capacity. The neighborhood size effect shows long-term knowledge changes span, so the lists differ.",
+      "3": "Hearing a list helps only its last one or two items, which is the modality effect. It does not decide which kind of word is recalled better."
+    }
+  },
+  {
+    "id": "c15-12",
+    "collection": "15",
+    "difficulty": 7,
+    "move": "exception-to-rule",
+    "topic": "Memory span as a measure",
+    "stem": "A test designer wants to use memory span as a pure measure of short-term memory capacity. Which finding is the biggest problem for that use?",
+    "options": ["Recall falls the longer rehearsal is blocked", "Sound-alike lists are recalled worse than different-sounding lists", "Misplaced items usually land in an adjacent position", "Large neighborhood words are recalled better than small ones"],
+    "correct": 3,
+    "explain": "Neighborhood size is knowledge stored in long-term memory. Since it changes how much people recall in a short-term task, span cannot be a pure measure of short-term capacity.",
+    "traps": {
+      "0": "This is the Brown-Peterson result, which is about how fast information fades without rehearsal. It does not show anything outside short-term memory changing span.",
+      "1": "Sound-alike lists do lower recall, so this tempts. But that cost comes from the speech code inside the phonological loop, not from long-term knowledge leaking in.",
+      "2": "The position error effect is a point about how order is scored. It shows people keep rough position information, not that span is impure."
+    }
+  },
+  {
+    "id": "c15-13",
+    "collection": "15",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Decay versus interference",
+    "stem": "Peterson and Peterson (1959) concluded that short-term memory loses information through decay, partly because counting backwards is so unlike remembering letters. Which new result would have gone against that conclusion?",
+    "options": ["A letter distractor hurts recall far more than counting, over the same time", "Recall gets worse the longer people count backwards", "Recall stays good when people are free to rehearse", "Letters are forgotten within a short time when rehearsal is blocked"],
+    "correct": 0,
+    "explain": "Decay depends only on time without rehearsal, so the kind of distractor should not matter. If a similar distractor did more harm over the same time, that would point to interference.",
+    "traps": {
+      "1": "This is the original finding, which is why it feels important. It fits decay, so it cannot count against it.",
+      "2": "Good recall with rehearsal is what a decay account expects, since rehearsal refreshes the trace. It supports the conclusion.",
+      "3": "Quick forgetting without rehearsal is the core result Peterson and Peterson (1959) reported. It is evidence for their view, not against it."
+    }
+  },
+  {
+    "id": "c15-14",
+    "collection": "15",
+    "difficulty": 5,
+    "move": "close-concepts",
+    "topic": "Brown-Peterson and earlier views",
+    "stem": "Before the Brown-Peterson task, forgetting was mostly put down to one cause, following the critique by McGeoch (1932). Which cause was that, and which cause did Peterson and Peterson (1959) argue for?",
+    "options": ["Decay before, interference after", "Interference before, decay after", "Decay before, sensory memory loss after", "Interference before, poor encoding after"],
+    "correct": 1,
+    "explain": "After McGeoch (1932), forgetting was explained by interference. Peterson and Peterson (1959) argued that short-term memory loses information through decay unless it is rehearsed, which challenged that view.",
+    "traps": {
+      "0": "This reverses the order. Interference was the earlier view, and decay was the new claim.",
+      "2": "Sensory memory is about raw input such as a brief display, not letters held over a counting task. Decay was also the new claim, not the old one.",
+      "3": "Interference is right for the earlier view. But the conclusion Peterson and Peterson (1959) drew was decay without rehearsal, not poor encoding."
+    }
+  },
+  {
+    "id": "c15-15",
+    "collection": "15",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Modality effect",
+    "stem": "A teacher reads a shopping list aloud to one group, and another group reads the same list silently. Where in the list should the listeners do better than the readers?",
+    "options": ["On the first one or two items", "On the middle items", "On the last one or two items", "Equally on every item"],
+    "correct": 2,
+    "explain": "The modality effect is better memory for the last one or two items when a list is heard than when it is read silently. The rest of the list shows no such advantage.",
+    "traps": {
+      "0": "The start of a list is often remembered well, so the first items tempt. But the hearing advantage is at the end of the list.",
+      "1": "Middle items are the hard part of a list for everyone. Hearing does not specially help them.",
+      "3": "It seems hearing should help the whole list if it helps at all. The advantage is limited to the final items."
+    }
+  },
+  {
+    "id": "c15-16",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Explaining the modality effect",
+    "stem": "The modality effect once shaped ideas about sensory memory. What is the favored explanation, from Neath and Surprenant (2003)?",
+    "options": ["A sensory store holds raw input as a back-up", "Hearing makes people rehearse the last items more", "Heard items are recoded into speech but read items are not", "Hearing adds extra information about how the list sounds"],
+    "correct": 3,
+    "explain": "Neath and Surprenant (2003) favor the idea that auditory presentation provides an additional type of information. That extra information about the sound helps the final items.",
+    "traps": {
+      "0": "The effect did strongly influence ideas about a back-up sensory store, so this is the familiar story. It is not the favored explanation, though.",
+      "1": "Rehearsal explains good memory in the Brown-Peterson task. Nothing in the modality effect points to extra rehearsal of the last items.",
+      "2": "Silently read lists are also recoded into speech, which is why the phonological similarity effect appears with silent reading. So this difference does not exist."
+    }
+  },
+  {
+    "id": "c15-17",
+    "collection": "15",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Modality effect without sound",
+    "stem": "A list is lip-read from a silent video, so no sound ever reaches the ear. Does the end of the list still show the advantage seen for heard lists?",
+    "options": ["Yes, lip-read and mouthed lists show it too", "No, because no sound reaches the ear", "No, because a seen list is recoded into speech", "Yes, but only for the first items"],
+    "correct": 0,
+    "explain": "Lip-read and silently mouthed lists show the modality effect as well. So the advantage does not depend on sound reaching the ear.",
+    "traps": {
+      "1": "If the effect came from a store of raw sound, no sound would mean no effect, so this tempts. But the advantage appears even for lip-read lists.",
+      "2": "Seen lists are recoded into speech, but that point belongs to the phonological similarity effect. It does not remove the end of list advantage for lip-reading.",
+      "3": "The modality effect is about the final items, not the first ones. Moving it to the start of the list gets the effect itself wrong."
+    }
+  },
+  {
+    "id": "c15-18",
+    "collection": "15",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Delayed cue in partial report",
+    "stem": "In the partial report method of Sperling (1960), what happens when the cue saying which part to report comes some time after the display disappears, instead of right away?",
+    "options": ["Performance stays almost perfect", "Performance falls toward the usual small limit", "Performance improves because people had more time", "Performance falls only for heard displays"],
+    "correct": 1,
+    "explain": "The sensory store fades very quickly. A delayed cue arrives after much of the display is gone, so people can report only about as much as the usual limit.",
+    "traps": {
+      "0": "An immediate cue does give almost perfect report, so this is the familiar result. It holds only while the store still holds the display.",
+      "2": "More time usually sounds helpful. Here extra time lets the iconic store fade, so it hurts.",
+      "3": "The display was visual, so heard displays are not part of the method. This mixes in the modality effect."
+    }
+  },
+  {
+    "id": "c15-19",
+    "collection": "15",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Position error effect",
+    "stem": "Someone recalls a seven-digit phone number but puts the third digit in the wrong place. Where is that digit most likely to end up?",
+    "options": ["In the last position", "Anywhere, with equal chance", "In the second or fourth position", "Left out of the number"],
+    "correct": 2,
+    "explain": "In the position error effect, a misplaced item most likely lands in an adjacent position. So a digit that belongs third usually comes out second or fourth.",
+    "traps": {
+      "0": "The end of a list stands out, so it may seem like a natural place for a stray digit. But misplaced items rarely move far from where they belong.",
+      "1": "Errors can feel random, but the position error effect shows they are systematic.",
+      "3": "Leaving a digit out is a different kind of error. The case here is a digit that was recalled, just in the wrong place."
+    }
+  },
+  {
+    "id": "c15-20",
+    "collection": "15",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Order errors are not random",
+    "stem": "Which result would have gone against the position error effect?",
+    "options": ["Most items recalled in their correct position", "Misplaced items landing beside their correct position", "People keeping rough position information after errors", "Misplaced items landing far away as often as next door"],
+    "correct": 3,
+    "explain": "The effect says order errors are systematic, with a misplaced item landing next to where it belongs. Errors spread evenly to near and far positions would mean order errors are random.",
+    "traps": {
+      "0": "This is part of the effect itself, since most items are recalled in the right place. It supports the effect.",
+      "1": "Adjacent errors are the heart of the position error effect. A result that matches it cannot go against it.",
+      "2": "Keeping rough position information is what adjacent errors reveal. It is the meaning of the effect, not a problem for it."
+    }
+  },
+  {
+    "id": "c15-21",
+    "collection": "15",
+    "difficulty": 3,
+    "move": "predict-result",
+    "topic": "Mental rotation",
+    "stem": "In a task like that of Shepard and Metzler (1971), people decide whether two block shapes are the same shape or mirror images. In one pair one shape is turned a little, and in another it is turned a lot. Which pair takes longer to judge?",
+    "options": ["The pair turned a lot", "The pair turned a little", "Both take the same time", "Whichever pair is a mirror image"],
+    "correct": 0,
+    "explain": "People mentally rotate one shape until it lines up with the other. The larger the turn, the longer the response, at a constant rate.",
+    "traps": {
+      "1": "A small turn might seem harder to spot. But rotating takes time, so a small turn is judged faster.",
+      "2": "If images were just descriptions, the angle might not matter. The finding is that time grows with the size of the turn.",
+      "3": "Mirror pairs might seem trickier, but the key result was about how far one shape was turned."
+    }
+  },
+  {
+    "id": "c15-22",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Studying mental images",
+    "stem": "Why do researchers study imagery with tasks like mental rotation instead of asking people to describe their mental images?",
+    "options": ["People cannot form images of unfamiliar shapes", "Descriptions cannot show whether the images differ or only the wording", "Rotation tasks give a purer measure of memory span", "People refuse to describe their mental images"],
+    "correct": 1,
+    "explain": "Self-reports of imagery are unreliable because different descriptions might reflect different words rather than different images. So researchers use tasks that require imagery and vary a critical part of the task, such as the size of the turn.",
+    "traps": {
+      "0": "Shepard and Metzler (1971) used unfamiliar shapes, and people did rotate them. So imagery was possible.",
+      "2": "Memory span belongs to short-term memory research. Rotation tasks were not about span at all.",
+      "3": "The problem was never refusal. People can describe images, but the descriptions cannot be trusted to reveal the images themselves."
+    }
+  },
+  {
+    "id": "c15-23",
+    "collection": "15",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Mental images like real images",
+    "stem": "Shepard and Metzler (1971) suggested that mental images are much like real images. Which result would have gone against that idea?",
+    "options": ["Judgments take longer the larger the turn", "Time rises at a steady rate as the turn grows", "Judgments take the same time whatever the size of the turn", "People say they turned one shape to match the other"],
+    "correct": 2,
+    "explain": "Turning a real object takes longer the farther it turns. If judgment time did not change with the size of the turn, there would be no sign of a rotation like a real one.",
+    "traps": {
+      "0": "This is the original finding. It supports the idea that images behave like real objects.",
+      "1": "A constant rate of rotation is part of what made the result convincing. It fits the idea.",
+      "3": "People did report rotating, but self-reports are unreliable. A report that fits the idea neither proves it nor counts against it."
+    }
+  },
+  {
+    "id": "c15-24",
+    "collection": "15",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Conjunction fallacy",
+    "stem": "After reading that Dana loves hiking and camping, a person rates Dana as more likely to be a nurse who volunteers as a park ranger than to be a nurse. What error is this?",
+    "options": ["A framing effect", "Functional fixedness", "Attribute substitution", "The conjunction fallacy"],
+    "correct": 3,
+    "explain": "Rating A and B together as more likely than A alone is the conjunction fallacy. A combination is never more likely than either of its parts.",
+    "traps": {
+      "0": "The description seems to frame Dana, so framing tempts. A framing effect is about how the wording of an equivalent choice shifts a decision, not about judging a combination.",
+      "1": "Getting stuck on one role for Dana can sound like fixedness. Functional fixedness is about being stuck on an object's usual use.",
+      "2": "Answering an easier question is how Kahneman and Frederick (2002) explained the bat-and-ball error. The named error for rating a combination above its part is the conjunction fallacy."
+    }
+  },
+  {
+    "id": "c15-25",
+    "collection": "15",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Probability of combinations",
+    "stem": "A description makes a person sound artistic. Which of these ratings breaks the rules of probability, no matter what the description says?",
+    "options": ["“Accountant who plays jazz” rated above “accountant”", "“Plays jazz” rated above “accountant”", "“Accountant” rated above “accountant who plays jazz”", "“Plays jazz” rated above “accountant who plays jazz”"],
+    "correct": 0,
+    "explain": "Every accountant who plays jazz is also an accountant, so the combination can never be more likely than accountant alone. Rating it higher is the conjunction fallacy, which Shafir, Smith, and Osherson (1990) found people sometimes make.",
+    "traps": {
+      "1": "Jazz and accountant are two separate things, not a combination and its part. A person can reasonably think playing jazz is more likely, so this breaks no rule.",
+      "2": "This ranking follows the rule, because a single part must be at least as likely as the combination. It is the correct direction.",
+      "3": "This also follows the rule, since plays jazz alone includes every jazz playing accountant. It feels wrong only because the jazz detail fits the description."
+    }
+  },
+  {
+    "id": "c15-26",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Abstract and thematic rules",
+    "stem": "Wason and Shapiro (1971) compared abstract rules about letters and numbers with familiar rules such as “If you borrow my car, you must fill up the gas tank.” Why is the familiar rule much easier to test?",
+    "options": ["The familiar rule has a simpler logical form", "People can draw on experience with the situation", "Fewer cards need to be turned over", "Familiar words are recalled better in short-term memory"],
+    "correct": 1,
+    "explain": "Both rules have the same logical form. With relevant experience people can test the rule well, while abstract rules force them to use logic alone.",
+    "traps": {
+      "0": "The easier version can seem like a simpler kind of rule. But it has the same logical form as the abstract one.",
+      "2": "The number of cases to check is the same in both, the case that fits the if part and the case that breaks the then part.",
+      "3": "Familiar words do help short-term recall, as in the neighborhood size effect. But this task is about testing a rule, not remembering a list."
+    }
+  },
+  {
+    "id": "c15-27",
+    "collection": "15",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Testing a rule",
+    "stem": "A library rule says “If a book is returned late, a fine must be paid.” Four cards each describe one borrower, with one fact on the front and the other on the back. The fronts say late, on time, fine paid and no fine paid. Which cards must you turn over to check whether the rule was broken?",
+    "options": ["Late and fine paid", "Late, fine paid and no fine paid", "Late and no fine paid", "Only late"],
+    "correct": 2,
+    "explain": "The rule is broken only by a late return with no fine. So you check the late card to see whether a fine was paid, and the no fine card to see whether that book was late.",
+    "traps": {
+      "0": "This is the confirming choice most people make. A fine paid card can only fit the rule, because paying a fine for an on time book breaks nothing.",
+      "1": "This tempts people who see that the no fine card matters but still feel they must check fine paid as well. That card can never show a broken rule.",
+      "3": "Checking only the late card misses the other way to break the rule. A no fine card could hide a late return."
+    }
+  },
+  {
+    "id": "c15-28",
+    "collection": "15",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Framing effect",
+    "stem": "One shop labels a yogurt “90% fat free” and another labels the same yogurt “10% fat”. Shoppers prefer the first one. Which effect is this?",
+    "options": ["The default effect", "The conjunction fallacy", "The modality effect", "A framing effect"],
+    "correct": 3,
+    "explain": "The two labels describe the same yogurt. When the wording of an otherwise equivalent choice changes the decision, that is a framing effect.",
+    "traps": {
+      "0": "The default effect is a tendency to take a preselected option. Nothing was preselected here.",
+      "1": "The conjunction fallacy is judging a combination as more likely than one part. No probability of a combination is being judged.",
+      "2": "The modality effect is about hearing a list versus reading it. The labels differ in wording, not in how they reach the senses."
+    }
+  },
+  {
+    "id": "c15-29",
+    "collection": "15",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Gains and losses",
+    "stem": "Two descriptions of the same choice between a sure outcome and a gamble are given to two groups. One description talks about lives saved and the other about lives lost. What does prospect-theory research by Kahneman and Tversky predict?",
+    "options": ["Sure option with the saved wording, gamble with the lost wording", "Sure option with both wordings", "Gamble with the saved wording, sure option with the lost wording", "No difference, because the two choices are equivalent"],
+    "correct": 0,
+    "explain": "People typically avoid risk when outcomes are framed as gains and seek risk when they are framed as losses. So the saved wording pulls toward the sure option and the lost wording toward the gamble.",
+    "traps": {
+      "1": "People do take the sure thing with gains, so this is half right. With losses they switch to the gamble.",
+      "2": "This flips the pattern. Gains lead to the sure option and losses lead to the gamble.",
+      "3": "This is what careful weighing of the odds would give, which is why it tempts. But choices follow the framing and not only the substance."
+    }
+  },
+  {
+    "id": "c15-30",
+    "collection": "15",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Framing and risk",
+    "stem": "Decisions about risk are said to depend on whether outcomes are seen as gains or losses, not only on the objective odds. Which result would go against that claim?",
+    "options": ["Taking the sure thing when outcomes are described as gains", "The same choices under gain and loss wording of an equivalent problem", "Taking the gamble when outcomes are described as losses", "More risk taking when a risky option is preselected"],
+    "correct": 1,
+    "explain": "If the wording did not change the choice, decisions would follow only the odds. That would undercut the claim that seeing outcomes as gains or losses shapes risk.",
+    "traps": {
+      "0": "This is risk aversion for gains, one half of the finding. It supports the claim.",
+      "2": "This is risk seeking for losses, the other half of the finding. It fits the claim.",
+      "3": "Giuliani and colleagues (2023) did find that a risky default raised risk taking. That is a default effect, and it adds to framing rather than going against it."
+    }
+  },
+  {
+    "id": "c15-31",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Monty Hall problem",
+    "stem": "In the Monty Hall 3 Door problem, a player decides to always stay with the first door, game after game. About how often will this player win?",
+    "options": ["About half the time", "About two-thirds of the time", "About one-third of the time", "It depends on which door is picked first"],
+    "correct": 2,
+    "explain": "The first pick has a 1 in 3 chance and keeps it after the host opens a no-prize door. So always staying wins about one-third of the time, and always switching wins about two-thirds.",
+    "traps": {
+      "0": "Two closed doors look like an even split, which is the common intuition. But the host's choice does not give the first door any extra chance.",
+      "1": "Two-thirds is the win rate for always switching. The question asks about always staying.",
+      "3": "Each door starts with the same chance, so which door is picked first makes no difference to the long-run rate."
+    }
+  },
+  {
+    "id": "c15-32",
+    "collection": "15",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Fluid idea of function",
+    "stem": "German and Defeyter (2000) found that 5-year-olds were not slowed by seeing a box used as a container, while 6- and 7-year-olds were. How did the authors explain the younger children's immunity?",
+    "options": ["Younger children paid less attention to the demonstration", "Younger children know more uses for boxes", "Younger children solve every problem faster", "Younger children have a more fluid idea of function"],
+    "correct": 3,
+    "explain": "Drawing on German and Johnson (1997), the authors predicted that for younger children any goal of the user can make an object's function. So one demonstrated use did not lock the box into being a container.",
+    "traps": {
+      "0": "Missing the demonstration would also explain no slowdown, so this is tempting. But the authors explained it by how young children think about function, not by attention.",
+      "1": "Knowing more uses sounds helpful, but younger children have less experience with objects, not more. Their advantage comes from a looser idea of function.",
+      "2": "The 5-year-olds were faster than older children in the condition after the container demonstration. That is not a general speed advantage on every problem."
+    }
+  },
+  {
+    "id": "c15-33",
+    "collection": "15",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Irrelevant speech effect",
+    "stem": "A student goes over a list of terms in order while a roommate chats on the phone nearby. She tries to ignore the talk, but her recall of the list in order still suffers. Which effect is this?",
+    "options": ["The irrelevant speech effect", "The modality effect", "The phonological similarity effect", "Articulatory suppression"],
+    "correct": 0,
+    "explain": "Speech that a person tries to ignore still impairs serial recall, which is the irrelevant speech effect. Changing-state speech such as ordinary talk hurts more than one syllable repeated.",
+    "traps": {
+      "1": "The modality effect also involves hearing, but it is about a list that is heard. Here the list is read and the speech is something to ignore.",
+      "2": "That effect comes from items in the list sounding alike. The trouble here comes from speech outside the list.",
+      "3": "Suppression means the person says a word aloud herself. Here someone else is talking, and she is only overhearing."
+    }
+  },
+  {
+    "id": "c15-34",
+    "collection": "15",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Offloading and memory ability",
+    "stem": "Risko and Dunn found that people with weaker memory were more likely to write items down. Morrison and Richmond (2020) tested this again. What did they find, and what does it suggest?",
+    "options": ["Weaker rememberers offloaded more, so it makes up for poor memory", "Ability did not predict offloading, so it may help across abilities", "Stronger rememberers offloaded more, because they plan better", "No one offloaded unless they were told to"],
+    "correct": 1,
+    "explain": "Memory ability did not predict who offloaded, which failed to replicate Risko and Dunn. So offloading may be a compensatory strategy that people use across abilities.",
+    "traps": {
+      "0": "This was the earlier result, and it fits the idea of a crutch for weak memory. Morrison and Richmond (2020) did not replicate it.",
+      "2": "Planning ahead sounds like a reason strong rememberers would offload. But ability did not predict offloading in either direction.",
+      "3": "People chose to offload and did so more as the load grew. So offloading was not limited to instructions."
+    }
+  },
+  {
+    "id": "c15-35",
+    "collection": "15",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Bat-and-ball problem",
+    "stem": "A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. How much does the ball cost?",
+    "options": ["10 cents", "1 cent", "5 cents", "55 cents"],
+    "correct": 2,
+    "explain": "If the ball costs 5 cents, the bat costs $1.05, and together they make $1.10. The answer 10 cents would make the bat $1.10 and the total $1.20.",
+    "traps": {
+      "0": "This is the intuitive answer most people give, because $1.10 minus $1.00 jumps out. It treats the bat as costing $1.00, not $1.00 more than the ball.",
+      "1": "This is a guess at a tiny amount after sensing that 10 cents is wrong. With 1 cent the bat would be $1.01 and the total only $1.02.",
+      "3": "This splits the total in half, as if the two cost about the same. The bat must cost $1.00 more, so the ball is far cheaper."
+    }
+  },
+  {
+    "id": "c15-36",
+    "collection": "15",
+    "difficulty": 5,
+    "move": "predict-result",
+    "topic": "Testing attribute substitution",
+    "stem": "Suppose wrong answers to the bat-and-ball problem really come from overlooking the words “more than”. What should a later memory test of the wording show in people who answered wrongly?",
+    "options": ["Good memory for “more than”", "Lower confidence than on a control version", "Better memory for the prices than the words", "Poor memory for “more than”"],
+    "correct": 3,
+    "explain": "If people overlooked “more than”, they should not remember it. Hoover and Healy (2019) found the opposite, since most wrong reasoners recalled and recognized it but apparently did not use its meaning.",
+    "traps": {
+      "0": "This is what Hoover and Healy (2019) actually found, so it is the familiar result. It is the result that overlooking the phrase does not predict.",
+      "1": "Lower confidence was found by De Neys and colleagues (2013). It is about how sure people felt, not about memory for the wording.",
+      "2": "Nothing in the substitution account compares prices with words. It is about whether the key phrase was neglected."
+    }
+  },
+  {
+    "id": "c15-37",
+    "collection": "15",
+    "difficulty": 7,
+    "move": "predict-result",
+    "topic": "Framing and defaults",
+    "stem": "Giuliani and colleagues (2023) offered life-or-death and financial choices with no default, a sure default or a risky default. How did the two kinds of default change behavior?",
+    "options": ["A risky default raised risk taking, a sure default did not raise risk aversion", "Both defaults pulled people equally toward the preselected option", "A sure default raised risk aversion, a risky default did nothing", "Neither default mattered once framing was included"],
+    "correct": 0,
+    "explain": "A risky default made people take more risks. A sure default did not make them more risk averse, so the default effect was not the same in both directions.",
+    "traps": {
+      "1": "A default effect is a pull toward whatever is preselected, so an even pull sounds natural. But the sure default did not raise risk aversion.",
+      "2": "This flips the result. It was the risky default that changed choices.",
+      "3": "Framing and defaults were additive, so defaults still mattered alongside framing."
+    }
+  },
+  {
+    "id": "c15-38",
+    "collection": "15",
+    "difficulty": 8,
+    "move": "predict-result",
+    "topic": "Beliefs about defaults",
+    "stem": "After a choice with a preselected option, Giuliani and colleagues (2023) asked people why they thought it was preselected. Which person was most likely to follow the default?",
+    "options": ["One who saw it as expert advice", "One who saw it as the most rational choice", "One who thought earlier respondents chose it", "One who thought it was picked by chance"],
+    "correct": 1,
+    "explain": "People who saw the default as the most rational choice followed it most. This was an exploratory question asked after the choice, so it shows a link and not a cause.",
+    "traps": {
+      "0": "Expert advice sounds like the strongest reason to follow, so it tempts. But that belief left people indifferent.",
+      "2": "Following the crowd is a familiar pull. Here that belief went with rejecting the default.",
+      "3": "Chance gives no reason to follow an option, and this belief went with rejecting it."
+    }
+  },
+  {
+    "id": "c15-39",
+    "collection": "15",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Peers and adolescent risk",
+    "stem": "A 16-year-old drives carefully alone but speeds when friends are in the car. Which idea from Albert, Chein and Steinberg (2013) fits this best?",
+    "options": ["Adolescents cannot reason about risk", "Risky defaults raise risk taking", "The peer context raises adolescent risk taking", "Gain wording leads to the sure option"],
+    "correct": 2,
+    "explain": "Adolescents reason about risk like adults in the lab. The presence of peers is what raises their risk taking.",
+    "traps": {
+      "0": "This is the common belief about teenagers. But in the lab adolescents reason about risk as well as adults.",
+      "1": "Defaults are preselected options in a choice, as in Giuliani and colleagues (2023). Nothing is preselected while driving.",
+      "3": "Framing is about how a choice is worded. The driver's choice changes with who is present, not with the wording."
+    }
+  },
+  {
+    "id": "c15-40",
+    "collection": "15",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Reward and control with peers",
+    "stem": "Chein and colleagues (2011) scanned adolescents and adults in a driving game played alone or watched by friends, and adolescents took more risks when watched. Which brain result led the authors to say the peer effect works mainly through reward circuitry?",
+    "options": ["Control regions less active with peers, reward regions unchanged", "Both reward and control regions changing with peers", "Control regions less engaged in adolescents than adults", "Reward regions more active with peers, control regions unchanged"],
+    "correct": 3,
+    "explain": "Adolescents showed greater reward region activity when watched, while control regions did not change with peers. So the peer effect was put down mainly to reward circuitry, though the two systems influence each other.",
+    "traps": {
+      "0": "Weaker self-control with friends is the everyday explanation, so it tempts. But control regions did not change with peers.",
+      "1": "If both had changed, the effect could not be placed mainly in reward circuitry. Only reward activity rose with peers.",
+      "2": "This is a real finding, which makes it attractive. But it is an age difference that did not change with peers, so it cannot explain the peer effect."
+    }
   }
 ]

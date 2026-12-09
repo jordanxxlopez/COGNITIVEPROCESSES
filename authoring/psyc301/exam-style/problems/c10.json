@@ -158,5 +158,485 @@
       "2": "Distractors did raise the response for one group, so it can seem universal. But high capacity people showed little change, so visible objects do not have to enter memory.",
       "3": "Capacity and filtering efficiency really are positively correlated. But a correlation does not show which one causes the other, so the word proves goes too far."
     }
+  },
+  {
+    "id": "c10-11",
+    "collection": "10",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Visuospatial sketchpad",
+    "stem": "Before moving a couch, Eli closes his eyes and holds in mind where each piece of furniture sits in his living room, then mentally checks whether the couch fits by the window. Which part of working memory is doing most of this job?",
+    "options": ["Visuospatial sketchpad", "Phonological loop", "Episodic buffer", "Central executive"],
+    "correct": 0,
+    "explain": "The visuospatial sketchpad holds visual and spatial information, such as shapes and where things are arranged. It keeps that arrangement available without the room in view.",
+    "traps": {
+      "1": "The loop is the best known store, so it is often the first guess. But it holds verbal and auditory information, and Eli is holding a layout.",
+      "2": "The buffer joins information into episodes, which sounds related to a remembered room. But holding the shape and layout itself is the sketchpad's job.",
+      "3": "The executive does direct the task, so it plays a part. But it is not a store for any particular kind of information, so it does not hold the layout."
+    }
+  },
+  {
+    "id": "c10-12",
+    "collection": "10",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Updating",
+    "stem": "Numbers are read aloud one at a time, and the list could stop at any moment. Whenever it stops, the listener must report the last three numbers. Which executive function from Miyake and colleagues (2000) does this task stress most?",
+    "options": ["Shifting", "Inhibition", "Updating", "Articulatory rehearsal"],
+    "correct": 2,
+    "explain": "Updating changes the information currently held. Each new number pushes out the oldest one, so the set held in mind has to be revised again and again.",
+    "traps": {
+      "0": "The contents keep changing, which can feel like switching. But shifting means changing the task or operation, and here the task stays the same.",
+      "1": "Old numbers must be dropped, which sounds like suppressing them. But inhibition is about blocking distracting information or responses, while the core demand here is revising the held set.",
+      "3": "Repeating the numbers may help, so this tempts. But it is part of the phonological loop, not one of the three executive functions."
+    }
+  },
+  {
+    "id": "c10-13",
+    "collection": "10",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Inhibition",
+    "stem": "Mara is adding up a bill in her head at a busy cafe while a loud conversation about numbers goes on at the next table. To get the right total, she has to keep those numbers out of her calculation. Which executive function does this call on most?",
+    "options": ["Shifting", "Updating", "Binding", "Inhibition"],
+    "correct": 3,
+    "explain": "Inhibition suppresses information or responses that interfere with the current goal. The numbers she overhears compete with her own, so she must keep them out.",
+    "traps": {
+      "0": "She is doing two things at a cafe, which may suggest switching. But she never changes tasks, she only keeps distractors out.",
+      "1": "Her running total changes, which does involve updating. But the special demand in this case is the competing numbers, and blocking them is inhibition.",
+      "2": "Binding is a working memory term, which makes it sound technical. But binding joins information into an episode, and Mara needs to keep information apart."
+    }
+  },
+  {
+    "id": "c10-14",
+    "collection": "10",
+    "difficulty": 4,
+    "move": "predict-result",
+    "topic": "Word-length effect",
+    "stem": "List A has seven one syllable words such as \"sun\" and \"cat\". List B has seven words of five syllables such as \"university\" and \"refrigerator\". People hear each list once and recall it in order. What should happen?",
+    "options": ["List B is recalled better, since long words stand out", "List A is recalled better, since short words are rehearsed faster", "Both lists are equal, since each has seven units", "List A is recalled better, since short words sound less alike"],
+    "correct": 1,
+    "explain": "Long words take more time to rehearse and to say during recall. Fewer of them can be refreshed in the brief rehearsal period, so the short list is remembered better.",
+    "traps": {
+      "0": "Long words can feel more distinctive, which tempts. But the word-length effect shows that the time needed to repeat them hurts memory.",
+      "2": "Counting units fits the 7 ± 2 idea, so it sounds principled. But span depends on how much can be said in about 1.5 to 2 seconds, not just on the number of items.",
+      "3": "This gives the right list for the wrong reason. Sound similarity is a separate effect, and word length is about time to rehearse."
+    }
+  },
+  {
+    "id": "c10-15",
+    "collection": "10",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Central executive and long-term knowledge",
+    "stem": "While solving a word problem, Kai stops reading, turns his attention to the numbers, and brings to mind a formula he learned last year. Which part of working memory directs attention and pulls the formula from long-term memory?",
+    "options": ["Phonological loop", "Visuospatial sketchpad", "Central executive", "Episodic buffer"],
+    "correct": 2,
+    "explain": "The central executive pulls information from long-term memory, coordinates the other parts and directs attention. It controls how the stores are used rather than holding a particular kind of information.",
+    "traps": {
+      "0": "Kai may say the formula to himself, so the loop could help hold it. But the loop does not decide where attention goes or fetch knowledge.",
+      "1": "He may see the numbers in his mind, which fits the sketchpad. But the sketchpad holds images and layouts, not the control of attention.",
+      "3": "The buffer does link to long-term memory, which makes it tempting. But its job is binding information into episodes, while directing attention belongs to the executive."
+    }
+  },
+  {
+    "id": "c10-16",
+    "collection": "10",
+    "difficulty": 3,
+    "move": "predict-result",
+    "topic": "Phonological similarity effect",
+    "stem": "One group hears the list \"cat, map, cap, mat, can\" and another group hears \"pit, day, cow, bar, hen\". Both must recall the words in order right away. Which group should make more errors?",
+    "options": ["The second group, because the words are unrelated", "Neither, because both lists have five short words", "The first group, because the words are longer", "The first group, because the words sound alike"],
+    "correct": 3,
+    "explain": "Items that sound similar are hard to keep apart, so they get confused. This is the phonological similarity effect, which comes from overlap in sound patterns.",
+    "traps": {
+      "0": "Unrelated words can seem harder to link together. But what matters here is sound overlap, and these words sound different from one another.",
+      "1": "The lists match in length, which suggests equal difficulty. But they differ in how alike they sound, and that drives confusion.",
+      "2": "This picks the right group for the wrong reason. All the words have one syllable, so word length is not the difference."
+    }
+  },
+  {
+    "id": "c10-17",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Visual letters recoded into sound",
+    "stem": "In Conrad (1964), letters were shown on a screen, yet participants mostly wrote down letters that sounded like the targets rather than letters that looked like them. What does this show about how the letters were held?",
+    "options": ["Seen letters were changed into a sound-based code", "Seen letters were held in the visuospatial sketchpad", "People misread the letters on the screen", "Iconic memory confuses letters with similar names"],
+    "correct": 0,
+    "explain": "The letters came in through vision, but the errors followed their spoken names. So the phonological loop converted the seen letters into a sound-based form and held them that way.",
+    "traps": {
+      "1": "The letters were seen, so a visual store seems natural. But a visual code would produce errors between letters that look alike, and those were less likely.",
+      "2": "A brief flash can cause misreading, which tempts. But misreading would favor letters with similar shapes, not similar sounds.",
+      "3": "Iconic memory is about brief visual input, so it fits the flash. But an icon keeps the visual image, so it cannot explain errors that follow sound."
+    }
+  },
+  {
+    "id": "c10-18",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Pronunciation time and span",
+    "stem": "A bilingual adult knows two languages. Saying the digit names takes about twice as long in language B as in language A. Digit span is tested in each language. What should happen?",
+    "options": ["Span should be larger in language B", "Span should be equal, since the digits mean the same", "Span should be equal, since span is 7 ± 2 units", "Span should be larger in language A"],
+    "correct": 3,
+    "explain": "Span is tied to how much can be said in about 1.5 to 2 seconds. Quicker names let more digits be refreshed in that time, so the language with faster names gives the larger span.",
+    "traps": {
+      "0": "Longer names might seem more distinct and easier to keep apart. But longer pronunciation means fewer items can be rehearsed together.",
+      "1": "The numbers have the same values in both languages, which seems decisive. But span follows the time to say the names, not their meaning.",
+      "2": "A fixed unit count sounds like a rule. But the Welsh and English results of Ellis and Hennelly (1980) showed span changes with pronunciation time."
+    }
+  },
+  {
+    "id": "c10-19",
+    "collection": "10",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Articulatory suppression",
+    "stem": "A participant must keep saying \"la, la, la\" aloud while trying to memorize a spoken list of letters. Recall is much worse than without the speaking. What is this effect called?",
+    "options": ["Phonological similarity effect", "Articulatory suppression", "Word-length effect", "Proactive interference"],
+    "correct": 1,
+    "explain": "Speaking while memorizing keeps the phonological loop busy. The competing speech uses the rehearsal process the letters need, so recall drops.",
+    "traps": {
+      "0": "Sound is involved, which makes this tempting. But that effect is about confusing items that sound alike, and these letters were not chosen to sound alike.",
+      "2": "The effect involves the loop too, so it sounds close. But it compares short and long words, and there is no difference in word length here.",
+      "3": "Interference is a familiar cause of forgetting. But proactive interference comes from older memories, while here the problem is ongoing speech blocking rehearsal."
+    }
+  },
+  {
+    "id": "c10-20",
+    "collection": "10",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Brooks sentence task",
+    "stem": "In Brooks (1968), people held a sentence in mind and decided, word by word, whether each word was a noun. Pointing to answers was easier than saying them. Why was speaking harder?",
+    "options": ["Pointing is easier than speaking in general", "The sentence was held in the visuospatial sketchpad", "Speaking competed with the sentence in the phonological loop", "Speaking is slower, so it gave less time to think"],
+    "correct": 2,
+    "explain": "Holding the sentence used the phonological loop, and speaking the answers also needed verbal processing. Two verbal demands competed, while pointing used a different kind of response.",
+    "traps": {
+      "0": "Pointing won here, so a general rule is tempting. But in the F task speaking was easier, so neither response is easier in general.",
+      "1": "The sentence was read, so a visual store may seem possible. But a sentence is verbal material, and it uses the phonological loop.",
+      "3": "Speed is an easy explanation. But the difference came from what was being held, since the result reversed for the F shape."
+    }
+  },
+  {
+    "id": "c10-21",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "apply-principle",
+    "topic": "Dual task interference",
+    "stem": "People listen to a list of words to remember. During the list, group 1 counts aloud from one upward, and group 2 follows a moving dot on a screen with their eyes. Which group should recall fewer words?",
+    "options": ["Group 1, because counting aloud uses the phonological loop", "Group 2, because tracking a dot takes more effort", "Both the same, since any second task loads the executive", "Neither, since the words are heard and not seen"],
+    "correct": 0,
+    "explain": "Tasks interfere most when they use the same kind of working memory. The words and the counting both need the phonological loop, while following a dot mainly uses visual and spatial processing.",
+    "traps": {
+      "1": "A moving dot can feel more demanding. But it uses a different part of working memory, so it competes less with words.",
+      "2": "The executive does coordinate tasks, so this sounds balanced. But the Brooks (1968) results show that interference depends on which kind of memory each task uses.",
+      "3": "Heard words do skip vision, which is true. But counting aloud still competes with them, because both are verbal."
+    }
+  },
+  {
+    "id": "c10-22",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Loop and sketchpad together",
+    "stem": "When adding two long numbers in your head, you can see the digits lined up in columns and also say the carried number to yourself. In Baddeley and Hitch (1974), how is this best described?",
+    "options": ["Only the phonological loop works, since numbers are verbal", "Only the visuospatial sketchpad works, since digits are seen", "Only the episodic buffer works, since it binds everything", "The loop and the sketchpad both work, coordinated by the executive"],
+    "correct": 3,
+    "explain": "The connections between the parts let one task use more than one kind of representation. Verbal rehearsal of the carried number and a visual layout of the digits can work together, with the central executive coordinating them.",
+    "traps": {
+      "0": "Numbers can be spoken, so a verbal store seems enough. But seeing the columns is a visual and spatial representation, which the sketchpad holds.",
+      "1": "The columns are seen in the mind, which tempts. But saying the carried number to yourself uses the loop as well.",
+      "2": "The buffer does join different kinds of information, so it sounds complete. But it does not replace the loop and sketchpad, and it was not part of the 1974 model."
+    }
+  },
+  {
+    "id": "c10-23",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Episodic buffer and amnesia",
+    "stem": "A patient with badly impaired long-term memory listens to a short story and can retell it right away, though he will not remember it later. Which part of working memory best accounts for the immediate retelling?",
+    "options": ["Phonological loop", "Central executive", "Episodic buffer", "Long-term memory"],
+    "correct": 2,
+    "explain": "Some amnesic patients can immediately recall a story they just heard. The episodic buffer holds temporary integrated episodes that go beyond the separate verbal and spatial stores.",
+    "traps": {
+      "0": "The story is spoken, so the verbal store seems enough. But a whole story is far more than the loop can keep active by rehearsal.",
+      "1": "The executive directs attention, so it is involved in any task. But it is not a store, so it cannot hold the story itself.",
+      "3": "Retelling a story usually depends on long-term memory. But this patient's long-term memory is impaired, so it cannot explain the immediate recall."
+    }
+  },
+  {
+    "id": "c10-24",
+    "collection": "10",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Binding in the episodic buffer",
+    "stem": "You remember a moment from this morning as one connected event, made of your friend's exact words, where she was standing, and the fact that she is your lab partner. Which part of working memory binds these into one episode?",
+    "options": ["Phonological loop", "Episodic buffer", "Visuospatial sketchpad", "Central executive"],
+    "correct": 1,
+    "explain": "The episodic buffer binds information from the phonological loop, the sketchpad and long-term memory into integrated episodes. Words, places and known facts become one connected representation.",
+    "traps": {
+      "0": "Her words are verbal, so the loop holds part of this. But it cannot join words with places and stored knowledge.",
+      "2": "Where she stood is spatial, so the sketchpad holds part of this. But it does not bind that place to words and facts.",
+      "3": "The executive coordinates the other parts, so it sounds like the binder. But Baddeley (2000) added the buffer as a separate part for binding."
+    }
+  },
+  {
+    "id": "c10-25",
+    "collection": "10",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Measuring during the retention interval",
+    "stem": "In Vogel and colleagues (2005), the memory display of red bars lasted 100 milliseconds, and the brain response of interest was measured during the 900 millisecond retention interval. Why measure during that interval?",
+    "options": ["It showed how fast the iconic image faded", "It measured how quickly people answered", "It let the blue distractors fade away first", "The bars were gone, so activity reflected holding them"],
+    "correct": 3,
+    "explain": "During the retention interval the bars were absent, so the electrical activity concerned keeping the information in mind. It was not just the response to seeing the bars.",
+    "traps": {
+      "0": "A brief display followed by a blank gap sounds like a test of fading sensory memory, so this tempts. But the measure was tied to how many items were held, not to how fast an icon fades.",
+      "1": "Reaction time is a common measure, so this is a natural guess. But the answer came at the test display, after the interval.",
+      "2": "Distractors were part of the study, so this sounds related. But the question was whether distractors entered memory, which is measured during the interval."
+    }
+  },
+  {
+    "id": "c10-26",
+    "collection": "10",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Dividing attention",
+    "stem": "A driver listens to spoken directions from a navigation app while watching traffic and pedestrians, keeping both in mind at once. Which job of the central executive does this show most clearly?",
+    "options": ["Dividing attention across demands", "Inhibiting irrelevant information", "Updating held information", "Binding into an episode"],
+    "correct": 0,
+    "explain": "The central executive supports focusing, dividing attention across demands and switching attention. Here the driver handles two demands at once, which is dividing attention.",
+    "traps": {
+      "1": "Traffic is full of distractions, so inhibition is a reasonable guess. But both the directions and the traffic are relevant, so neither is being suppressed.",
+      "2": "New directions do arrive, which involves some updating. But the key demand described is handling two sources at the same time.",
+      "3": "Binding is a working memory term, which sounds technical. But it belongs to the episodic buffer, not to the executive's control of attention."
+    }
+  },
+  {
+    "id": "c10-27",
+    "collection": "10",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Three phonological loop effects",
+    "stem": "Which pairing of an effect with what it reflects is correct?",
+    "options": ["Phonological similarity, the time needed to repeat items", "Articulatory suppression, confusion between similar sounds", "Word length, the time needed to repeat items", "Word length, confusion between similar sounds"],
+    "correct": 2,
+    "explain": "Longer words take more time to rehearse, so fewer can be kept active. Phonological similarity is about confusion between sounds, and suppression is about blocking the rehearsal process itself.",
+    "traps": {
+      "0": "Similarity is a loop effect, which makes the pairing look right. But it reflects confusion between sound patterns, not rehearsal time.",
+      "1": "Suppression does involve sound, which tempts. But it reflects interference with rehearsal, and it actually reduces the similarity effect.",
+      "3": "Long words can share syllables, which makes this sound possible. But the word-length effect is about the time to say the words."
+    }
+  },
+  {
+    "id": "c10-28",
+    "collection": "10",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Mental rotation as active processing",
+    "stem": "In Shepard and Metzler (1971), reaction time rose in a nearly straight line as the angle between two block objects grew. What does this pattern show?",
+    "options": ["People simply store an unchanged image of each object", "People turn a spatial representation in mind, step by step", "Larger angles make the objects harder to see", "People name the parts and compare them in the loop"],
+    "correct": 1,
+    "explain": "A larger angle needs a larger mental turn before the parts line up. The steady rise in time fits an active operation on a spatial representation, not just storage of an unchanged image.",
+    "traps": {
+      "0": "Storage alone would make every angle take about the same time. The rise with angle points to work being done on the representation.",
+      "2": "Tilted objects can look odd, which tempts. But both objects were fully visible, and the time grew steadily with the size of the turn.",
+      "3": "Verbal comparison is one way to check a match. But naming parts would not take longer in a straight line with angle."
+    }
+  },
+  {
+    "id": "c10-29",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "model-vs-finding",
+    "topic": "Single store versus separate stores",
+    "stem": "The modal model treats short-term memory as one store for all kinds of information. Which finding is a PROBLEM for that view?",
+    "options": ["Recall drops when rehearsal is blocked", "People hold about seven unrelated digits", "Rehearsal helps move items into long-term memory", "Pointing helps for a sentence, but speaking helps for a shape"],
+    "correct": 3,
+    "explain": "If one store held everything, a response would interfere equally whatever was being remembered. The opposite advantages in Brooks (1968) show that verbal and spatial memory have at least partly separate capacities.",
+    "traps": {
+      "0": "This is a real working memory finding, so it is tempting. But the modal model already includes rehearsal, so it expects this.",
+      "1": "A capacity limit is a key result, which makes it feel important. But a single store with a limit fits it fine.",
+      "2": "This sounds like evidence about short-term memory. But it is part of the modal model itself, so it causes no problem."
+    }
+  },
+  {
+    "id": "c10-30",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Episodic buffer versus central executive",
+    "stem": "Which job belongs to the episodic buffer rather than to the central executive?",
+    "options": ["Binding words, places and knowledge into one episode", "Pulling information from long-term memory", "Directing and maintaining attention", "Coordinating the loop and the sketchpad"],
+    "correct": 0,
+    "explain": "The buffer binds information from the loop, the sketchpad and long-term memory into integrated episodes. The executive directs attention and coordinates the parts, but it is not a store.",
+    "traps": {
+      "1": "The buffer does connect with long-term memory, which makes this tempting. But pulling information from long-term memory is listed as a job of the executive.",
+      "2": "Attention matters for any episode, so this sounds plausible. But directing attention is the executive's main job.",
+      "3": "The buffer combines what those parts hold, which looks like coordination. But coordinating their use is the executive's job, while the buffer stores the result."
+    }
+  },
+  {
+    "id": "c10-31",
+    "collection": "10",
+    "difficulty": 7,
+    "move": "apply-principle",
+    "topic": "Brooks interference in a new task",
+    "stem": "A cook listens to a recipe read aloud and must remember it. For each ingredient, she decides whether it is a spice. She can answer by saying \"yes\" or \"no\" or by tapping one of two cards. Which response should be easier?",
+    "options": ["Speaking, because speaking was easier in the F task", "Speaking, because the recipe was heard, so speech matches", "Tapping, because speaking competes with the verbal recipe", "Both the same, since the decision is the same"],
+    "correct": 2,
+    "explain": "The recipe is verbal material held in the phonological loop. Speaking the answers adds a second verbal demand, while tapping uses a different kind of response, as in the sentence task of Brooks (1968).",
+    "traps": {
+      "0": "This copies the other Brooks result. But in the F task the memory was a shape, while here it is verbal, so the advantage flips.",
+      "1": "Matching input and output sounds natural. But a match in kind is what causes competition, so speaking makes it harder.",
+      "3": "The spice decision does not change, which seems decisive. But the difficulty depends on the combination of what is held and how the answer is given."
+    }
+  },
+  {
+    "id": "c10-32",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "logic-trap",
+    "topic": "Negative polarity of the memory response",
+    "stem": "A graph from Vogel and colleagues (2005) shows the memory-related response for four red bars going further below zero than the response for two red bars. A student says this means less brain activity when holding four bars. Which reply is best?",
+    "options": ["The student is right, since lower values mean less activity", "The response is negative, so lower means a larger response", "The dip shows the four bars fading from memory", "The dip shows that blue distractors entered memory"],
+    "correct": 1,
+    "explain": "The memory-related response has a negative polarity. A larger response shows up as a stronger negative swing, so four bars produced more memory activity than two.",
+    "traps": {
+      "0": "On most graphs a lower line means less, so this feels natural. But this response is negative, so a deeper dip means a bigger response.",
+      "2": "A falling line can look like loss. But the measure grows with the number of items held, which is the opposite of fading.",
+      "3": "Distractors are part of the study, which tempts. But this comparison has only red bars, two versus four."
+    }
+  },
+  {
+    "id": "c10-33",
+    "collection": "10",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Storage and manipulation in arithmetic",
+    "stem": "To work out 27 × 3 in your head, you find 7 × 3 = 21, keep the 1 and carry the 2, then find 2 × 3 = 6 and add the 2 to get 8, which gives 81. Which part is storage and which is manipulation?",
+    "options": ["Keeping the 1 is manipulation, and carrying the 2 is storage", "Both are storage, since both digits are held", "Both are manipulation, since the whole task is calculation", "Keeping the 1 is storage, and carrying the 2 is manipulation"],
+    "correct": 3,
+    "explain": "Working memory both stores and manipulates. Keeping the 1 available while other steps happen is storage, while carrying the 2 and adding it is an operation on the information.",
+    "traps": {
+      "0": "This swaps the two roles. The kept digit just waits, while the carried digit is worked on.",
+      "1": "Both digits are held at some point, so this sounds fair. But the carried digit is also added, and that is manipulation.",
+      "2": "The task is arithmetic, so everything feels like processing. But a result that is only kept available while other steps go on is storage."
+    }
+  },
+  {
+    "id": "c10-34",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Episodic buffer and chunks",
+    "stem": "Baddeley (2000) gave the episodic buffer a capacity of about four chunks, yet people can immediately recall about 16 words from a meaningful sentence. How can both be true?",
+    "options": ["The buffer really holds 16 separate words", "The phonological loop holds the 16 words by rehearsal", "Meaning groups the words into a few larger chunks", "The sentence was already stored in long-term memory"],
+    "correct": 2,
+    "explain": "A chunk combines related information, so four chunks need not mean four words. Long-term language knowledge lets the sentence be held as connected units rather than as isolated words.",
+    "traps": {
+      "0": "The 16 word result is striking, so it seems to set the size. But the limit is stated in chunks, and the words are not held as separate items.",
+      "1": "The loop holds verbal material, so it is a natural answer. But span for unrelated words is much lower, so rehearsal alone cannot reach 16.",
+      "3": "Long-term memory does help, which makes this half right. But the sentence is new, and only the language knowledge comes from long-term memory."
+    }
+  },
+  {
+    "id": "c10-35",
+    "collection": "10",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Filtering as inhibition",
+    "stem": "In Vogel and colleagues (2005), adding two irrelevant blue bars to two red bars barely changed the memory response for high capacity people. Which executive function from Miyake and colleagues (2000) does their filtering most resemble?",
+    "options": ["Inhibition", "Updating", "Shifting", "Articulatory rehearsal"],
+    "correct": 0,
+    "explain": "Inhibition suppresses information that interferes with the current goal. High capacity people kept the blue distractors out of working memory, which is the kind of suppression inhibition describes.",
+    "traps": {
+      "1": "Working memory contents are involved, which makes updating tempting. But updating changes what is held over time, while here the point is keeping distractors from entering.",
+      "2": "Attention was cued to one side of the display, which can sound like switching. But the task did not change, so shifting is not the demand.",
+      "3": "Rehearsal helps keep items active, which sounds useful. But the task is visual, and rehearsal is part of the phonological loop, not an executive function."
+    }
+  },
+  {
+    "id": "c10-36",
+    "collection": "10",
+    "difficulty": 9,
+    "move": "close-concepts",
+    "topic": "Two executive functions at once",
+    "stem": "Letters appear one at a time in red or black. People must ignore every red letter and, whenever asked, report the last two black letters. Which two executive functions from Miyake and colleagues (2000) does this task need?",
+    "options": ["Shifting and updating", "Inhibition and updating", "Inhibition and shifting", "Updating alone"],
+    "correct": 1,
+    "explain": "Ignoring the red letters suppresses information that interferes with the goal, which is inhibition. Keeping only the last two black letters means revising the held set with each new one, which is updating.",
+    "traps": {
+      "0": "The letters keep changing, which can feel like switching tasks. But the rule stays the same throughout, so there is no shifting.",
+      "2": "Inhibition is right, which makes this half right. But revising the last two letters is updating, and the task never changes rules.",
+      "3": "Updating is clearly needed, so this seems enough. But the red letters must also be kept out, which needs inhibition."
+    }
+  },
+  {
+    "id": "c10-37",
+    "collection": "10",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "What makes Conrad's evidence strong",
+    "stem": "In a new study, letters are read aloud to participants instead of shown, and recall errors mostly involve letters that sound alike. A student says this proves, just as Conrad (1964) did, that seen letters are recoded into sound. What is wrong with the argument?",
+    "options": ["Nothing, since sound errors always show sound coding", "The errors should follow shape if letters are heard", "Sound errors show the sketchpad held the letters", "Heard letters already arrive as sound, so no recoding is shown"],
+    "correct": 3,
+    "explain": "Conrad's result was strong because the letters were seen, yet the errors followed sound. When letters are heard, sound errors are expected anyway, so they cannot show that a visual input was converted.",
+    "traps": {
+      "0": "Sound errors do show sound coding, so this is half right. But the claim is about seen letters being recoded, and these letters were never seen.",
+      "1": "This mixes up the two formats. Heard letters carry no shape at all, so shape errors would make no sense.",
+      "2": "The sketchpad is the other store, so it comes up as an option. But sound-based errors point to the phonological loop."
+    }
+  },
+  {
+    "id": "c10-38",
+    "collection": "10",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Suppression and the bilingual span",
+    "stem": "Welsh and English bilingual children have a shorter digit span in Welsh than in English, as Ellis and Hennelly (1980) found. Suppose the children must say \"the, the, the\" aloud during the span test in each language. What should happen to the English advantage?",
+    "options": ["It should grow, since Welsh suffers more from the speaking", "It should stay the same, since the digits mean the same", "It should shrink, since neither language gets ordinary rehearsal", "It should reverse, so Welsh span becomes larger"],
+    "correct": 2,
+    "explain": "The English advantage is a word-length effect, because Welsh number names take longer to say and rehearse. Suppression occupies rehearsal for both languages, and the word-length effect is reduced during suppression.",
+    "traps": {
+      "0": "Welsh names are longer, so extra speech seems to hurt them more. But suppression blocks rehearsal in both languages, which removes the advantage of quick rehearsal.",
+      "1": "The meanings match across languages, which seems to settle it. But the gap came from pronunciation time, and suppression changes how rehearsal time matters.",
+      "3": "If suppression removes the effect, a flip can seem possible. But removing an advantage makes the languages closer, it does not give Welsh a new one."
+    }
+  },
+  {
+    "id": "c10-39",
+    "collection": "10",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Homunculus criticism",
+    "stem": "A student explains task switching by saying \"the central executive switches attention, because switching attention is what the central executive does.\" What is the main weakness of this explanation?",
+    "options": ["Naming a controller does not explain how control works", "Switching is done by the phonological loop instead", "The episodic buffer is what switches attention", "There is no weakness, since the executive directs attention"],
+    "correct": 0,
+    "explain": "This is the homunculus criticism, which says the executive can be a little internal agent given the job of controlling everything. Separating updating, shifting and inhibition, as Miyake and colleagues (2000) did, specifies the operations instead of just naming a controller.",
+    "traps": {
+      "1": "Another part doing the job would fix the gap, which tempts. But switching attention is an executive job, and the loop holds verbal information.",
+      "2": "Baddeley (2000) added a fourth part, so it seems like a fix. But the buffer binds information into episodes, it does not control attention.",
+      "3": "The statement is true as a description, which makes it feel complete. But it describes what happens without saying how, so it explains nothing."
+    }
+  },
+  {
+    "id": "c10-40",
+    "collection": "10",
+    "difficulty": 10,
+    "move": "predict-result",
+    "topic": "Suppression and recoding of seen letters",
+    "stem": "In a task like Conrad (1964), letters are flashed on a screen, but now participants must say \"the, the, the\" aloud the whole time. Compared with the usual task, what should happen to errors between letters that sound alike, such as E and B?",
+    "options": ["They should become more common, since speech adds sound", "They should become less common", "They should stay the same, since the letters still sound alike", "They should vanish, along with all other errors"],
+    "correct": 1,
+    "explain": "Suppression disrupts converting seen items into their sounds, so the letters are less likely to be held in a sound code. Sound overlap then has less influence, and the phonological similarity effect is reduced.",
+    "traps": {
+      "0": "Extra speech seems to add sound confusion. But suppression blocks the recoding that made sound matter in the first place.",
+      "2": "The letters' names do still sound alike, which seems decisive. But sound only matters if the letters are held in a sound code.",
+      "3": "If sound coding is blocked, it can seem that memory gets cleaner. But suppression also lowers memory overall, so errors in general do not vanish."
+    }
   }
 ]

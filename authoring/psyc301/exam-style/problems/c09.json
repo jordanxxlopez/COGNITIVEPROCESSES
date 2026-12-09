@@ -126,5 +126,517 @@
       "1": "Sperling (1960) did show that sensory memory has a large capacity. But it fades within about a second, so it cannot hold digits long enough for a span test.",
       "2": "The information view is a real proposal, which makes this sound advanced. But that view is about detailed items taking up more room, and it does not explain how grouping lets more digits fit. Chunking explains that."
     }
+  },
+  {
+    "id": "c09-09",
+    "collection": "09",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Procedural memory",
+    "stem": "Rosa has ridden a bike for years. She rides smoothly, but when a child asks her to explain how she keeps her balance, she cannot put the steps into words. Which kind of memory is guiding her riding?",
+    "options": ["Episodic memory", "Procedural memory", "Semantic memory", "Sensory memory"],
+    "correct": 1,
+    "explain": "Procedural memory holds skills, and it shows up in how smoothly a person performs even when the steps cannot be explained. Not being able to put the skill into words is the sign that it is procedural rather than declarative.",
+    "traps": {
+      "0": "She may remember the day she learned to ride, which makes this tempting. But that event is a separate memory, and the riding skill itself does not need any trip back in time.",
+      "2": "Semantic memory is long term knowledge too, so it sounds close. But it holds facts we can put into words, and Rosa cannot describe what she does.",
+      "3": "Balance does use the senses, which makes this one tempting. But sensory memory keeps input for less than a second, while her skill has lasted for years."
+    }
+  },
+  {
+    "id": "c09-10",
+    "collection": "09",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Episodic and semantic memory",
+    "stem": "Theo knows that Paris is the capital of France, but he has no idea when or where he learned it. His sister can still relive the afternoon she first walked along the Seine in Paris. Which kind of memory holds Theo's fact?",
+    "options": ["Episodic memory", "Procedural memory", "Short-term memory", "Semantic memory"],
+    "correct": 3,
+    "explain": "A general fact that is not tied to any personal experience is semantic memory. His sister's afternoon is episodic, because she can travel back to the time and place it happened.",
+    "traps": {
+      "0": "Theo must have learned the fact at some moment, so an event seems involved. But he cannot go back to that moment, and the fact stands on its own as general knowledge.",
+      "1": "This is long term memory too. But procedural memory holds skills that show up in performance, not facts that can be stated in words.",
+      "2": "Theo is thinking about the fact right now, which sounds like short-term memory. But the fact has been stored for years, so it is held in long-term memory and only brought back for the moment."
+    }
+  },
+  {
+    "id": "c09-11",
+    "collection": "09",
+    "difficulty": 3,
+    "move": "apply-principle",
+    "topic": "Persistence of vision",
+    "stem": "At night a child waves a sparkler in a circle and sees a ring of light hanging in the air. At any instant the sparkler is in only one spot. What produces the ring?",
+    "options": ["Visual sensory memory holds recent positions", "Echoic memory holds recent positions", "Maintenance rehearsal keeps the ring active", "Long-term memory stores the whole circle"],
+    "correct": 0,
+    "explain": "Visual sensory memory keeps each recent position of the light for a brief moment, so the positions blend into a line. The ring exists in memory rather than in the world, which is persistence of vision.",
+    "traps": {
+      "1": "Echoic memory is also sensory memory, so this is half right. But echo is the auditory version, and the ring is something seen.",
+      "2": "Rehearsal does keep things active, which is why it tempts. But it is a chosen activity in short-term memory, while the ring appears on its own and is gone within a moment.",
+      "3": "The child may remember the ring later, which makes this sound possible. But the ring is seen while the sparkler moves and vanishes as soon as the motion stops, so it is not a lasting store."
+    }
+  },
+  {
+    "id": "c09-12",
+    "collection": "09",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Short-term memory and interruption",
+    "stem": "Leo reads a six digit door code off his phone and repeats it to himself while walking to the keypad. A neighbor stops him with a question, and by the time he reaches the keypad the code is gone. What best explains the loss?",
+    "options": ["Six digits are beyond the 7 ± 2 limit", "The code never entered sensory memory", "The question stopped his rehearsal, so the code faded", "Codes he learned years ago blocked it"],
+    "correct": 2,
+    "explain": "Short-term memory is very sensitive to interruption. Maintenance rehearsal keeps a number only while the repetition goes on, so once the question stopped it the code was lost within seconds.",
+    "traps": {
+      "0": "Capacity is a real limit, so it is a natural guess. But six digits sit inside the usual span of five to nine items, so the code fit easily.",
+      "1": "If he had never seen it, he could not have repeated it. He was holding it until the interruption, so it clearly got past sensory memory.",
+      "3": "Older memories can interfere, which makes proactive interference tempting. But nothing in the case points to old codes, while the interruption is the clear event that ended rehearsal."
+    }
+  },
+  {
+    "id": "c09-13",
+    "collection": "09",
+    "difficulty": 4,
+    "move": "apply-principle",
+    "topic": "Encoding, storage and retrieval",
+    "stem": "Jae texted through an entire talk. The next day he cannot recall a key fact the speaker stated, and even strong hints do not help. Which stage most likely failed?",
+    "options": ["Storage", "Encoding", "Retrieval", "Decay in long-term memory"],
+    "correct": 1,
+    "explain": "Jae never attended to the fact, so it was never turned into a form memory could hold. If information is never encoded, there is nothing to store or retrieve later.",
+    "traps": {
+      "0": "The fact does seem to be missing from memory, so storage tempts. But storage can only fail for something that was put in, and this fact was never taken in.",
+      "2": "Retrieval failures are common, which makes this a likely guess. But a stored memory that is only out of reach often comes back with hints, and nothing helps here because nothing was stored.",
+      "3": "One day has passed, so fading over time sounds reasonable. But decay needs a stored trace to weaken, and Jae's attention was on his phone the whole time."
+    }
+  },
+  {
+    "id": "c09-14",
+    "collection": "09",
+    "difficulty": 2,
+    "move": "apply-principle",
+    "topic": "Echoic memory",
+    "stem": "Sara is reading when her roommate asks her a question. She says \"What?\" and then, a moment later, answers the question anyway, because she realizes she caught it after all. What let her recover the question?",
+    "options": ["Iconic memory", "Procedural memory", "Semantic memory", "Echoic memory"],
+    "correct": 3,
+    "explain": "Echoic memory is auditory sensory memory, a brief continuation of a sound after it is heard. It lets a sound be replayed for a moment, which is how she caught the end of a sentence she was not fully listening to.",
+    "traps": {
+      "0": "Iconic memory is the same kind of brief sensory store, which is why it tempts. But it is the visual version, and the question was heard.",
+      "1": "Answering felt automatic, which may point toward a skill. But procedural memory holds skills like typing, not a sentence that was just spoken.",
+      "2": "She needed word meanings to understand the question, so this sounds related. But the problem was holding the sound for a moment, not knowing what the words mean."
+    }
+  },
+  {
+    "id": "c09-15",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Jobs of sensory memory",
+    "stem": "A film is a series of still frames shown one after another with short dark gaps between them, yet viewers see smooth motion instead of flicker. Which job of sensory memory explains this?",
+    "options": ["Collecting information from the senses", "Choosing what passes to short-term memory", "Filling in the blanks between moments of input", "Holding a lasting copy of each frame"],
+    "correct": 2,
+    "explain": "Each frame lingers in sensory memory while the next one arrives, so the gaps are bridged. Filling in the blanks between separate moments of input is one of the three jobs of sensory memory.",
+    "traps": {
+      "0": "Sensory memory does collect everything the eyes take in, so this is true in general. But collecting alone does not explain why the dark gaps go unnoticed.",
+      "1": "Selection sounds like an important job, so it tempts. But choosing is done by attention, and sensory memory itself keeps everything for a moment.",
+      "3": "Sensory memory does keep an exact copy, which is half right. But the copy lasts less than a second, so it bridges gaps without storing the film."
+    }
+  },
+  {
+    "id": "c09-16",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Attention in the modal model",
+    "stem": "A screen shows a long list of phone listings, and all of it enters sensory memory. In Atkinson and Shiffrin (1968), what decides which single listing moves on to short-term memory?",
+    "options": ["Attention", "Rehearsal", "Retrieval", "Decay"],
+    "correct": 0,
+    "explain": "Attention is the gateway between the two stores. Sensory memory takes in everything, but only what attention selects crosses into short-term memory, and the rest fades.",
+    "traps": {
+      "1": "Rehearsal is the best known control process in the model, so it comes to mind. But it acts on information already in short-term memory, after the listing has been selected.",
+      "2": "Retrieval also moves information into short-term memory, which makes it tempting. But it brings information back from long-term memory, not in from the senses.",
+      "3": "Decay does remove the unused listings, so it plays a part. But decay only takes things away, while attention is what picks the one listing to keep."
+    }
+  },
+  {
+    "id": "c09-17",
+    "collection": "09",
+    "difficulty": 6,
+    "move": "predict-result",
+    "topic": "Brown-Peterson first trial",
+    "stem": "In the Brown-Peterson task, look only at the first trial of the series. How does recall after 18 seconds of counting backward compare with recall after 3 seconds?",
+    "options": ["Recall at 18 seconds is nearly as high as at 3 seconds", "Recall at 18 seconds falls to close to zero", "Recall at 18 seconds falls to about one fifth", "Recall at 18 seconds is about half the 3 second level"],
+    "correct": 0,
+    "explain": "On the first trial no earlier trigrams are in memory to compete. Time alone, with rehearsal blocked, causes only a small loss, so recall at 18 seconds stays close to the 3 second level.",
+    "traps": {
+      "1": "Near zero recall did happen, which makes this familiar. But it came many trials later, after many earlier trigrams had piled up.",
+      "2": "This is the averaged result that is reported most often. Averaging mixes in the later trials, so it does not describe the first trial.",
+      "3": "This is close to the third trial result. By then two earlier trigrams were competing, which the first trial does not have."
+    }
+  },
+  {
+    "id": "c09-18",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Blocking rehearsal in the Brown-Peterson task",
+    "stem": "In Brown (1958) and in Peterson and Peterson (1959), people counted backward by 3s from a number such as 45 during the delay before recalling three letters. Why was the counting needed?",
+    "options": ["To create proactive interference", "To fill short-term memory to capacity", "To move the letters into long-term memory", "To stop maintenance rehearsal"],
+    "correct": 3,
+    "explain": "Counting backward by 3s keeps the inner voice busy, so people cannot repeat the letters. That lets the delay test how long letters last without being refreshed, since without counting they would simply repeat the trigram.",
+    "traps": {
+      "0": "Proactive interference is what these studies ended up revealing, which makes it tempting. But it came from earlier trigrams piling up, not from the counting, and it was not what the design aimed at.",
+      "1": "Counting does take effort, so a capacity story sounds possible. But the goal was to block repetition, not to test how many items fit.",
+      "2": "A delay before recall can sound like a storage step. But counting keeps people from working on the letters at all, so it does the opposite of helping them reach long-term memory."
+    }
+  },
+  {
+    "id": "c09-19",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Interference and routine events",
+    "stem": "Kim parks in the same campus lot every day and often cannot remember where she left her car. Weeks ago she parked once at a museum downtown, and she still remembers that spot clearly. Why is the museum spot so easy to recall?",
+    "options": ["It is older, so it has had longer to settle", "She rehearsed it more than the campus spots", "Few similar memories compete with it", "Retroactive interference strengthens unusual memories"],
+    "correct": 2,
+    "explain": "Interference is worst for routine events, because they are very much alike and blur together. An unusual event has few similar memories to compete with it at recall, so it stays easy to find.",
+    "traps": {
+      "0": "Age sounds like it should help, which tempts. But the passing of time does not protect a memory, and the campus spots from last week are just as real but crowd each other.",
+      "1": "Rehearsal does help memory, so this is a reasonable guess. But nothing suggests she repeated the museum spot, and the clear difference is how unusual it was.",
+      "3": "Retroactive interference is a real term, so it sounds technical and right. But interference makes memories harder to retrieve, it never makes them stronger."
+    }
+  },
+  {
+    "id": "c09-20",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Digit span scoring",
+    "stem": "In a digit span test, Ava repeats every row up to seven digits perfectly. On the eight digit row she says all eight digits, but two of them are in swapped places. What is her digit span?",
+    "options": ["Eight", "Seven", "Between five and nine", "Six"],
+    "correct": 1,
+    "explain": "Digit span is the longest row recalled completely correctly, with every digit right and in the right place. The eight digit row had an order error, so it does not count, and her span is seven.",
+    "traps": {
+      "0": "She did say all eight digits, so it seems she held them. But order matters in this test, and a misplaced digit means the row went past her capacity.",
+      "2": "This is the 7 ± 2 range, which is about people in general. A digit span test gives one number for one person.",
+      "3": "One error might seem to mean she was already struggling at seven. But the seven digit row was perfect, and the score counts the longest fully correct row."
+    }
+  },
+  {
+    "id": "c09-21",
+    "collection": "09",
+    "difficulty": 6,
+    "move": "name-the-principle",
+    "topic": "Change detection design",
+    "stem": "In change detection, the first display of colored squares, called S1, appears for only 100 milliseconds. Why is it shown so briefly?",
+    "options": ["It makes sure S1 is completely gone before S2", "It measures how fast the iconic image fades", "It keeps the set size under 7 ± 2", "It is too short to name the colors to oneself"],
+    "correct": 3,
+    "explain": "A tenth of a second is too short to say the colors silently. The display has to be taken in as a visual snapshot, so the task measures visual short-term memory rather than verbal memory.",
+    "traps": {
+      "0": "Making sure S1 is gone is a real goal of the design, which is why this tempts. But that is the job of the 900 millisecond blank gap, not the short display time.",
+      "1": "The brief flash recalls Sperling (1960), so this feels familiar. But change detection asks how many items fit in visual short-term memory, not how fast an icon decays.",
+      "2": "Display time and set size sound linked. But the set size was varied from 1 to 12 separately, and a short display does not change how many squares are shown."
+    }
+  },
+  {
+    "id": "c09-22",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "predict-result",
+    "topic": "Visual short-term memory capacity",
+    "stem": "In change detection, the number of colored squares in S1 varies from 1 to 12, and accuracy is measured for each set size. Which pattern was found?",
+    "options": ["Nearly perfect up to three, falling sharply after four", "Nearly perfect up to about seven, then falling", "A slow, steady drop from one square onward", "Flat, because sensory memory holds the whole display"],
+    "correct": 0,
+    "explain": "Accuracy was nearly perfect for up to three squares and fell off dramatically beyond four. So visual short-term memory holds only about three to four items, which is less than the 7 ± 2 for verbal lists.",
+    "traps": {
+      "1": "Seven is the famous capacity number from Miller (1956), so it is the first guess. But that limit is for verbal lists, and the visual limit was smaller.",
+      "2": "A gradual decline sounds cautious and safe. But accuracy stayed near perfect for small sets and then dropped steeply, which points to a fixed limit.",
+      "3": "Sperling (1960) showed sensory memory holds a lot, which makes this tempting. But the 900 millisecond gap lets the icon fade, so the task depends on the smaller short-term store."
+    }
+  },
+  {
+    "id": "c09-23",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "name-the-principle",
+    "topic": "Recoding",
+    "stem": "To hold the letters C, I, A, F, B, I in mind for a minute, Rae rearranges them into the familiar acronyms FBI and CIA. Of the processes below, which did she use?",
+    "options": ["Maintenance rehearsal", "Elaborative rehearsal", "Recoding", "Proactive interference"],
+    "correct": 2,
+    "explain": "Recoding means reorganizing or modifying information in short-term memory, which changes how it is represented. Turning a string of letters into a familiar acronym is a direct case of recoding, and the new form is easier to hold.",
+    "traps": {
+      "0": "Rae may also repeat the acronyms, which makes rehearsal tempting. But repetition keeps the same form, while she changed the form of the letters.",
+      "1": "She used knowledge she already had, which sounds like elaboration. But elaborative rehearsal ties new information to meaning to store it long term, while she only reshaped the letters to hold them for now.",
+      "3": "Her old knowledge of acronyms did affect the new letters, so this sounds related. But interference makes memories harder to retrieve, and here the old knowledge helped."
+    }
+  },
+  {
+    "id": "c09-24",
+    "collection": "09",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Units versus amount of information",
+    "stem": "Miller (1956) proposed that people hold 7 ± 2 units. Compare a list of seven unrelated digits with a list of seven familiar phrases. What does Miller's unit view say about the two lists?",
+    "options": ["The phrases take more room, since they hold more words", "Both take the same number of slots", "The phrases take less room, since meaning helps", "The phrases exceed the span, since they hold many words"],
+    "correct": 1,
+    "explain": "On Miller's view a unit can be a digit, a word, a long number or a phrase, and each counts as one. So seven phrases fill seven slots, just like seven digits.",
+    "traps": {
+      "0": "This is the amount of information view, a real proposal that tempts. But that view is a later challenge to Miller, not what his unit view says.",
+      "2": "Meaning does help memory in general, so this sounds sensible. But on the unit view each phrase still counts as exactly one unit.",
+      "3": "Counting every word would push the list far past nine, which feels convincing. But the span counts units, not raw words."
+    }
+  },
+  {
+    "id": "c09-25",
+    "collection": "09",
+    "difficulty": 6,
+    "move": "close-concepts",
+    "topic": "Modality-specific short-term memory",
+    "stem": "Visual short-term memory held only about three to four colored squares, while people can repeat lists of about seven digits. Which idea does this difference support?",
+    "options": ["Colors fade faster than digits from iconic memory", "Colored squares are too complex to store well", "Visual and verbal information may use separate stores", "People cannot remember color and place together"],
+    "correct": 2,
+    "explain": "If visual and verbal information used one store, the limits should match. A smaller visual limit fits the idea of separate, modality-specific stores, each with its own capacity.",
+    "traps": {
+      "0": "Fading is a real reason for loss, so this tempts. But the task measures short-term memory across a gap, and the difference is in how much fits, not how fast it fades.",
+      "1": "Complexity did lower capacity in Alvarez and Cavanagh (2004), which makes this sound right. But colored squares were the simplest objects in that study and had the highest capacity.",
+      "3": "Remembering color with location is what makes the task demanding. But people did it well for up to three squares, so binding is possible within the limit."
+    }
+  },
+  {
+    "id": "c09-26",
+    "collection": "09",
+    "difficulty": 5,
+    "move": "apply-principle",
+    "topic": "Memory palace",
+    "stem": "To learn the points of a speech, Omar imagines walking through his childhood house and leaves each point in a different room along the way. Why does this strategy help?",
+    "options": ["The familiar rooms act as ready-made cues", "It keeps the points active by repetition", "It holds the house in visual sensory memory", "It raises short-term memory capacity past 9"],
+    "correct": 0,
+    "explain": "The places are already stored in long-term memory, so they act as cues for the new items. Walking through the house in the mind then brings the points back in order.",
+    "traps": {
+      "1": "Repetition is the best known control process, so it comes to mind. But a memory palace links items to known places rather than repeating them.",
+      "2": "The strategy is very visual, which makes sensory memory tempting. But sensory memory lasts less than a second, and the house comes from long-term memory.",
+      "3": "Remembering many points sounds like a bigger store. But the strategy works by linking items to stored knowledge, not by enlarging the store."
+    }
+  },
+  {
+    "id": "c09-27",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Averaging in the Brown-Peterson task",
+    "stem": "Averaged over all trials, the Brown-Peterson results show recall falling from very high after 3 seconds to about one fifth of that after 18 seconds. Why is this averaged curve misleading as evidence for decay?",
+    "options": ["It hides that recall at 3 seconds also falls", "Counting backward does not truly block rehearsal", "Eighteen seconds is longer than short-term memory lasts", "It mixes trials with little loss and trials with large loss"],
+    "correct": 3,
+    "explain": "Early trials have high recall at both delays, while later trials have very low recall at 18 seconds. The average falls in between and hides that the loss grows as earlier trigrams pile up, which is proactive interference.",
+    "traps": {
+      "0": "If short delay recall fell too, the average would be misleading in a different way. But recall at 3 seconds stays very high on every trial.",
+      "1": "Doubting the method is a natural move. But the counting does keep the inner voice busy, and the problem lies in how trials were combined.",
+      "2": "Short-term memory lasts about 15 to 20 seconds without rehearsal, so this sounds factual. But on the first trial recall at 18 seconds was nearly as high as at 3 seconds."
+    }
+  },
+  {
+    "id": "c09-28",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Interaction in the Brown-Peterson results",
+    "stem": "Brown (1958) and Peterson and Peterson (1959) found an interaction between delay length and position in the series of trials. Which statement describes that interaction?",
+    "options": ["Longer delays cause more forgetting overall", "A long delay hurts more the more trials came before it", "Recall gets worse on later trials at every delay", "Counting hurts recall more than the delay does"],
+    "correct": 1,
+    "explain": "An interaction means the effect of one factor depends on the level of another. Here a long delay costs little on the first trial but a great deal on later trials, as older trigrams build up.",
+    "traps": {
+      "0": "This is true, so it is easy to pick. But it describes the effect of delay alone and leaves out how it changes across trials.",
+      "2": "Later trials do show more forgetting, which makes this tempting. But recall after 3 seconds stays very high on every trial, so the drop shows up only at the long delay.",
+      "3": "Counting is the most striking part of the procedure. But it was the same on every trial, so it cannot be what changes across the series."
+    }
+  },
+  {
+    "id": "c09-29",
+    "collection": "09",
+    "difficulty": 8,
+    "move": "close-concepts",
+    "topic": "Retroactive versus proactive interference",
+    "stem": "Ana learned French years ago and started Spanish this year. On a French quiz, Spanish words keep coming to mind. On a Spanish quiz, French words keep coming to mind. Which labels fit the two quizzes, in that order?",
+    "options": ["Retroactive, then proactive", "Proactive, then retroactive", "Retroactive both times, since Spanish is newer", "Proactive both times, since French came first"],
+    "correct": 0,
+    "explain": "On the French quiz the target is old and the newer Spanish disrupts it, so it is retroactive. On the Spanish quiz the target is new and the older French disrupts it, so it is proactive.",
+    "traps": {
+      "1": "This swaps the labels, a common slip when people name the type by the language that intrudes. The type depends on whether the disrupting memory is newer or older than the target.",
+      "2": "Spanish being newer matters only when Spanish is doing the disrupting. On the Spanish quiz the older French is the competitor, which makes it proactive.",
+      "3": "French did come first, but that only makes the interference proactive when French is the competitor. On the French quiz the newer Spanish disrupts the older target."
+    }
+  },
+  {
+    "id": "c09-30",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "model-vs-finding",
+    "topic": "Chunking versus a larger memory",
+    "stem": "Chase and Simon (1973) tested whether chess masters simply have a bigger short-term memory than beginners. Which result would have SUPPORTED the bigger memory idea?",
+    "options": ["Masters beating beginners on real game positions", "Masters and beginners tying on random boards", "Masters beating beginners on random boards too", "Beginners beating masters on random boards"],
+    "correct": 2,
+    "explain": "A bigger store would help with any arrangement of pieces. So masters winning on random boards would point to capacity, while an advantage only on real positions points to chunking with chess knowledge.",
+    "traps": {
+      "0": "This is the famous result, so it feels like support. But it fits chunking just as well, because real positions match stored patterns.",
+      "1": "This was the actual finding, which makes it familiar. But a tie on random boards counts against the bigger memory idea.",
+      "3": "A reversal would be surprising, which makes it stand out. But it would count against a bigger memory for masters, not for it."
+    }
+  },
+  {
+    "id": "c09-31",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "apply-principle",
+    "topic": "Estimating capacity from partial report",
+    "stem": "In Sperling (1960), people reported an average of 3.3 of the 4 letters in whichever row was cued, and the cue came after the display was gone. About how many of the 12 letters were held in sensory memory?",
+    "options": ["About 3.3", "About 4.5", "About 1", "About 10"],
+    "correct": 3,
+    "explain": "Any row could be cued, so about 82% of every row must have been available. About 82% of 12 letters is roughly 10, more than twice what whole report suggests.",
+    "traps": {
+      "0": "This is the number reported, so it is the first number to grab. But it is the score for one row, and the people did not know which row until after the display.",
+      "1": "This is the whole report average, so it is a familiar figure. But whole report underestimates capacity because letters fade while people are naming them.",
+      "2": "One letter per row is a real figure from the study. But it comes from delayed partial report, which measures fading, not the starting capacity."
+    }
+  },
+  {
+    "id": "c09-32",
+    "collection": "09",
+    "difficulty": 8,
+    "move": "apply-principle",
+    "topic": "Binding in visual short-term memory",
+    "stem": "A display shows a yellow upright rectangle, a gray rectangle lying on its side and a blue oval. In the test display, the yellow object is now lying on its side and the gray object is upright, with the same colors and shapes present. Who can detect the change?",
+    "options": ["Someone who remembered the set of colors", "Someone who bound each color to its object", "Someone who remembered the set of shapes", "No one, since only one feature per object is kept"],
+    "correct": 1,
+    "explain": "The same colors and shapes appear in both displays, so only the pairing changed. Catching it requires linking each feature to its own object, which is binding.",
+    "traps": {
+      "0": "Remembering colors is part of the task, so this tempts. But the three colors are unchanged, so a list of colors cannot reveal the swap.",
+      "2": "Shapes changed for each object, which makes shape memory seem enough. But the display still has one upright and one lying rectangle, so the set of shapes is unchanged.",
+      "3": "Holding several features sounds hard, which tempts. But remembering two features of each object was about as easy as one, so objects are stored as whole units."
+    }
+  },
+  {
+    "id": "c09-33",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Forgetting in sensory and short-term memory",
+    "stem": "Which statement correctly pairs each store with how information is lost from it?",
+    "options": ["Sensory memory loses by interference, short-term memory by decay alone", "Both stores lose information only by decay", "Short-term memory loses only by interference, so time plays no role", "Sensory memory fades by decay, and short-term memory loses by decay and interference"],
+    "correct": 3,
+    "explain": "Sensory memory decays very quickly, within about a second. In short-term memory, Brown-Peterson showed that time weakens traces and that competing memories also make the target harder to find.",
+    "traps": {
+      "0": "This reverses the two stores. Sperling (1960) showed nothing during the delay, so the sensory loss was decay, and short-term memory shows strong proactive interference.",
+      "1": "Decay was the original idea for short-term memory, so this feels safe. But forgetting grew with the number of earlier trials, which decay alone cannot explain.",
+      "2": "This overcorrects after learning about proactive interference. The first trial still showed a small loss over time, so both causes operate."
+    }
+  },
+  {
+    "id": "c09-34",
+    "collection": "09",
+    "difficulty": 8,
+    "move": "exception-to-rule",
+    "topic": "Maintenance rehearsal and lasting storage",
+    "stem": "Mia repeated a phone number to herself for ten minutes while waiting in line, then stopped. The next day the number is gone. Her friend says ten minutes of repetition should have stored it for good. Which reply is best?",
+    "options": ["Repetition keeps it active, but lasting storage needs deeper processing", "Rehearsal never helps anything reach long-term memory", "The number was beyond the 7 ± 2 limit", "Numbers from the next day blocked it by proactive interference"],
+    "correct": 0,
+    "explain": "Maintenance rehearsal extends duration only while it continues. Memorizing means processing a number deeply enough to leave a lasting record, which is why a number that was only repeated is often gone the next day.",
+    "traps": {
+      "1": "This overcorrects. Repetition can help move information into long-term memory, but simple repetition leaves a weaker lasting trace than elaborative rehearsal.",
+      "2": "A capacity story is tempting with a long number. But she held the number for ten minutes, so it clearly fit.",
+      "3": "Interference is a real cause of forgetting. But proactive interference comes from older memories, and later memories would be retroactive."
+    }
+  },
+  {
+    "id": "c09-35",
+    "collection": "09",
+    "difficulty": 7,
+    "move": "close-concepts",
+    "topic": "Retrieval in the modal model",
+    "stem": "Jen knows her best friend's number by heart and dials it without looking it up. In Atkinson and Shiffrin (1968), which path does the number take?",
+    "options": ["From long-term memory straight to output", "From sensory memory to long-term memory, then to output", "From long-term memory to short-term memory, then to output", "From short-term memory to long-term memory, then to output"],
+    "correct": 2,
+    "explain": "Retrieval brings stored information back into short-term memory, which is the place of awareness. Output such as dialing comes from short-term memory.",
+    "traps": {
+      "0": "The number is stored in long-term memory, so skipping a step seems natural. But in the model output comes from short-term memory, so the number must be retrieved there first.",
+      "1": "Sensory memory is the usual first stage, which makes this tempting. But Jen is not looking at the number, so nothing new comes in through the senses.",
+      "3": "Information does flow both ways between the stores, so this sounds possible. But this is the storage direction, and long-term memory does not give output directly."
+    }
+  },
+  {
+    "id": "c09-36",
+    "collection": "09",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Similarity and proactive interference",
+    "stem": "In a Brown-Peterson study, many trials in a row use letter trigrams, and recall after 18 seconds has fallen close to zero. The next trial uses three digits instead of letters, with the same counting and the same delay. What should happen to recall at 18 seconds?",
+    "options": ["It should stay near zero, since 18 seconds of decay is unchanged", "It should rise, because the digits have few similar competitors", "It should fall further, since one more trial adds interference", "It should rise, because digits are quicker to rehearse"],
+    "correct": 1,
+    "explain": "Proactive interference is strongest when memories are similar, since similarity is what made the old trigrams strong competitors. Digits are unlike the earlier letters, so they face little competition.",
+    "traps": {
+      "0": "The delay really is the same, which makes a decay answer tempting. But the first trial showed that 18 seconds alone causes only a small loss.",
+      "2": "Interference does build up across trials, so another trial seems to make it worse. But the build up depends on similar items, and the new item is a different kind.",
+      "3": "This has the right direction for the wrong reason. Counting blocks rehearsal on every trial, so rehearsal speed cannot be the cause."
+    }
+  },
+  {
+    "id": "c09-37",
+    "collection": "09",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Cue timing in partial report",
+    "stem": "A new study flashes 12 letters in three rows, but the tone that names the row comes half a second BEFORE the display. People report all 4 letters of the cued row. A student concludes that sensory memory held all 12 letters. What is wrong with this conclusion?",
+    "options": ["The early cue let people look only at one row", "Nothing, since a perfect row shows every row was held", "The tone should come one second after the display", "Whole report would have shown all 12 letters"],
+    "correct": 0,
+    "explain": "A cue before the display lets people focus on just the row they need. The score then says nothing about the other rows, which is why Sperling (1960) gave the cue after the display was gone.",
+    "traps": {
+      "1": "This is the reasoning that works for Sperling's design, so it feels correct. It only holds when people did not know which row would be cued.",
+      "2": "A later cue sounds more careful. But by about one second partial report falls to the whole report level, so the cue would come too late to measure capacity.",
+      "3": "Whole report is the obvious comparison. But it gives only about 4.5 letters, because letters fade while people name them."
+    }
+  },
+  {
+    "id": "c09-38",
+    "collection": "09",
+    "difficulty": 9,
+    "move": "predict-result",
+    "topic": "Whole report limit",
+    "stem": "A researcher repeats the whole report method of Sperling (1960) but flashes 20 letters instead of 12. About how many letters should people report?",
+    "options": ["About 7 or 8, since 37.5% of 20 is 7.5", "About 16, since 82% were available at first", "About 2, since the larger display overloads the store", "About 4 to 5, the same as before"],
+    "correct": 3,
+    "explain": "The whole report limit is set by decay, not by how much is stored. Naming letters takes longer than the icon lasts, so people still get through only about four or five before it fades.",
+    "traps": {
+      "0": "Applying the old percentage looks careful. But the 37.5% came from 4.5 letters out of 12, and the number named is what stays fixed, not the percentage.",
+      "1": "About 82% of the display was available at the start, so this sounds like it follows. But whole report cannot reach that store before it fades.",
+      "2": "More letters can feel like overload. But sensory memory has a large capacity, so the extra letters do not shrink what can be named in time."
+    }
+  },
+  {
+    "id": "c09-39",
+    "collection": "09",
+    "difficulty": 10,
+    "move": "logic-trap",
+    "topic": "Testing decay without interference",
+    "stem": "A researcher wants to measure how much time alone causes forgetting in the Brown-Peterson task, with no proactive interference. Which design best does this?",
+    "options": ["Run many trials per person and average them", "Test each person on only one trial, at 3 or 18 seconds", "Remove the counting so time acts alone", "Add more trials so interference evens out"],
+    "correct": 1,
+    "explain": "The first trial has no earlier trigrams in memory, so nothing older competes with the letters. Using one trial per person removes the build up of proactive interference while keeping rehearsal blocked.",
+    "traps": {
+      "0": "Averaging seems to give a stable measure, which is the usual instinct. But averaging mixes in later trials full of interference, which made the original curve look like decay.",
+      "2": "Removing the distractor sounds like a way to isolate time. But without counting people would simply rehearse, and recall would be perfect.",
+      "3": "More data often helps, which tempts. But interference grows with each extra trial, so more trials add to the problem."
+    }
+  },
+  {
+    "id": "c09-40",
+    "collection": "09",
+    "difficulty": 9,
+    "move": "logic-trap",
+    "topic": "Sensory memory as a full snapshot",
+    "stem": "A screen of 30 phone listings flashes for 100 milliseconds. Right after it disappears, a cue points to one random listing, and people often report that listing correctly. A student says the listing must already have been in short-term memory before the cue. Which reply is best?",
+    "options": ["Yes, only attended items are available to report", "Yes, since sensory memory holds only 4 to 5 items", "No, sensory memory held the whole screen, and the cue guided attention", "No, it went straight into long-term memory"],
+    "correct": 2,
+    "explain": "Sensory memory briefly holds everything on the screen. The cue lets attention pick one listing from that snapshot before it fades, and only then does it enter short-term memory.",
+    "traps": {
+      "0": "Attention is the gateway to short-term memory, so this sounds right. But the cue came after the display, and a random listing could not have been chosen beforehand.",
+      "1": "This is the older view, based on whole report. Sperling (1960) showed the store holds much more and that the 4 to 5 limit comes from decay during report.",
+      "3": "Going beyond short-term memory sounds like a strong answer. But a listing seen for 100 milliseconds is not stored for the long term, and the modal model passes information through short-term memory first."
+    }
   }
 ]
